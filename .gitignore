@@ -46,3 +46,10 @@ tools/glossary-diagrams/out/
 .dev.vars
 .dev.vars.*
 .wrangler/
+
+# Keep only the shared hook source and project instructions.
+.pi/*
+!.pi/APPEND_SYSTEM.md
+!.pi/extensions/
+.pi/extensions/*
+!.pi/extensions/git-interceptor/

@@ -40,6 +40,7 @@ const ArtPath = Schema.String.check(
 
 export const Frontmatter = Schema.Struct({
   title: Schema.NonEmptyString,
+  privacy: Schema.optionalKey(Schema.Literal("public")),
   research: Schema.optionalKey(Schema.Boolean),
   preview: Schema.optionalKey(
     Schema.Struct({

@@ -1,0 +1,12 @@
+{
+  "allowPublicPaths": [
+    ".brain/data/*.json",
+    ".brain/data/parol6-redirects/map.json",
+    ".brain/resources/wiki/**/*.svx",
+    ".brain/resources/projects/**/*.svx",
+    ".pi/APPEND_SYSTEM.md",
+    ".pi/extensions/git-interceptor/README.md",
+    ".pi/extensions/git-interceptor/index.ts",
+    ".pi/extensions/git-interceptor/policy.ts"
+  ]
+}
