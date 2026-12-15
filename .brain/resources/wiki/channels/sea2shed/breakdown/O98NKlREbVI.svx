@@ -1,0 +1,26 @@
+---
+title: "Making clamps for a fixture table: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/sea2shed/breakdown) · [Watch on YouTube: I Made My Own Welding Table Clamps! | DIY Fixture Table Clamps](https://www.youtube.com/watch?v=O98NKlREbVI)
+
+Sea 2 Shed adapts existing clamps to fit the pin holes in a welding fixture table.
+
+Runtime: 04:59.
+
+## Build and payoff
+
+- [00:01](https://www.youtube.com/watch?v=O98NKlREbVI&t=1s) The cost of purpose-made clamps prompts the maker to try a shop-made alternative.
+- [00:58](https://www.youtube.com/watch?v=O98NKlREbVI&t=58s) Sea 2 Shed starts with solid round bar and a lathe to make pins sized to the table’s holes.
+- [02:29](https://www.youtube.com/watch?v=O98NKlREbVI&t=149s) The maker describes different ways to attach the pins, depending on how the clamps will sit against the work.
+- [04:09](https://www.youtube.com/watch?v=O98NKlREbVI&t=249s) The table locates the pins for welding, but the hot pins bind in the holes. Sea 2 Shed waits for them to cool before removing them.
+- [04:25](https://www.youtube.com/watch?v=O98NKlREbVI&t=265s) The maker assesses the completed clamps and compares the look of the welds.
+
+## Patterns
+
+- [Constraint at the cut](/patterns/constraint-at-the-cut) at [02:29](https://www.youtube.com/watch?v=O98NKlREbVI&t=149s): Sea 2 Shed ties the choice of where to cut the clamp jaw to the way the finished clamp needs to reach the work.
+
+## What to borrow
+
+Show which jobs the two attachment positions serve before showing the cut. That lets viewers pick the version that suits their own table.

@@ -1,0 +1,63 @@
+---
+title: "Programmable Air"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Open-source MIT Arduino Nano pump, 3-valve, and pressure-sensor board for inflating, holding, venting, and vacuuming soft robots."
+---
+
+Status: <span class="project-badge">Tier 1–2 · Bench tool</span> · Evaluating · Open-source MIT PCB + Arduino Nano + mini pumps · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/programmable-air-dark.svg" width="880" height="360"><img src="/ideas/blueprints/programmable-air.svg" alt="Two-panel schematic of Programmable Air: Panel A pneumatic schematic showing master board (Arduino Nano + 2 pumps) and slave valve board (3 solenoid valves + pressure sensor A3); Panel B granular jamming vacuum gripper." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Programmable Air: Panel A pneumatic schematic showing master board (Arduino Nano + 2 pumps) and slave valve board (3 solenoid valves + pressure sensor A3); Panel B granular jamming vacuum gripper.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/programmable-air.jpg" alt="Programmable-Air PCB v0.5 pin definitions showing master Arduino Nano board and separable slave valve board" width="960" height="960" loading="lazy"><figcaption>Programmable-Air v0.5 master/slave PCB pinout (diagram: Programmable-Air/PCB, MIT)</figcaption></figure>
+
+<video-player provider="youtube" video-id="K2j1pPkBe4E" title="Programmable Air, ft. Amitabh Shrivastava // Fund'em"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=K2j1pPkBe4E) · Hackster creator overview (3:59) · Also see [Programmable Air: Live Demos!](https://www.youtube.com/watch?v=d5e4deMR1S0) (29:10)
+
+Programmable Air is an open-source (`MIT`) pneumatic control board created by Amitabh Shrivastava (`tinkrmind`) to give makers and schools a repeatable, programmable source of both **positive pressure and vacuum** without buying industrial lab regulators. Where the [Soft Robotics Toolkit](/projects/ideas/soft-robotics-toolkit) focuses on casting silicone bodies, Programmable Air is the bench instrument that breathes life into them.
+
+## Degrees of freedom and the core physics
+
+Instead of moving a mechanical shaft, Programmable Air controls **fluid state across a single air channel** — switchable between four discrete modes (`blow / inflate`, `suck / vacuum`, `hold / seal`, and `vent to atmosphere`) while reading internal pressure continuously.
+
+Think of the plumbing like a simple electrical circuit:
+
+- **Pumps act like current sources, valves act like switches.** Two miniature 12 V air pumps generate pressure and vacuum, while three solenoid valves route that flow into the actuator, trap it sealed inside, or vent it back out to room air.
+- **Soft chambers act like stretchy capacitors.** Inflating a silicone bladder stores elastic energy; closing the valves holds the pose with zero pump current — unlike a voice coil or brushed motor fighting gravity continuously.
+- **Vacuum unlocks a second class of robots.** Reversing from positive pressure to negative pressure lets the exact same board run suction-cup SMD pick-and-place nozzles and [granular jamming](/glossary/granular-jamming) grippers (loose coffee grounds inside a balloon that freeze solid under vacuum).
+- **Snap-apart modularity scales channels.** The PCB splits into a **master board** (`Arduino Nano` + 2 pumps) and a **slave valve board** (3 valves + pressure sensor), with headers to chain up to **3 slave boards** so one microcontroller can sequence a 3-chamber walking or peristaltic robot.
+
+## From cardboard to the full build
+
+Before etching a PCB or ordering miniature diaphragm pumps, this proposed bench ladder makes air circuits and jamming grippers tactile in ten minutes:
+
+1. **Coffee-grounds-in-a-balloon jamming gripper:** Fill a standard party balloon two-thirds full of ground coffee, slip a drinking straw or piece of silicone tubing into the neck with a small tissue filter, and tape it airtight. Press it over a bolt or wrench, suck the air out with a 60 mL syringe, and lift — feeling [granular jamming](/glossary/granular-jamming) lock rigid on the first try.
+2. **Pneumatic state-table paper trace:** Draw the two pumps and three valves on paper and trace every valve open/closed state for `inflate`, `vacuum`, `hold`, and `vent`. Verify you never dead-head a running pump against a closed valve by mistake.
+3. **Single-channel breadboard air bench:** Wire one 12 V mini air pump, one solenoid valve with a flyback diode and transistor/MOSFET, and one analog pressure sensor to an `Arduino Nano`. Open the Arduino Serial Plotter, blow and suck on the tubing, and watch real-time pressure curves respond.
+4. **Programmable-Air PCB fabrication (or 3-valve manifold):** Order and assemble the open MIT `Programmable-Air/PCB` v0.5 board (or build a tidy bench-mounted 2-pump / 3-valve equivalent), flash `Programmable-Air/Code`, and test closed-loop target pressure holds.
+5. **Multi-channel soft robot testbed:** Chain a second or third valve board to drive alternating PneuNets legs (from [Soft Robotics Toolkit](/projects/ideas/soft-robotics-toolkit)) or a hybrid suction-and-bending manipulator.
+
+## Foundational disciplines and AI leverage
+
+- **Fluidic circuits:** Positive vs. negative pressure manifolds, valve logic tables, check/vent paths, and tube-compliance lag.
+- **Electrical and power:** 12 V inductive load switching (transistors/MOSFETs + flyback protection on pumps and solenoids), external `LM4040` +5 V analog reference stability for clean ADC pressure readings, and isolating pump spikes from 5 V logic.
+- **Embedded control:** Bang-bang vs. PWM valve modulation, pressure-sensor calibration (`1–4 V` range on `A3`), and safe over-pressure cutoffs.
+- **Where AI helps vs. where the bench wins:** LLMs are great for checking valve truth tables, translating the legacy `Arduino Nano` library to `Raspberry Pi Pico` / MicroPython, and scripting pressure-wave sequences. Only physically hooking up tubing exposes slow leaks at barbed fittings, pump noise, and how fast a real silicone bladder over-inflates and pops.
+
+## Reference design, specs, and sources
+
+Checked Dec 6, 2026 from the active [Programmable-Air GitHub organization](https://github.com/programmable-air) — [Programmable-Air/Code](https://github.com/Programmable-Air/Code) (MIT, 51 stars, last push Mar 13, 2026), [Programmable-Air/PCB](https://github.com/Programmable-Air/PCB) (MIT, 44 stars, last push Jun 29, 2020), [Programmable-Air/CAD](https://github.com/Programmable-Air/CAD) (MIT, 10 stars, last push Aug 1, 2020) — plus the original archive [tinkrmind/programmable-air](https://github.com/tinkrmind/programmable-air) (MIT, 64 stars, redirects to the org) and [Crowd Supply campaign](https://www.crowdsupply.com/tinkrmind/programmable-air).
+
+- **Master board (`v0.5`):** `Arduino Nano` (`ATmega328`), 2 air pumps (`D10`, `D11`), 3 debug NeoPixels (`D12`), external load transistor output (`D13`), 2 user buttons (`D2`, `D3`), `LM4040` +5 V `AREF`, `12 V` external input (`Vin`).
+- **Slave valve board (`v0.5`, up to 3 supported):** 3 solenoid valves (`D4`, `D5`, `D6` on Board 0) + analog pressure sensor (`A3`, `~1–4 V` output).
+- **Reported cost & availability:** Current retail kit price/availability is Not recorded. Because PCB and CAD files have not been updated since 2020 (even though the Arduino code repo received a commit in Mar 2026), plan to self-source pumps/valves and fabricate the MIT PCB or build an equivalent breadboard manifold.
+- **Tradeoffs:** Low flow rate compared to a shop air compressor (sized for small desk-scale inflatables and suction grippers, not industrial pneumatic cylinders), and older `Arduino Nano` CH340 / old-bootloader ergonomics.
+
+## Graph connections
+
+- **Actuator companion:** Built specifically to drive molded silicone fingers, crawlers, and [strain-limiting layers](/glossary/strain-limiting-layer) from the [Soft Robotics Toolkit](/projects/ideas/soft-robotics-toolkit).
+- **Shop-tool cousins:** Shares bench-tooling DNA with the pneumatic automation on [Buster Beagle 3D MK4](/projects/ideas/buster-beagle-mk4) and vacuum pick-and-place on [Opulo LumenPnP v4](/projects/ideas/lumenpnp) and [Jubilee3D](/projects/ideas/jubilee3d).
+- **Electronics overlap:** Inductive load driving and analog sensor stability connect straight to [Electronics, power, and custom PCBs](/projects/eyeball/electronics-and-pcb) and [Bench gear](/gear).
+- **Maker patterns:** Turning a coffee-filled balloon into a universal gripper in under a minute is pure [opening result](/patterns/opening-result), [prove one part](/patterns/prove-one-part), and [files for the builders](/patterns/files-for-the-builders).

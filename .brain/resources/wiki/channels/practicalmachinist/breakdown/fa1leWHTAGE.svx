@@ -1,0 +1,25 @@
+---
+title: "Cutting a taper when the wire EDM guides wear out: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/practicalmachinist/breakdown) · [Watch: No High-Taper Guides? Here's How We Got the Job Done | Learn to Burn EP17](https://www.youtube.com/watch?v=fa1leWHTAGE)
+
+Published Nov 18, 2026 · 4,528 views on Nov 27, 2026 · 599 seconds.
+
+Practical Machinist walks through a slower setup for cutting a taper after the dedicated guides wear out.
+
+## Build and payoff
+
+- [01:15](https://www.youtube.com/watch?v=fa1leWHTAGE&t=75s) The shop finds that a set of guides is worn and installs a spare set before needing an alternative setup.
+- [04:38](https://www.youtube.com/watch?v=fa1leWHTAGE&t=278s) The presenter shows the fallback setup and explains why careful alignment matters when setting the part at an angle.
+- [05:36](https://www.youtube.com/watch?v=fa1leWHTAGE&t=336s) The presenter says the setup takes longer and reports checking it with a first test cut before relying on it.
+- [08:33](https://www.youtube.com/watch?v=fa1leWHTAGE&t=513s) The closing walkthrough returns to calculating and indicating the setup instead of treating the first test piece as a substitute for those checks.
+
+## Patterns
+
+[Prove one part first](/patterns/prove-one-part) · [05:39](https://www.youtube.com/watch?v=fa1leWHTAGE&t=339s): The presenter uses a first test piece to check the slower taper setup before relying on it for the job.
+
+## What to borrow
+
+Show the fallback setup with the first test part. Explain which alignment work the special tooling normally hides.

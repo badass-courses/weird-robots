@@ -1,0 +1,33 @@
+---
+title: "Annin Robotics AR4"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Machined-aluminum 6-DOF closed-loop stepper benchtop arm (~$2,000 all-in) with Teensy 4.1, Modbus PLC I/O, and OpenCV vision."
+---
+
+Status: <span class="project-badge">Tier 3 · Benchtop metal</span> · Shortlisted · Machined aluminum + closed-loop steppers · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/annin-ar4-dark.svg" width="880" height="360"><img src="/ideas/blueprints/annin-ar4.svg" alt="Two-panel schematic of Annin Robotics AR4: Panel A stiff machined-aluminum 6-DOF closed-loop stepper arm envelope; Panel B Teensy 4.1 + Modbus/TCP PLC I/O tending cell architecture." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Annin Robotics AR4: Panel A stiff machined-aluminum 6-DOF closed-loop stepper arm envelope; Panel B Teensy 4.1 + Modbus/TCP PLC I/O tending cell architecture.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/ar4.jpg" alt="Annin Robotics AR4 machined-aluminum 6-axis desktop robotic arm" width="960" height="540" loading="lazy"><figcaption>Annin Robotics AR4 6-axis aluminum arm (frame: Chris Annin)</figcaption></figure>
+
+<video-player provider="youtube" video-id="o7b7urnhCzQ" title="AR4 MK4 - ROBOT ARM - DIY 6 axis robot kit"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=o7b7urnhCzQ) · Chris Annin AR4 MK4 overview (3:43) · Also see [AR4-MK3 detailed build walkthrough](https://www.youtube.com/watch?v=iB2NAgfVjIs)
+
+An industrial-style, machined-aluminum 6-DOF benchtop robot arm built specifically for repeatable shop tending — pick-and-place, conveyor sorting, machine tending, and vision-guided assembly cells.
+
+- **Sources:** [anninrobotics.com](https://www.anninrobotics.com/) (free CAD/STEP, firmware, and Python control downloads) and [ycheng517/ar4_ros_driver](https://github.com/ycheng517/ar4_ros_driver) (MIT, 150 stars, ROS 2 Jazzy/Humble + MoveIt + Gazebo, pushed Apr 4, 2026).
+- **Cost & specs:** Roughly **$2,000 all-in** (~$1,229 aluminum/hardware combo kit + ~$699–$760 StepperOnline closed-loop encoder stepper/driver bundle; optional servo gripper ~$75 or pneumatic gripper ~$139). **~629–675 mm reach**, **1.9 kg (4.15 lb) payload**, **±0.25 mm repeatability**, **Teensy 4.1** controller, native Modbus/TCP PLC I/O, OpenCV vision, Python API, and G-code support.
+- **Why it stands out:** The natural metal step-up beside [PAROL6](/projects/parol6): stiff aluminum plates, closed-loop encoders, pneumatic gripper option, and built-in Modbus/digital I/O so it talks straight to conveyors, vises, and benchtop machines like a real factory cell robot.
+- **Tradeoffs:** Stepper/gearbox drivetrain is non-backdrivable (great for repeatable positioning and holding payloads, less suited for compliant human-contact RL than QDD arms like OpenArm or reBot-DevArm).
+
+## Degrees of freedom and bench progression
+
+Six revolute joints (`6 DOF`, ~629–675 mm reach, `±0.25 mm` repeatability, `1.9 kg` payload) driven by closed-loop steppers prioritize holding stiffness and repeatability over backdrivable compliance. Run the `ar4_ros_driver` Gazebo simulation and trace its kinematic chain and workspace limits first, then prove a single closed-loop stepper + encoder + homing switch axis before wiring Modbus I/O to conveyors or pneumatic grippers.
+
+## Graph connections
+
+- **Arm & cell siblings:** The metal shop-tending counterpart to [PAROL6](/projects/parol6) (compare compliant QDD arms in [reBot-DevArm B601](/projects/ideas/rebot-devarm) and [OpenArm](/projects/ideas/openarm)), pairing directly with [Feeders, conveyors & Botrail](/projects/ideas/feeders-conveyors-botrail) and [Jubilee3D](/projects/ideas/jubilee3d).
+- **Skill tree:** Connects to `plc-cell-io` and `industrial-cell-arms` on [Skill tree](/skills).

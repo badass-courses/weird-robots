@@ -1,0 +1,33 @@
+---
+title: "Opulo LumenPnP v4 + OpenPnP"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Open-source desktop SMT pick-and-place machine ($1,995 base) running OpenPnP with dual machine vision and smart feeders."
+---
+
+Status: <span class="project-badge">Tier 3 · Production cell</span> · Shortlisted · Aluminum extrusion + machined plates + printed brackets · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/lumenpnp-dark.svg" width="880" height="360"><img src="/ideas/blueprints/lumenpnp.svg" alt="Two-panel schematic of Opulo LumenPnP v4: Panel A gantry head picking from motorized 8 mm smart feeders over bottom-up alignment camera onto PCB; Panel B OpenPnP fiducial-and-nozzle calibration pipeline." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Opulo LumenPnP v4: Panel A gantry head picking from motorized 8 mm smart feeders over bottom-up alignment camera onto PCB; Panel B OpenPnP fiducial-and-nozzle calibration pipeline.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/lumenpnp.jpg" alt="Opulo LumenPnP v4.2 open-source desktop SMT pick-and-place machine" width="960" height="640" loading="lazy"><figcaption>LumenPnP v4.2 desktop pick-and-place machine (photo: opulo-inc/lumenpnp)</figcaption></figure>
+
+<video-player provider="youtube" video-id="awn-P1sYTt0" title="LumenPnP v4.2: Easy In-House SMT Assembly"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=awn-P1sYTt0) · Opulo v4.2 overview (3:18)
+
+An open-source desktop surface-mount pick-and-place machine running **OpenPnP**, paired with motorized smart tape feeders, dual machine-vision cameras, and an enclosed vacuum pneumatic system built for real in-house small-batch PCB production.
+
+- **Sources:** [opulo-inc/lumenpnp](https://github.com/opulo-inc/lumenpnp) (3,754 stars, 512 forks, pushed Oct 14, 2026), [opulo-inc/feeder](https://github.com/opulo-inc/feeder) (205 stars, pushed Nov 23, 2026), [openpnp/openpnp](https://github.com/openpnp/openpnp) (GPL-3.0, 2,276 stars, pushed Nov 20, 2026), and [opulo.io/products/lumenpnp](https://www.opulo.io/products/lumenpnp).
+- **Cost & performance:** Base machine lists at **$1,995** (with turnkey feeder packages from **~$2,450** basic up to **~$7,990–$8,620** fully loaded; smart feeders ~$95 each, or self-built from the open feeder repo). Rated up to **1,580 CPH**, placing **0402 passives**, **0.4 mm** fine-pitch ICs, and **0.5 mm** BGAs across up to **50 × 8 mm** feeder slots.
+- **Why it stands out:** The benchmark desktop electronics-assembly station — teaches machine-vision calibration, fiducial alignment, vacuum handling, and real PCBA production workflows with active open tooling (`tray-gen`, `lumen-layout`, `viagrid`).
+- **Tradeoffs:** Full SMT line still needs stencil printing and reflow (hot plate or desktop reflow oven), and feeder count is where costs climb quickly once a BOM spans dozens of unique reel values.
+
+## Degrees of freedom and bench progression
+
+Four gantry/nozzle [DOF](/glossary/dof) (`X`, `Y`, `Z`, and nozzle rotation `C`) plus vacuum pick and dual cameras turn bare PCBs into repeatable assemblies down to `0402` passives and `0.4 mm` pitch ICs. Start by mastering manual stencil paste + hot-plate reflow on one small board (like an [ESP-Drone](/projects/ideas/esp-drone) or [Kilobot](/projects/ideas/kilobot) panel) so you understand solder-paste defects before automating placement with OpenPnP.
+
+## Graph connections
+
+- **Batch-PCB & vacuum siblings:** The natural production engine for multi-board swarm builds like [Kilobot](/projects/ideas/kilobot) and [Zooids](/projects/ideas/zooids), sharing vacuum-nozzle basics with [Programmable Air](/projects/ideas/programmable-air) and [Jubilee3D](/projects/ideas/jubilee3d).
+- **Skill tree & electronics:** Anchors `smt-pick-and-place` on [Skill tree](/skills) and links to [Electronics, power, and custom PCBs](/projects/eyeball/electronics-and-pcb).

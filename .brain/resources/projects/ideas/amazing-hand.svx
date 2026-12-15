@@ -1,0 +1,33 @@
+---
+title: "Amazing Hand"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Pollen Robotics cable-free 4-finger, 8-DOF 3D-printed robot hand (<€200 BOM) with internal Feetech serial bus servos."
+---
+
+Status: <span class="project-badge">Tier 1 · Weekend</span> · Shortlisted · 3D-printed · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/amazing-hand-dark.svg" width="880" height="360"><img src="/ideas/blueprints/amazing-hand.svg" alt="Two-panel schematic of Pollen Robotics Amazing Hand: Panel A palm silhouette packing 8 Feetech SCS0009 servos inside the hand; Panel B enlarged 2-servo parallel finger mechanism driving flexion and abduction." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Pollen Robotics Amazing Hand: Panel A palm silhouette packing 8 Feetech SCS0009 servos inside the hand; Panel B enlarged 2-servo parallel finger mechanism driving flexion and abduction.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/amazing-hand.jpg" alt="Pollen Robotics Amazing Hand 8-DOF 3D-printed robot hand" width="960" height="471" loading="lazy"><figcaption>Amazing Hand (photo: pollen-robotics/AmazingHand)</figcaption></figure>
+
+<video-player provider="youtube" video-id="U0TfeG3ZUto" title="AH! (Amazing Hand!) demo"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=U0TfeG3ZUto) · Steve N’Guyen demo (0:29)
+
+An open-source, 3D-printed 4-finger, 8-DOF humanoid hand (~400 g) by Pollen Robotics where all actuators live inside the hand with zero external tendons or forearm bulk.
+
+- **Sources:** [pollen-robotics/AmazingHand](https://github.com/pollen-robotics/AmazingHand) (Apache-2.0 code + CC-BY-4.0 mechanical design, 2,578 stars, 306 forks, last push Apr 23, 2026), including the `Amazing-Hand-Enhanced` branch.
+- **Cost & stack:** Reported BOM **under €200**. Each finger uses 2 × internal **Feetech SCS0009** serial bus servos in a parallel mechanism (flexion/extension + abduction/adduction) with flexible 3D-printed shells, driven via a Waveshare serial bus adapter + Python or Arduino.
+- **Why it stands out:** Eliminates tendon stringing and tension drift while staying light enough (400 g) to adapt onto a desktop arm — a direct end-effector upgrade path for [PAROL6](/projects/parol6) or an SO-101, and a crisp [concrete promise](/patterns/concrete-promise) build (compare [Mahdi Designs](/channels/mahdidesigns)’s $300 robot hand).
+- **Tradeoffs:** Four fingers instead of five and lower grasp force than tendon-driven forearms; wrist mount ships for Reachy 2’s Orbita 3D and needs a printed adapter plate for other arms.
+
+## Degrees of freedom and bench progression
+
+Each of the 4 fingers uses 2 internal serial-bus servos driving a parallel linkage (**8 [DOF](/glossary/dof)** total, ~400 g) — turning flexion and side-to-side splay into rigid links with zero tendon routing or forearm bulk. Prototype one finger’s 2-link parallel linkage in cereal-box card first to feel joint [transmission angle](/glossary/transmission-angle) and [backlash](/glossary/backlash), then test a single `Feetech SCS0009` finger on a Waveshare adapter before printing all four.
+
+## Graph connections
+
+- **Direct comparison build:** Pair side-by-side against [Aero Hand Open](/projects/ideas/aero-hand-open) to compare cable-free parallel linkages against 5-finger tendon routing, or contrast against compliant fingers in [Soft Robotics Toolkit (PneuNets)](/projects/ideas/soft-robotics-toolkit).
+- **End-effector target:** Light enough (`400 g`) to adapt onto [PAROL6](/projects/parol6) or [LeKiwi](/projects/ideas/lekiwi); compare [Mahdi Designs](/channels/mahdidesigns).

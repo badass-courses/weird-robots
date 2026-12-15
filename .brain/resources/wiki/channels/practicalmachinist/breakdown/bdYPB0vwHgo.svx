@@ -1,0 +1,23 @@
+---
+title: "How Bondhus makes hex keys: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/practicalmachinist/breakdown) · [Watch the video](https://www.youtube.com/watch?v=bdYPB0vwHgo)
+
+Practical Machinist tours the Bondhus shop with staff who explain the line for standard and ball-end hex keys. The throughput figure in the upload title is not an independent count.
+
+## Build and payoff
+
+- [04:15](https://www.youtube.com/watch?v=bdYPB0vwHgo&t=255s) The host moves from asking about output to asking how a key is made.
+- [04:18](https://www.youtube.com/watch?v=bdYPB0vwHgo&t=258s) Staff describe starting with hex stock and cutting, stamping and bending standard keys.
+- [04:35](https://www.youtube.com/watch?v=bdYPB0vwHgo&t=275s) A ball-end key illustrates the operation that distinguishes it from a standard end.
+- [09:51](https://www.youtube.com/watch?v=bdYPB0vwHgo&t=591s) Staff identify an earlier fully automatic machine on the tour.
+
+## Patterns
+
+[An insider’s industry voice](/patterns/industry-voice) · [04:15](https://www.youtube.com/watch?v=bdYPB0vwHgo&t=255s). Practical Machinist asks shop staff to explain how they make both standard and ball-end tools.
+
+## What to borrow
+
+Ask how the part gets made, then hold contrasting versions side by side. The extra operation is easier to follow when the viewer sees the difference in the finished parts.

@@ -1,0 +1,26 @@
+---
+title: "Comparing power waveforms with a printed test adapter: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/clough42/breakdown) · [The 3D Printed Adapter I Use to Analyze Power Consumption on Everything](https://www.youtube.com/watch?v=1AP1kKv-ns8)
+
+Published Oct 17, 2026 · 81,694 views as of Nov 27, 2026 · 31:42 runtime.
+
+Clough42 presents a printed enclosure for an oscilloscope measurement fixture and uses the adapter to compare loads. The video is a demonstration around mains electricity; this breakdown is not wiring guidance or a safety certification.
+
+## Build and payoff
+
+- [02:14](https://www.youtube.com/watch?v=1AP1kKv-ns8&t=134s) Clough42 explains why voltage and current need to be compared as waveforms to understand real power.
+- [07:17](https://www.youtube.com/watch?v=1AP1kKv-ns8&t=437s) The printed enclosure and its removable cover are introduced as the fixture that brings those measurements together.
+- [24:41](https://www.youtube.com/watch?v=1AP1kKv-ns8&t=1481s) Clough42 switches from the resistive example to a solder fume extractor.
+- [25:13](https://www.youtube.com/watch?v=1AP1kKv-ns8&t=1513s) The extractor’s current trace is visibly out of phase with its voltage trace in the demonstration.
+- [27:06](https://www.youtube.com/watch?v=1AP1kKv-ns8&t=1626s) A printer bed approaching temperature gives a different example: the trace changes as the heater is controlled.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise) · [24:41](https://www.youtube.com/watch?v=1AP1kKv-ns8&t=1481s). The title names an adapter for power analysis; the change of load shows what the adapter lets the presenter compare.
+
+## What to borrow
+
+Use a reference load before the machine you set out to explain. Keep the traces on screen when the load changes so the viewer can see what the measurement adds.

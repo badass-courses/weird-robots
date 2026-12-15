@@ -1,0 +1,241 @@
+{
+  "revision": "b967d684d73d29600ed5675a29fedf81378554bf",
+  "drawings": {
+    "napkin-backlash": {
+      "folder": "eyeball",
+      "brief": [
+        "Two details of a servo horn hole with the same change of direction. On the left, a snug round pin fills the hole. On the right, a much smaller wire touches the LEFT side of the oversized circular hole. The EMPTY space to its right is hatched red. The thin wire and the hole outline remain blue.",
+        "Left text: \"tight fit\", \"move left / right\", \"horn hole\", \"ball-link pin\", \"snug fit\", \"input reverses → output moves right away\".",
+        "Right text: \"loose wire loop · backlash\", \"oversized hole\", \"dead gap / slop\", \"thin bent wire\", \"input reverses, output sits still!\" Red only on the loose side for gap, its label and the last line. Make the little right-hand hatching open enough to see the paper."
+      ],
+      "guide": "guides/napkin-backlash.png"
+    },
+    "napkin-crank-rocker": {
+      "folder": "eyeball",
+      "brief": [
+        "One mechanism, no divider line. Four distinct round joints, three solid moving arms and a dashed horizontal ground between two fixed triangular supports. Keep the top coupler, short left crank and right rocker connected exactly. Thin dashed diagonal from the alternate rocker position, never a fourth bar. Red motion arrows around the left fixed pivot and above the right rocker.",
+        "Title \"crank-rocker (4-bar)\". Labels \"coupler 90 mm\", \"short crank 30 mm\", \"rocker 70 mm\", \"ground 100 mm\", \"O2\", \"O4\". Red \"360° spin\" and \"swing arc\". Bottom line \"continuous spin in → clean back-and-forth swing out\"."
+      ],
+      "guide": "guides/napkin-crank-rocker.png"
+    },
+    "napkin-dead-point": {
+      "folder": "eyeball",
+      "brief": [
+        "Two panels. Preserve the four pin centers per panel and two blue ground symbols per panel. Left, bent, chain of three arms. Right, three arms all in one straight horizontal line. Preserve the gaps between circular pivots and point the horizontal red force arrow toward the right fixed pin.",
+        "Left text \"good angle\", \"coupler\", \"crank\", \"~70°\", \"rocker\", \"O2\", \"O4\", \"pushes smoothly\".",
+        "Right \"180° dead point\", \"O2\", \"crank + coupler lined up 180°\", \"fixed pin\". Red circled \"?\", red force and motion arrows, \"force straight into fixed pin!\" and \"flips up, flips down, or jams!\"."
+      ],
+      "guide": "guides/napkin-dead-point.png"
+    },
+    "napkin-deadband": {
+      "folder": "eyeball",
+      "brief": [
+        "Two front views of the same little servo with its one arm pointing straight up. Fine blue dotted ghost angles, red jitter zigzag on the left and very open red hatching in the target wedge on the right. Write µs with the Greek mu and a clear descender. All zeroes are numerals.",
+        "Left text \"too tight · hunting\", \"target\", \"servo horn\", \"buzzes · gets hot!\", \"chases 0 error nonstop\". Right text \"deadband · ±2 µs sleep zone\", \"target\", \"calm horn\", \"±2 µs sleep zone\", \"inside zone → motor rests quiet!\". Red for the buzz note and right wedge annotation. No other details."
+      ],
+      "guide": "guides/napkin-deadband.png"
+    },
+    "napkin-dof": {
+      "folder": "eyeball",
+      "brief": [
+        "One centered circular mechanical eye, no divider. A narrow top arc and narrow bottom arc represent the two separate moving lids. Open diagonal pen hatching just on the thin lid arcs and iris. Four double-ended red arrows and four numbered movement labels in red. Horizontal over the eye means yaw, vertical at the right means pitch.",
+        "Title \"degrees of freedom (DOF)\". Labels \"1. yaw\" with \"(left/right)\", \"2. pitch\" with \"(up/down)\", \"3. upper lid\", \"4. lower lid\". Bottom \"1 eye = 4 independent motors = 4 DOF\". Omit the unrelated small planar formula at lower left. Keep blank paper there."
+      ],
+      "guide": "guides/napkin-dof.png"
+    },
+    "napkin-ipd": {
+      "folder": "eyeball",
+      "brief": [
+        "Single drawing. Two equal circular eyes seen from the front. The dimension at the top spans pupil CENTER to pupil CENTER. At the bottom a blue dimension for each diameter and a red dimension from the inner edge of one eyeball to the inner edge of the other. Leave the eyeballs white and round with small shaded pupils.",
+        "Title \"IPD · eye spacing\". Blue text \"eye socket\", \"nose\", \"Ø30 mm\" twice. Draw Ø as a slashed circle. Red center lines and arrows, red \"63 mm IPD\", \"(human average)\" and bottom \"only ~33 mm left for nose + inner lids!\"."
+      ],
+      "guide": "guides/napkin-ipd.png"
+    },
+    "napkin-parallelogram-linkage": {
+      "folder": "eyeball",
+      "brief": [
+        "Single horizontal parallelogram. Match every joint. Keep both sloping 30 mm arms exactly PARALLEL, their upper two pin centers level, top coupler and dashed ground horizontal. Keep the two blue zero lines truly vertical over each fixed pivot. The right pivot is at the exact center of the eyeball.",
+        "Title \"parallelogram linkage\". Blue labels \"0°\" twice, \"54 mm coupler rod\", \"input lever\", \"30 mm arm\" twice, \"54 mm ground\", \"output eyeball\". Red arrows with \"+35° in\" on left, \"+35° out (1:1 copy)\" on right. Bottom \"parallel bars stay parallel!\"."
+      ],
+      "guide": "guides/napkin-parallelogram-linkage.png"
+    },
+    "napkin-pushrod": {
+      "folder": "eyeball",
+      "brief": [
+        "Two panels. One long perfectly straight horizontal taut line from the left servo horn to its load. Right panel shows two examples, top long red bowed wire, bottom short straight double-line rigid rod. In all three, horn touches rod and rod reaches load. Keep all parts unshaded.",
+        "Left: \"pull · tension\", \"pull\", \"thin wire rod (taut)\", \"servo horn\", \"load\", \"always stays straight · pulls clean\". Right: \"push · compression\", \"push\", \"long thin wire bends\", \"short stiff rod\", \"keep short & stiff!\". Red ONLY the arc of the bent wire and \"BUCKLES!\" with its arrow."
+      ],
+      "guide": "guides/napkin-pushrod.png"
+    },
+    "napkin-pwm-pulse-width": {
+      "folder": "eyeball",
+      "brief": [
+        "Three rows. Trace the outlines of all six rectangular pulses exactly as drawn. Two matching rectangular pulses per row, equal widths on the same row. First pair narrow, second pair medium, third pair wide. All red boxes aligned at left edges. All blue boxes aligned at left edges. Keep the little diagonal break marks in the middle. The three angles shown by the servo horns are left up, vertical, right up. Greek mu with descender in every µs. Use exactly these labels with no others.",
+        "Title \"50 Hz servo signal (20 ms repeat)\".",
+        "Row 1 red \"1000 µs\" blue \"LEFT (-45°)\".",
+        "Row 2 red \"1500 µs\" blue \"STRAIGHT (0° center)\".",
+        "Row 3 red \"2000 µs\" blue \"RIGHT (+45°)\".",
+        "Bottom blue \"20 ms repeat (50 Hz)\"."
+      ],
+      "guide": "guides/napkin-pwm-pulse-width.png"
+    },
+    "napkin-software-endstop": {
+      "folder": "eyeball",
+      "brief": [
+        "Two side-by-side examples. On left the horn touches the wall at a tiny red spiky impact. On right a very visible gap between horn tip and wall, arrow across the gap with its dimension, and a red vertical dashed line at the limit. Write µs with a small Greek mu with clear descender.",
+        "Left: \"no stop · 1900 µs\", \"1500 µs\", \"servo\", \"plastic wall\", red \"CRASH!\" and \"gears strip · motor buzzes\". Right: \"software endstop · 1820 µs\", \"1500 µs\", \"plastic wall\", red \"endstop limit\" and \"3 mm\", blue \"quiet · safe margin\"."
+      ],
+      "guide": "guides/napkin-software-endstop.png"
+    },
+    "napkin-tiller": {
+      "folder": "eyeball",
+      "brief": [
+        "Two overhead views. Left boat bow up. Its tiller handle points up-left from the stern pivot and rudder continues downward and right. Right round eye. Its rear tab points down and left and iris sits at upper right. Red rear arrows on both point LEFT. Red curved upper arrows point RIGHT. Keep the inside of the eye blank. Ø is a slashed circle.",
+        "Left \"boat rudder tiller\", \"tiller handle\", \"stern pivot\", \"rudder\", \"top view · bow up\", red \"push rear left\" and \"steers right!\". Right \"eyeball rear tiller\", \"Ø40 ball\", \"center pivot\", \"rear tiller tab & pin\", \"shorter arm = faster swing\", red \"push rear left\" and \"eye looks right\"."
+      ],
+      "guide": "guides/napkin-tiller.png"
+    },
+    "napkin-zeroing": {
+      "folder": "eyeball",
+      "brief": [
+        "Three small servos in a horizontal sequence. FIRST the bare toothed shaft alone without an arm. SECOND the horn aligned to be pressed straight down. THIRD the single upright horn secured with a center screw. Blue arrows move left to right, red registration crosses at top. Use the Greek mu in µs, a degree symbol after zero, spell horn with a clear ending n.",
+        "Title \"zeroing a servo horn\".",
+        "1. \"1. horn OFF\", \"send 1500 µs\", red \"center tick\", \"naked shaft\", \"shaft stops at center\".",
+        "2. \"2. press horn\", \"straight on\", red \"center tick\", \"press down\", \"align straight to tick\".",
+        "3. \"3. tighten\", \"center screw\", red \"0° aligned\", \"screw\", \"lock hub down\".",
+        "Bottom \"now center really = 0°!\"."
+      ],
+      "guide": "guides/napkin-zeroing.png"
+    },
+    "sketch-alpha-1-teardown": {
+      "folder": "eyeball",
+      "brief": [
+        "Two questions with no answers and no option emphasized. Left a circle in side view, pupil pointing 20 degrees up, thin crescent lid above, uncertain double ended dashed red arrow. Right, from left to right, the motor arm attached to the bent wire loop then U-joint then eye. Two equivalent little red circled ? callouts point to two joints.",
+        "Left title \"eye looks up +20°\", labels \"upper lid\", \"+20°\", \"Ø30 mm\", red \"?\", and \"stays flat, or follows up?\". Right title \"where's the play?\", \"servo horn\", \"bent wire loop\", \"U-joint\", \"eyeball\", two red \"?\" and \"which joint wiggles first?\"."
+      ],
+      "guide": "guides/sketch-alpha-1-teardown.png"
+    },
+    "sketch-blink-lid": {
+      "folder": "eyeball",
+      "brief": [
+        "Two same-sized circular eyes in profile looking right. Both have the same upper lid and an arm from the lid down to a tiny pivot. One pivot exactly centered on the left eye. Right eye has TWO dots on the horizontal midline: one at center and the pivot a short way toward the left of it, joined by a tiny 5 mm dimension line. The lid arm on the right reaches the left-hand dot. No solutions and no visual clues such as contact.",
+        "Left text \"centered\", \"even gap\", \"blink\", \"pivot at dead center\", \"40 mm ball\". Right \"5 mm back\", \"shifted pivot\", \"← 5 mm\", \"top gap\", \"when lid closes?\", \"front lip\". Red ONLY for the little 5 mm dimension, the dashed blink arrow on the right and its two circled question marks."
+      ],
+      "guide": "guides/sketch-blink-lid.png"
+    },
+    "sketch-eyemech-lineage": {
+      "folder": "eyeball",
+      "brief": [
+        "Two different rigs, one eye on left vs a pair on the right. Keep 14 screw heads in the left mounting plate and no fasteners visible on the right. Right panel has two equal eyes and centers 63 mm apart, a narrower stack and a small circular detail. White paper inside the blocks. Use Greek alpha α in 2017 label and Greek epsilon ε in 2025 label, not currency symbols.",
+        "Left \"2017 α1.0\" with red \"wire play!\", \"14 M2 screws!\" and \"too wide for 2 eyes\". Right \"2025 ε3.1\", \"63 mm IPD\", \"rear stacked pushrod bay\", \"snap-fit cone pivot\", \"0 screws · snap-fit · 63 mm IPD\".",
+        "Each screw head is a single little dark blue dot. Follow the guide layout of five dots in the top row, four in the middle and five in the bottom. Avoid shading the boxes."
+      ],
+      "guide": "guides/sketch-eyemech-lineage.png"
+    },
+    "sketch-first-servo": {
+      "folder": "eyeball",
+      "brief": [
+        "Two questions. Keep both unanswered. Left: detached plastic horn beside a bare motor with a dashed imagined unknown position. Right: hypothetical problem ONLY, NOT a wiring instruction. Insert the short caution \"DO NOT WIRE THIS\" in red just under the right title, above the shared power sketch. Keep USB 5V at top left and Pico and servo below. Clear Greek mu in µs, uppercase S in MG90S. Two small red circled question marks point to the unknowns.",
+        "Left \"horn zeroing\", \"1500 µs center\", \"detached horn\", \"mounted off-center?\", \"MG90S servo\", \"what happens on first command?\". Right \"shared USB 5V\", red \"DO NOT WIRE THIS\", \"USB 5V\", \"shared 5V wire\", red zigzag arrow and red \"2–4 A blink spike\", \"Pico (MCU)\", \"4× MG90S servos\", \"GND\", \"runs fine, or Pico resets?\".",
+        "IMPORTANT correction to guide: write \"4× MG90S servos\" INSIDE the rightmost rectangle. The spike is shared by four motors. Left panel still shows just one. Keep the large red warning legible."
+      ],
+      "guide": "guides/sketch-first-servo.png"
+    },
+    "sketch-fix-one-flaw": {
+      "folder": "eyeball",
+      "brief": [
+        "Four options in a two-by-two grid, each an observed flaw on LEFT and possible fix on RIGHT with a small arrow in between. No option selected.",
+        "Header \"pick ONE flaw · measure before & after\", only ONE in red underlined. Top left \"1. bent-wire play\", red \"?\" pointing to wire and red \"loose loop\", then \"ball-link\". Top right \"2. shimmed U-joint\", red X on the off-center point and red \"off-center\", then \"(0,0,0) cradle\". Bottom left \"3. taped servo\", red motion marks and red \"wobbles!\", then \"M2 screw ears\". Bottom right \"4. flat marker iris\", red reflection arrows with \"flat glare\", then \"clear acrylic dome\"."
+      ],
+      "guide": "guides/sketch-fix-one-flaw.png"
+    },
+    "sketch-four-bar": {
+      "folder": "eyeball",
+      "brief": [
+        "Two side-by-side four-bar linkages separated by a blue dashed line. Four circular pivots in each, a chain of exactly three solid arms and a dashed horizontal ground between two triangular bases. Copy the short left crank, long upper coupler and right rocker faithfully. In the second panel only the crank length changes. Keep it a question. No angle answers or hints.",
+        "Left text in place, exactly as shown: \"30 mm crank\", \"30 mm crank\", \"90 mm coupler\", \"70 mm rocker\", \"360°\", \"O2\", \"O4\", \"100 mm ground\", \"?°\", \"how far does it swing?\"",
+        "Right: \"65 mm crank\", \"65 mm crank\", \"90 mm\", \"70 mm\", \"100 mm\", \"O2\", \"O4\", \"?\", \"spins all the way, or locks up?\"",
+        "Use red ballpoint only for the two circled question marks, the dashed swing and turning arrows. Blue everywhere else."
+      ],
+      "guide": "guides/sketch-four-bar.png"
+    },
+    "sketch-hand-eye": {
+      "folder": "eyeball",
+      "brief": [
+        "Two overhead views with precisely matching input lever angles and straw lengths. Both have the same ball looking right, a short tiller to upper left, slanted straw pin-connected to it and to a hand lever below. Dashed ghost at the old position on right only. Keep this an open question. Do not draw the answer in the right panel. Write Ø with a clear slash, angle symbols raised.",
+        "Left \"30 mm tiller · far hole\", \"30 mm tiller (far hole)\", \"Ø40 ball\", \"Ø34 window\", \"54 mm straw\", \"1:1 gaze\", \"push +35°\", \"30 mm hand lever\", \"top view · baseline\".",
+        "Right \"shorter tiller · closer hole\", \"closer hole\", \"same 54 mm straw\", \"same +35°\", \"?\", \"more swing, less swing, or same?\" Use red only for motion arrows on both panels, the closer hole callout and circled question mark."
+      ],
+      "guide": "guides/sketch-hand-eye.png"
+    },
+    "sketch-ipd-collision": {
+      "folder": "eyeball",
+      "brief": [
+        "Single top view of two single-eye rigs. Same size balls, two pupil centers, two rectangular rear servo bays that overlap in a thin central rectangle. Red diagonal hand hatch only on the overlap, with clear white space through the hatch and the red word \"CRASH!\" inside a little white burst. Keep the other boxes white. Draw α like Greek alpha, Ø with a slash.",
+        "Blue title \"two α1.0 eyes at 63 mm IPD\", \"top view\", \"63 mm IPD\", \"Ø30\", \"α1.0 rear servo bay\" twice, then \"how do you fit two eyes in 63 mm?\"."
+      ],
+      "guide": "guides/sketch-ipd-collision.png"
+    },
+    "napkin-parol6-m1": {
+      "folder": "parol6",
+      "brief": [
+        "Two panels. A system overview, not a pin diagram. Left: switched strip → supply → two pin plug → control board. Keep plus and minus separate. Exactly SIX small driver boxes with one red DIAG dot each. Board connects to a single motor and PC. Right: one simple rectangular loop. At the top red scissors illustrate a cut, no crossed wires. On the right a closed button contact and red hit arrow. No extra wires.",
+        "Left \"safe bench rig\", \"switched mains strip\", \"24 V ≥ 5 A\", \"PSU\", \"+\", \"−\", \"GX16\", \"PAROL6 board\", \"(6× TMC5160)\", \"1 loose NEMA 17\", \"USB\", \"PC\", \"serial terminal (test fw)\". Red \"HARD STOP!\", \"meter +/−!\", \"check DIAG pins!\", \"no reverse-polarity protection!\".",
+        "Right \"why E-stop is NC\", \"board E-stop in\", \"normally closed (NC)\", \"E-stop button\". Red \"cut!\", \"hit!\", \"OPEN = board reports stop\", \"mains strip = real stop\". Omit \"closed loop = run\"."
+      ],
+      "guide": "guides/napkin-parol6-m1.png"
+    },
+    "napkin-parol6-m2": {
+      "folder": "parol6",
+      "brief": [
+        "One wrist exploded along one horizontal centerline. Left to right FOUR parts separated by tiny arrows. Square stepper, planetary gearbox, thrust bearing with rollers, coupler with its small vertical screw. A horizontal proximity sensor is just to the right of that screw head with a tiny air gap. Red screw and two red callouts. Keep the screw on the far right coupler.",
+        "Title \"build wrist → base (wires thread down inside!)\". \"J6 wrist stack · exploded cross-section\". Parts \"NEMA 17 (20 mm)\", \"10:1 planetary gearbox\", \"AXK3552 thrust bearing\", \"shaft coupler\", \"J6 spin\", \"J6 inductive sensor\". Red \"M3×14 homing screw\" and \"triggers sensor!\". Bottom \"10:1 gearbox = 64,000 microsteps/turn · homing screw trips sensor once per rev\"."
+      ],
+      "guide": "guides/napkin-parol6-m2.png"
+    },
+    "napkin-parol6-m3": {
+      "folder": "parol6",
+      "brief": [
+        "One six-axis PAROL6 arm. Shoulder just above turntable, elbow high at left, upper link runs horizontal, short wrist at right. Follow the reference exactly, six joints. Short red rotation markers. One thin dashed red path INSIDE the arm from wrist along horizontal link then down through elbow, shoulder and turret into the base. Do not put an extra joint on the horizontal link.",
+        "Blue title \"PAROL6 · 6-axis kinematic chain\". Labels from bottom to top and then right \"base & board\", \"J1 turret\", \"J2 shoulder (20:1)\", \"J3 elbow (20:1)\", \"J4 roll\", \"J5 wrist pitch\", \"J6 wrist roll\". Red \"build wrist → base\", \"wires pass inside\". Blue footer \"home all 6 · check witness marks align!\"."
+      ],
+      "guide": "guides/napkin-parol6-m3.png"
+    },
+    "napkin-parol6-m4": {
+      "folder": "parol6",
+      "brief": [
+        "Two panels. Left a long narrow gripper holding a tiny part between TWO fingers. Red crosshair at center of part. Red vertical dimension goes from flange to center of part. Right an arc from left square to right bullseye, a second dashed arrow returns to left.",
+        "Left \"tool frame & TCP\", \"J6 flange\", \"gripper\", \"part\", \"flange → TCP transform\", red \"register offset from J6!\" and \"TCP (Tool Center Point)\".",
+        "Right \"repeatability loop\", \"transfer arc\", \"return loop\", \"pick (A)\", \"place (B)\". Red bullseye and \"20× loop · lands on the same spot?\"."
+      ],
+      "guide": "guides/napkin-parol6-m4.png"
+    },
+    "napkin-parol6-m5": {
+      "folder": "parol6",
+      "brief": [
+        "Two panels. Left a tilted rectangular Eurorack row in plan with exactly THREE red crosshairs on the top left, top right, bottom left corners. One thin X/Y axis pair at the lower left of the panel. Right front view, rigid gripper with pads on the inside of two jaws around a ribbed knob, tiny offset between center lines. Red hatch only on the TWO compliant pads.",
+        "Left \"3-point registration\", \"top view · bench\", \"3U rails · 1 HP = 5.08 mm\", red \"1\", \"2\", \"3\", blue \"knobs & 3.5 mm jacks\", \"X\", \"Y\", \"robot frame\", \"touch 3 fiducials → locks skiff pose in robot frame!\".",
+        "Right \"why compliance matters\", \"close-up · gripper + knob\", \"tiny offset\", \"rigid gripper\", \"rigid knob\", \"pot shaft\", \"skiff panel\", red \"soft TPU pad squish!\", bottom blue \"TPU pad absorbs tiny offset\" red \"less strain on shaft!\"."
+      ],
+      "guide": "guides/napkin-parol6-m5.png"
+    },
+    "napkin-parol6-m6": {
+      "folder": "parol6",
+      "brief": [
+        "Two panels. Left two gripper fingers with a vertical audio plug above a chamfered jack. Top view showing a fine red widening spiral beside it. Right two modules, one loose curving patch cable joining their bottom sockets, a red slow wave and arrow between modules, a matching red wave on the right screen and a red check mark.",
+        "Left \"peg-in-hole + spiral search\", \"TPU 75A fingers\", \"3.5 mm plug\", \"chamfered jack\", \"top view · jack\", red \"widening spiral\". Bottom blue \"open-loop steppers can't feel force\" red \"spiral until it drops in!\".",
+        "Right \"verify without force sensor\", \"LFO out\", \"dest input\", \"3.5 mm patch cable\". Red \"±10 V! use scope / divider\", \"slow LFO\" and \"signal arrives = patch verified!\"."
+      ],
+      "guide": "guides/napkin-parol6-m6.png"
+    },
+    "napkin-parol6-m7": {
+      "folder": "parol6",
+      "brief": [
+        "Single wide timeline. Small arm and synth on upper left, fast blue square wave on upper right. Four dashed vertical beat lines labelled 1, 8, 16, 24. Three consecutive red action boxes on separate rows, staggered like stairs. Each action starts at its own bar and ends before the next. Hand hatch only the edges, keep words clear. Large enough letters to distinguish 1 from 7.",
+        "Blue title \"patch-change score · slow enough for the arm!\". \"PAROL6 arm\", \"Eurorack skiff\", \"musical clock · synth plays continuously\", \"arm moves on bar cues (not fast notes!)\". Blue \"clock / bars\", \"bar 1\", \"bar 8\", \"bar 16\", \"bar 24\", \"patch\", \"knob\", \"pull\".",
+        "Red boxes from left to right \"bar 1: patch LFO → filter\", \"bar 8: twist cutoff +40°\", \"bar 16: pull cable\". Red footer \"stall? → stop · unplug · re-home\"."
+      ],
+      "guide": "guides/napkin-parol6-m7.png"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+---
+title: "M5 video: Touch the skiff"
+---
+
+**Status: planned.**
+
+This page links Joel's video for [M5. Touch the skiff](/projects/parol6/m5-touch-the-skiff) once it is published.
+
+## Plan
+
+**Working title:** Teaching a robot where my synth is.
+
+Beats:
+
+1. Why frames matter.
+2. The three-point touch-off.
+3. The first knob turn, heard as sound.
+
+**Shots:** A top-down shot to show alignment; an oscilloscope for the CV.
+
+**Teaches:** Frames, registration and compliance.
+
+## Terms
+
+- **M5 video**: the published video for milestone 5.

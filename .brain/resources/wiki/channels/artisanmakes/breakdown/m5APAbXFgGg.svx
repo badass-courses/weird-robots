@@ -1,0 +1,24 @@
+---
+title: "Machining a bevel-gear pair for a lens control: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/artisanmakes/breakdown) · [Watch the video](https://www.youtube.com/watch?v=m5APAbXFgGg)
+
+Artisan Makes cuts a bevel-gear pair and fits the mechanism onto a camera lens.
+
+## Build and payoff
+
+- [04:41](https://www.youtube.com/watch?v=m5APAbXFgGg&t=281s) The maker introduces the geometry as two intersecting cones.
+- [13:30](https://www.youtube.com/watch?v=m5APAbXFgGg&t=810s) The maker identifies the offset-and-roll method used to approach the tooth shape.
+- [15:49](https://www.youtube.com/watch?v=m5APAbXFgGg&t=949s) The maker returns to cut the teeth again with the offset held in place.
+- [21:27](https://www.youtube.com/watch?v=m5APAbXFgGg&t=1287s) The maker points to a mistake that may explain the play in the gears.
+- [24:05](https://www.youtube.com/watch?v=m5APAbXFgGg&t=1445s) The assembly fits onto the camera lens.
+
+## Patterns
+
+[Learning in public](/patterns/learning-in-public): [21:27](https://www.youtube.com/watch?v=m5APAbXFgGg&t=1287s) The gear review keeps the play in the finished pair visible and offers a possible cause rather than stating a diagnosis as certain.
+
+## What to borrow
+
+Show the cut, the fit, and what still moves when it should not. If the cause is tentative, keep that uncertainty in the narration.

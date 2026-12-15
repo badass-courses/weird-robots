@@ -1,0 +1,28 @@
+---
+title: "10. SERIES ARC WITH STAKES"
+---
+
+<!-- pattern-confidence: series-arc -->
+
+**Context.** In the [creation-pattern language](/patterns), a channel can return to the same build across many uploads. This [series arc](/glossary/series-arc) gives the build a goal that links the installments. The [YouTube playbook](/playbook#formats) covers repeatable formats; it is context, not evidence.
+
+❖ ❖ ❖
+
+**A build takes more than one episode. A viewer who lands halfway through needs to know what it is working toward and why this installment matters.**
+
+- **The goal carries across installments.** [Sea 2 Shed’s breakdown](/channels/sea2shed/breakdown) starts with a target for the mill. The [Part 1 description](https://www.youtube.com/watch?v=lFhifZHkn7Q) says, “The goal is to build a rigid, accurate CNC mill capable of machining aluminium and mild steel”. [Part 2](https://www.youtube.com/watch?v=6Jzi2Pz9KOU) says, “Subscribe to follow the rest of the CNC mill build.”
+- **The work does not fit in one upload.** The [Part 3 description](https://www.youtube.com/watch?v=gigZ7dC3g3Q) marks a later milestone: “the new 8000RPM BT30 ATC spindle and 2.2kW AC servo motor arrive!” The three published dates are 28 days apart; this is the observed cadence, not a rule.
+- **The larger goal and today’s job can appear together.** [Build it with Brett](/channels/builditwithbrett) names the job and arc in the [Episode 5 title](https://www.youtube.com/watch?v=Y-c4muF_wUk): “Lifting and Leveling a 55-Year-Old Barn to Build My Dream Shop Ep. 5”. The [Episode 9 title](https://www.youtube.com/watch?v=DYQmduuLBaY) names the same conversion: “Turning a 55-Year-Old Barn Into My Dream Shop Ep. 9”.
+- **A deadline makes the stakes visible.** [Rewilding Jude](/channels/rewildingjude) puts the deadline in the title [“Can I build a workshop in time for winter?”](https://www.youtube.com/watch?v=ZYS61KYASNc) and narrows it to one job in [the roof episode](https://www.youtube.com/watch?v=YD3eD-aIpxs): <span>“If I don't finish this roof in three days, my workshop is going to be ruined...”</span>
+
+## Tagged evidence
+
+<!-- pattern-evidence: series-arc -->
+
+**Therefore:** State what you are building and what makes it hard. Name the shared build in the installments, number them when they form a sequence, and tell viewers when the build continues.
+
+❖ ❖ ❖
+
+**Smaller patterns.** Use [one milestone per episode](/patterns/one-milestone-per-episode) when one job gives the installment its own point. [Comments to build](/patterns/comments-to-build) is a hypothesis about how a viewer could shape what happens next.
+
+**Earlier research (Nov 23).** The first pass also pointed to [Billy Built](/channels/billy-built), [jakkuh](/channels/jakkuh-t)’s Tech Farm, Brett’s Dream Shop Ep. 1–9 and Sea 2 Shed’s CNC mill Parts 1 and 2. The video tags above count distinct creators with evidence, not every channel in the earlier notes.

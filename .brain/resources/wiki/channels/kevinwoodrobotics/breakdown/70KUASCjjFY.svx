@@ -1,0 +1,26 @@
+---
+title: "A seven-axis printed robotic arm: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/kevinwoodrobotics/breakdown) · [I Built a 7DOF 3D Printed Robotic Arm for $2,000!](https://www.youtube.com/watch?v=70KUASCjjFY)
+
+Kevin Wood Robotics assembles a robotic arm with printed parts, tests the joints and compares the assembled arm’s movement with a simulation.
+
+Published Nov 24, 2026 · 25:59 · 28,282 views (YouTube, Nov 27, 2026).
+
+## Build and payoff
+
+- [00:00](https://www.youtube.com/watch?v=70KUASCjjFY&t=0s) The maker introduces the seven-degree-of-freedom arm and the motion the extra joint allows.
+- [17:52](https://www.youtube.com/watch?v=70KUASCjjFY&t=1072s) The maker checks that the encoder’s zero position lines up with the joint center line.
+- [20:36](https://www.youtube.com/watch?v=70KUASCjjFY&t=1236s) The maker compares the motion of a single joint in hardware and simulation, then discusses changing its direction to match.
+- [23:29](https://www.youtube.com/watch?v=70KUASCjjFY&t=1409s) After the individual joint checks, the maker runs the assembled arm and introduces the elbow motion in simulation.
+- [25:04](https://www.youtube.com/watch?v=70KUASCjjFY&t=1504s) The episode returns to the hardware demonstration of that movement.
+
+## Patterns
+
+[Prove one part first](/patterns/prove-one-part). At [20:36](https://www.youtube.com/watch?v=70KUASCjjFY&t=1236s) the maker isolates one joint long enough to compare its direction against the model before running the full arm.
+
+## What to borrow
+
+Give each joint a check the viewer can repeat mentally. Then return to the opening motion with the whole arm running.

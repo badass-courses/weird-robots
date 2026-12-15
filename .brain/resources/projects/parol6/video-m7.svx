@@ -1,0 +1,22 @@
+---
+title: "M7 video: Play it"
+---
+
+**Status: planned.**
+
+This page links Joel's video for [M7. Play it](/projects/parol6/m7-play-it) once it is published.
+
+## Plan
+
+**Working title:** My robot plays my modular.
+
+Beats:
+
+1. The performance, first and uncut.
+2. The breakdown: what each move does to the sound.
+
+**Teaches:** Sequencing a slow machine against a musical clock.
+
+## Terms
+
+- **M7 video**: the published video for milestone 7.

@@ -1,0 +1,72 @@
+---
+title: "M6. Patch a cable"
+---
+
+**What you'll build:** Grip a 3.5 mm patch cable, insert it into a target jack, verify it is patched, and pull it back out.
+
+> [!NOTE] Our design
+> The PAROL6 manual stops at pick-and-place, so this milestone is ours.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/parol6/napkin-parol6-m6-dark.webp"><img src="/parol6/napkin-parol6-m6-light.webp" alt="TPU fingers guide a 3.5 mm plug toward a beveled jack in a widening spiral. A second sketch shows a slow test waveform at both ends of the patch." width="1536" height="1024" loading="lazy"></picture><figcaption>The arm can’t feel the click. Send a slow pulse through the cable and check that it arrives at the other end.</figcaption></figure>
+
+## Parts
+
+- A cable-holding gripper: compliant TPU fingers — note that Shore `75A` is **car-tire-tread firm** (not pencil-eraser soft), and most standard direct-drive printers reliably print **`85–95A` TPU**, so design compliance into thin flexures rather than relying on soft filament alone — or use a printed plug holder on a compliant mount ([Custom tools](https://docs.source-robotics.com/PAROL-docs/1.1/end-effectors/custom-tools/)).
+- Patch cables.
+- A cable rack or nest to pick from.
+- **LFO reader** for electrical patch verification: a **DC-coupled audio interface** rated for Eurorack levels, an **oscilloscope**, or a **voltage-divided ADC** scaled safely into its input window.
+
+## Concepts
+
+- **Peg-in-hole insertion:** angled lead-in bevels around the jack (chamfers), sideways flex (lateral compliance), and why open-loop steppers cannot feel force. An overloaded stepper loses steps silently ([Drives, ratios and resolution](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)).
+- **Spiral-search and wiggle strategies.**
+
+> [!NOTE] In plain English: Spiral search without force feedback
+> Plugging in a 3.5 mm patch cable blind is like sliding a house key into a lock in the dark: miss by `0.3 mm` and pushing harder just jams the plug against the rim. Instead, the arm presses gently through springy TPU fingers while tracing a tiny widening spiral until the plug tip catches the jack's beveled edge and pops straight home.
+
+- **Detection without a force sensor.** Verify the patch electrically: send a slow pulsing test voltage (LFO — Low-Frequency Oscillator) through the new cable and read it at the destination. Our design.
+
+> [!TIP] Why this matters: Electrical proof beats guessing
+> Since PAROL6 can't feel the click of a seated cable, the arm has no mechanical way to tell whether the plug seated or bounced off. Sending a slow pulsing voltage (`LFO`) into the source jack and checking that it arrives at the destination proves the patch is live without adding a single force sensor.
+
+- **LFO reader options.** Read the destination jack with a **DC-coupled audio interface** rated for modular swings, an **oscilloscope**, or a **voltage-divided ADC** that scales and clamps the signal into the ADC's safe range.
+
+> [!DANGER] Eurorack `±10 V` destroys `3.3 V`/`5 V` ADCs and standard audio line inputs
+> Eurorack LFOs and CV outputs commonly swing `±5 V` to `±10 V` (up to `20 V` peak-to-peak). Patching a Eurorack output straight into a `3.3 V` or `5 V` microcontroller ADC or a standard consumer audio line input will permanently destroy the input stage. Always verify the receiver's voltage rating first, or use an oscilloscope or a properly sized voltage divider (with input clamping) before plugging in.
+
+## How-to
+
+- **Planned: starter script not written yet.** Our starter insertion routine on the [Python API](https://docs.source-robotics.com/PAROL-docs/1.1/programming/02-python-api/) (leaving the final spiral-search step for you to write) is planned and has not been built or tested on hardware yet.
+- The measured jack positions from [M5](/projects/parol6/m5-touch-the-skiff).
+
+## Practice
+
+- Insertion trials across jack positions.
+- Failure-mode drills: a missed jack, a cable caught on a knob.
+
+## Done check
+
+Nine of 10 inserts and 10 of 10 removals across three different jacks, each verified electrically. No damage to the jacks.
+
+## Terms
+
+- **peg-in-hole**: the robotics name for inserting one part into a close-fitting hole, here a 3.5 mm plug into a jack. Our design; the PAROL6 docs do not cover it.
+- **spiral search**: moving the plug in a widening spiral around the expected jack position until it drops in. Our design.
+
+## Video
+
+[The M6 video](/projects/parol6/video-m6) is planned.
+
+## Sources
+
+1. [Drives, ratios and resolution, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)
+   Source Robotics. Overloaded steppers lose steps silently, so the arm cannot feel force. Accessed 2026-11-07.
+
+2. [Custom tools, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/end-effectors/custom-tools/)
+   Source Robotics. Mounting a custom cable-holding gripper. Accessed 2026-11-07.
+
+3. [Python API, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/programming/02-python-api/)
+   Source Robotics. Scripted motion for the insertion routine. Accessed 2026-11-07.
+
+> [!SIDEQUEST] Compliant TPU flexures vs. rigid plastics and metal
+> Curious how Shore hardness, thin printed flexures, and metal stiffness trade off across robot builds? Take the skippable [Materials and manufacturing](/projects/eyeball/materials-and-manufacturing) side quest.

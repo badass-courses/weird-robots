@@ -1,0 +1,25 @@
+---
+title: "A modular holder for salvaged cells: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/kundaniel/breakdown) · [Modular 3D Printed Battery System for 18650 , No Welding, No Soldering](https://www.youtube.com/watch?v=SG9xTR_aya4)
+
+Kun Daniel shows a modular battery assembly built around salvaged cells and custom printed brackets. The video is a record of that build, not a verified safety assessment.
+
+Published Aug 25, 2026 · 6:02 · 1,791 views (YouTube, Nov 27, 2026).
+
+## Build and payoff
+
+- [00:01](https://www.youtube.com/watch?v=SG9xTR_aya4&t=1s) The maker starts from a collection of salvaged cells and the need for a battery pack.
+- [00:48](https://www.youtube.com/watch?v=SG9xTR_aya4&t=48s) The maker introduces the custom printed brackets that hold the cells.
+- [03:09](https://www.youtube.com/watch?v=SG9xTR_aya4&t=189s) The maker explains the role of pressure in maintaining contact in this design.
+- [04:15](https://www.youtube.com/watch?v=SG9xTR_aya4&t=255s) The maker describes how the modular layout is intended to allow replacement of an individual cell.
+
+## Patterns
+
+[Explain the principle before the part](/patterns/explain-the-principle). At [03:09](https://www.youtube.com/watch?v=SG9xTR_aya4&t=189s) the maker explains why the bracket’s pressure matters instead of treating the print as just packaging.
+
+## What to borrow
+
+When showing a modular design, point to the part that can be replaced and make clear which behavior is demonstrated versus intended.

@@ -1,0 +1,24 @@
+---
+title: "A desktop mill tested on progressively harder shapes: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/ygk3d/breakdown) · [Watch the video](https://www.youtube.com/watch?v=EEfPI898X4I)
+
+YGK3D sets up a desktop CNC mill and tries a series of test pieces to see where the machine and its software fall short.
+
+## Build and payoff
+
+- [03:41](https://www.youtube.com/watch?v=EEfPI898X4I&t=221s) The first test uses a block of brass.
+- [07:00](https://www.youtube.com/watch?v=EEfPI898X4I&t=420s) The maker reports running out of water repeatedly during a later job.
+- [07:43](https://www.youtube.com/watch?v=EEfPI898X4I&t=463s) The simulation flags areas the cutting tool cannot reach.
+- [10:35](https://www.youtube.com/watch?v=EEfPI898X4I&t=635s) The maker switches to a simpler gear after trying more complicated shapes.
+- [10:50](https://www.youtube.com/watch?v=EEfPI898X4I&t=650s) The cutting forces knock the gear loose.
+
+## Patterns
+
+[Learning in public](/patterns/learning-in-public): [10:50](https://www.youtube.com/watch?v=EEfPI898X4I&t=650s) The review retains the gear that came loose rather than ending on a successful cut.
+
+## What to borrow
+
+Order the examples by what each one asks of the machine. Keep a failed result in the progression if it exposes a limit that the simpler cuts did not.

@@ -1,0 +1,25 @@
+---
+title: "3. AN INSIDER\u2019S INDUSTRY VOICE"
+---
+
+<!-- pattern-confidence: industry-voice -->
+
+**Context.** In the [maker library](/patterns), a creator can explain the work from inside a trade rather than document a personal build.
+
+❖ ❖ ❖
+
+**A broad industry topic gives the viewer little idea what they will learn from this person.**
+
+Donnie Hinske’s career episode makes trade experience part of the premise. Practical Machinist’s production tour asks how a shop reaches a specific output.
+
+## Evidence
+
+<!-- pattern-evidence: industry-voice -->
+
+**Therefore:** Pick a question that work in the trade can answer. Say what experience or shop the answer comes from.
+
+❖ ❖ ❖
+
+**Smaller patterns.** Use [a concrete promise in the title](/patterns/concrete-promise) when a shop, number or question can make the topic specific.
+
+The Nov 23 snapshot recorded Donnie Hinske at 4× in a year, every month positive. That figure does not establish a cause.

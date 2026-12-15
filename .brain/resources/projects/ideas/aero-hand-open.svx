@@ -1,0 +1,33 @@
+---
+title: "Aero Hand Open"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Chestnut Robotics 7-DOF, 16-joint tendon-driven 5-finger 3D-printed hand ($314 kit) with ESP32, Python SDK, and ROS 2."
+---
+
+Status: <span class="project-badge">Tier 2 · Multi-weekend</span> · Evaluating · 3D-printed · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/aero-hand-open-dark.svg" width="880" height="360"><img src="/ideas/blueprints/aero-hand-open.svg" alt="Two-panel schematic of Chestnut Robotics Aero Hand Open: Panel A 5-finger anthropomorphic silhouette (389 g); Panel B single 3-phalanx finger cross-section showing routing of flexion tendon and passive return." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Chestnut Robotics Aero Hand Open: Panel A 5-finger anthropomorphic silhouette (389 g); Panel B single 3-phalanx finger cross-section showing routing of flexion tendon and passive return.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/aero-hand-open.jpg" alt="Chestnut Robotics Aero Hand Open tendon-driven 5-finger robot hand" width="960" height="720" loading="lazy"><figcaption>Aero Hand Open (photo: Chestnut-Robotics/aero-hand-open)</figcaption></figure>
+
+<video-player provider="youtube" video-id="w1GwRfy01Ag" title="Introducing Aero Hand Open"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=w1GwRfy01Ag) · Chestnut Robotics overview (2:13)
+
+A 7-DOF, 16-joint, 5-finger tendon-driven 3D-printed hand (**389 g**) by Chestnut Robotics (formerly TetherIA) designed for dexterous manipulation and RL research.
+
+- **Sources:** [Chestnut-Robotics/aero-hand-open](https://github.com/Chestnut-Robotics/aero-hand-open) (1,121 stars, last push Sep 15, 2026), [arXiv:2608.28578](https://arxiv.org/abs/2608.28578), and [project docs](https://chestnut-robotics.github.io/aero-hand-open/).
+- **Cost & stack:** Complete kit listed at **$314 USD** (with full CSV BOM, STEP/print files, and PCB design in the repo). Runs on ESP32 with an independent Python SDK, ROS 2 teleoperation, and RL simulation assets.
+- **Why it stands out:** Natural 5-finger anthropomorphic silhouette with full sim/RL tooling at a fraction of research-hand prices — pairs cleanly against Amazing Hand as a direct “parallel-linkage vs. tendon-driven” comparison build.
+- **Tradeoffs:** Tendon routing and re-tensioning add mechanical upkeep compared to cable-free linkages, and the repo uses a custom license (`NOASSERTION` on GitHub — check the repo’s license section before derivative redistribution).
+
+## Degrees of freedom and bench progression
+
+Seven active motor inputs pull tendons across **16 finger joints** — an [underactuated](/glossary/underactuated) anthropomorphic hand (`389 g`) where tendon tension and differential routing let five fingers wrap naturally around objects. Before stringing all 16 joints, build a single 3-segment cardboard finger driven by fishing line and a rubber-band return spring to feel capstan friction, tendon stretch, and pinch leverage firsthand.
+
+## Graph connections
+
+- **Direct hand contrast:** Compare tendon routing here against cable-free parallel linkages in [Amazing Hand](/projects/ideas/amazing-hand) and air-driven compliance in [Soft Robotics Toolkit (PneuNets)](/projects/ideas/soft-robotics-toolkit).
+- **Mechanism side quest:** Connects to [Linkages, tendons, and transmission](/projects/eyeball/linkages-and-transmission) and [Skill tree](/skills) (`gearboxes-mechanisms`).

@@ -1,0 +1,63 @@
+---
+title: "Aqua Bots ROV hull"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Self-righting 3D-printed 4-thruster ROV hull with SolidCraft/build123d branches and a 6-DOF buoyancy-and-drag simulator."
+---
+
+Status: <span class="project-badge">Tier 2 · Multi-weekend</span> · Evaluating · 3D-printed PETG/PLA + pool noodle + 4 bilge thrusters · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/aquabots-rov-hull-dark.svg" width="880" height="360"><img src="/ideas/blueprints/aquabots-rov-hull.svg" alt="Two-panel hydrostatic schematic of Aqua Bots ROV hull: Panel A end view showing high 56 mm pool noodle (CB) above low bilge pumps (CG) generating 0.4 s self-righting torque; Panel B side elevation showing flooded infill drain holes and trim." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel hydrostatic schematic of Aqua Bots ROV hull: Panel A end view showing high 56 mm pool noodle (CB) above low bilge pumps (CG) generating 0.4 s self-righting torque; Panel B side elevation showing flooded infill drain holes and trim.</figcaption></figure>
+
+Aqua Bots ROV hull is an open-source, self-righting underwater ROV frame sized for four modified `1100 GPH` bilge-pump thrusters, backed by a Python **6-DOF hydrodynamic simulator** (`analysis/sim.py`) and multiple design branches — including a SolidCraft + `build123d` flooded-hull revision (`v14-flooded-hull`) and a newer Onshape open frame with a pool noodle float (`main`). Even before you print a gram of plastic, its README is a masterclass in honest simulation-to-pool engineering lessons.
+
+## Degrees of freedom and the core physics
+
+The robot uses **4 thrusters** — two side-mounted for forward, reverse, and yaw, plus two vertical thrusters (front and rear) for depth and pitch — leaving roll stability entirely to passive hydrostatics. That makes it cleanly [underactuated](/glossary/underactuated) on roll while keeping active control over **4 [DOF](/glossary/dof)** (surge, heave, yaw, and pitch).
+
+Three physical traps documented right in the repository make this design worth studying from first principles:
+
+- **Righting torque comes from `CB` above `CG`.** Mounting foam high (a `56 mm` pool noodle on top) and heavy pumps low sets the [center of buoyancy](/glossary/center-of-buoyancy) `28 mm` above the center of gravity (`11.4 mm` in `v14`). In simulation, the hull rolls upright from its side in `0.4 s` and from upside down in `1.2 s` without touching a thruster.
+- **Sealed 15% gyroid infill is a hidden buoyancy bomb.** Without `3 mm` drain holes, trapped air inside a 15% infill print gives `+340 g` of initial float, then slowly leaks full of water mid-dive so the robot gets heavier, noses down `11°`, and loses self-righting. Drilling drain holes up front lets the infill flood immediately so buoyancy stays constant on every dive.
+- **Thruster height creates pitch torque.** Because the two side motors sit slightly above the center of mass, driving full forward tilts the nose down `27°` unless software trims the vertical motors (`0.30` leveling mix) or you move the thrust axis inline with `CG` and drag.
+
+## From cardboard to the full build
+
+This proposed bench ladder puts buoyancy, righting moment, and real motor wet-weight in your hands before printing a 31-hour PETG frame:
+
+1. **Kitchen-sink pool-noodle and washer stability test:** Tape a `100 mm` stub of pool noodle above a small block weighted with steel washers. Push it onto its side and upside down, then shorten the separation between foam and washers until it stops self-righting — you just felt `CB − CG` metacentric height directly.
+2. **Cardboard thrust-axis mockup:** Sketch the side profile on cardboard, mark `CG` with a pin, and push along the proposed side-thruster line with a pencil tip. Notice immediately which direction the card rotates when the push line sits above or below `CG`.
+3. **One-motor bucket wet-weight and thrust test:** Hang one stripped `SEAFLO 1100 GPH` bilge pump from a kitchen scale submerged in a bucket of water. The repo itself flags submerged motor weight (`~116 g` estimated vs. `300 g` in air) as its biggest unverified assumption — measure it first and plug your real number into `analysis/sim_core.py`.
+4. **Parametric CAD and 6-DOF sim sweep:** Edit hull geometry in `SolidCraft` / `build123d` (studying `v14-flooded-hull`) or Onshape, run `analysis/sim.py` across noodle lengths and print materials, and check printability before slicing.
+5. **Drained print and pool trim:** Print in PETG with drain holes drilled, cut the pool noodle slightly long (`~320 mm` solid for `+52 g` positive float), and trim in a pool until the robot rises roughly one hand-length every two seconds with power off.
+
+## Foundational disciplines and AI leverage
+
+- **Mechanical and hydrostatics:** Buoyancy accounting (`2.4 g/mm` of `56 mm` noodle lift), drag area (`Cd × A`), flooded-infill drainage, and static structural load checks.
+- **Electrical and power:** Driving four high-current DC bilge pumps through `BTS7960` H-bridges from a Raspberry Pi 4 (`codemastervy/underwater-rov`), waterproofing wire penetrations, and gamepad control.
+- **Simulation and CAD:** Running a fast 6-DOF physics simulator (`analysis/sim.py`) alongside parametric `SolidCraft` / `build123d` geometry so bad trim settings fail in code instead of at the bottom of a pool.
+- **Where AI helps vs. where the bench wins:** This repo is a showcase for AI-assisted parametric CAD + Python simulation — an LLM can help write and sweep `sim.py` test matrices and inspect STL manifold failures (the repo catches 14 self-intersections in `skid.stl`). Only a bucket, a kitchen scale, and a pool confirm real motor submerged weight, real prop thrust, and real cable drag.
+
+## Reference design, specs, and sources
+
+Checked Dec 6, 2026 from [codemastervy/aquabots-rov-hull](https://github.com/codemastervy/aquabots-rov-hull) (0 stars, last push Nov 18, 2026; **no license file**) and companion software repo [codemastervy/underwater-rov](https://github.com/codemastervy/underwater-rov) (0 stars, last push Nov 29, 2026; **no license file**).
+
+| Revision | `main` ("new frame", Onshape) | `v14-flooded-hull` (SolidCraft + `build123d`) |
+| --- | --- | --- |
+| Size | `255 × 322 × 226 mm` (with skid) | `250 × 247 × 130 mm` |
+| Print mass & time (PETG) | `936 g`, `~31.5 h` (frame + 4 holsters + skid, supports) | `327 g`, `~8 h 52 min` (single plate, no supports) |
+| Buoyancy & stability | `+52 g` (320 mm noodle, flooded), `CB − CG = 28 mm` | `+15 g` (`~2.45 kg` dive weight), `CB − CG = 11.4 mm` |
+| Simulated top forward speed | `0.58 m/s` (level within `2°` with software trim) | `1.38 m/s` (`Cd × A = 0.010 m²`) |
+| Self-righting (side / inverted) | `0.4 s` / `1.2 s` | `0.5 s` / `1.6 s` |
+| Thrusters & control | 4 × modified `SEAFLO SFBP1-G1100-01` 1100 GPH; RPi 4 + 4 × `BTS7960` + PS4/PS5 | Same 4-thruster layout |
+
+- **Reported cost:** Not recorded in the repository.
+- **Tradeoffs and provenance caveats:** **Neither repository includes a license file**, so study its engineering workflow and simulation architecture without assuming permission to redistribute files or images. The `main` branch’s `skid.stl` also fails the repo’s own printability check until re-exported as a single Boolean union, and simulation numbers await real pool validation of motor wet weight.
+
+## Graph connections
+
+- **Heavyweight ROV sibling:** [TinkerSub KB-1](/projects/ideas/tinkersub-kb1) steps up from 4 pool thrusters to 6 oil-filled vectored thrusters, pressure-rated PVC hulls, and a 60 ft target depth.
+- **Swimming sibling:** [OpenFish-Edu](/projects/ideas/openfish-edu) swaps spinning props for a 1-motor compliant soft tail.
+- **Design philosophy links:** Connects directly to [Parametric learning](/parametric-learning), [Steam Deck as a robot controller](/steam-deck) (tethered poolside ROV drive + camera HUD), [Materials and manufacturing trade-offs](/projects/eyeball/materials-and-manufacturing), and SolidCraft parametric CAD workflows used in [Stage 1 CAD specs](/projects/eyeball/cad-specs).
+- **Maker patterns:** Catching flooded-infill buoyancy bugs in simulation before hitting the water maps onto [model before metal](/patterns/model-before-metal), [test and verdict](/patterns/test-and-verdict), and [mid-build rework](/patterns/mid-build-rework).

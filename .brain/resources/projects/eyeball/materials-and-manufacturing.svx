@@ -1,0 +1,100 @@
+---
+title: "Side quest: Materials and manufacturing trade-offs"
+---
+
+Status: <span class="project-badge">Optional side quest</span> · Skippable · Nothing in Class 1 or Class 2 depends on this
+
+Back to the bench: [Animatronic eyeball](/projects/eyeball) · [Class 1: Cardboard and paper mechanics](/projects/eyeball/class-1-cardboard)
+
+## Every material change rewrites your clearances and friction
+
+Switching a `Ø30 mm` eyeball from cereal-box card to PLA, resin, elastomer, or metal changes far more than part strength. One material swap ripples across **surface friction, heat tolerance, minimum wall thickness, fastener style, and iteration speed**.
+
+Compare every manufacturing path against the same Class 2 eyeball contract:
+
+- Thin `1.6 mm` curved eyelids gliding across a `0.8 mm` gap around one [concentric pivot](/glossary/concentric-pivot).
+- Rigid `M2` servo pockets that survive repeated assembly without loosening.
+- A glossy clear cornea sitting over a recessed `Ø14 mm` iris.
+- Zero rubbing or warping after hundreds of `300–500°/s` [saccades](/glossary/saccade) and blinks.
+
+## The ripple matrix
+
+| Material / process | Turnaround | Typical tolerance | Heat limit (`Tg` / HDT) | Surface & friction | Best eyeball role | Skill-tree unlocks |
+| --- | --- | --- | --- | --- | --- | --- |
+| **1. Cereal-box card (Class 1)** | `10 min` | `±0.5 mm` | Dry desk only | Smooth grain, soft edges | Proving linkages, dead stops, lid sweep | Main Quest Class 1 |
+| **2. FDM PLA (Class 2)** | `20–60 min` | `±0.15–0.25 mm` | `~55–60 °C` (`Tg`) | `0.12–0.2 mm` layer steps | Frames, stands, rapid part iterations | `print-tolerances` |
+| **3. FDM PETG / ABS / ASA** | `30–90 min` | `±0.15–0.25 mm` | `~75–80 °C` / `~95–105 °C` | Tougher flex; ABS vapor-smooths | Warm servo bays, enclosed skulls, snap-fits | `print-tolerances` |
+| **4. SLA / MSLA resin** | `1–3 hr` (+ wash/cure) | `±0.05–0.10 mm` | `~50–80 °C` (std) / `>120 °C` (eng.) | Glass-smooth `0.025–0.05 mm` layers | Clear corneas, ultra-smooth concentric lids | `print-tolerances` |
+| **5. TPU flexures (`85–95A` / `75A`)** | `30–60 min` | `±0.25–0.40 mm` | `~80 °C` (gradual) | Grippy elastomer; zero pin play | Living hinges (`85–95A`), soft brow pads (`75A`) | `print-tolerances` |
+| **6. CNC aluminum / sheet metal** | `1–5 days` | `±0.02–0.05 mm` | `>200 °C` | Crisp bearing bores; zero creep | Rigid dual-eye frames, metal U-joints | `cnc-aluminum`, `sheet-metal-fab` |
+| **7. Injection molding** | `Weeks` (mold), `45 s/shot` | `±0.05–0.10 mm` | `85–120 °C` (ABS / POM / PC) | Polished finish; self-lubricating POM | Batch runs (`50+` kits), Delrin pivots | `injection-molding` |
+
+## From cereal-box card to aluminum molds
+
+### 1. Cereal-box card and 350 gsm cardstock (Class 1 baseline)
+
+**Where it wins:** Ten minutes from printer to moving mechanism with scissors and brass brads. Card bends smoothly into curved eyelids and immediately shows binding angles in your fingers before you spend an hour slicing plastic.
+
+**Where it breaks:** Paper holes elongate after dozens of cycles, humidity warps thin strips, and card cannot hold `M2` screws or carry `MG90S` stall torque.
+
+### 2. FDM PLA (Class 2 baseline)
+
+**Where it wins:** Cheap (`$15–$25/kg`), stiff, low warp, and fast off any desktop printer. PLA prints clean `1.6–2.0 mm` walls and sharp `23.2 × 12.6 mm` servo pockets with zero enclosure needed.
+
+**Where it breaks:** Low heat tolerance (`~55–60 °C` glass transition), brittle snap-fits that crack along layer lines, and stair-stepped curved surfaces that drag when concentric parts sit close together.
+
+### 3. FDM PETG, ABS, and ASA
+
+**Where it wins:** PETG raises heat resistance to `~75–80 °C` and bends before snapping — huge for clip-in eyelid arms and snap-fit frames. ABS and ASA push heat resistance to `~95–105 °C` inside enclosed puppet heads, sand cleanly, and ABS takes acetone vapor smoothing for glossy spheres.
+
+**Where it breaks:** PETG strings inside tiny `Ø1.8 mm` pilot holes and feels slightly gummy against sliding plastic. ABS and ASA need a heated chamber (`45–60 °C`) and fume venting to avoid warping thin brackets.
+
+### 4. SLA / MSLA resin
+
+**Where it wins:** Layer steps shrink to `0.025–0.05 mm`, turning stepped curved eyelids into near-glassy concentric shells. Clear resin polished and dipped in clear coat makes optically clear curved corneas right over a recessed iris without hunting for off-the-shelf acrylic domes.
+
+**Where it breaks:** Standard resins turn brittle over time and shatter if a servo slams a hard stop (tough or ABS-like resins fix most of this). Wet isopropyl wash, UV post-curing, and fume safety slow down quick five-minute tweaks.
+
+### 5. TPU flexures (`85–95A` vs. `75A`)
+
+**Where it wins:** Printable `85–95A` TPU turns pin joints into compliant living hinges with zero mechanical [backlash](/glossary/backlash), and handles vibration isolation on servo mounts. Softer `75A` pads cushion eyelid stops or form flexible silicone-like brow strips that deform around an eyeball.
+
+**Where it breaks:** Soft `75A` filament buckles inside Bowden extruders (it demands a short direct-drive path and slow `15–25 mm/s` speeds) and stretches under [pushrod](/glossary/pushrod) compression.
+
+### 6. CNC aluminum, sheet metal, and injection molding
+
+**Where it wins:** Machined `6061` aluminum or laser-cut sheet metal holds `±0.02–0.05 mm` bearing pockets, never softens near hot actuators, and locks dual-eye `63 mm` [IPD](/glossary/ipd) spacing dead rigid. Desktop or shop injection molding turns a 45-minute print into a `45 s` shot in self-lubricating acetal (POM/Delrin) or polycarbonate once you need `50+` identical kits.
+
+**Where it breaks:** Upfront CAM setup or `$500–$5,000+` aluminum mold tooling punishes early geometry changes. Never cut metal or mill molds until your printed prototype survives hundreds of cycles cleanly.
+
+## Three bench traps that bite eyeball builders
+
+### Layer-line friction on concentric eyelids
+
+FDM slices a `Ø30 mm` sphere and its `R 15.8–17.4 mm` eyelids into horizontal stair-steps. When two printed curves glide past each other across a tight `0.8 mm` nominal gap, opposing ridges catch like miniature file teeth — causing stuttered blinks and servo hum.
+
+Keep `0.8–1.0 mm` radial clearance around your concentric pivot, drop layer height to `0.12 mm` on curved shells, sand contact rims lightly with `400–800` grit, or print the eyeball and eyelids in SLA resin while leaving the frame in FDM.
+
+### Thermal softening (`PLA` glass transition `~55–60 °C`)
+
+A stalled `MG90S` pulls `700–1000 mA` at `5.0 V`, dumping `3.5–5.0 W` of heat into a tiny plastic case. Inside an enclosed head — or parked near a hot lamp — case temperatures cross `55–60 °C` in minutes. That is PLA's glass transition (`Tg`): servo ears relax, screw bosses oval out, and clearances collapse.
+
+Dial in silent [software endstops](/glossary/software-endstop) first so servos never stall, and step up to PETG (`~75–80 °C`) or ABS/ASA (`~95–105 °C`) for enclosed servo bays.
+
+### Heat-set brass inserts vs. self-tapping `M2` screws
+
+Self-tapping `M2` screws driven into `Ø1.8 mm` pilot holes (used on the Stage 1 v3 stand in [Stage 1 CAD specs](/projects/eyeball/cad-specs)) cost nothing extra and hold tight for `3–5` rebuilds. Tear the mechanism down ten times during tuning and those plastic threads strip, adding mounting play.
+
+Heat-set brass `M2` inserts (`Ø3.2–3.5 mm` hole, `≥1.6 mm` wall around the boss) survive hundreds of rebuilds cleanly. The trade-off is bulk: inserts steal `~1.5 mm` of extra boss diameter around a crowded `Ø30 mm` socket and must be pressed straight in at `~200–220 °C` so the screw never cocks crooked.
+
+## How this connects to the skill tree
+
+Finish Class 1 in cereal-box card and Class 2 in plain PLA — fast iteration beats exotic stock while your geometry is still moving. When a real print failure earns an upgrade, these choices connect directly to three nodes on the [skill tree](/skills):
+
+- `print-tolerances` — dialing in bore clearances, concentric lid gaps, and straight heat-set brass inserts.
+- `cnc-aluminum` — machining rigid `±0.05 mm` bearing pockets, U-joints, and multi-eye frames.
+- `injection-molding` — milling vented aluminum molds and running repeatable thermoplastic shots for kit batches.
+
+---
+
+**Back to Main Quest →** [Animatronic eyeball](/projects/eyeball) · [2.2 Build and tear down Will's 2017 α1.0](/projects/eyeball/alpha-1-teardown)

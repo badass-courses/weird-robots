@@ -1,0 +1,23 @@
+---
+title: "4. SHORTS TO LONG-FORM"
+---
+
+<!-- pattern-confidence: shorts -->
+
+**Context.** Short clips may point to longer work. The [maker sample](/watch) covers long-form uploads only.
+
+❖ ❖ ❖
+
+**The recorded long-form views cannot tell whether a short clip sent viewers to the full episode.**
+
+This pass did not inspect Shorts tabs or trace traffic between uploads. The [playbook](/playbook#other-platforms) discusses Shorts, but it does not supply evidence from this roster.
+
+## Evidence
+
+<!-- pattern-evidence: shorts -->
+
+**Therefore:** Keep this as a hypothesis. Look for a public Short that points to a specific long-form episode and evidence of viewers moving from one to the other; a matching topic alone does not show that.
+
+❖ ❖ ❖
+
+**Smaller patterns.** No smaller pattern was verified in this pass.

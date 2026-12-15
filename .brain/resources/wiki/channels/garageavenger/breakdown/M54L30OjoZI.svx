@@ -1,0 +1,26 @@
+---
+title: "Finishing a mini rally car for Toyota’s visit: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/garageavenger/breakdown) · [I Built a Mini Rally Car... Now Toyota is Taking it to Monte Carlo!](https://www.youtube.com/watch?v=M54L30OjoZI)
+
+Published Jan 23, 2026 · 97,995 views as of Nov 27, 2026 · 22:44 runtime.
+
+Garage Avenger prepares a printed mini rally car for Toyota’s film crew, fixing details before a track shoot and leaving the Monte Carlo appearance for a later episode.
+
+## Build and payoff
+
+- [00:34](https://www.youtube.com/watch?v=M54L30OjoZI&t=34s) The presenter separates things damaged earlier from details that still need finishing, including the windows.
+- [07:01](https://www.youtube.com/watch?v=M54L30OjoZI&t=421s) The window has to stay removable, so the presenter designs printed seals instead of gluing it in.
+- [07:15](https://www.youtube.com/watch?v=M54L30OjoZI&t=435s) The first material takes finger marks when warm and turns brittle when cool. The presenter switches to flexible TPU.
+- [12:26](https://www.youtube.com/watch?v=M54L30OjoZI&t=746s) The presenter introduces the run filmed for Toyota at the motorsport site.
+- [22:09](https://www.youtube.com/watch?v=M54L30OjoZI&t=1329s) The presenter invites viewers to follow the next leg of the project in Monte Carlo; that drive is not shown here.
+
+## Patterns
+
+[Series arc with stakes](/patterns/series-arc) · [22:09](https://www.youtube.com/watch?v=M54L30OjoZI&t=1329s). The film crew’s visit gives this episode a deadline, while the Monte Carlo drive remains the next milestone.
+
+## What to borrow
+
+Use the visitor’s arrival to order the edit. Show which jobs were needed before filming, then make clear what is still left for the next episode.

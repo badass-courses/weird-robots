@@ -1,0 +1,24 @@
+---
+title: "A second actuator for a walking robot: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/foodforrobots/breakdown) · [Watch the video](https://www.youtube.com/watch?v=qKkivaZwqTo)
+
+Food for Robots revisits an earlier robotic joint, replacing the rope drive with a compact planetary gearbox.
+
+## Build and payoff
+
+- [00:21](https://www.youtube.com/watch?v=qKkivaZwqTo&t=21s) The maker recalls thinking the earlier actuator was solved.
+- [02:45](https://www.youtube.com/watch?v=qKkivaZwqTo&t=165s) Rather than add more reinforcement to the existing approach, the maker changes the drivetrain.
+- [05:05](https://www.youtube.com/watch?v=qKkivaZwqTo&t=305s) Fabrication starts with the planetary gearbox.
+- [10:48](https://www.youtube.com/watch?v=qKkivaZwqTo&t=648s) The maker shows how the gearbox sits within the motor assembly.
+- [14:23](https://www.youtube.com/watch?v=qKkivaZwqTo&t=863s) The maker compares the test result with the first actuator and says it is no better at that point.
+
+## Patterns
+
+[Second pass](/patterns/second-pass): [00:21](https://www.youtube.com/watch?v=qKkivaZwqTo&t=21s) The episode returns to an actuator from an earlier video and makes its redesign the subject.
+
+## What to borrow
+
+Give the redesign the same point of comparison as the original. Keep the comparison even if the new part does not outperform the old one on that test.

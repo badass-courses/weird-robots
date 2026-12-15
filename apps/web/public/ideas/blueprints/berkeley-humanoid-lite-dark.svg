@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-labelledby="ibbh-t ibbh-d">
+<title id="ibbh-t">BERKELEY HUMANOID LITE · SUB-$5K PRINTED-CYCLOIDAL HUMANOID</title>
+<desc id="ibbh-d">Two-panel schematic of Berkeley Humanoid Lite: Panel A full-body bipedal humanoid + dual-arm kinematic skeleton; Panel B eccentric cycloidal disk reducer cross-section.</desc>
+<style>svg{color-scheme:dark;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#1e1e2e;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#1e1e2e;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#cdd6f4;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#cdd6f4;}text:not([fill]){fill:#cdd6f4;}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="ibbh-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="ibbh-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="ibbh-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="ibbh-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="0.75" fill="#000"/></pattern>
+<pattern id="ibbh-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16,0 H0 V16" fill="none" stroke="#000" stroke-width="0.35"/></pattern>
+<marker id="ibbh-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="ibbh-open-arrow" viewBox="0 0 8 7" refX="7.0" refY="3.5" markerWidth="7.5" markerHeight="6.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M1,1 L7,3.5 L1,6" fill="none" stroke="#000" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/></marker>
+<marker id="ibbh-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="ibbh-slash" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto"><path d="M1.5,8.5 L8.5,1.5" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect width="880" height="360" fill="#fff"/>
+<rect x="8.0" y="8.0" width="864.0" height="344.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<rect x="16.0" y="16.0" width="848.0" height="328.0" fill="none" stroke="#000" stroke-width="2.1"/>
+<line x1="220.0" y1="8.0" x2="220.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="220.0" y1="344.0" x2="220.0" y2="352.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="8.0" x2="440.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="344.0" x2="440.0" y2="352.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="8.0" x2="660.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="344.0" x2="660.0" y2="352.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="126.0" x2="16.0" y2="126.0" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="126.0" x2="872.0" y2="126.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="244.8" x2="16.0" y2="244.8" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="244.8" x2="872.0" y2="244.8" stroke="#000" stroke-width="0.6"/>
+<line x1="16.0" y1="50.0" x2="864.0" y2="50.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="23.5" width="54.0" height="19.0" fill="#000"/><text x="53.0" y="37.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">IDEA 30</text>
+<text x="90.0" y="36.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#000" text-anchor="start">BERKELEY HUMANOID LITE · SUB-$5K PRINTED-CYCLOIDAL HUMANOID</text>
+<text x="854.0" y="36.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="end">WHOLE-BODY RL · MIT + CC-BY-SA-4.0</text>
+<line x1="16.0" y1="308.0" x2="864.0" y2="308.0" stroke="#000" stroke-width="1.25"/>
+<text x="440.0" y="325.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">&lt;$5,000 TARGET BOM · CUSTOM PRINTED CYCLOIDAL GEARBOXES · ISAAC LAB / MUJOCO SIM2REAL</text>
+<line x1="444.0" y1="64.0" x2="444.0" y2="310.0" stroke="#000" stroke-width="0.85" stroke-dasharray="6 4"/>
+<rect x="34.0" y="70.0" width="24.0" height="15.0" fill="#000" stroke="#000" stroke-width="0.85"/>
+<text x="46.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="66.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">WHOLE-BODY KINEMATIC SKELETON</text>
+<line x1="118.0" y1="272.0" x2="338.0" y2="272.0" stroke="#000" stroke-width="1.75"/>
+<rect x="118.0" y="272.0" width="220.0" height="8.0" fill="#fff"/>
+<rect x="118.0" y="272.0" width="220.0" height="8.0" fill="url(#ibbh-hatch45)" stroke="#000" stroke-width="0.6"/>
+<rect x="200.0" y="126.0" width="56.0" height="58.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="228.0" cy="110.0" r="12.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<path d="M196.7,132.3 L160.7,164.3 L167.3,171.7 L203.3,139.7 Z" fill="#fff" stroke="#000" stroke-width="1.75"/><circle cx="200.0" cy="136.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="200.0" cy="136.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/><circle cx="164.0" cy="168.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="164.0" cy="168.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M159.6,169.1 L169.6,207.1 L178.4,204.9 L168.4,166.9 Z" fill="#fff" stroke="#000" stroke-width="1.75"/><circle cx="164.0" cy="168.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="164.0" cy="168.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/><circle cx="174.0" cy="206.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="174.0" cy="206.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M252.7,139.7 L288.7,171.7 L295.3,164.3 L259.3,132.3 Z" fill="#fff" stroke="#000" stroke-width="1.75"/><circle cx="256.0" cy="136.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="256.0" cy="136.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/><circle cx="292.0" cy="168.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="292.0" cy="168.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M287.6,166.9 L277.6,204.9 L286.4,207.1 L296.4,169.1 Z" fill="#fff" stroke="#000" stroke-width="1.75"/><circle cx="292.0" cy="168.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="292.0" cy="168.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/><circle cx="282.0" cy="206.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="282.0" cy="206.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M206.1,182.9 L198.1,226.9 L209.9,229.1 L217.9,185.1 Z" fill="#fff" stroke="#000" stroke-width="1.75"/><circle cx="212.0" cy="184.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="212.0" cy="184.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/><circle cx="204.0" cy="228.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="204.0" cy="228.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M198.5,228.3 L200.5,266.3 L211.5,265.7 L209.5,227.7 Z" fill="#fff" stroke="#000" stroke-width="1.75"/><circle cx="204.0" cy="228.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="204.0" cy="228.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/><circle cx="206.0" cy="266.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="206.0" cy="266.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M238.1,185.1 L246.1,229.1 L257.9,226.9 L249.9,182.9 Z" fill="#fff" stroke="#000" stroke-width="1.75"/><circle cx="244.0" cy="184.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="244.0" cy="184.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/><circle cx="252.0" cy="228.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="252.0" cy="228.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M246.5,227.7 L244.5,265.7 L255.5,266.3 L257.5,228.3 Z" fill="#fff" stroke="#000" stroke-width="1.75"/><circle cx="252.0" cy="228.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="252.0" cy="228.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/><circle cx="250.0" cy="266.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="250.0" cy="266.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/>
+<rect x="190.0" y="264.0" width="30.0" height="8.0" fill="#fff" stroke="#000" stroke-width="2.6"/>
+<rect x="236.0" y="264.0" width="30.0" height="8.0" fill="#fff" stroke="#000" stroke-width="2.6"/>
+<text x="228.0" y="294.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">ONSHAPE CAD -&gt; URDF / MJCF / USD EXPORT</text>
+<rect x="468.0" y="70.0" width="24.0" height="15.0" fill="#000" stroke="#000" stroke-width="0.85"/>
+<text x="480.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="500.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">ECCENTRIC CYCLOIDAL REDUCER</text>
+<circle cx="602.0" cy="192.0" r="62.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="656.0" cy="192.0" r="4.0" fill="#000" stroke="#000" stroke-width="1.25"/>
+<circle cx="648.8" cy="219.0" r="4.0" fill="#000" stroke="#000" stroke-width="1.25"/>
+<circle cx="629.0" cy="238.8" r="4.0" fill="#000" stroke="#000" stroke-width="1.25"/>
+<circle cx="602.0" cy="246.0" r="4.0" fill="#000" stroke="#000" stroke-width="1.25"/>
+<circle cx="575.0" cy="238.8" r="4.0" fill="#000" stroke="#000" stroke-width="1.25"/>
+<circle cx="555.2" cy="219.0" r="4.0" fill="#000" stroke="#000" stroke-width="1.25"/>
+<circle cx="548.0" cy="192.0" r="4.0" fill="#000" stroke="#000" stroke-width="1.25"/>
+<circle cx="555.2" cy="165.0" r="4.0" fill="#000" stroke="#000" stroke-width="1.25"/>
+<circle cx="575.0" cy="145.2" r="4.0" fill="#000" stroke="#000" stroke-width="1.25"/>
+<circle cx="602.0" cy="138.0" r="4.0" fill="#000" stroke="#000" stroke-width="1.25"/>
+<circle cx="629.0" cy="145.2" r="4.0" fill="#000" stroke="#000" stroke-width="1.25"/>
+<circle cx="648.8" cy="165.0" r="4.0" fill="#000" stroke="#000" stroke-width="1.25"/>
+<path d="M646.8,192.0 L640.7,202.2 L640.3,214.1 L629.7,219.4 L622.9,229.1 L611.2,227.8 L600.2,232.4 L591.0,224.9 L579.3,222.8 L575.5,211.6 L566.9,203.5 L569.8,192.0 L566.9,180.5 L575.5,172.4 L579.3,161.2 L591.0,159.1 L600.2,151.6 L611.2,156.2 L622.9,154.9 L629.7,164.6 L640.3,169.9 L640.7,181.8 Z" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="606.0" cy="192.0" r="15.2" fill="#fff" stroke="#000" stroke-width="0.85"/>
+<circle cx="602.0" cy="192.0" r="9.0" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<text x="684.0" y="148.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">ECCENTRIC INPUT CAM</text>
+<text x="684.0" y="164.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">WOBBLES LOBED DISK</text>
+<text x="684.0" y="192.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">HIGH RATIO IN 1 STAGE</text>
+<text x="684.0" y="208.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">TEST 1 PRINTED JOINT</text>
+<text x="684.0" y="224.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">FOR WEAR &amp; BACKLASH</text>
+<text x="664.0" y="294.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">STEP UP FROM OPEN DUCK MINI v2 (IDEA 16)</text>
+</svg>

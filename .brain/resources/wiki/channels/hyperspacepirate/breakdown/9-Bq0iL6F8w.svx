@@ -1,0 +1,23 @@
+---
+title: "Cryocooler cold head: video breakdown"
+found: "Nov 25, 2026"
+---
+
+[Channel breakdown](/channels/hyperspacepirate/breakdown) · [Watch the video](https://www.youtube.com/watch?v=9-Bq0iL6F8w)
+
+This installment builds the cold head of a cryocooler and tests whether it can make liquid air.
+
+## Build and payoff
+
+- [02:55](https://www.youtube.com/watch?v=9-Bq0iL6F8w&t=175s) The maker caps the cold tip and joins the copper to the steel cylinder.
+- [07:17](https://www.youtube.com/watch?v=9-Bq0iL6F8w&t=437s) The maker credits a viewer for suggesting the small spheres used as the regenerator material.
+- [08:00](https://www.youtube.com/watch?v=9-Bq0iL6F8w&t=480s) The spheres are visible inside the piston before the cap closes. The builder fits a retaining screen and then closes the assembly.
+- [13:25](https://www.youtube.com/watch?v=9-Bq0iL6F8w&t=805s) The maker slows down and enlarges footage and identifies the droplets as liquid air. That is the reported result, not an independent identification of the liquid.
+
+## Patterns
+
+The title and opening identify this as a [numbered series](/patterns/numbered-series). The credited material goes into the assembly, which makes this a close [Comments to build](/patterns/comments-to-build) lead. The video does not identify the suggestion as a comment on the preceding episode. That attribution would make it a strict example.
+
+## What to borrow
+
+Put the credit next to the part it affected. Show the suggested material in the assembly before closing it, so viewers can see the difference between considering a suggestion and using it.

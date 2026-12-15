@@ -1,0 +1,60 @@
+---
+title: "Soft Robotics Toolkit (PneuNets)"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Harvard Biodesign Lab’s molded silicone PneuNets actuators and open Fluidic Control Board — bending without a single rigid hinge."
+---
+
+Status: <span class="project-badge">Tier 1–2 · Bench casting</span> · Evaluating · 3D-printed molds + platinum-cure silicone · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/soft-robotics-toolkit-dark.svg" width="880" height="360"><img src="/ideas/blueprints/soft-robotics-toolkit.svg" alt="Two-panel schematic of Harvard PneuNets: Panel A cross-section of unpressurized hollow silicone chambers over an inextensible strain-limiting bottom layer; Panel B inflated chambers pushing sideways to curl downward." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Harvard PneuNets: Panel A cross-section of unpressurized hollow silicone chambers over an inextensible strain-limiting bottom layer; Panel B inflated chambers pushing sideways to curl downward.</figcaption></figure>
+
+<video-player provider="youtube" video-id="v4VBLhiPeI4" title="PneuNets Extending Actuator Demonstration"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=v4VBLhiPeI4) · Soft Robotics Toolkit demo (0:19) · Also see [CAD Tutorial: Designing a Chamber Unit](https://www.youtube.com/watch?v=bmdDfgTmwa4) (2:42)
+
+The Soft Robotics Toolkit is an open educational archive from the Harvard Biodesign Lab and Whitesides Research Group covering molded silicone actuators (**PneuNets**, short for pneumatic networks) and an Arduino-driven **Fluidic Control Board**. It opens the soft-robotics gap on the [Idea board](/projects/ideas) with low-cost desktop casting and visual motion that looks completely unlike rigid servo linkages.
+
+## Degrees of freedom and the core physics
+
+A classic PneuNet finger takes **1 scalar air-pressure input** and produces **continuous, compliant bending** along its whole length — effectively an infinite-[DOF](/glossary/dof) continuum beam shaped entirely by geometry and elastomer stiffness.
+
+Three physical principles do all the work:
+
+- **Asymmetric stretch creates curvature.** Inflating a row of hollow silicone chambers expands the thin upper and side walls. Bonding a flexible, inextensible [strain-limiting layer](/glossary/strain-limiting-layer) (paper, fabric, or thin fiberglass) along the bottom prevents that face from lengthening, forcing the whole strip to curl cleanly toward the stiff side.
+- **Wall thickness sets the path.** Thin interior chamber walls expand sideways and press against neighboring chambers, delivering large bend angles at low pressure (`Ecoflex 00-30` stretches up to **~900%** before tearing) while thicker exterior walls resist ballooning outward.
+- **Compliance gives free mechanical safety.** With zero gears, zero [backlash](/glossary/backlash), and a squishy silicone body, a soft gripper conforms naturally around fragile fruit or irregular parts without delicate force-control loops.
+
+## From cardboard to the full build
+
+You do not need a vacuum chamber, solenoids, or a bottle of silicone to feel PneuNets physics. This proposed ladder proves the geometry with paper and tape first:
+
+1. **Balloon-and-cardstock strain-limiter proof:** Tape a flat strip of cereal-box cardstock or paper along one side of a long party balloon and blow it up. Watch it curl immediately away from the paper strip, then vary the tape spacing to see how local stiffness changes the bend curve.
+2. **Paper accordion chamber mockup:** Fold a pleated paper strip over a flat cardboard base and flex it by hand. See why narrower gaps between pleated chambers hit each other sooner and multiply leverage for the same expansion.
+3. **3D-printed two-part mold + hand-syringe finger:** Print one PneuNet mold, mix a small batch of `1A:1B` `Ecoflex 00-30` silicone, cast the chamber body, and bond it onto a paper or fabric strain-limiting bottom layer. Inflate it with a cheap 60 mL hand syringe to feel pressure vs. curl angle directly in your thumb before adding electronics.
+4. **Multi-finger bench gripper:** Cast three identical fingers from the same mold, connect them through a simple barbed T-manifold, and pick up awkward objects (an egg, a tape roll, a banana) by hand syringe.
+5. **Closed-loop Fluidic Control Board:** Graduate from hand syringes to an Arduino Mega (or [Programmable Air](/projects/ideas/programmable-air)), miniature diaphragm pump, PWM solenoid valves, and a `15 PSI` pressure sensor so code can hold repeatable grip pressures and trigger rhythmic crawling gaits.
+
+## Foundational disciplines and AI leverage
+
+- **Materials and mold-making:** Two-part mold design, draft angles, de-airing bubbles in low-viscosity (`~3,000 cps`) platinum-cure silicone, and bonding silicone-to-fabric strain limiters without leaks.
+- **Fluidic mechanics:** Chamber geometry, wall-thickness ratios, pressure-volume hysteresis, and tube-routing losses.
+- **Electrical and pneumatic control:** Driving inductive solenoid valves and diaphragm pumps through MOSFETs with flyback diodes, and reading analog gauge pressure sensors in closed-loop code.
+- **Where AI helps vs. where the bench wins:** LLMs and parametric CAD scripts can generate families of 3D-printable molds with varied chamber counts, rib widths, and twist angles in minutes, and help write pressure-control PID code. Only casting a real mold reveals trapped air bubbles, pinhole leaks at the air-tube insertion point, and silicone cure inhibition from incompatible resin molds.
+
+## Reference design, specs, and sources
+
+Checked Dec 6, 2026 from the [Harvard Biodesign Lab Soft Robotics Toolkit](https://biodesign.seas.harvard.edu/soft-robotics-toolkit), [SoftRoboticsToolkit.com](https://softroboticstoolkit.com), Smooth-On’s `Ecoflex 00-30` technical data, and the [Soft Robotics Toolkit YouTube channel](https://www.youtube.com/@SoftRoboticsToolkit).
+
+- **Baseline elastomer (`Smooth-On Ecoflex 00-30`):** `1A:1B` mix by weight or volume, **30 Shore 00** hardness, **~3,000 cps** mixed viscosity, **~45 min** pot life, **~4 h** room-temperature cure, **~900%** elongation at break, **~200 psi** (`1.38 MPa`) tensile strength.
+- **Fluidic Control Board (reference architecture):** `Arduino Mega 2560`, miniature diaphragm pump (or external air line), `2/2` or `3/2` solenoid valves driven via MOSFETs, and `15 PSI` gauge/differential pressure sensors for closed-loop pressure feedback.
+- **Reported cost:** Not recorded as a single turnkey kit total (varies widely from a syringe-driven single-mold test up to a multi-valve Fluidic Control Board).
+- **Tradeoffs:** Pneumatic actuation is slower than DC motors and tethers the robot to an air pump and manifold. Platinum-cure silicone also suffers cure inhibition against certain uncured SLA resins and sulfur-containing clays, so FDM molds or sealed masters save messy failed pours.
+
+## Graph connections
+
+- **Bench pneumatic companion:** Pair molded PneuNets directly with [Programmable Air](/projects/ideas/programmable-air) for instant positive pressure, vacuum, and [granular jamming](/glossary/granular-jamming) control.
+- **Compliant water sibling:** Compare slow pneumatic bending here against high-frequency motor-driven elastic compliance in [OpenFish-Edu](/projects/ideas/openfish-edu).
+- **Material & actuator contrasts:** Links directly into [Materials and manufacturing trade-offs](/projects/eyeball/materials-and-manufacturing), [Servo types and design decisions](/projects/eyeball/servo-types), and [Parametric learning](/parametric-learning).
+- **Maker patterns:** Pouring a silicone finger in a printed mold and inflating it with a syringe is textbook [opening result](/patterns/opening-result), [explain the principle](/patterns/explain-the-principle), and [side by side](/patterns/side-by-side) — matching the fast visual intuition of [Will Cogley](/channels/willcogley) and [Aaed Musa](/channels/aaedmusa).

@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" role="img" aria-labelledby="gp-t gp-d">
+<title id="gp-t">Nested Cardan Gimbal vs Central Pivot Rear Pushrods</title>
+<desc id="gp-d">Monochrome top-down blueprint comparing two 2-DOF eyeball architectures: A. Nested Cardan gimbal (~52-58 mm equatorial width crowding lids and 63 mm stereo IPD, uncut top-view rings without section hatch) versus B. Central universal pivot with 1 offset YAW pushrod (-X) and 1 centered PITCH pushrod (X=0) plus a mini side-elevation inset showing the +Z vertical offset driving pitch torque.</desc>
+<style>svg{color-scheme:dark;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#1e1e2e;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#1e1e2e;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#cdd6f4;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#cdd6f4;}text:not([fill]){fill:#cdd6f4;}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="gp-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="gp-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="gp-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="gp-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="0.65" fill="#000"/><circle cx="4.5" cy="4.5" r="0.65" fill="#000"/></pattern>
+<marker id="gp-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="gp-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="gp-slash" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M1,7 L7,1" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect width="880" height="340" fill="#fff"/>
+<rect x="8.0" y="8.0" width="864.0" height="324.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<rect x="16.0" y="16.0" width="848.0" height="308.0" fill="none" stroke="#000" stroke-width="2.1"/>
+<line x1="220.0" y1="8.0" x2="220.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="220.0" y1="324.0" x2="220.0" y2="332.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="8.0" x2="440.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="324.0" x2="440.0" y2="332.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="8.0" x2="660.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="324.0" x2="660.0" y2="332.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="119.0" x2="16.0" y2="119.0" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="119.0" x2="872.0" y2="119.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="231.2" x2="16.0" y2="231.2" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="231.2" x2="872.0" y2="231.2" stroke="#000" stroke-width="0.6"/>
+<line x1="16.0" y1="50.0" x2="864.0" y2="50.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="23.5" width="54.0" height="19.0" fill="#000"/><text x="53.0" y="37.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">FIG 02</text>
+<text x="90.0" y="36.8" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#000" text-anchor="start">2-DOF EYEBALL ARCHITECTURE · TOP-DOWN COMPARISON (X–Y PLANE)</text>
+<text x="854.0" y="36.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="end">TOP VIEW · +Y FRONT</text>
+<line x1="432.0" y1="50.0" x2="432.0" y2="324.0" stroke="#000" stroke-width="1.25"/>
+<rect x="28.0" y="60.0" width="22.0" height="18.0" fill="#000"/><text x="39.0" y="73.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="58.0" y="73.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.0" font-weight="700" fill="#000" text-anchor="start">NESTED CARDAN GIMBAL</text>
+<text x="28.0" y="92.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="start" font-style="italic">Direct axes · easy CAD · bulky around equator</text>
+<line x1="130.0" y1="186.0" x2="294.0" y2="186.0" stroke="#000" stroke-width="0.6" stroke-dasharray="12 4 2.5 4"/>
+<line x1="212.0" y1="114.0" x2="212.0" y2="258.0" stroke="#000" stroke-width="0.6" stroke-dasharray="12 4 2.5 4"/>
+<path d="M167.8,137.0 A66.0,66.0 0 1 0 256.2,137.0 L251.5,142.2 A59.0,59.0 0 1 1 172.5,142.2 Z" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M167.8,137.0 A66.0,66.0 0 1 0 256.2,137.0 L251.5,142.2 A59.0,59.0 0 1 1 172.5,142.2 Z" fill="url(#gp-stipple)" stroke="#000" stroke-width="1.75"/>
+<path d="M263.0,186.0 A51.0,51.0 0 1 0 161.0,186.0 A51.0,51.0 0 1 0 263.0,186.0 Z M257.0,186.0 A45.0,45.0 0 1 1 167.0,186.0 A45.0,45.0 0 1 1 257.0,186.0 Z" fill="#fff" stroke="#000" stroke-width="1.75" fill-rule="evenodd"/>
+<circle cx="212.0" cy="186.0" r="35.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<path d="M197.8,154.0 A35.0,35.0 0 0 1 226.2,154.0" fill="none" stroke="#000" stroke-width="4.2"/>
+<line x1="212.0" y1="131.0" x2="212.0" y2="111.0" stroke="#000" stroke-width="1.25" marker-end="url(#gp-arrow)"/>
+<text x="222.0" y="121.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="start">+Y</text>
+<rect x="158.0" y="183.4" width="22.0" height="5.2" fill="#000" stroke="#000" stroke-width="0.85"/>
+<rect x="244.0" y="183.4" width="22.0" height="5.2" fill="#000" stroke="#000" stroke-width="0.85"/>
+<circle cx="265.0" cy="186.0" r="2.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M265.0,186.0 L306.0,186.0 H318.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<text x="324.0" y="189.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="start">PITCH PINS</text>
+<circle cx="154.8" cy="153.0" r="2.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M154.8,153.0 L120.0,126.0 H108.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<text x="102.0" y="129.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">OUTER YOKE</text>
+<text x="102.0" y="142.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="end">+ INNER RING</text>
+<line x1="146.0" y1="214.0" x2="146.0" y2="282.0" stroke="#000" stroke-width="0.6"/>
+<line x1="278.0" y1="214.0" x2="278.0" y2="282.0" stroke="#000" stroke-width="0.6"/>
+<line x1="146.0" y1="276.0" x2="278.0" y2="276.0" stroke="#000" stroke-width="0.85" marker-start="url(#gp-slash)" marker-end="url(#gp-slash)"/>
+<rect x="179.1" y="269.5" width="65.8" height="12.5" fill="#fff"/>
+<text x="212.0" y="279.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">~52–58 mm</text>
+<text x="224.0" y="307.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">CROWDS EYELIDS &amp; 63 MM STEREO IPD</text>
+<rect x="446.0" y="60.0" width="22.0" height="18.0" fill="#000"/><text x="457.0" y="73.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="476.0" y="73.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.8" font-weight="700" fill="#000" text-anchor="start">CENTRAL PIVOT + REAR PUSHRODS (EYEMECH)</text>
+<text x="446.0" y="92.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="start" font-style="italic">Compact front · offset YAW (-X) + centered PITCH (+Z)</text>
+<line x1="530.0" y1="166.0" x2="634.0" y2="166.0" stroke="#000" stroke-width="0.6" stroke-dasharray="12 4 2.5 4"/>
+<line x1="582.0" y1="118.0" x2="582.0" y2="248.0" stroke="#000" stroke-width="0.6" stroke-dasharray="12 4 2.5 4"/>
+<path d="M543.0,166.0 A39.0,39.0 0 0 1 621.0,166.0" fill="none" stroke="#000" stroke-width="1.75" stroke-dasharray="6 4"/>
+<circle cx="582.0" cy="166.0" r="32.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<path d="M569.0,136.8 A32.0,32.0 0 0 1 595.0,136.8" fill="none" stroke="#000" stroke-width="4.2"/>
+<circle cx="582.0" cy="166.0" r="6.5" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="582.0" cy="166.0" r="2.4" fill="#000" stroke="none" stroke-width="0"/>
+<line x1="573.0" y1="166.0" x2="591.0" y2="166.0" stroke="#000" stroke-width="0.6"/>
+<line x1="582.0" y1="157.0" x2="582.0" y2="175.0" stroke="#000" stroke-width="0.6"/>
+<rect x="476.0" y="248.0" width="62.0" height="28.0" fill="#fff" stroke="#000" stroke-width="1.75" stroke-dasharray="6 4"/>
+<text x="507.0" y="265.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">YAW (-X)</text>
+<rect x="552.0" y="248.0" width="62.0" height="28.0" fill="#fff" stroke="#000" stroke-width="1.75" stroke-dasharray="6 4"/>
+<text x="583.0" y="265.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">PITCH</text>
+<line x1="560.0" y1="189.0" x2="507.0" y2="248.0" stroke="#000" stroke-width="4.4" stroke-linecap="round"/>
+<line x1="560.0" y1="189.0" x2="507.0" y2="248.0" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/>
+<circle cx="560.0" cy="189.0" r="3.6" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<circle cx="560.0" cy="189.0" r="1.2" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="507.0" cy="248.0" r="3.6" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<circle cx="507.0" cy="248.0" r="1.2" fill="#000" stroke="none" stroke-width="0"/>
+<line x1="582.0" y1="188.6" x2="582.0" y2="248.0" stroke="#000" stroke-width="4.4" stroke-linecap="round"/>
+<line x1="582.0" y1="188.6" x2="582.0" y2="248.0" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/>
+<circle cx="582.0" cy="188.6" r="3.6" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<circle cx="582.0" cy="188.6" r="1.2" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="582.0" cy="248.0" r="3.6" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<circle cx="582.0" cy="248.0" r="1.2" fill="#000" stroke="none" stroke-width="0"/>
+<text x="594.0" y="226.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">X = 0</text>
+<text x="594.0" y="238.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">(+Z LUG)</text>
+<circle cx="575.5" cy="167.5" r="2.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M575.5,167.5 L516.0,182.0 H504.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<text x="498.0" y="185.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">CENTRAL</text>
+<text x="498.0" y="198.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">U-JOINT</text>
+<circle cx="613.6" cy="143.1" r="2.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M613.6,143.1 L636.0,142.0 H646.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<text x="652.0" y="145.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">CONCENTRIC</text>
+<text x="652.0" y="158.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">LID ENV.</text>
+<line x1="543.0" y1="160.0" x2="543.0" y2="108.0" stroke="#000" stroke-width="0.6"/>
+<line x1="621.0" y1="160.0" x2="621.0" y2="108.0" stroke="#000" stroke-width="0.6"/>
+<line x1="543.0" y1="114.0" x2="621.0" y2="114.0" stroke="#000" stroke-width="0.85" marker-start="url(#gp-slash)" marker-end="url(#gp-slash)"/>
+<rect x="558.4" y="107.5" width="47.2" height="12.5" fill="#fff"/>
+<text x="582.0" y="117.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">~36 mm</text>
+<rect x="716.0" y="108.0" width="138.0" height="174.0" fill="#fff" stroke="#000" stroke-width="0.85"/>
+<rect x="716.0" y="108.0" width="138.0" height="18.0" fill="#000"/>
+<text x="785.0" y="120.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">SIDE ELEV. (+Z PITCH)</text>
+<line x1="728.0" y1="194.0" x2="844.0" y2="194.0" stroke="#000" stroke-width="0.6" stroke-dasharray="12 4 2.5 4"/>
+<line x1="812.0" y1="140.0" x2="812.0" y2="232.0" stroke="#000" stroke-width="0.6" stroke-dasharray="12 4 2.5 4"/>
+<line x1="812.0" y1="167.0" x2="812.0" y2="138.0" stroke="#000" stroke-width="0.85" marker-end="url(#gp-arrow)"/>
+<text x="818.0" y="147.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">+Z</text>
+<circle cx="812.0" cy="194.0" r="23.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<path d="M833.0,184.6 A23.0,23.0 0 0 1 833.0,203.4" fill="none" stroke="#000" stroke-width="3.8"/>
+<circle cx="812.0" cy="194.0" r="4.0" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<circle cx="812.0" cy="194.0" r="1.4" fill="#000" stroke="none" stroke-width="0"/>
+<rect x="726.0" y="170.0" width="26.0" height="48.0" fill="#fff" stroke="#000" stroke-width="1.25" stroke-dasharray="6 4"/>
+<text x="739.0" y="198.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">SRV</text>
+<line x1="752.0" y1="177.7" x2="795.7" y2="177.7" stroke="#000" stroke-width="4.0" stroke-linecap="round"/>
+<line x1="752.0" y1="177.7" x2="795.7" y2="177.7" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="752.0" cy="177.7" r="3.0" fill="#fff" stroke="#000" stroke-width="0.85"/>
+<circle cx="795.7" cy="177.7" r="3.2" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<circle cx="795.7" cy="177.7" r="1.1" fill="#000" stroke="none" stroke-width="0"/>
+<line x1="764.0" y1="194.0" x2="764.0" y2="177.7" stroke="#000" stroke-width="0.85" marker-start="url(#gp-tick)" marker-end="url(#gp-tick)"/>
+<text x="768.0" y="188.9" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">+Z</text>
+<path d="M838.3,177.6 A31.0,31.0 0 0 1 838.3,210.4" fill="none" stroke="#000" stroke-width="0.85" marker-start="url(#gp-arrow)" marker-end="url(#gp-arrow)"/>
+<text x="785.0" y="258.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">45° LUG DRIVES</text>
+<text x="785.0" y="272.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">PITCH TORQUE</text>
+<text x="648.0" y="307.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">~36 MM FRONT WIDTH · LIDS CLEAR CLEANLY</text>
+</svg>

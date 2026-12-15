@@ -1,0 +1,24 @@
+---
+title: "Testing grips on a printed hand prototype: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/mahdidesigns/breakdown) · [Watch the video](https://www.youtube.com/watch?v=FMaKahsPS-Y)
+
+Mahdi Designs tests grip and thumb movement on a compact printed hand. It is a bench prototype, not a fitted prosthesis.
+
+## Build and payoff
+
+- [00:16](https://www.youtube.com/watch?v=FMaKahsPS-Y&t=16s) The maker recaps the driven fingers before showing how the thumb can move in different ways.
+- [02:33](https://www.youtube.com/watch?v=FMaKahsPS-Y&t=153s) The edit splits up the demonstration so the viewer can see the thumb reach each fingertip.
+- [03:19](https://www.youtube.com/watch?v=FMaKahsPS-Y&t=199s) The maker explains the push-button controls used for this round of testing.
+- [06:28](https://www.youtube.com/watch?v=FMaKahsPS-Y&t=388s) The fingers do not fully close a pair of scissors. The maker discusses both the available force and its direction.
+- [07:44](https://www.youtube.com/watch?v=FMaKahsPS-Y&t=464s) The maker notices a slower index-finger motor and leaves the cause open.
+
+## Patterns
+
+[Learning in public](/patterns/learning-in-public) · [06:28](https://www.youtube.com/watch?v=FMaKahsPS-Y&t=388s). Mahdi Designs shows a grip that cannot fully close scissors and considers why without claiming a confirmed cause.
+
+## What to borrow
+
+Show the task that fails in the same update as the motion that works. A part moving freely tells the viewer less than the same part under a specific load.

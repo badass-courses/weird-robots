@@ -1,0 +1,23 @@
+---
+title: "Shrapnel Mine’s tournament recap: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/justcuzrobotics/breakdown) · [Watch the video](https://www.youtube.com/watch?v=CSyM0F-BEJQ)
+
+Just ’Cuz Robotics takes the experimental Shrapnel Mine competition robot to SWORD. The episode follows the first outing and the work of keeping the robot ready between rounds.
+
+## Build and payoff
+
+- [00:32](https://www.youtube.com/watch?v=CSyM0F-BEJQ&t=32s) The maker introduces the event and says the separate design series covers how the robot came together.
+- [07:52](https://www.youtube.com/watch?v=CSyM0F-BEJQ&t=472s) The recap moves from the tournament format to the robot’s first match.
+- [13:48](https://www.youtube.com/watch?v=CSyM0F-BEJQ&t=828s) In recounting back-to-back rounds, the maker explains how a drained battery was overlooked and then swapped.
+- [37:31](https://www.youtube.com/watch?v=CSyM0F-BEJQ&t=2251s) The event review distinguishes the match schedule from the pit work needed to avoid forfeiting.
+
+## Patterns
+
+[Learning in public](/patterns/learning-in-public) · [14:29](https://www.youtube.com/watch?v=CSyM0F-BEJQ&t=869s). Just ’Cuz Robotics recounts forgetting to swap a drained battery while preparing multiple robots for back-to-back matches.
+
+## What to borrow
+
+Put the time between matches back into the edit. The pit recap can explain a result the arena footage alone cannot.

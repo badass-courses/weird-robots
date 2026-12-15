@@ -1,0 +1,26 @@
+---
+title: "Rewinding a cordless circular saw motor: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/kundaniel/breakdown) · [Rewinding a $20 PARKSIDE Circular Saw. It Took Me 2 Days. ASMR](https://www.youtube.com/watch?v=jlZPwx6CsY4)
+
+Kun Daniel takes apart a cordless circular saw and shows work on the motor winding without an accompanying spoken explanation.
+
+Published Nov 11, 2026 · 13:30 · 5,011 views (YouTube, Nov 27, 2026).
+
+## Build and payoff
+
+- [00:50](https://www.youtube.com/watch?v=jlZPwx6CsY4&t=50s) The maker separates the housing to expose the tool’s internals.
+- [02:30](https://www.youtube.com/watch?v=jlZPwx6CsY4&t=150s) A close view shows the exposed end of the motor assembly during disassembly.
+- [04:30](https://www.youtube.com/watch?v=jlZPwx6CsY4&t=270s) The rotor is held on the bench while the maker works on the existing winding.
+- [06:30](https://www.youtube.com/watch?v=jlZPwx6CsY4&t=390s) A close view shows new copper wire being worked around the rotor.
+- [12:30](https://www.youtube.com/watch?v=jlZPwx6CsY4&t=750s) The maker returns to the tool housing and tightens a fastener during reassembly.
+
+## Patterns
+
+[No voice-over](/patterns/no-narration). At [04:30](https://www.youtube.com/watch?v=jlZPwx6CsY4&t=270s) and [06:30](https://www.youtube.com/watch?v=jlZPwx6CsY4&t=390s) the tight framing makes the change from the old winding to the new wire legible without spoken instructions.
+
+## What to borrow
+
+Keep disassembly and reassembly landmarks in frame. They tell the viewer where the bench work fits inside the original tool.

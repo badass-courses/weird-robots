@@ -1,0 +1,57 @@
+---
+title: "Reaction-wheel pendulum & balancing cube"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Open-source 1-axis SimpleFOC reaction-wheel pendulum up to a 3-axis Cubli-style balancing cube — angular momentum on your desk."
+---
+
+Status: <span class="project-badge">Tier 1–2 · Angular momentum</span> · Evaluating · 3D-printed + brushless motors + IMU · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/reaction-wheel-cube-dark.svg" width="880" height="360"><img src="/ideas/blueprints/reaction-wheel-cube.svg" alt="Two-panel schematic: Panel A 1-DOF SimpleFOC reaction-wheel inverted pendulum showing weighted flywheel acceleration vs reaction torque; Panel B 3-axis corner-balancing cube with orthogonal Nidec 24H flywheels." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic: Panel A 1-DOF SimpleFOC reaction-wheel inverted pendulum showing weighted flywheel acceleration vs reaction torque; Panel B 3-axis corner-balancing cube with orthogonal Nidec 24H flywheels.</figcaption></figure>
+
+<video-player provider="youtube" video-id="Ih-izQyXJCI" title="Arduino Reaction Wheel Inverted Pendulum - Tutorial"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=Ih-izQyXJCI) · SimpleFOC 1-axis reaction-wheel tutorial · Also see [ReM-RC open-source 3-axis Self-Balancing Cube](https://www.youtube.com/watch?v=ZU0oTBRDgOE) (16:26)
+
+A reaction-wheel inverted pendulum and its 3-axis Cubli-style cube big sibling balance on a sharp edge or single corner using nothing but spinning flywheels inside the frame. Paired together — starting with SimpleFOC’s MIT-licensed 1-axis bench stick and scaling up to ReM-RC’s 3-wheel cube — they open an **angular-momentum and unstable-dynamics track** on the [Idea board](/projects/ideas) with one of the cleanest 1-[DOF](/glossary/dof)-to-3-DOF learning ramps in robotics.
+
+## Degrees of freedom and the core physics
+
+Every reaction-wheel balancer is [underactuated](/glossary/underactuated): gravity pulls an inverted pendulum sideways while an internal [reaction wheel](/glossary/reaction-wheel) accelerates to kick the body back upright — zero wheels touching the floor, zero gearboxes, and zero [backlash](/glossary/backlash).
+
+Three physical rules make the magic click:
+
+- **Acceleration — not steady speed — makes torque.** A wheel spinning at constant RPM exerts zero torque on the body. Only *changing* wheel speed pushes the frame, which means a tilted cube that leans too far off center will eventually spin the motor up to top speed (saturation) and fall unless the controller pulls it back past the true vertical balance point.
+- **Mass at the rim maximizes kick per gram.** Moment of inertia scales with the square of radius (`I = m r²`). Putting brass nuts, steel washers, or a heavy outer ring on the edge of a light 3D-printed wheel gives far stronger reaction torque than a thick solid hub.
+- **Gearless brushless torque kills deadband.** Hobby servos and geared DC motors have gear slop that ruins hairline balance. Direct-drive gimbal or `Nidec 24H` brushless motors running field-oriented control (FOC) or fast PWM deliver crisp, zero-backlash torque reversals straight through zero RPM.
+
+## From cardboard to the full build
+
+Do not start with a 3-axis corner-balancing cube — you will fight three coupled axes and Bluetooth tuning at once. This proposed ladder builds intuition from one hand-held stick up:
+
+1. **Cardboard stick & weighted-rim feel test:** Balance a wooden dowel vertically on one finger, first plain and then with a heavy tape roll stuck near the top. Notice immediately how raising the center of mass slows down the fall time, giving a controller (or your hand) far more milliseconds to catch it!
+2. **1-DOF SimpleFOC bench pendulum:** Build the MIT-licensed `Arduino-FOC-reaction-wheel-inverted-pendulum` (one brushless gimbal motor, magnetic encoder, SimpleFOC shield, and a weighted printed wheel on a pivot). Prove swing-up and upright stabilization on a single plane where the frame cannot fall sideways.
+3. **1-axis free-standing stick (`remrc/One-Axis-Reaction-Wheel-Stick`):** Remove the bench pivot and let one `Nidec 24H` brushless wheel and `MPU6050` balance a narrow stick freely on its base edge — adding real-world IMU tilt filtering and saturation recovery.
+4. **3-axis Self-Balancing Cube (`remrc/Self-Balancing-Cube`):** Scale to three orthogonal `Nidec 24H` flywheels on an `ESP32` + `MPU6050` + `3S` LiPo (`11.1 V`), first calibrating edge balance (1 wheel active) and then corner balance (all 3 wheels coupled), tuning `K1`/`K2`/`K3` live over Bluetooth.
+
+## Foundational disciplines and AI leverage
+
+- **Mechanical:** Flywheel inertia sizing (`m r²`), concentric wheel balance so spinning disks do not vibrate the `MPU6050`, and crisp low-friction pivot or corner geometry.
+- **Electrical and power:** High-rate motor current reversals, `3S` LiPo peak-current handling, brushless FOC (`SimpleFOC`) vs. integrated-driver `Nidec 24H` control, and clean 5 V logic regulation against [brownout](/glossary/brownout).
+- **Control theory:** Inverted-pendulum linearization, state-feedback LQR / PD + wheel-velocity damping (keeping wheel speed near zero while upright), and energy-pumping swing-up controllers.
+- **Where AI helps vs. where the bench wins:** LLMs are strong partners for deriving the 1-DOF and 3-DOF equations of motion, computing LQR gain matrices in Python, and plotting IMU angle vs. wheel velocity logs. Only running a real wheel reveals an off-center flywheel wobbling the IMU or a slipping table surface robbing friction at the balancing corner.
+
+## Reference design, specs, and sources
+
+Checked Dec 6, 2026 from [simplefoc/Arduino-FOC-reaction-wheel-inverted-pendulum](https://github.com/simplefoc/Arduino-FOC-reaction-wheel-inverted-pendulum) (**MIT**, 165 stars, 38 forks, last push Dec 1, 2023) and ReM-RC’s open-source balancing series — [remrc/Self-Balancing-Cube](https://github.com/remrc/Self-Balancing-Cube) (560 stars, last push Jul 20, 2024; **no license file**), [remrc/One-Axis-Reaction-Wheel-Stick](https://github.com/remrc/One-Axis-Reaction-Wheel-Stick) (34 stars), and [remrc/Two-Axis-Reaction-Wheel-Stick](https://github.com/remrc/Two-Axis-Reaction-Wheel-Stick) (32 stars).
+
+- **1-DOF SimpleFOC reference:** Arduino + SimpleFOC shield + direct-drive BLDC gimbal motor + magnetic position sensor + 3D-printed pendulum arm and flywheel. Reported cost: Not recorded in the repo.
+- **3-DOF ReM-RC Cube reference:** `ESP32` (or `Arduino Nano`), `MPU6050` IMU, `3 × Nidec 24H` brushless motors, `3S1P` `500 mAh` LiPo (`11.1 V`), `7805` 5 V regulator, active buzzer, Bluetooth serial gain tuning (`p+`/`p-`, `c+` balance-point calibration). Reported cost: Not recorded in the repo.
+- **Tradeoffs:** ReM-RC’s repositories carry **no license file** (study design ideas and check with the author before redistributing files), and `Nidec 24H` motors are often sourced surplus so pinouts and encoder variants require bench verification before wiring.
+
+## Graph connections
+
+- **Jumping unicycle big sibling:** [Mini-Wheelbot](/projects/ideas/mini-wheelbot) takes the exact same reaction-wheel physics and puts it on a driven wheel so the robot snaps upright from flat and drives around the room.
+- **Brushless FOC & control links:** Directly overlaps with [Steppers vs. brushless FOC](/projects/parol6/steppers-vs-foc), [mjbots quad A1 + moteus](/projects/ideas/mjbots-quad-a1), and `can-qdd-foc` / `cardboard-kinematics` on [Skill tree](/skills).
+- **Maker patterns:** Showing a 1-axis stick catch itself before scaling to a corner-balancing cube is pure [opening result](/patterns/opening-result), [smaller machine first](/patterns/smaller-machine-first), and [explain the principle](/patterns/explain-the-principle) — compare [Aaed Musa](/channels/aaedmusa) and [Food For Robots](/channels/foodforrobots).

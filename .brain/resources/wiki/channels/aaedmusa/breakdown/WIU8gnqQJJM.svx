@@ -1,0 +1,26 @@
+---
+title: "Building a wheeled biped that glides: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/aaedmusa/breakdown) · [Watch on YouTube: This Robot Glides Like an Ice Skater](https://www.youtube.com/watch?v=WIU8gnqQJJM)
+
+Aaed Musa makes Impulse, a two-legged robot that balances and travels on wheels.
+
+Runtime: 18:47.
+
+## Build and payoff
+
+- [01:36](https://www.youtube.com/watch?v=WIU8gnqQJJM&t=96s) Before settling the design, Musa tests the actuator for speed per volt and stall torque.
+- [03:04](https://www.youtube.com/watch?v=WIU8gnqQJJM&t=184s) Inverse kinematics links the desired leg position to actuator angles.
+- [10:27](https://www.youtube.com/watch?v=WIU8gnqQJJM&t=627s) Musa develops feedback control for balance and adds a separate correction for the robot’s forward bias.
+- [15:21](https://www.youtube.com/watch?v=WIU8gnqQJJM&t=921s) The robot moves across an outdoor court. Later shots show it in motion from other angles, not a measured endurance trial.
+
+## Patterns
+
+- [Take it outside](/patterns/take-it-outside) at [15:21](https://www.youtube.com/watch?v=WIU8gnqQJJM&t=921s): Impulse leaves the bench for an outdoor court, where the film shows movement on its wheels over the playing surface.
+- [Prove one part first](/patterns/prove-one-part) at [01:36](https://www.youtube.com/watch?v=WIU8gnqQJJM&t=96s): Musa tests one actuator for two properties before using it in the robot design.
+
+## What to borrow
+
+Film the component test and the field run as different pieces of evidence. A motor result informs the design but is not the same as seeing the assembled robot move.

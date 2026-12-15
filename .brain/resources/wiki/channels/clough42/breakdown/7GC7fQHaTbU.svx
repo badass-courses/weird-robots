@@ -1,0 +1,23 @@
+---
+title: "Wiring a CNC control cabinet: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/clough42/breakdown) · [Watch the video](https://www.youtube.com/watch?v=7GC7fQHaTbU)
+
+Clough42 uses a physical servo-spindle control cabinet to follow up on the earlier cabinet model.
+
+## Build and payoff
+
+- [06:24](https://www.youtube.com/watch?v=7GC7fQHaTbU&t=384s) Clough42 brings out a drawing from the cabinet model before working on the back panel.
+- [12:59](https://www.youtube.com/watch?v=7GC7fQHaTbU&t=779s) The downloaded terminal-label design blocks access to screws. Clough42 keeps the clip dimensions and makes new labels.
+- [24:56](https://www.youtube.com/watch?v=7GC7fQHaTbU&t=1496s) Clough42 leaves the flattened heat-shrink labels loose while installing the wires.
+- [33:23](https://www.youtube.com/watch?v=7GC7fQHaTbU&t=2003s) Clough42 explains rotating the labels into view after the wires are in place, before shrinking them.
+
+## Patterns
+
+[Learning in public](/patterns/learning-in-public) · [12:59](https://www.youtube.com/watch?v=7GC7fQHaTbU&t=779s). Clough42 explains why a downloaded label design obstructed screw access and what was retained in the replacement.
+
+## What to borrow
+
+Film the access problem from the operator’s point of view. A label is only useful if a person can read it and still reach the hardware.

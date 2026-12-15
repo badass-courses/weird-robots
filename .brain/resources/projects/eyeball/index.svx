@@ -1,0 +1,89 @@
+---
+title: "Animatronic eyeball"
+preview:
+  kind: "Weird Robots"
+  art: "/art/eye-rig.webp"
+  theme: "split"
+  detail: "My six builds, from a cereal-box eyebrow to an eye that looks back."
+---
+
+How long does an eye have to look at me before it gets weird?
+
+This is my first [Weird Robots](/studio) experiment with character animation. I can change a hold on a timeline. I want to see how it feels to do it with a piece of cardboard in my hand.
+
+**[First up · Make the eyebrow move](/projects/eyeball/four-bar-linkage)**
+
+Print [two pages on US Letter](https://weirdrobots.com/eyeball/first-build.pdf) or [A4](https://weirdrobots.com/eyeball/first-build-a4.pdf). Find a cereal box, a flat shipping box, four brass paper fasteners, scissors, a glue stick, tape, a pushpin, a thick scrap pad, a pencil and a metric ruler. Save the ping-pong balls for next time.
+
+The sheets have passed digital checks. My first physical attempt is still ahead of me.
+
+## My six builds
+
+One build can take a few sittings. Stop when something moves, write down where it stopped and leave the next change for tomorrow.
+
+### Class 1 · Make it move by hand
+
+- **1.1 [Wag a paper eyebrow](/projects/eyeball/four-bar-linkage).** Turn the left arm, measure the right one, then change a single strip.
+- **1.2 [Steer a ping-pong eye](/projects/eyeball/hand-driven-eye).** Push a straw from behind. Find what limits the turn.
+- **1.3 [Make a lid blink](/projects/eyeball/blinking-lid).** Use a second ball. Check for rubbing through five blinks.
+
+[Class 1 supplies and print sheets](/projects/eyeball/class-1-cardboard)
+
+### Class 2 · Give it power
+
+- **2.1 [Move one motor](/projects/eyeball/first-servo).** Check the electronics, center a bare shaft, then mount the printed eye. Each is a stopping point.
+- **2.2 [Build and inspect a four-servo eye](/projects/eyeball/alpha-1-teardown).** Follow Will Cogley's original single-eye design. Mark the worst rub or wobble.
+- **2.3 [Fix one flaw](/projects/eyeball/fix-one-flaw).** Pick a part to redesign. Repeat the same test to see if it helped.
+
+[Class 2 hardware and firmware](/projects/eyeball/class-2-alpha-1) · [Shopping by session](/projects/eyeball/bench-kit)
+
+## What I want to remember
+
+“I thought ___, I tried ___, I saw ___.” One line on paper or in the bench notebook is enough. If something jams I want to know exactly where. For a longer look there's the [teardown worksheet](https://weirdrobots.com/eyeball/teardown-template.svg) ([A4](https://weirdrobots.com/eyeball/teardown-template-a4.svg)).
+
+My standing request for a [bench partner](https://weirdrobots.com/.well-known/agent-skills/eyeball-build/SKILL.md) using [Weird Robots MCP](https://weirdrobots.com/mcp) is “Give me one step at a time and let me guess first.”
+
+## Try the timing
+
+<blueprint-sim kind="eyeball-quad" fallback="/eyeball/eyeball-quad.svg" title="Four-panel engineering view (Top, Rear, Right cross-section, and 3D Shaded ISO) of the 30 mm animatronic eyeball showing live 2-axis gaze, two curved eyelids, 0.8 mm clearance, and all four MG90S servos (2 gaze + 2 lid) with live pushrods" caption="The four-servo eye in simulation. Drag across the 3D view to steer. Click or tap to blink."></blueprint-sim>
+
+One thing I can try here while the glue dries. Look left and blink straight away. Look left again and wait a beat before the blink. Does it feel like the same thought?
+
+<details>
+<summary>After the builds · What to look for in the model</summary>
+
+The simulation is a design study. Its dimensions belong to the model. On the bench I'll measure my own parts.
+
+- **From behind.** Follow a [pushrod](/glossary/pushrod) to the eye. Where does the rod go when the pupil turns? Compare that path with the straw in 1.2.
+- **From the side.** Watch the gap around the lid through a blink. Then look up and down and watch the [upper lid](/glossary/eyelid-pitch-coupling).
+- **From the front.** Try a quick [glance](/glossary/saccade) and a long hold. Where do I start to read intention into it?
+
+<figure class="idea-photo"><picture class="ink"><source media="screen and (prefers-color-scheme: dark) and (max-width: 639.98px)" srcset="/eyeball/gimbal-vs-pushrod-mobile-dark.svg" width="420" height="808"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/gimbal-vs-pushrod-dark.svg" width="880" height="340"><source media="screen and (max-width: 639.98px)" srcset="/eyeball/gimbal-vs-pushrod-mobile.svg" width="420" height="808"><img src="/eyeball/gimbal-vs-pushrod.svg" alt="Top-down comparison of a nested Cardan gimbal versus a central pivot with rear pushrods showing front envelope width" width="880" height="340" loading="lazy"></picture><figcaption>Nested gimbal rings (Cardan gimbal) vs. central pivot + rear pushrods: why rear rods win once you add eyelids or a second eye.</figcaption></figure>
+
+[More ways to steer an eye](/projects/eyeball/linkages-and-transmission)
+
+</details>
+
+## Reference shelf and what comes next
+
+On the [skill tree](/skills), follow `gearboxes-mechanisms`, `kinematics-frames`, `print-tolerances`, `bench-power`, `mcu-serial-pwm` and `servo-streaming`. The later sketches explore `camera-vision`.
+
+Keep specs, part lists, and future classes out of the build steps so you can look them up only when you need them:
+
+- [Cardboard bench kit and reading shelf](/projects/eyeball/bench-kit) — verified tool and material links plus paper-mechanics books.
+- [Stage 1 CAD specs and SolidCraft reference](/projects/eyeball/cad-specs) — exact millimeter dimensions, parametric JSON, 6-body table, and MuJoCo export notes.
+- [Will Cogley's 2017–2025 EyeMech lineage](/projects/eyeball/will-cogley-lineage) — how Will Cogley's designs evolved from `α1.0` to `ε3.2`, open-source boundaries, and full watch list.
+- [Classes 3–5: Sketches and ideas](/projects/eyeball/sketches-and-ideas) — early notes for future classes: dual eyes (`γ1.0`/`δ1.0`), zero-fastener snap-fits (`ε2.0`), and the `ε3.1`/`ε3.2` final boss.
+
+#### Side quests (optional deep dives)
+
+Skippable trade-off notes — nothing in Class 1 or Class 2 depends on them:
+
+- [Servo types and design decisions](/projects/eyeball/servo-types) — hobby `MG90S`, brushless micro, serial-bus, piezo, voice-coil, tendon winch, and stepper paths.
+- [Electronics, power, and custom PCBs](/projects/eyeball/electronics-and-pcb) — breadboard + `PCA9685`, local buck regulators, `INA219` stall sensing, MOSFET vs. `SPST` kill switches, `KiCad` PCBAs, and HV piezo isolation.
+- [Materials and manufacturing trade-offs](/projects/eyeball/materials-and-manufacturing) — cereal-box card, PLA, PETG/ABS/ASA, SLA resin, TPU flexures, CNC aluminum, and injection molding.
+- [Linkages, tendons, and transmission](/projects/eyeball/linkages-and-transmission) — rear pushrods, Cardan gimbals, remote Bowden tendons, timing belts, planetary/cycloidal gears, and `63 mm` IPD limits.
+- Cross-course detour: [PAROL6 side quest: Steppers vs. brushless FOC](/projects/parol6/steppers-vs-foc) — how actuator trade-offs scale once you move up to a 6-axis robot arm.
+
+> [!SIDEQUEST] Why `MG90S` instead of serial-bus, piezo, or voice-coil drives?
+> Curious what changes if you swap out hobby PWM servos? Take the optional detour to [Servo types and design decisions](/projects/eyeball/servo-types) to see how each actuator rewires power, sensing, packaging, and future skill-tree branches — nothing in Class 2 depends on it.

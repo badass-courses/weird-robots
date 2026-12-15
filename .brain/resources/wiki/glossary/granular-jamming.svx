@@ -1,0 +1,12 @@
+---
+title: "Granular jamming"
+research: false
+---
+
+Granular jamming is a phase change where loose particles inside a flexible membrane lock into a rigid solid the moment you pull a vacuum.
+
+## Why it matters on the bench
+
+Fill a party balloon with ground coffee, press it around an odd-shaped bolt or lightbulb, and draw the air out with a syringe. Atmospheric pressure squeezes the grains together so friction stops them from sliding, letting one air line grip objects that would otherwise need multi-finger tendons and force sensors.
+
+Pair a bench vacuum source like [Programmable Air](/projects/ideas/programmable-air) with molded silicone actuators from the [Soft Robotics Toolkit](/projects/ideas/soft-robotics-toolkit) to contrast positive-pressure bending against negative-pressure jamming.

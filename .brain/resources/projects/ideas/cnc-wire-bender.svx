@@ -1,0 +1,36 @@
+---
+title: "CNC Wire Bender"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Open-source desktop 2D/3D CNC wire benders (WireShape / punkfab) teaching wire straightening, springback compensation, and custom linkage fabrication."
+---
+
+Status: <span class="project-badge">Tier 2 · Wire forming</span> · Evaluating · Desktop 2D/3D CNC wire bender · Evaluated Dec 6, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/cnc-wire-bender-dark.svg" width="880" height="360"><img src="/ideas/blueprints/cnc-wire-bender.svg" alt="Two-panel schematic of open-source desktop CNC wire benders (WireShape / punkfab): Panel A straightening rollers, stepper feed, and rotary bending pin forming custom wire linkages; Panel B elastic springback overbend math and SVG-to-G-code CAM." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of open-source desktop CNC wire benders (WireShape / punkfab): Panel A straightening rollers, stepper feed, and rotary bending pin forming custom wire linkages; Panel B elastic springback overbend math and SVG-to-G-code CAM.</figcaption></figure>
+
+An open-source **CNC Wire Bender** feeds coiled steel, brass, or copper wire through a multi-roller straightener and bends exact 2D or 3D shapes with a geared rotary pin — turning raw wire stock into custom robot pushrods, spring clips, sensor brackets, and linkages straight from SVG/G-code.
+
+- **Sources (verified Dec 6, 2026):** [hnnswldschtz/WireShape](https://github.com/hnnswldschtz/WireShape) (desktop NEMA 17 + Arduino CNC shield + SVG-to-G-code CAM, active May 2025), [punkfab/wirebender](https://github.com/punkfab/wirebender) (parametric Python CAD with cycloid bending drive, active Jun 2026), and [kavers1/wirebender](https://github.com/kavers1/wirebender) (thin craft/brass wire ESP32-Grbl bender). Check each repository’s license notice before redistributing derivatives.
+- **Why it is awesome for robotics:** Think of the metal Z-bend [pushrods](/glossary/pushrod) on the [Animatronic eyeball](/projects/eyeball), wire legs on [Kilobot](/projects/ideas/kilobot), or custom torsion springs and cable retainers — a desktop wire bender fabricates repeatable formed metal parts in seconds with zero chip mess.
+- **Tradeoffs:** Total BOM cost varies with wire gauge (`1 mm` soft copper runs on NEMA 17 + 3D-printed parts; `2–3 mm` spring steel needs a high-ratio gearbox such as a cycloid reducer and hardened steel bending pins).
+
+## Degrees of freedom and the core physics
+
+A 2D wire bender needs **2 active [DOF](/glossary/dof)** (linear wire feed + rotary bend head, plus optional pin retract to switch bend direction); adding a **3rd rotary Z-twist axis** unlocks full 3D wire sculptures and springs:
+
+- **Straightening before feeding:** Wire comes off a spool curved. Passing it through 5–7 staggered rollers bends it slightly past yield in alternating directions so it exits dead straight before hitting the bending nose.
+- **Elastic springback:** Every metal rebounds elastically after the bending pin releases. Reaching an exact `90°` corner requires commanding an overbend ($\theta_{\text{cmd}} = \theta_{\text{target}} + \Delta_{\text{springback}}$) calibrated per alloy and wire diameter.
+- **Pin torque & clearance:** Bending torque scales with the cube of wire diameter ($d^3$), so doubling wire gauge multiplies required gearbox torque by `8×` — explaining why heavier benders add a planetary or cycloidal reduction stage.
+
+## From cardboard to the full build
+
+1. **Manual jig + springback table:** Bend `1 mm` copper, `1 mm` brass, and `1 mm` music wire `90°` around a dowel on the bench and measure actual springback angle with a protractor.
+2. **2D soft-wire prototype:** Assemble a `WireShape`-style 2-axis stepper feeder + rotary pin on an Arduino CNC shield and bend simple squares and Z-bend pushrods in `1 mm` copper wire.
+3. **Geared / 3D upgrade:** Add a cycloid or planetary bending stage and Z-twist axis to form repeatable steel springs, robot linkage rods, and sensor clips from SVG/CAM files.
+
+## Graph connections
+
+- **Wire & fabrication siblings:** Pairs with [bstrip](/projects/ideas/bstrip) for insulated wire harnesses and [OpenActuator CoilWinder](/projects/ideas/openactuator-coilwinder) for magnet-wire coils; fabricates linkages for [Animatronic eyeball](/projects/eyeball) and wire legs for [Kilobot](/projects/ideas/kilobot).
+- **Skill tree:** Connects to `gearboxes-mechanisms` and `kinematics-frames` on [Skill tree](/skills).

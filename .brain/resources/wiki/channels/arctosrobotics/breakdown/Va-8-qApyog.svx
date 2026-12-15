@@ -1,0 +1,23 @@
+---
+title: "Controlling an Arctos arm from a phone: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/arctosrobotics/breakdown) · [Watch the video](https://www.youtube.com/watch?v=Va-8-qApyog)
+
+Arctos Robotics demonstrates a phone app for controlling its arm. The video separates manual controls, command blocks and a short language-command demo.
+
+## Build and payoff
+
+- [00:22](https://www.youtube.com/watch?v=Va-8-qApyog&t=22s) The phone controls appear beside a model of the arm. The narration distinguishes joint controls from positioning the tool.
+- [00:56](https://www.youtube.com/watch?v=Va-8-qApyog&t=56s) The app switches to blocks that can be combined into a program.
+- [01:13](https://www.youtube.com/watch?v=Va-8-qApyog&t=73s) A short loop runs in the interface.
+- [01:42](https://www.youtube.com/watch?v=Va-8-qApyog&t=102s) The closing moves to a physical setup and requests a single-axis move. The narration limits the language feature to basic commands.
+
+## Patterns
+
+[Product](/patterns/product): the episode gives the Arctos arm a job to demonstrate through the phone interface. It is not an arm assembly guide.
+
+## What to borrow
+
+Show manual controls before introducing higher-level input. End with a command small enough that the viewer can check the response.

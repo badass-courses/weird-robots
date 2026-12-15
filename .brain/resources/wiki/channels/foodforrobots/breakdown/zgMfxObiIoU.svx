@@ -1,0 +1,27 @@
+---
+title: "Machining an animatronic dinosaur mechanism: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/foodforrobots/breakdown) · [Watch on YouTube: It's Time to Bring Dinosaurs Back 🦕 (Carvera Air CNC Review)](https://www.youtube.com/watch?v=zgMfxObiIoU)
+
+Food For Robots uses a first CNC machine to make parts for a dinosaur mechanism. The walking sequence and exterior are left for a later installment.
+
+Runtime: 15:03.
+
+## Build and payoff
+
+- [00:23](https://www.youtube.com/watch?v=zgMfxObiIoU&t=23s) The maker says this is their first time operating a CNC machine and judges the tool by whether it helps with the project.
+- [02:06](https://www.youtube.com/watch?v=zgMfxObiIoU&t=126s) A rough animation checks whether the planned joint layout can produce the motion the maker wants before cutting parts.
+- [08:10](https://www.youtube.com/watch?v=zgMfxObiIoU&t=490s) The maker explains that flipping a part for a second side creates an alignment problem, then describes their way of registering the stock.
+- [13:34](https://www.youtube.com/watch?v=zgMfxObiIoU&t=814s) The mechanism moves a foot, and the maker demonstrates separate movements rather than a walk cycle.
+- [14:03](https://www.youtube.com/watch?v=zgMfxObiIoU&t=843s) Programming the walk and making the exterior are explicitly left for the next part.
+
+## Patterns
+
+- [Model before metal](/patterns/model-before-metal) at [02:06](https://www.youtube.com/watch?v=zgMfxObiIoU&t=126s): A rough animation checks the joint placements and the intended motion before the mechanism is machined.
+- [Say what's next](/patterns/whats-next) at [14:03](https://www.youtube.com/watch?v=zgMfxObiIoU&t=843s): The maker names the walk-cycle programming and exterior as jobs still to do in the next installment.
+
+## What to borrow
+
+Show the smallest motion that is working, then name the motion the build cannot yet do. The foot is observable progress without promising a walking machine prematurely.

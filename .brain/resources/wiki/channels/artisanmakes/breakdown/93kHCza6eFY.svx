@@ -1,0 +1,24 @@
+---
+title: "Hybrid weld and fixture table: video breakdown"
+found: "Nov 25, 2026"
+---
+
+[Channel breakdown](/channels/artisanmakes/breakdown) · [Watch the video](https://www.youtube.com/watch?v=93kHCza6eFY)
+
+The maker builds a steel worktable with fixture holes on one part of the top and a plain surface on the rest.
+
+## Build and payoff
+
+- [02:14](https://www.youtube.com/watch?v=93kHCza6eFY&t=134s) The design divides the top into a fixture area and plain steel bars.
+- [03:47](https://www.youtube.com/watch?v=93kHCza6eFY&t=227s) The maker takes the first pair of bars to the mill for the fixture area.
+- [10:43](https://www.youtube.com/watch?v=93kHCza6eFY&t=643s) The maker explains why an attachment hole needs to be offset to avoid the fixture holes.
+- [17:39](https://www.youtube.com/watch?v=93kHCza6eFY&t=1059s) The maker explains that variation in the hot-rolled stock dictated the order: align the bars, then drill their attachment holes.
+- [24:09](https://www.youtube.com/watch?v=93kHCza6eFY&t=1449s) The maker assesses the finished table on cost, accuracy and versatility. These are the maker’s judgments, not independent measurements.
+
+## Patterns
+
+The title gives a [concrete promise](/patterns/concrete-promise): a hybrid weld and fixture table with a stated cost. The footage clarifies what makes it hybrid. The breakdown does not verify a separate total or dimensions.
+
+## What to borrow
+
+When two operations could happen in either order, explain which fit determines that order. The viewer should be able to tell why the holes wait until the bars are aligned.

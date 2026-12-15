@@ -1,0 +1,111 @@
+---
+title: "Cardboard bench kit and reading shelf"
+---
+
+I bought a ridiculous cardboard kit. I still want to find out how far I can get with scissors, a pushpin and a cereal box. When I find a cut or a hole that gives me trouble, I can try a tool from the [gear shelf](/gear) on the same scrap.
+
+## Bring only what you need today
+
+- **1.1** Start with the [scrap-box list and print pack](/projects/eyeball/four-bar-linkage). Keep the fancy stuff in the drawer. If a hole tears, try the punch on the same card and compare.
+- **1.2** Add [one ball, straw, skewer, protractor and glue](/projects/eyeball/hand-driven-eye). Keep the first rig intact with three more fasteners.
+- **1.3** Keep the steering rig. Use a [second ball, skewer, card and thread](/projects/eyeball/blinking-lid) for the lid.
+- **2.1** Check the electronics list below before ordering. You need one motor now, access to a 3D printer later and a way to check voltage. Check if your boards need soldering.
+- **2.2–2.3** Bring the motor count to four and check the [single-eye parts](/projects/eyeball/alpha-1-teardown) before printing. Budget for a replacement part after the first test.
+
+The full shelf below is optional. I haven't verified an all-in cost.
+
+## Tools (20 verified)
+
+A metric ruler and scissors are enough to start.
+
+| Item | Link | Notes |
+| --- | --- | --- |
+| [ALVIN 3 mm self-healing mat](/gear/alvin-3mm-cutting-mat) | [Amazon (`B007VTP9TK`)](https://www.amazon.com/dp/B007VTP9TK) | OLFA NCM-L ([`B0006SJB10`](https://www.amazon.com/dp/B0006SJB10)) preferred if in stock |
+| [OLFA SAC-1 9 mm 30° knife](/gear/olfa-sac-1-knife) | [Amazon (`B000BKA6IA`)](https://www.amazon.com/dp/B000BKA6IA) | Detail cuts and tight strip corners |
+| [OLFA LA-X 18 mm heavy cutter](/gear/olfa-la-x-heavy-cutter) | [Amazon (`B07T9645B4`)](https://www.amazon.com/dp/B07T9645B4) | Heavy corrugated and chipboard passes |
+| [Keencut 24" steel safety rule](/gear/keencut-24-safety-rule) | [Amazon (`B004D052HO`)](https://www.amazon.com/dp/B004D052HO) | Fallback: [`B089NZ1GQQ`](https://www.amazon.com/dp/B089NZ1GQQ) (avoid `B0DXKGNKCF`) |
+| [Mitutoyo 150 mm steel rule](/gear/mitutoyo-150mm-rule) | [Amazon (`B00027958Y`)](https://www.amazon.com/dp/B00027958Y) | Check the 100 mm print calibration bar |
+| [Mitutoyo 300 mm steel rule](/gear/mitutoyo-300mm-rule) | [Amazon (`B001OBSDTY`)](https://www.amazon.com/dp/B001OBSDTY) | Full-sheet layout and long strips |
+| [Starrett 3020-4 machinist square](/gear/starrett-3020-4-square) | [Amazon (`B002C1GGI0`)](https://www.amazon.com/dp/B002C1GGI0) | Dead-square shelf folds and jig alignment |
+| [NT C-700GP circle cutter](/gear/nt-c700gp-circle-cutter) | [Amazon (`B005JD769G`)](https://www.amazon.com/dp/B005JD769G) | Clean front eye openings |
+| [Engineer PH-56G shears](/gear/engineer-ph56g-shears) | [Amazon (`B07678B78H`)](https://www.amazon.com/dp/B07678B78H) | Heavy card, straws, and brass shim trims |
+| [Nonaka screw punch body](/gear/nonaka-screw-punch) | [Amazon (`B0041VMZYI`)](https://www.amazon.com/dp/B0041VMZYI) | Zero-tear round brad and skewer holes |
+| [Nonaka 4.0 mm bit](/gear/nonaka-4mm-bit) | [Amazon (`B00OAC2HD2`)](https://www.amazon.com/dp/B00OAC2HD2) | Matches `Ø4 mm` brad pivot holes |
+| [KAKURI tapered awl](/gear/kakuri-tapered-awl) | [Amazon (`B097K2LKLV`)](https://www.amazon.com/dp/B097K2LKLV) | Piercing top and bottom center holes in ping-pong balls |
+| [Talas PTFE bone folder](/gear/talas-ptfe-bone-folder) | [Amazon (`B01HH7BABQ`)](https://www.amazon.com/dp/B01HH7BABQ) | Crisp, no-gloss cheek-shelf folds |
+| [Kemper ball stylus (primary)](/gear/kemper-ball-stylus-primary) | [Amazon (`B0DKJVS2TD`)](https://www.amazon.com/dp/B0DKJVS2TD) | Crease scoring on heavy cardstock |
+| [Kemper ball stylus (companion)](/gear/kemper-ball-stylus-companion) | [Amazon (`B004O7CZ08`)](https://www.amazon.com/dp/B004O7CZ08) | Companion tip sizes for tight folds |
+| [Fowler 1-2-3 machinist blocks](/gear/fowler-123-blocks) | [Amazon (`B001C7QG7Q`)](https://www.amazon.com/dp/B001C7QG7Q) | Dead-vertical 90° gluing weights |
+| [Pony 3201-HT clamps (6-pack)](/gear/pony-3201-ht-clamps) | [Amazon (`B07DFNH2BQ`)](https://www.amazon.com/dp/B07DFNH2BQ) | Holding shelves while PVA cures |
+| [Surebonder L-270 low-temp glue gun](/gear/surebonder-l-270) | [Amazon (`B00178OQZE`)](https://www.amazon.com/dp/B00178OQZE) | Try a small dab on a spare ball first (chosen over Steinel Gluematic 240V and Surebonder PRO2-60) |
+| [Surebonder fine nozzle kit](/gear/surebonder-fine-nozzle-kit) | [Amazon (`B079ZB43QT`)](https://www.amazon.com/dp/B079ZB43QT) | Controlled tack drops on small linkages |
+| [Surebonder PRO2-220 high-temp glue gun](/gear/surebonder-pro2-220) | [Amazon (`B008CDS324`)](https://www.amazon.com/dp/B008CDS324) | Structural corrugated frames and stands (paired with the L-270) |
+
+## Consumables (6 verified)
+
+| Item | Link | Qty | Notes |
+| --- | --- | --- | --- |
+| [OLFA A1160B 30° blades](/gear/olfa-a1160b-30deg-blades) | [Amazon (`B0006O87KU`)](https://www.amazon.com/dp/B0006O87KU) | 1 | Refills for the SAC-1 9 mm knife |
+| [OLFA LBB-10B 18 mm blades](/gear/olfa-lbb-10b-18mm-blades) | [Amazon (`B00V4GG0LW`)](https://www.amazon.com/dp/B00V4GG0LW) | 1 | Refills for the LA-X heavy cutter |
+| [Surebonder DT-20 dual-temp glue sticks](/gear/surebonder-dt-20-glue-sticks) | [Amazon (`B0000BYD50`)](https://www.amazon.com/dp/B0000BYD50) | 2 | Order qty 2; runs in both L-270 and PRO2-220 guns |
+| [3M Repositionable 75 spray tack](/gear/3m-repositionable-75) | [Amazon (`B005ENN4V0`)](https://www.amazon.com/dp/B005ENN4V0) | 1 | Temporary paper template tack |
+| [3M Super 77 spray adhesive](/gear/3m-super-77) | [Amazon (`B0000AZ735`)](https://www.amazon.com/dp/B0000AZ735) | 1 | Permanent sheet lamination |
+| [Lineco Neutral pH PVA (16 oz)](/gear/lineco-neutral-ph-pva) | [Amazon (`B0025TWZXO`)](https://www.amazon.com/dp/B0025TWZXO) | 1 | Archival card and chipboard glue |
+
+## Stock and hardware (9 verified)
+
+| Item | Link | Notes |
+| --- | --- | --- |
+| [18×24" 1/16" E-flute corrugated sheets (25-pack)](/gear/e-flute-corrugated-sheets) | [Amazon (`B0GQ9PLXTP`)](https://www.amazon.com/dp/B0GQ9PLXTP) | Rigid thin sheet stock for bases and stands |
+| [Ucanpack B-flute 18×24" sheets (100-pack)](/gear/ucanpack-b-flute-sheets) | [Amazon (`B0D5RHKYDJ`)](https://www.amazon.com/dp/B0D5RHKYDJ) | Thick corrugated stock for fixtures |
+| [22 pt chipboard 18×24" (50-pack)](/gear/chipboard-22pt-sheets) | [Amazon (`B01CE760MI`)](https://www.amazon.com/dp/B01CE760MI) | Stiff linkage strips and face plates |
+| [350 gsm smooth cardstock](/gear/cardstock-350gsm) | [Amazon (`B0CWRCX36P`)](https://www.amazon.com/dp/B0CWRCX36P) | Curved lid bands and folded cheek shelves |
+| [Butterfly 3-star 40+ ping-pong balls (12-pack)](/gear/butterfly-40-ping-pong-balls) | [Amazon (`B07YFD1SWN`)](https://www.amazon.com/dp/B07YFD1SWN) | Consistent `Ø40 mm` matte ABS globes |
+| [Brass split-pin brads](/gear/brass-split-pin-brads) | [Amazon (`B0BM9PMD9T`)](https://www.amazon.com/dp/B0BM9PMD9T) | Low-friction four-bar pivot pins |
+| [K&S 3 mm brass rod (3-pack)](/gear/ks-3mm-brass-rod) | [Amazon (`B005WPBAKM`)](https://www.amazon.com/dp/B005WPBAKM) | Upgrade axle when wood skewers flex |
+| [M3 nylon washers (100-pack)](/gear/m3-nylon-washers) | [Amazon (`B07LG61NLF`)](https://www.amazon.com/dp/B07LG61NLF) | Smooth low-friction spacers on pivots |
+| [Alliance #19 rubber bands](/gear/alliance-19-rubber-bands) | [Amazon (`B01A6T9M7G`)](https://www.amazon.com/dp/B01A6T9M7G) | Return springs for blinking lid rigs |
+
+## Still being picked (unlinked)
+
+These six small consumables and extra punch sizes stay unlinked to Amazon until their exact bench listings are checked:
+
+- [3.0 mm bamboo skewers](/gear/bamboo-skewers-3mm)
+- [2.4 mm round toothpicks](/gear/round-toothpicks-2-4mm)
+- [6 mm straight drinking straws](/gear/straight-straws-6mm)
+- [Alliance #16 rubber bands](/gear/alliance-16-rubber-bands)
+- [Pre-waxed linen thread](/gear/pre-waxed-linen-thread)
+- [Nonaka 2.0 / 2.5 / 3.5 mm punch bits](/gear/nonaka-punch-bits-20-25-35mm)
+
+## Class 2 electronics & bench power
+
+When you move from cardboard into [Class 2: First powered single eye](/projects/eyeball/class-2-alpha-1) ([Session 2.1](/projects/eyeball/first-servo) and [Session 2.2](/projects/eyeball/alpha-1-teardown)), add these bench electronics, power-safety parts, and small measuring tools. (These electronics parts are listed here directly and are not yet cataloged in `.brain/data/bench-gear.json`.)
+
+| Item | Qty | Notes |
+| --- | --- | --- |
+| Raspberry Pi Pico H / WH (`RP2040` or `Pico 2 H/WH`) | 1 | Buy the **pre-soldered header** (`H` / `WH`) variant if you do not have a soldering iron — the bare `$4` Pico and the Adafruit 815 breakout below both require soldering if bought without headers. |
+| Adafruit 815 `PCA9685` 16-channel PWM driver | 1 | I2C (`0x40`, `50 Hz`) servo driver; ships with loose header pins and terminal block, so solder them on first (or source a pre-soldered breakout). |
+| Soldering iron + lead-free rosin-core solder | 1 | Needed because the Adafruit 815 `PCA9685` ships with loose headers and screw terminals (and for an un-soldered bare Pico if you skip the `H`/`WH` header variant). |
+| `MG90S` metal-gear micro servo 4-pack | 1 pack (`4×`) | Matched 4-pack covers Session `2.1` (1 servo) and Session `2.2` `α1.0` (4 servos); `MG90D` digital equivalents also work, and metal gears survive horn-stop mistakes far better than plastic-gear `SG90`s. |
+| Regulated `5.0 V ≥ 4 A` bench PSU + barrel-to-screw terminal adapter | 1 | Dedicated servo rail kept isolated from Pico `3V3` (common `GND` only) so `2–4 A` blink bursts never brown out USB. |
+| Inline `5 A` blade-fuse holder + `5 A` blade fuses | 1 holder + pack | Wired in series on the `5.0 V` servo `V+` line ahead of the kill switch to protect wiring against dead shorts. |
+| `SPST` rocker switch | 1 | Inline servo power kill switch on `V+` so you can cut motor power immediately while keeping USB logic alive. |
+| `1000 µF 16 V` (or `25 V`) electrolytic capacitor | 1–2 | Bulk capacitor across `PCA9685` `V+`/`GND` screw terminals (striped negative leg to `GND`) to absorb fast saccade and blink current spikes. |
+| `20–22 AWG` power wire | 1 spool (red + black) | Stranded hookup wire for the `5.0 V`, `4 A` servo rail between the PSU adapter, fuse holder, kill switch, and `PCA9685` screw terminals. |
+| Breadboard + DuPont jumper wires | 1 set | Connects Pico `3V3`, `GND`, `GP4` (`SDA`), and `GP5` (`SCL`) to the `PCA9685` logic header cleanly. |
+| Digital multimeter | 1 | Checks `GND` continuity, fuse health, and `5.0 V regulated` rail voltage before energizing servos. |
+| Digital calipers | 1 | Checks `MG90S` pocket fit, printed bore clearances, and before/after measurements in Session `2.3`. |
+| `M2` + `M3` screws | 1 assortment | `M2×6 mm` for bolting servo ears into `6 mm` pilot holes; `M2×10 mm` for thicker mounts and brackets; `M3` for the Stage 1 v3 stand base holes and frame hardware ([Stage 1 CAD specs](/projects/eyeball/cad-specs)). |
+| Small Phillips screwdriver | 1 | Drives tiny servo horn retaining screws cleanly (pair with a `1.5 mm` hex driver if using `M2` socket-head screws). |
+
+## Reading shelf and optional studio upgrades
+
+- **Reading shelf:** Rob Ives (*Making Paper Automata*), Keisuke Saka (*Karakuri*), Jude Pullen (*Design Modelling*), Dustyn Roberts (*Making Things Move*), Duncan Birmingham (*Pop-Up Design and Paper Mechanics*), Paul Jackson (*Folding Techniques for Designers*), and [507movements.com](https://507movements.com/).
+- **Optional studio upgrades (separate from the bench kit):** large-format inkjet printing for un-tiled 1:1 templates, desktop cutters or pen plotters for direct cardstock plotting, and overhead phone mounts if you want to time blinks or try stop-motion animation.
+
+> [!SIDEQUEST] Electronics, power, and custom PCBs
+> Want to understand how this starter bench rail evolves into on-board buck converters, current sensing, MOSFET switching, and custom `KiCad` boards? Read [Electronics, power, and custom PCBs](/projects/eyeball/electronics-and-pcb).
+
+---
+
+[← Class 1: Cardboard and paper mechanics](/projects/eyeball/class-1-cardboard) · [Animatronic eyeball](/projects/eyeball) · [All bench gear](/gear)

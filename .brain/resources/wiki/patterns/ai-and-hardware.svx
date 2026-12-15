@@ -1,0 +1,11 @@
+---
+title: "AI and hardware"
+---
+
+**Channel field, not a creation pattern.** This tag records [physical AI](/glossary/physical-ai) or AI used with hardware as a subject. It does not say how the creator tells the story, or what caused growth.
+
+## Tagged channels
+
+<!-- pattern-evidence: ai-and-hardware -->
+
+See [Who uses which pattern](/patterns/by-creator) for the channel field beside creation patterns.

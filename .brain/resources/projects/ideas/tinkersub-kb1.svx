@@ -1,0 +1,59 @@
+---
+title: "TinkerSub KB-1"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Parametric Python-generated underwater ROV with 6 oil-filled bilge thrusters, PVC pressure hulls, and a Cat6 tether."
+---
+
+Status: <span class="project-badge">Tier 3 · Benchtop ROV</span> · Evaluating · PVC + HDPE + 92 printed PETG parts · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/tinkersub-kb1-dark.svg" width="880" height="360"><img src="/ideas/blueprints/tinkersub-kb1.svg" alt="Two-panel schematic of TinkerSub KB-1: Panel A top plan of four 45 deg vectored corner thrusters enabling surge, sway, and yaw; Panel B side cross-section of 4 in PVC electronics dome over 3 in PVC battery pod." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of TinkerSub KB-1: Panel A top plan of four 45 deg vectored corner thrusters enabling surge, sway, and yaw; Panel B side cross-section of 4 in PVC electronics dome over 3 in PVC battery pod.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/tinkersub-kb1.jpg" alt="TinkerSub KB-1 printable open-source underwater ROV front render" width="960" height="696" loading="lazy"><figcaption>TinkerSub KB-1 underwater ROV (render: Brian Greig / bgreig/TinkerSub, CC-BY-SA-4.0)</figcaption></figure>
+
+TinkerSub KB-1 is an open-source tethered underwater ROV built from hardware-store PVC pipe, a `24 × 24 in` HDPE sheet, six oil-filled `1200 GPH` bilge-pump thrusters, and **92 printed PETG parts** — every single part, 1:1 cutting template, STEP file, and assembly diagram generated from one Python build script (`Source/build.py`). It is the serious, depth-oriented big sibling to [Aqua Bots ROV hull](/projects/ideas/aquabots-rov-hull).
+
+## Degrees of freedom and the core physics
+
+TinkerSub runs **6 thrusters** for **5+ active [DOF](/glossary/dof)** while letting buoyancy hold roll and pitch level at rest:
+
+- **Vectored 45° corner thrusters unlock true sideways strafing.** Four horizontal thrusters sit at 45° angles in the corners. Firing them in matching pairs drives forward/reverse (surge), pure sideways translation (sway) without turning the nose, or spinning in place (yaw). Two vertical thrusters add depth control (heave).
+- **Hydrostatic pressure punishes shortcuts.** At the design’s `60 ft` (`18 m`) target depth, external water pressure rises by roughly `1.8 atm` (`~26 psi`) above surface air. TinkerSub splits the problem into a `4"` PVC electronics hull with a `100 mm` acrylic dome and a separate `3"` PVC battery pod mounted underneath to drop `CG` below the [center of buoyancy](/glossary/center-of-buoyancy).
+- **Oil-filled motor housings equalize pressure.** Filling the bilge-pump motor cavities with mineral/dielectric oil keeps water out without requiring heavy machined pressure canisters around every thruster shaft.
+- **Two-brain architecture protects real-time failsafes.** A `Raspberry Pi Zero 2 W` handles camera streaming and Ethernet over a data-only Cat6 tether, while a dedicated `Raspberry Pi Pico` owns thruster PWM, pan-tilt servos, lights, and loss-of-link failsafes — isolating 3.3 V logic cleanly from the 12 V motor rail.
+
+## From cardboard to the full build
+
+Ninety-two printed parts and a home-welded lithium pack is a huge jump if you start at the finish line. This proposed progression builds confidence subsystem by subsystem:
+
+1. **1:1 paper thruster-vector and side-plate mockup:** Print the repo’s 1:1 Appendix A side-plate templates onto paper and cardboard. Draw 45° force arrows at the four corner mounts and add/subtract arrows by hand to see exactly which motor combinations produce pure sideways drift vs. pure rotation.
+2. **Dry-bench 1-DOF thruster and Pico failsafe test:** Build one oil-filled bilge thruster, wire it through one `IBT_2` driver to a `Raspberry Pi Pico` (keeping 12 V strictly separated from 3.3 V GPIO), and test [PWM pulse width](/glossary/pwm-pulse-width) / duty-cycle reversal plus automatic shutoff when the control link drops.
+3. **Empty pressure-hull vacuum and dunk test:** Assemble the `4"` PVC hull, `100 mm` acrylic dome, and O-ring/seal penetrations with zero electronics inside. Pull a vacuum check, then submerge it weighted in a tank — proving dry seals before putting a single board at risk.
+4. **Parametric tweak in code:** Change one dimension in `Source/` (`manifold3d` + `trimesh`) and run `python3 Source/build.py all` to verify how parametric source regenerates STLs, 3MFs, and cutting templates together.
+5. **Full frame trim and staged depth dives:** Assemble the HDPE side plates, PETG stations, 3S8P pack with BMS and fuses, and yellow float cowl; trim to slight positive buoyancy in shallow water and step deeper only in stages.
+
+## Foundational disciplines and AI leverage
+
+- **Mechanical and marine fabrication:** Pressure-hull sealing, oil-filled motor conversion, HDPE cutting from 1:1 templates, heat-set inserts, and buoyancy/ballast trim.
+- **Electrical and power safety:** Hand-welding a `3S8P` 18650 Li-ion pack (`11.1–12.6 V`) with BMS and fusing, high-current motor drivers (`6 × IBT_2`), and strict 12 V / 3.3 V separation.
+- **Code-first parametric CAD:** Generating an entire 92-part vehicle from Python (`manifold3d` / `trimesh`) with debossed 3-digit subsystem part numbers (`1xx` thrusters through `9xx` side plates).
+- **Where AI helps vs. where the bench wins:** Because the entire ROV is Python source code plus CSV BOMs (`Parts_to_buy.csv`, `Wire_list.csv`, `Pin_connections.csv`), an LLM can trace every pin, refactor a thruster mount, or inspect `Source/build.py` directly. No model can replace a vacuum leak test, a battery spot-weld pull test, or watching an O-ring seat cleanly under pressure.
+
+## Reference design, specs, and sources
+
+Checked Dec 6, 2026 from [bgreig/TinkerSub](https://github.com/bgreig/TinkerSub) (designed by Brian Greig; **CERN-OHL-S-2.0** hardware, **MIT** software, **CC-BY-SA-4.0** docs/images; 1 star, 0 forks, last push Nov 3, 2026).
+
+- **Size & weight:** `351 W × 328 H × 508 L mm` (`13.8 × 12.9 × 20.0 in`), ~**12.5 kg** in air before foam and ballast, trimmed slightly buoyant.
+- **Hull & frame:** `4"` PVC electronics hull with `100 mm` acrylic dome, `3"` PVC battery pod below, two `1/2"` HDPE side plates, yellow printed cowl with foam and lights; **92 printed PETG parts** (`~2.5 kg` black + `1.1 kg` yellow PETG sized for a `256 mm` bed).
+- **Propulsion & optics:** `6 ×` oil-filled `1200 GPH` bilge-pump thrusters (4 vectored at 45° + 2 vertical), `6 × IBT_2` motor drivers, pan-tilt Arducam (`±90°` pan, `±45°` tilt), `2 ×` Cree `XHP50.2` PWM-dimmed lights.
+- **Compute, power & tether:** Onboard `Raspberry Pi Zero 2 W` + `Raspberry Pi Pico`, `3S8P` 18650 pack in the lower pod, data-only Cat6 tether to a `Raspberry Pi 4` topside controller with gamepad.
+- **Reported cost:** Roughly **US$1,100–$1,300** for all purchased parts.
+- **Tradeoffs and status caveats:** The repo explicitly states KB-1 is **being built for the first time now and has not yet been depth-tested** (`60 ft` / `18 m` is a design target, not a proven rating). The control link has no authentication (must stay a direct Cat6 cable, never on a shared network), and building a `3S8P` lithium pack demands real battery-welding discipline.
+
+## Graph connections
+
+- **Lighter water sibling:** Start with [Aqua Bots ROV hull](/projects/ideas/aquabots-rov-hull) to learn `CB − CG` trim and 6-DOF hydrostatics in a swimming pool before scaling up to pressure hulls and 92 printed parts.
+- **Same bench controller:** Uses the exact same `Raspberry Pi Pico` controller family standardized for Class 2 of [Animatronic eyeball](/projects/eyeball), pairs neatly with a [Steam Deck](/steam-deck) + `USB-C` Ethernet dongle as a dry poolside topside station, and shares custom lithium-pack skills with [ElectroPup](/projects/ideas/electropup).
+- **Parametric ethos:** Code-generated geometry + 1:1 paper cutting templates echoes [Parametric learning](/parametric-learning) and [Stage 1 CAD specs](/projects/eyeball/cad-specs).
+- **Maker patterns:** Subsystem-numbered builds and staged depth trials map directly to [one milestone per episode](/patterns/one-milestone-per-episode), [stakes up front](/patterns/stakes-up-front), and [take it outside](/patterns/take-it-outside) — compare the ambitious home-lab builds of [Hyperspace Pirate](/channels/hyperspacepirate) and [Sea 2 Shed](/channels/sea2shed).

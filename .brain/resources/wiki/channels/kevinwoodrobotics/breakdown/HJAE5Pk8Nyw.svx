@@ -1,0 +1,23 @@
+---
+title: "ROS 2 from Turtlesim to mapping: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/kevinwoodrobotics/breakdown) · [Watch the video](https://www.youtube.com/watch?v=HJAE5Pk8Nyw)
+
+Kevin Wood Robotics teaches ROS 2 through simulated examples. The course moves from keyboard control of a turtle to describing a robot, adding sensors and saving a map.
+
+## Build and payoff
+
+- [09:33](https://www.youtube.com/watch?v=HJAE5Pk8Nyw&t=573s) The keyboard teleoperation node moves the turtle in Turtlesim.
+- [52:44](https://www.youtube.com/watch?v=HJAE5Pk8Nyw&t=3164s) The course introduces the robot description file and previews a model whose joints can be moved with sliders in RViz.
+- [1:43:31](https://www.youtube.com/watch?v=HJAE5Pk8Nyw&t=6211s) The course opens the configuration for the lidar sensor in Gazebo.
+- [2:29:03](https://www.youtube.com/watch?v=HJAE5Pk8Nyw&t=8943s) The mapping segment shows how to save a map for reuse, then covers loading it again.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise): the title promises concepts and code, and the examples pair an explanation of each tool with a task on screen.
+
+## What to borrow
+
+Start a software course with a small model you can move immediately. Save the more involved example for when viewers have seen the parts work separately.

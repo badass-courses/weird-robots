@@ -1,0 +1,58 @@
+---
+title: "Mini-Wheelbot"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "ICRA 2025 jumping reaction-wheel unicycle that snaps upright from lying flat, flips, and drives on one wheel."
+---
+
+Status: <span class="project-badge">Tier 3 · Dynamic unicycle</span> · Evaluating · Custom BLDC + reaction wheel + embedded Linux · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/mini-wheelbot-dark.svg" width="880" height="360"><img src="/ideas/blueprints/mini-wheelbot.svg" alt="Two-panel schematic of Mini-Wheelbot: Panel A orthogonal pitch ground-wheel vs roll reaction-wheel axes; Panel B flat-to-upright braking-impulse stand-up trajectory enabling unattended RL resets." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Mini-Wheelbot: Panel A orthogonal pitch ground-wheel vs roll reaction-wheel axes; Panel B flat-to-upright braking-impulse stand-up trajectory enabling unattended RL resets.</figcaption></figure>
+
+<video-player provider="youtube" video-id="_d7AqTRjz6g" title="The Mini Wheelbot: A Testbed for Learning-based Balancing, Flips, and Articulated Driving"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=_d7AqTRjz6g) · DSME / RWTH Aachen ICRA 2025 demo · Original paper: [arXiv:2502.04582](http://arxiv.org/abs/2502.04582)
+
+Mini-Wheelbot (the ICRA 2025 successor to the ICRA 2022 Wheelbot) is an open-research **jumping reaction-wheel unicycle** built as a rugged testbed for learning-based control. Lying flat on the floor on either side, it spins up its internal flywheel, slams the brake to snap upright onto its single rolling wheel, balances in roll and pitch simultaneously, and drives around — resetting itself automatically after every fall.
+
+## Degrees of freedom and the core physics
+
+A unicycle balancing in 3D is wildly [underactuated](/glossary/underactuated): **2 motor inputs** (one ground drive wheel + one orthogonal [reaction wheel](/glossary/reaction-wheel)) control pitch, roll, forward motion, yaw, and self-righting jumps across a 3D rigid body.
+
+Three physical tricks explain why it works:
+
+- **Decoupled pitch and roll stabilization.** The ground wheel accelerates forward and backward like a Segway to catch forward/backward pitch tilt. Mounted 90° to it, the heavy reaction wheel accelerates left and right to catch sideways roll tilt — zero casters, zero training wheels.
+- **Braking impulse turns angular momentum into a jump.** To stand up from lying flat on the ground, the robot accelerates a wheel smoothly against floor friction, then applies a sharp reverse torque pulse — transferring stored flywheel momentum instantly into the body so it vaults upright onto its wheel.
+- **Automatic self-resets unlock real-world RL.** Most balancing robots need a human to pick them up every time a learning policy crashes. Because Mini-Wheelbot stands up from any orientation on its own, it can run hundreds of continuous real-world learning trials unattended.
+
+## From cardboard to the full build
+
+Going straight to embedded Buildroot Linux, STM32 motor boards, and CasADi/acados optimal control is a steep wall. This proposed progression builds every mental model in sequence:
+
+1. **1-DOF desk pendulum first:** Prove basic flywheel catch torque on the 1-axis bench rig in [Reaction-wheel pendulum & balancing cube](/projects/ideas/reaction-wheel-cube) before putting the pendulum on a moving wheel.
+2. **Cardboard inertia & roll-standup center-of-mass check:** Cut a 2D cardboard silhouette of the unicycle resting on its side and mark its pivot corner and center of mass. Notice how keeping the center of mass low and close to the wheel axis shrinks the jump energy required to snap upright.
+3. **Simulation-first dynamics (`simulation/` + `acados`):** Run the repo’s Python ODEs and nonlinear MPC/RL controllers in simulation to watch how yaw steering emerges from coupled roll-and-drive dynamics even without a dedicated steering servo.
+4. **Benchtop 2-motor unicycle test jig:** Wire one ground-wheel BLDC and one orthogonal flywheel BLDC with IMU feedback on a tethered string rig (preventing hard slams while tuning roll and pitch gains independently).
+5. **Untethered stand-up, driving, and flips:** Drop the tether, verify gentle roll/pitch stand-ups on foam mats, and graduate to articulated driving and JAX approximate-MPC yaw policies (`hshose/mini-wheelbot-ampc`).
+
+## Foundational disciplines and AI leverage
+
+- **Mechanical:** High-inertia compact flywheels (the original Wheelbot used cut copper rings inside a Markforged Onyx chassis for rim mass), impact-surviving frames for repeated falls, and low-slip tire contact patches.
+- **Electrical and embedded:** Custom STM32 microcontroller boards (`modm`), high-power compact BLDC drivers (`µMotor`, up to `250 W`), Buildroot Linux host (`C++20` `wheelbot-lib`), and fast IMU sampling.
+- **Control and physical AI:** Nonlinear Euler-Lagrange dynamics (`CasADi` / `acados`), nonlinear MPC, Bayesian optimization fine-tuning, and neural-network approximate MPC in JAX.
+- **Where AI helps vs. where the bench wins:** LLMs and symbolic/autodiff toolchains (`CasADi`, `JAX`) excel at deriving equations of motion, building simulation rollouts, and debugging C++20/Python telemetry scripts. Only dropping a real unicycle onto real flooring reveals tire slip during stand-up kicks, frame flex during impacts, and motor thermal limits.
+
+## Reference design, specs, and sources
+
+Checked Dec 6, 2026 from [wheelbot/Mini-Wheelbot](https://github.com/wheelbot/Mini-Wheelbot) (50 stars, 8 forks, last push Sep 30, 2026; **no license file**; ICRA 2025 paper [arXiv:2502.04582](http://arxiv.org/abs/2502.04582) by Henrik Hose, Jan Weisgerber, and Sebastian Trimpe), companion yaw-control repo [hshose/mini-wheelbot-ampc](https://github.com/hshose/mini-wheelbot-ampc), and the original ICRA 2022 [AndReGeist/wheelbot](https://github.com/AndReGeist/wheelbot) (**GPL-3.0**, 142 stars, 34 forks, last push Mar 4, 2025; [arXiv:2207.06988](https://arxiv.org/abs/2207.06988)).
+
+- **What’s in `Mini-Wheelbot`:** KiCad PCB schematics, visualization meshes, `C++20` Buildroot Linux `wheelbot-lib`, Python system-ID/control scripts, Python/`acados` dynamic simulation, and STM32 microcontroller firmware.
+- **Reported cost:** Not recorded in either repository.
+- **Tradeoffs:** **`wheelbot/Mini-Wheelbot` has no license file** (unlike the GPL-3.0 original `AndReGeist/wheelbot`), and the README notes interested builders can contact the RWTH Aachen lab directly — expect research-grade assembly documentation, custom PCBs, and serious control-theory depth compared to hobby kits.
+
+## Graph connections
+
+- **Easier balancing stepping stone:** Start with [Reaction-wheel pendulum & balancing cube](/projects/ideas/reaction-wheel-cube) to master single-axis flywheel stabilization before tackling a moving unicycle.
+- **Dynamic FOC & sim-to-real siblings:** Shares high-rate brushless torque discipline with [mjbots quad A1 + moteus](/projects/ideas/mjbots-quad-a1) and sim-to-real RL experimentation with [Open Duck Mini v2](/projects/ideas/open-duck-mini) and [Berkeley Humanoid Lite](/projects/ideas/berkeley-humanoid-lite).
+- **Skill tree & patterns:** Maps to `sim-to-real-rl`, `can-qdd-foc`, and `dynamic-legged-foc` on [Skill tree](/skills), and is tailor-made for [opening result](/patterns/opening-result) and [find the limit](/patterns/find-the-limit) — a robot that literally flips itself upright from the floor.

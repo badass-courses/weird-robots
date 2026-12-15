@@ -1,0 +1,94 @@
+---
+title: "Side quest: Servo types and design decisions"
+---
+
+Status: <span class="project-badge">Optional side quest</span> · Skippable · Nothing in Class 2 depends on this
+
+Back to the bench: [Animatronic eyeball](/projects/eyeball) · [2.1 Your first powered servo](/projects/eyeball/first-servo)
+
+## One actuator swap rewires the whole build
+
+Changing the motor inside an animatronic eye never stops at the motor. One swap ripples across **power, mechanics, position sensing, control law, and fabrication**.
+
+To compare options fairly, pin every path to the exact same Class 2 eyeball contract:
+
+- `Ø30 mm` eyeball sphere with room around a [concentric pivot](/glossary/concentric-pivot) for curved eyelids.
+- `±35°` yaw and `±20°` pitch gaze travel.
+- `300–500°/s` human [saccade](/glossary/saccade) speed so glances snap instead of gliding.
+- Quiet holds between jumps without jitter, buzz, or rail resets.
+
+## The ripple matrix
+
+| Path | Typical cost | Power & driver | Mechanics | Position sensing | Saccade speed | Skill-tree unlocks |
+| --- | --- | --- | --- | --- | --- | --- |
+| **1. Hobby PWM micro (`MG90S`)** | `$3–$5` | `5 V` regulated + `$4` PCA9685 | Rear pushrods + horn | Built-in pot (closed-loop in case) | `~600°/s` unloaded | Main Quest baseline |
+| **2. Coreless / brushless micro** | `$20–$45` | `5–6 V` regulated + PCA9685 | Same `MG90S` footprint + pushrods | Built-in pot or magnetic sensor | `~1000°/s` (`~0.06 s/60°`) | Direct Session 2.3 drop-in |
+| **3. Smart serial-bus (`STS3215` / `XL330`)** | `$15–$25` | `6–12 V` + single daisy-chained UART bus | Deeper rear packaging for human IPD | 12-bit magnetic encoder + telemetry | `~250–360°/s` | `mcu-serial-pwm`, `imitation-learning` |
+| **4. Piezo ultrasonic / stick-slip** | `$80–$400+` | `60–150 V` HV resonant or sawtooth driver | Direct ceramic friction preload, zero gears | External closed-loop required (Hall / optical) | Fast (USM) / `25–60°/s` (stick-slip) | `smt-pick-and-place`, `cnc-aluminum`, `multi-cam-shop-edit` |
+| **5. Spherical voice-coil (Lorentz)** | Custom (`$30–$120` BOM) | `5–12 V` 3-channel bipolar current drivers | Magnets on ball + 3 stator coils, zero contact | Mandatory `1 kHz` 3D Hall sensor + PID | `>500°/s` silent snap | `can-qdd-foc`, `dynamic-legged-foc`, `contact-manipulation` |
+
+## Five ways to move a 30 mm eyeball
+
+### 1. Hobby PWM micro servos (`MG90S` — Main Quest pick)
+
+An `MG90S` costs `$3–$5` and runs off a `5 V` regulated rail plus a `$4` PCA9685 driver (see [Bench kit](/projects/eyeball/bench-kit) for full board and power specs). You get a built-in potentiometer and closed-loop control inside the plastic case for free.
+
+Unloaded speed hits `~600°/s`, fast enough for lifelike snaps on a light printed eye. The trade-offs show up on the bench right away: gear [backlash](/glossary/backlash), endstop buzz if you skip [zeroing](/glossary/zeroing) or trim [software endstops](/glossary/software-endstop) too tight, and a rear [pushrod](/glossary/pushrod) linkage to keep the front clear. You also isolate servo power from the Pico so fast blink bursts never trigger a [brownout](/glossary/brownout).
+
+**Why Class 2 uses it:** It is the cheapest, fastest path to a working 4-[DOF](/glossary/dof) eye with standard [PWM pulse width](/glossary/pwm-pulse-width) code. Stick with `MG90S` until your whole rig blinks and tracks reliably.
+
+### 2. Coreless / brushless digital micro servos (drop-in upgrade)
+
+Spending `$20–$45` per servo buys a coreless or brushless digital unit in the exact same `MG90S` bolt footprint. You keep the same PCA9685 wiring, mounts, and rear pushrods.
+
+Inside the case, faster digital control loops tighten [deadband](/glossary/deadband) so holds stay quiet and crisp. Top speed climbs to `~0.06 s/60°` (`~1000°/s`), turning big gaze shifts into instant snaps.
+
+**Best use:** A direct drop-in swap for [2.3 Fix one real flaw](/projects/eyeball/fix-one-flaw) when you want quieter holds and snappier motion without redesigning your mounts.
+
+### 3. Smart serial-bus servos (`Feetech STS3215` / Dynamixel `XL330`)
+
+At `$15–$25` each, serial-bus servos replace the PCA9685 and individual signal wires with one daisy-chained UART bus. Every motor carries a 12-bit magnetic encoder and streams live position, load, and temperature back to your controller. You also get programmable compliance, so an eyelid can yield instead of stripping gears on a jam.
+
+The packaging penalty is real. A `Feetech STS3215` body runs `~40×20 mm`, which forces the actuators further back behind the skull to preserve adult human [IPD](/glossary/ipd) (`~63 mm` between pupils). Compact `XL330` units shrink the envelope, yet they still cost more per axis and need a half-duplex UART adapter.
+
+**Skill-tree payoff:** Direct practice for `mcu-serial-pwm` and `imitation-learning` on the [skill tree](/skills) — `STS3215` is the exact actuator family driving LeRobot SO-101 arms.
+
+### 4. Piezo ultrasonic & stick-slip drives (camera lens USM / microscope stages)
+
+Piezo drives ditch gears, pushrods, and backlash completely. Ceramic elements press directly against a rotor or sphere, giving micro-radian resolution and a dead-silent, zero-power friction hold when unpowered.
+
+Two very different mechanisms live under the "piezo" umbrella:
+
+- **Resonant ultrasonic drives** (like Canon USM or Nikon SWM camera autofocus rings) excite a `>20 kHz` traveling wave in a ceramic ring to spin the load fast and silently.
+- **Stick-slip piezo drives** feed an asymmetric **sawtooth** voltage waveform into a piezo stack — a slow ramp drags the sphere via static friction, then a sharp voltage drop snaps the ceramic back faster than the ball's inertia can follow. Stick-slip stages typically top out at `25–60°/s`, roughly `~10×` slower than a `300–500°/s` human saccade.
+
+Both families demand serious supporting hardware. You need `60–150 V` high-voltage driver electronics, precision spring preload against ceramic friction pads, and an external closed-loop sensor (a Hall array or optical tracking on the ball) because dust, humidity, and load shift the friction step size.
+
+**Skill-tree payoff:** Building a piezo eye pulls you straight into `smt-pick-and-place` (custom high-voltage driver PCBs), `cnc-aluminum` (machined preload flexures), and `multi-cam-shop-edit` (understanding silent ultrasonic camera lens rigs).
+
+### 5. Spherical voice-coil / Lorentz direct-drive (scaled-up smartphone OIS)
+
+Scale up the optical image stabilization coils inside a phone camera and you get a direct-drive eyeball. Bond neodymium magnets onto the rear of the sphere and wrap three fixed stator coils around the socket.
+
+The motion is wild: zero gears, zero pushrods, zero contact friction, and silent `>500°/s` saccades straight from a `5–12 V` supply.
+
+The catch is gravity and stillness. With zero passive friction hold, the eye sags the instant power drops. Holding a steady gaze demands continuous coil current and a `1 kHz` closed-loop 3D Hall-effect PID controller running nonstop just to stand still.
+
+**Skill-tree payoff:** Direct-drive electromagnetic control maps straight onto `can-qdd-foc`, `dynamic-legged-foc`, and `contact-manipulation` — the same current-loop physics behind brushless quadrupeds and compliant robot hands.
+
+## Two other actuator routes worth knowing
+
+Outside those five direct-head options, two other motor layouts come up constantly once builders start packing twin eyes into tight skulls:
+
+- **Remote tendon / cable micro-winches:** Move full-size servos, brushless motors, or micro-winch spools out of the head into the neck or torso, then route `0.4–0.6 mm` braided UHMWPE (fishing line) inside PTFE Bowden liners up to the eyeball. The skull drops to a featherweight `Ø30 mm` sphere and pulleys, leaving `63 mm` IPD wide open and keeping heat out of the head. The cost shifts to cable stretch, tight-bend friction, and periodic re-tensioning (see [Linkages, tendons, and transmission](/projects/eyeball/linkages-and-transmission)).
+- **Small stepper + gearhead (`28BYJ-48` or `NEMA 8` / `NEMA 11`):** Cheap `$2–$15` steppers offer fine step counts without potentiometer wear. On a `Ø30 mm` eyeball they hit three snags fast: no absolute angle on boot (every power-up needs homing switches or stall sensing), continuous holding current that warms enclosed plastic, and either high-backlash gearboxes (`28BYJ-48`) or bulky `20×20×28 mm` motor-plus-driver stacks (`NEMA 8` + `TMC2209`) that fight dual-eye spacing.
+
+## How side quests fit the skill graph
+
+Side quests stay strictly optional on the [skill tree](/skills). You never need a piezo driver or a Lorentz coil to finish Class 2 or build a realistic animatronic eye.
+
+Think of these detours as scouting runs. Reading how one actuator decision changes power, sensing, and fabrication pre-trains your instincts for later robotics branches long before you buy the hardware.
+
+---
+
+**Back to Main Quest →** [Animatronic eyeball](/projects/eyeball) · [2.1 Your first powered servo](/projects/eyeball/first-servo)

@@ -1,0 +1,12 @@
+---
+title: "Selective compliance"
+research: false
+---
+
+Selective compliance is a mechanical property where a linkage or robot arm is rigid along one axis (typically vertical `Z`) while staying deliberately yielding along perpendicular axes (typically horizontal `X` and `Y`).
+
+## Why it matters on the bench
+
+Inserting a round pin, heat-set insert, or machine screw straight down into a tight hole jams easily if a stiff 6-axis arm is off by even `0.2 mm`. A selectively compliant mechanism — famously the **SCARA** (*Selective Compliance Assembly Robot Arm*) — resists bending under vertical insertion force while letting the pin self-center laterally without snapping the part or stalling the motor.
+
+See how SCARA horizontal linkages pair with a rigid vertical quill in [OpenSCARA & Vision Delta](/projects/ideas/openscara-delta), and compare vertical assembly cells against 6-axis tending arms in [Annin Robotics AR4](/projects/ideas/annin-ar4) and [PAROL6](/projects/parol6).

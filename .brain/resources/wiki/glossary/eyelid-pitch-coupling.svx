@@ -1,0 +1,12 @@
+---
+title: "Eyelid-pitch coupling"
+research: false
+---
+
+Eyelid-pitch coupling links upper and lower eyelid rotation to eyeball pitch elevation (about 0.75× elevation on the upper lid) so the lids track the iris naturally instead of staring wide or blocking the pupil.
+
+<figure class="idea-photo"><picture class="ink"><source media="screen and (prefers-color-scheme: dark) and (max-width: 639.98px)" srcset="/eyeball/glossary-eyelid-pitch-coupling-mobile-dark.svg" width="420" height="654"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/glossary-eyelid-pitch-coupling-dark.svg" width="880" height="320"><source media="screen and (max-width: 639.98px)" srcset="/eyeball/glossary-eyelid-pitch-coupling-mobile.svg" width="420" height="654"><img src="/eyeball/glossary-eyelid-pitch-coupling.svg" alt="Side cross-section comparison of an uncoupled 0× static eyelid that occludes the iris at +20° upward gaze versus a +0.75× coupled upper eyelid rotating +15° on a shared pivot with a constant 0.8 mm radial gap" width="880" height="320" loading="lazy"></picture><figcaption>Uncoupled static lids clip the iris on upward gaze, while +0.75× eyelid-pitch coupling tracks gaze across ±20° on a shared pivot.</figcaption></figure>
+
+## Why it matters on the bench
+
+Human eyelids do not wait for a blink to move: when you look up, the upper lid lifts; when you look down, it drapes across the top of the sclera. Mixing pitch into the lid servos turns a creepy, fixed-stare robot eye into something instantly readable, especially when paired with crisp [saccades](/glossary/saccade). Physically, it depends on a clean [concentric pivot](/glossary/concentric-pivot) and low-play [pushrods](/glossary/pushrod) so the lid tracks closely without scraping. Used across [Animatronic eyeball](/projects/eyeball) and [Class 2: First powered single eye](/projects/eyeball/class-2-alpha-1).

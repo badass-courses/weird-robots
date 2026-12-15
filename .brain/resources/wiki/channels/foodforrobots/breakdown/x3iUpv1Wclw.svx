@@ -1,0 +1,26 @@
+---
+title: "Building a mechanical star system into a coffee table: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/foodforrobots/breakdown) · [Watch on YouTube: I Built a New Kind of Star System Inside a Coffee Table](https://www.youtube.com/watch?v=x3iUpv1Wclw)
+
+Food For Robots builds a wooden coffee table with a viewing window over a geared model of an imagined star system.
+
+Runtime: 17:27.
+
+## Build and payoff
+
+- [01:38](https://www.youtube.com/watch?v=x3iUpv1Wclw&t=98s) The tabletop is laid out around a large viewing opening. The maker cuts it before glue-up.
+- [05:39](https://www.youtube.com/watch?v=x3iUpv1Wclw&t=339s) An arm that carries panels for the central mechanism follows a shaped surface in one direction.
+- [10:00](https://www.youtube.com/watch?v=x3iUpv1Wclw&t=600s) The maker traces jamming to a ring gear whose distance from the mating gears is not fixed.
+- [10:27](https://www.youtube.com/watch?v=x3iUpv1Wclw&t=627s) Small inserts push the ring outward as a workaround for the metal parts already made.
+- [16:53](https://www.youtube.com/watch?v=x3iUpv1Wclw&t=1013s) The closing shot looks down through the tabletop at the assembled mechanism. The maker still intends to revisit the wood finish.
+
+## Patterns
+
+- [Mid-build rework](/patterns/mid-build-rework) at [10:27](https://www.youtube.com/watch?v=x3iUpv1Wclw&t=627s): The filmed retry adds inserts to the binding ring gear rather than remaking the already-cut metal parts.
+
+## What to borrow
+
+Return to a close view of the jam when you show the fix. The table’s fictional star system is the payoff, but the gear behaviour explains why the fix is needed.

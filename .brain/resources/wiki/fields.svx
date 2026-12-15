@@ -1,0 +1,14 @@
+---
+title: "Fields"
+---
+
+- **Found:** the date the research recorded the channel.
+- **Creator and link:** the creator’s name and YouTube channel.
+- **Subs:** the subscriber count on the found date.
+- **Growth:** subscriber changes as reported by vidIQ. “Oct '25 → now” compares subs at the end of October 2025 with the research date. “28d” means the last 28 days. If vidIQ had no history, the entry says so and uses views as the signal instead.
+- **Format:** what the channel makes and how it presents it.
+- **Why it’s interesting:** what caught the researcher’s attention.
+- **Best [outlier](/glossary/outlier):** the standout views or [subs-to-views multiple](/glossary/subs-to-views-multiple) noted in the research, not a search of the full archive.
+- **Trigger:** the standout upload or series the research describes, where known. This is not evidence that the upload caused the subscriber gains.
+
+An [outlier](/glossary/outlier) multiple is the video’s views divided by the channel’s subscribers. See the [method](/method) for how the research uses that number.

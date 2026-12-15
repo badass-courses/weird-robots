@@ -1,0 +1,24 @@
+---
+title: "Under-$100 CNC mill: video breakdown"
+found: "Nov 25, 2026"
+---
+
+[Channel breakdown](/channels/hyperspacepirate/breakdown) · [Watch the video](https://www.youtube.com/watch?v=R29G3hUiZnU)
+
+The maker sets a price premise for a small CNC mill, using printed brackets and parts already on hand. The premise is not a price for replicating the machine from all-new parts.
+
+## Build and payoff
+
+- [00:07](https://www.youtube.com/watch?v=R29G3hUiZnU&t=7s) The opening states the under-$100 premise and explains that the build uses leftover parts.
+- [09:22](https://www.youtube.com/watch?v=R29G3hUiZnU&t=562s) The maker attaches the aluminum plate before running the machine.
+- [15:13](https://www.youtube.com/watch?v=R29G3hUiZnU&t=913s) After a rough cut in aluminum, the maker attributes the result to play in the machine and vibration at the spindle.
+- [17:47](https://www.youtube.com/watch?v=R29G3hUiZnU&t=1067s) The maker lists the purchases separately from the parts already on hand.
+- [17:57](https://www.youtube.com/watch?v=R29G3hUiZnU&t=1077s) The maker promises a follow-up after talking about upgrades. This episode does not establish that the follow-up was published.
+
+## Patterns
+
+The opening repeats the [concrete promise in the title](/patterns/concrete-promise). The rough cut also gives [Learning in public](/patterns/learning-in-public) a visible limit: the machine can cut, but the resulting finish is rough.
+
+## What to borrow
+
+Separate the cost premise from the result. Name what was already on hand, and show the cut that exposes the build’s limitation.

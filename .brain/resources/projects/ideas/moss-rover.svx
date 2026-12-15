@@ -1,0 +1,46 @@
+---
+title: "MOSS (tracked litter-picking rover)"
+found: "Dec 10, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "3D-printed TPU-tracked outdoor litter-picking rover (~$460 base) with SO-101 arm, 90 mm parallel gripper, RPLIDAR C1, dimOS, and Steam Deck field cockpit."
+---
+
+Status: <span class="project-badge">Tier 2–3 · Outdoor workhorse</span> · Evaluating · 8-[DOF](/glossary/dof) tracked mobile manipulator · Evaluated Dec 10, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/moss-rover-dark.svg" width="880" height="360"><img src="/ideas/blueprints/moss-rover.svg" alt="Two-panel schematic of Show Robotics MOSS V0.6/R92: Panel A side elevation showing TPU-tracked base with dual JGB37-520 motors, magnetic dump bin, RPLIDAR C1, nose depth camera, and 5-DOF SO-101 arm with 90 mm NormaCore parallel gripper; Panel B dimOS compute tiers, ESP32-S3 + ST3215 control buses, and Steam Deck / gamepad web cockpit." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Show Robotics MOSS V0.6/R92: Panel A side elevation showing TPU-tracked base with dual JGB37-520 motors, magnetic dump bin, RPLIDAR C1, nose depth camera, and 5-DOF SO-101 arm with 90 mm NormaCore parallel gripper; Panel B dimOS compute tiers, ESP32-S3 + ST3215 control buses, and Steam Deck / gamepad web cockpit.</figcaption></figure>
+
+**MOSS** (Show Robotics, `V0.6 / R92`) is a mostly 3D-printed, **TPU-tracked outdoor litter-picking rover** that pairs a differential tracked chassis, a magnetic-latch dump bin, a `SLAMTEC RPLIDAR C1`, and an **SO-101 5-DOF arm** carrying a widened `90 mm` NormaCore parallel-jaw gripper.
+
+- **Primary sources (verified Dec 10, 2026):** [metrox-eth/moss](https://github.com/metrox-eth/moss) (165 stars, 14 forks, active Dec 5, 2026), [showrobotics.ai/moss/build](https://www.showrobotics.ai/moss/build/), [`BOM.md`](https://github.com/metrox-eth/moss/blob/main/BOM.md), [`simulation/mujoco/README.md`](https://github.com/metrox-eth/moss/blob/main/simulation/mujoco/README.md), and [`docs/cad-with-codex.md`](https://github.com/metrox-eth/moss/blob/main/docs/cad-with-codex.md).
+- **Space & reported cost:** Desk build + sidewalk/yard testing. **~$460 USD** base assembly (printed PETG/PLA hull + TPU tracks, motors, servos, LiDAR, wrist cam, power, filament — official split `.3mf` plates fit standard `256 mm` P1/P2 beds). Add one compute + depth-camera tier:
+  - **Jetson Orin Nano Super + RealSense D455:** `~$1,390` total (most validated — ran the Dec 5 local voice-command demo and supervised workshop paper pickup)
+  - **Raspberry Pi 5 + Hailo AI HAT + Orbbec Gemini 2:** `~$1,200` total
+  - **Orange Pi Zero 3W + MightyCam:** `~$600` total (experimental)
+
+> [!NOTE] License split & autonomy maturity
+> Code is **Apache-2.0**, docs/media are **CC BY 4.0**, and current hardware files (since Nov 1, 2026) are **CC BY-NC-SA 4.0** (noncommercial). MOSS currently drives outdoors by gamepad and collects via VR teleop; full autonomous outdoor litter collection is the next milestone.
+
+## Hardware & 8-DOF architecture (from `BOM.md` R92)
+
+- **Tracked drive (2 DOF):** Two `12 V` `JGB37-520` (`90:1`, `110 rpm`) geared DC motors with Hall encoders and `6 mm` D-shafts, driven by a `Cytron MDD10A Rev2` dual driver under an `Adafruit QT Py ESP32-S3` + `INA219` current monitor, rolling on printed **TPU tracks** and `625`/`608`/`626` bearings.
+- **Arm & gripper (6 servo DOF):** Five `12 V` `Feetech ST3215` serial bus servos (`SO-101` geometry) plus one `CF35-12` constant-force gripper servo driving a `90 mm` rack-and-pinion parallel jaw (`Waveshare Bus Servo Adapter A`).
+- **Sensing, power & safety:** `SLAMTEC RPLIDAR C1`, nose depth camera (`D455` or `Gemini 2`), wrist USB color cam (`21 × 13.5 mm`), `MAX98357A` I2S amp + `3 W` speaker behind a splash membrane, `3S4P` `12.6 V` Li-ion pack behind a `15 A` inline ATC blade fuse, and an `LA16-11ZS/A` NC track-stop button wired to the QT Py logic input.
+
+## Steam Deck handheld field controller
+
+Because MOSS runs **`dimOS`** with a live browser cockpit and gamepad teleoperation, a [Steam Deck](/steam-deck) (SteamOS / Linux) is a nearly ideal outdoor field controller with zero extra laptop or phone clamp:
+
+- **Controls + live HUD in one hand:** Open the rover's web cockpit right on the 7" touchscreen (nose depth feed, wrist cam, 2D LiDAR scan, INA219 voltage/current) while driving tracks on the left stick, steering the SO-101 arm on the right stick/trackpad, pinching the `90 mm` gripper on the triggers, and binding a dead-man hold to a rear grip paddle (`L4`/`R4`).
+- **Reusable across the board:** The exact same Steam Deck + browser Gamepad API / Python UDP loop carries straight over to [RookiDroid Mochi](/projects/ideas/rookidroid-mochi) (`50 Hz` UDP), [LeKiwi](/projects/ideas/lekiwi), [ElectroPup](/projects/ideas/electropup), and [TinkerSub KB-1](/projects/ideas/tinkersub-kb1).
+
+## First-principles build ladder
+
+1. **Zero-hardware MuJoCo run (Day 1):** Launch `simulation/mujoco/viewer.py` locally (no API key or `dimOS` install needed) to drive differential track speeds (`--drive .08 .08`) and sweep the 5 arm joints plus `nc90_close` (`0` to `0.045 m` per jaw).
+2. **Tracked base on blocks (Weekend 1):** Print the split hull and TPU tracks on a `256 mm` bed, verify `12 V` motor polarity (never feed `12 V` to a `6 V` JGB37-520 variant), wire the `15 A` fuse + NC track-stop, and drive outdoors with a gamepad or Steam Deck.
+3. **Arm, sensors & autonomy (Weekends 2–3):** Mount the `5× ST3215` arm and `CF35-12` gripper, calibrate [zeroing](/glossary/zeroing) and [software endstops](/glossary/software-endstop) over the dump bin, then layer on `dimOS` LiDAR mapping and [Physical AI](/glossary/physical-ai) pickup policies.
+
+## Graph connections
+
+- **Related builds:** Steps outdoors from [LeKiwi](/projects/ideas/lekiwi) (same SO-ARM101 family, indoor omni base) and [AlohaMini2](/projects/ideas/alohamini), and shares field-controller patterns with [RookiDroid Mochi](/projects/ideas/rookidroid-mochi) and [ElectroPup](/projects/ideas/electropup).
+- **Skill tree:** Connects to `print-tolerances`, `servo-streaming`, `camera-vision`, and `imitation-learning` on [Skill tree](/skills).

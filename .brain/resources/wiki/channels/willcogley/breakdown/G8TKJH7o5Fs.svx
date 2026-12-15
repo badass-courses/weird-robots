@@ -1,0 +1,25 @@
+---
+title: "Comparing servos for animatronics: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/willcogley/breakdown) · [Watch on YouTube: I'm tired of noisy servos.](https://www.youtube.com/watch?v=G8TKJH7o5Fs)
+
+Will Cogley compares servos for noise and speed and builds a spline adapter while the sound test is on hold.
+
+Runtime: 11:15.
+
+## Build and payoff
+
+- [00:33](https://www.youtube.com/watch?v=G8TKJH7o5Fs&t=33s) A common mount holds servos of different sizes against the bench. The first microphone setup proves too inconsistent for the comparison.
+- [01:21](https://www.youtube.com/watch?v=G8TKJH7o5Fs&t=81s) Cogley explains how the servo teeth wear away the printed press fit used in earlier mechanisms, then moves to a part shaped to meet the spline.
+- [03:58](https://www.youtube.com/watch?v=G8TKJH7o5Fs&t=238s) Cogley compares the original attachment and the new one by hand, rather than claiming a measured breaking force.
+- [06:00](https://www.youtube.com/watch?v=G8TKJH7o5Fs&t=360s) Cogley finds that the housing and mount change how loud the servo sounds. The episode calls the original noise test inconclusive.
+
+## Patterns
+
+- [Test and verdict](/patterns/test-and-verdict) at [06:00](https://www.youtube.com/watch?v=G8TKJH7o5Fs&t=360s): The bench comparison yields a limit on the verdict: the surrounding mechanism affects the noise, so the bare servo result is not the whole answer.
+
+## What to borrow
+
+Show the reader what your measuring setup could not separate. An inconclusive ranking can still surface a better question to test.

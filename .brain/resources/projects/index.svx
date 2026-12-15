@@ -1,0 +1,16 @@
+---
+title: "Projects"
+preview:
+  kind: "Projects"
+  art: "/art/walking-eye-light.webp"
+  theme: "ink"
+  detail: "Weird Robots builds and ideas, from a cardboard eyebrow to a six-axis arm."
+---
+
+My <picture class="ink notebook-spot"><source media="screen and (prefers-color-scheme: dark)" srcset="/art/walking-eye-dark.webp"><img src="/art/walking-eye-light.webp" width="1536" height="1024" alt="A skeptical eyeball strides along on cardboard legs with brass knees."></picture>[Weird Robots](/studio) notebook. Right now I'm figuring out how to make a ping-pong ball look at me.
+
+- [PAROL6](/projects/parol6) <span class="project-badge">Building</span>
+- [Animatronic eyeball](/projects/eyeball) <span class="project-badge">Active</span>
+- [Moth Concierge](/projects/moth-concierge) <span class="project-badge">Animation study</span>
+- [Skill tree](/skills) <span class="project-badge">Active</span>
+- [Idea board](/projects/ideas) <span class="project-badge">Evaluating</span>

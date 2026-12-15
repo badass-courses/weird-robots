@@ -1,0 +1,24 @@
+---
+title: "From CAD to a prosthetic arm prototype: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/mahdidesigns/breakdown) · [Watch the video](https://www.youtube.com/watch?v=CIqzeBxkRws)
+
+Mahdi Designs revisits a printed prosthetic arm built as a university project, from finger geometry to bench demonstrations.
+
+## Build and payoff
+
+- [08:02](https://www.youtube.com/watch?v=CIqzeBxkRws&t=482s) The maker explains starting with limited manufacturing experience and looking to an existing open project for inspiration.
+- [09:59](https://www.youtube.com/watch?v=CIqzeBxkRws&t=599s) The CAD walkthrough starts with small finger parts and the paths for the artificial tendons.
+- [14:36](https://www.youtube.com/watch?v=CIqzeBxkRws&t=876s) The maker shows the simplified wrist, including the opening the tendon lines pass through.
+- [27:56](https://www.youtube.com/watch?v=CIqzeBxkRws&t=1676s) The maker describes what the prototype could grasp and distinguishes holding a pen from writing with it.
+- [30:42](https://www.youtube.com/watch?v=CIqzeBxkRws&t=1842s) The maker calls it a prototype and says the project did not reach fitting it to a person.
+
+## Patterns
+
+[Learning in public](/patterns/learning-in-public) · [27:56](https://www.youtube.com/watch?v=CIqzeBxkRws&t=1676s). Mahdi Designs separates a prototype’s ability to grip an object from the dexterity another task would require.
+
+## What to borrow
+
+Describe the smallest task a prototype completed and the next one it did not demonstrate. A successful grasp is not the same as a usable writing motion.

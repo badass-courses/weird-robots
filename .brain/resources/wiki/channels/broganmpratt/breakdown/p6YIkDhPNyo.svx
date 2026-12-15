@@ -1,0 +1,24 @@
+---
+title: "Building, calibrating and training an SO-101 arm pair"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/broganmpratt/breakdown) · [Watch the video](https://www.youtube.com/watch?v=p6YIkDhPNyo)
+
+Brogan M. Pratt puts together an SO-101 leader and follower setup, records a box-placement task and tests what the trained arm can pick up.
+
+## Build and payoff
+
+- [18:35](https://www.youtube.com/watch?v=p6YIkDhPNyo&t=1115s) Pratt starts assembling the motor base and separates the hardware for the job.
+- [01:17:38](https://www.youtube.com/watch?v=p6YIkDhPNyo&t=4658s) Pratt explains that calibration teaches each arm its physical start and stop positions.
+- [02:08:15](https://www.youtube.com/watch?v=p6YIkDhPNyo&t=7695s) Pratt starts recording demonstrations and resets the setup between attempts.
+- [02:22:27](https://www.youtube.com/watch?v=p6YIkDhPNyo&t=8547s) Pratt moves from the recorded data to running training.
+- [02:32:36](https://www.youtube.com/watch?v=p6YIkDhPNyo&t=9156s) Pratt tests an object in a different position, then compares it with the original position.
+
+## Patterns
+
+[Learning in public](/patterns/learning-in-public) ([02:32:36](https://www.youtube.com/watch?v=p6YIkDhPNyo&t=9156s)). The tutorial leaves in a failed pickup after moving the object and compares it with pickup at the original position.
+
+## What to borrow
+
+Include a test that changes one thing after training. A failed pickup from a new position tells the viewer something that repeating the original setup cannot.

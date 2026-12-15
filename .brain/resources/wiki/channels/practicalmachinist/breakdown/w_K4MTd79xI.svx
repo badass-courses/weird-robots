@@ -1,0 +1,23 @@
+---
+title: "Learning five-axis machining at Clear Irons: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/practicalmachinist/breakdown) · [Watch the video](https://www.youtube.com/watch?v=w_K4MTd79xI)
+
+Practical Machinist tours a prototype shop and asks how a machinist learned five-axis work. The tour uses a sculptural part to make the learning story specific.
+
+## Build and payoff
+
+- [02:54](https://www.youtube.com/watch?v=w_K4MTd79xI&t=174s) The host asks how the machinist went from self-taught three-axis work to five-axis machining.
+- [03:23](https://www.youtube.com/watch?v=w_K4MTd79xI&t=203s) The shop explains how small prototype molds and their finish requirements fit into the decision to add a machine.
+- [04:21](https://www.youtube.com/watch?v=w_K4MTd79xI&t=261s) The machinist shows a tool chart that holds cases with magnets and says the system was adopted on other machines.
+- [04:51](https://www.youtube.com/watch?v=w_K4MTd79xI&t=291s) The host uses a curved sample part to ask how it was held and what it taught the machinist.
+
+## Patterns
+
+[An insider’s industry voice](/patterns/industry-voice) · [04:51](https://www.youtube.com/watch?v=w_K4MTd79xI&t=291s). A sample part gives a working machinist a specific question to answer about workholding and learning the process.
+
+## What to borrow
+
+Put a demanding sample part in the interviewer’s hands. Ask about the cut or setup that is hard to infer from the finished part.

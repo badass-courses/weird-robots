@@ -1,0 +1,25 @@
+---
+title: "Trying to turn synthesis gas into liquid fuel: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/hyperspacepirate/breakdown) · [Watch: DIY Synthetic Fuel Part II - The Fischer Tropsch Reactor](https://www.youtube.com/watch?v=jRKbjT8AoJw)
+
+Published Oct 31, 2026 · 294,156 views on Nov 27, 2026 · 1,319 seconds.
+
+Hyperspace Pirate follows the gas-making installment with a reactor experiment and reports a small liquid yield.
+
+## Build and payoff
+
+- [00:14](https://www.youtube.com/watch?v=jRKbjT8AoJw&t=14s) The maker recalls producing and storing gas in the previous episode, then names conversion into hydrocarbons as the new job.
+- [19:00](https://www.youtube.com/watch?v=jRKbjT8AoJw&t=1140s) After disappointing runs, the maker discusses moisture as a suspected reason the catalyst did not behave as expected.
+- [20:32](https://www.youtube.com/watch?v=jRKbjT8AoJw&t=1232s) The liquid trap contains a sample that appears to separate into layers. The maker offers a guess at the composition, not a laboratory identification.
+- [21:13](https://www.youtube.com/watch?v=jRKbjT8AoJw&t=1273s) The maker reports about 7 mL of fuel and calls that a poor yield for the work and feed gas involved.
+
+## Patterns
+
+[Recap in the first minute](/patterns/recap-first-minute) · [00:14](https://www.youtube.com/watch?v=jRKbjT8AoJw&t=14s): Hyperspace Pirate recalls producing and storing the intermediate in the prior episode before naming liquid conversion as this episode's job.
+
+## What to borrow
+
+Keep the yield and the uncertainty in the closing shot. A liquid sample answers a narrower question than whether the process is worth repeating.

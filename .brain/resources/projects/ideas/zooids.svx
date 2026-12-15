@@ -1,0 +1,63 @@
+---
+title: "Zooids (SwarmUI)"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Stanford Shape Lab’s 26 mm tabletop swarm robots — differential drive, capacitive touch, and 3,000 Hz structured-light optical tracking."
+---
+
+Status: <span class="project-badge">Tier 2–3 · Micro-swarm + optics</span> · Evaluating · Custom micro-PCB + overhead optical tracker · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/zooids-dark.svg" width="880" height="360"><img src="/ideas/blueprints/zooids.svg" alt="Two-panel schematic of Stanford Zooids: Panel A overhead 3,000 Hz TI DLP LightCrafter projecting gray-coded patterns onto 26 mm wheeled pucks; Panel B HRVO reciprocal velocity-obstacle dodging + capacitive touch." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Stanford Zooids: Panel A overhead 3,000 Hz TI DLP LightCrafter projecting gray-coded patterns onto 26 mm wheeled pucks; Panel B HRVO reciprocal velocity-obstacle dodging + capacitive touch.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/zooids.jpg" alt="Exploded hardware view of a 26 mm Zooid tabletop swarm robot" width="960" height="850" loading="lazy"><figcaption>Exploded hardware architecture of a single Zooid robot (diagram: ShapeLab/SwarmUI, CC-BY-SA-4.0)</figcaption></figure>
+
+<video-player provider="youtube" video-id="ZVdAfDMP3m0" title="Zooids: Building Blocks for Swarm User Interfaces"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=ZVdAfDMP3m0) · Mathieu Le Goc / Stanford Shape Lab demo
+
+Zooids is Stanford Shape Lab’s open-source platform for **Swarm User Interfaces**: dozens of `26 mm`, `12 g` wheeled micro-robots that scurry across a desk to form living physical charts, moving handles, and tactile displays you can grab and push back with your hands. It fills the swarm-robotics gap on the [Idea board](/projects/ideas) with a totally different question than single-robot builds: how do you sense, coordinate, and interact with twenty tiny bodies at once?
+
+## Degrees of freedom and the core physics
+
+Each individual Zooid is a **2-wheel differential-drive robot** — 2 motor inputs moving a body across **3 planar [DOF](/glossary/dof)** (`x`, `y`, and heading `θ`). Like a car, it is nonholonomic: it cannot slide sideways without turning first.
+
+Across `N` robots, the collective has `3N` planar degrees of freedom, and the real design genius lives in three architectural choices that make `N = 20+` practical:
+
+- **Move the expensive sensing off the robot.** Putting a camera or LiDAR on twenty coin-sized robots is impossible. Instead, an overhead **3,000 Hz TI DLP LightCrafter** projects gray-coded structured light patterns onto the desk, and tiny photodiodes on top of each Zooid decode its own `(x, y)` coordinates independently at high speed.
+- **Bidirectional touch closes the human loop.** A flexible capacitive touch electrode lets the swarm feel when a person picks up or drags one robot — turning the swarm from a one-way display into a two-way physical interface.
+- **Collision avoidance lives in velocity space.** Rather than freezing whenever two robots cross paths, the server supports **HRVO** (Hybrid Reciprocal Velocity Obstacles) alongside PID position control so neighboring robots smoothly steer around each other on the fly.
+
+## From cardboard to the full build
+
+Jumping straight into `26 mm` micro-PCBs and a `3,000 Hz` DLP projector hides the core swarm ideas under fine-pitch soldering and optical setup. This proposed progression teaches the whole architecture on cheap desk parts first:
+
+1. **Paper-puck and dot-grid choreography:** Cut 6–10 numbered cardboard disks (`40 mm` wide) with arrows drawn for heading. Move them one discrete turn at a time toward target goals on a grid, discovering firsthand why naive straight-line paths deadlock in the middle and why reciprocal dodging works.
+2. **Oversized 1-unit differential-drive puck:** Build one `~80 mm` cardboard-or-printed circular chassis with two standard N20 gearmotors, a caster nub, and a microcontroller. Feel wheel slip, differential turn radius, and minimum motor [deadband](/glossary/deadband) at comfortable bench scale.
+3. **Webcam + fiducial marker swap (low-fidelity optical tracking):** Mount an ordinary overhead webcam above the desk and stick printed ArUco tags onto 3–5 pucks. You get the exact same closed-loop `(x, y, θ)` tracking architecture as Zooids’ DLP projector at 30–60 Hz for a fraction of the cost and setup friction.
+4. **Live multi-agent HRVO and human drag test:** Stream target formations from a Python server to 3–5 pucks over radio (`NRF24L01+` or Wi-Fi), then pick one puck up with your hand and drop it elsewhere to watch the swarm re-route around the disturbance.
+5. **Miniaturized Zooid PCB + high-speed optical tracking:** Shrink the electronics down toward the `26 mm` reference PCB, add capacitive touch sensing, and evaluate whether high-speed structured light or a fast global-shutter overhead camera best fits the studio desk.
+
+## Foundational disciplines and AI leverage
+
+- **Mechanical:** Ultra-compact differential-drive packaging (`26 × 21 mm`, `12 g`), tire traction on smooth tabletops, and low-friction drag skids.
+- **Electrical and sensing:** Tiny 2-layer/4-layer mixed-signal PCBs, `100 mAh` LiPo management, `NRF24L01+` packet radio multiplexing, capacitive touch electrodes, and photodiode optical decoding.
+- **Control and multi-agent algorithms:** Four-layer software separation (`Application → Simulation → Server → Hardware`), PID trajectory tracking, and HRVO multi-robot collision avoidance.
+- **Where AI helps vs. where the bench wins:** LLMs are strong collaborators for implementing HRVO collision solvers, writing browser/Python swarm simulators, and designing physical UI behaviors. Only putting three real wheeled pucks on a real table exposes uneven floor friction, wheel-speed mismatches, radio packet drops, and battery charging tedium across a fleet.
+
+## Reference design, specs, and sources
+
+Checked Dec 6, 2026 from [ShapeLab/SwarmUI](https://github.com/ShapeLab/SwarmUI) (**CC-BY-SA-4.0**, 1,572 stars, 247 forks, last push May 17, 2023; Stanford Shape Lab, [shape.stanford.edu/research/swarm](http://shape.stanford.edu/research/swarm/)).
+
+- **Robot hardware:** **26 mm diameter × 21 mm height**, **~12 g**, 2 motor-driven wheels, **100 mAh LiPo** battery, `NRF24L01+` 2.4 GHz radio, flexible capacitive touch electrode, top photodiodes.
+- **Tracking hardware:** High-frame-rate (**3,000 Hz**) Texas Instruments `DLP LightCrafter` projector projecting gray-coded patterns onto a flat tabletop.
+- **Software stack:** Modular four-layer stack (`Application`, `Simulation`, `Server`, `Hardware`) supporting both PID position control and HRVO collision avoidance over network sockets.
+- **Reported cost:** Not recorded as a single BOM total in the repo; the `DLP LightCrafter` projector and custom micro-PCB assembly dominate total budget.
+- **Tradeoffs:** The repository has not been updated since May 2023, the DLP LightCrafter tracking rig is expensive and lighting-sensitive compared to modern global-shutter camera tracking, and charging/maintaining a dozen `100 mAh` micro-bots becomes a real operational chore.
+
+## Graph connections
+
+- **Decentralized swarm sibling:** Compare Zooids’ centralized overhead tracking and high-speed wheels against [Kilobot](/projects/ideas/kilobot)’s zero-overhead-camera, $14 vibration-motor swarm.
+- **Airborne & modular swarm siblings:** See 3D flying swarms in [Crazyflie](/projects/ideas/crazyflie) and physically latching modules in [Dtto](/projects/ideas/dtto).
+- **[Weird Robots](/studio)** — Could a few little robots on a table act like one creature? See [Parametric learning](/parametric-learning) for how to scale a first attempt down to the desk.
+- **Maker patterns:** Starting with a webcam-tracked 3-puck cardboard test before shrinking to 26 mm fits [smaller machine first](/patterns/smaller-machine-first), [prove one part](/patterns/prove-one-part), and [opening result](/patterns/opening-result) — compare the playful interactive hardware demos of [Robert Skinner](/channels/robert-skinner) and [InsideAI](/channels/weareinsideai).

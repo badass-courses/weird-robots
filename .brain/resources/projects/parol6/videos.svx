@@ -1,0 +1,21 @@
+---
+title: "Milestone videos"
+---
+
+Each milestone ends in one video. The video is the reflection and the assessment: if Joel can explain a step to camera, he understands it.
+
+The [print timelapses](/projects/parol6/timelapses) are separate: each one is a print plate sped up, linked from the milestone its parts belong to.
+
+| Milestone                                       | Video                      | Status  |
+| ----------------------------------------------- | -------------------------- | ------- |
+| [M1. Bench it](/projects/parol6/m1-bench-it)               | [M1 video](/projects/parol6/video-m1) | Planned |
+| [M2. One joint end to end](/projects/parol6/m2-one-joint)  | [M2 video](/projects/parol6/video-m2) | Planned |
+| [M3. The whole arm moves](/projects/parol6/m3-whole-arm)   | [M3 video](/projects/parol6/video-m3) | Planned |
+| [M4. Pick and place](/projects/parol6/m4-pick-and-place)   | [M4 video](/projects/parol6/video-m4) | Planned |
+| [M5. Touch the skiff](/projects/parol6/m5-touch-the-skiff) | [M5 video](/projects/parol6/video-m5) | Planned |
+| [M6. Patch a cable](/projects/parol6/m6-patch-a-cable)     | [M6 video](/projects/parol6/video-m6) | Planned |
+| [M7. Play it](/projects/parol6/m7-play-it)                 | [M7 video](/projects/parol6/video-m7) | Planned |
+
+## Terms
+
+- **milestone video**: the one published video that closes a milestone.

@@ -1,0 +1,12 @@
+---
+title: "Zeroing"
+research: false
+---
+
+Zeroing means commanding an unattached servo shaft to center (`1500 µs` [PWM pulse width](/glossary/pwm-pulse-width)) before seating the horn perpendicular on the spline.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/napkin-zeroing-dark.webp"><img src="/eyeball/napkin-zeroing-light.webp" alt="Three views show a bare shaft centered at 1500 µs, a horn lined up with the center mark, and the screw holding the horn in place." width="1536" height="1024" loading="lazy"></picture><figcaption>Center the shaft first. Then line the horn up with the mark and tighten the screw.</figcaption></figure>
+
+## Why it matters on the bench
+
+If you screw a servo horn onto an eyeball rig while the shaft is sitting at an unknown angle, the first power-on command can slam the linkage straight into a hard stop before your [software endstops](/glossary/software-endstop) even help. Centering the bare shaft first keeps mechanical travel symmetrical in both directions, lets you spot linkage [backlash](/glossary/backlash) cleanly at neutral, and gives [deadband](/glossary/deadband) tuning a repeatable home position. Step one of [Class 2: First powered single eye](/projects/eyeball/class-2-alpha-1).

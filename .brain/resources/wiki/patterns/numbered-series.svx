@@ -1,0 +1,29 @@
+---
+title: "11. LONG NUMBERED SERIES"
+---
+
+<!-- pattern-confidence: numbered-series -->
+
+**Context.** A [series arc with stakes](/patterns/series-arc) keeps a build’s goal in view. A number tells the reader where an installment sits in the build.
+
+❖ ❖ ❖
+
+**Several videos about the same project can be hard to distinguish when the titles do not show their order.**
+
+Sea 2 Shed uses Parts 1, 2 and 3 for the same mill. Blondihacks puts two distinct locomotive jobs in consecutive numbered titles. Hyperspace Pirate uses part numbers for separate jobs in the same cryocooler build.
+
+## Evidence
+
+<!-- pattern-evidence: numbered-series -->
+
+**Therefore:** Repeat the project name across the installments and give each installment its part number. Add the name of the job when the title can identify one.
+
+❖ ❖ ❖
+
+**Smaller patterns.** Use [one milestone per episode](/patterns/one-milestone-per-episode) to give the installment its own point. [Numbered build mailbag](/patterns/numbered-build-mailbag) is a separate hypothesis.
+
+In the Nov 23 pass, [Blondihacks](/channels/blondihacks) was at Part 110 and pulled about 90K an episode. [Hyperspace Pirate](/channels/hyperspacepirate)’s Part I/II arcs pulled about 300K each.
+
+## One milestone per episode
+
+[Read the full pattern and evidence](/patterns/one-milestone-per-episode). See [Sea 2 Shed’s Part 3](/channels/sea2shed/breakdown#cnc-mill-build) for the named spindle and servo installation.

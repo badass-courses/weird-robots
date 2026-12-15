@@ -1,0 +1,9 @@
+---
+title: "Breakout"
+---
+
+A breakout is an upload that reaches 20× or more of its channel’s subscriber count in this [method](/method).
+
+## Why it matters in research
+
+While any 3× [outlier](/glossary/outlier) is worth opening, a breakout [subs-to-views multiple](/glossary/subs-to-views-multiple) shows a topic, title, or build premise that reached well beyond the creator’s regular viewers. In the [maker overview](/maker), checking whether subscriber growth continued after a breakout separates a repeatable direction from a one-off spike.

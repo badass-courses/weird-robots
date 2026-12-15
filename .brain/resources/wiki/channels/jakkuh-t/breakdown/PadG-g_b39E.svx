@@ -1,0 +1,26 @@
+---
+title: "Adding wired Wi-Fi access points to a house: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/jakkuh-t/breakdown) · [I wish I did this sooner…](https://www.youtube.com/watch?v=PadG-g_b39E)
+
+Jakkuh T replaces reliance on a single attic access point with new cable runs and access points in the house.
+
+Published Nov 25, 2026 · 24:17 · 792,162 views (YouTube, Nov 27, 2026).
+
+## Build and payoff
+
+- [00:52](https://www.youtube.com/watch?v=PadG-g_b39E&t=52s) The maker shows the starting arrangement: one attic access point serving the whole house.
+- [06:58](https://www.youtube.com/watch?v=PadG-g_b39E&t=418s) The mounting location is adjusted so the access point can fasten into wood rather than rely on drywall anchors.
+- [10:39](https://www.youtube.com/watch?v=PadG-g_b39E&t=639s) The team pulls multiple cables to serve the planned locations.
+- [13:54](https://www.youtube.com/watch?v=PadG-g_b39E&t=834s) The maker returns to a spot where they had previously tested Wi-Fi speed.
+- [23:35](https://www.youtube.com/watch?v=PadG-g_b39E&t=1415s) The maker reports finding that the bedroom and kitchen access points were on the same channel.
+
+## Patterns
+
+[Constraint at the cut](/patterns/constraint-at-the-cut). At [06:58](https://www.youtube.com/watch?v=PadG-g_b39E&t=418s) the fastening surface determines where the access point goes, so the placement is not just a dot on a coverage plan.
+
+## What to borrow
+
+Mark test locations before changing the installation, and say when a configuration discovery limits the comparison.

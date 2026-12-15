@@ -1,0 +1,26 @@
+---
+title: "An undershooter for pickleballs: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/broganmpratt/breakdown) · [My BIOBUZZ Undershooter Prototype (Design, Tests & CAD)](https://www.youtube.com/watch?v=1hN3cKHTlFI)
+
+Published Nov 15, 2026 · 20,045 views as of Nov 27, 2026 · 11:32 runtime.
+
+Brogan Pratt prototypes a flywheel launcher for the BIOBUZZ robotics game and compares the ball paths produced by shooting over and under the wheel.
+
+## Build and payoff
+
+- [01:00](https://www.youtube.com/watch?v=1hN3cKHTlFI&t=60s) Pratt walks through the ball pickup and launch design.
+- [04:20](https://www.youtube.com/watch?v=1hN3cKHTlFI&t=260s) The diagram puts the two layouts side by side and traces the different directions of spin.
+- [06:26](https://www.youtube.com/watch?v=1hN3cKHTlFI&t=386s) Pratt cautions that the hand-fed shots are not perfectly accurate.
+- [06:43](https://www.youtube.com/watch?v=1hN3cKHTlFI&t=403s) A side view gives the viewer a better look at how the ball drops with forward spin.
+- [09:11](https://www.youtube.com/watch?v=1hN3cKHTlFI&t=551s) Pratt returns to the CAD sketch and points out where the guide could give the ball more contact.
+
+## Patterns
+
+[Finding the limit](/patterns/find-the-limit) · [06:26](https://www.youtube.com/watch?v=1hN3cKHTlFI&t=386s). The comparison includes hand-fed shots and explicitly qualifies what the test can establish.
+
+## What to borrow
+
+Film both trajectories from the same side, then explain which parts of the comparison the test setup does not control.

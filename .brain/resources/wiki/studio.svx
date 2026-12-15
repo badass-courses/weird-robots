@@ -1,0 +1,110 @@
+---
+title: "Weird Robots"
+research: false
+preview:
+  kind: "Studio"
+  art: "/art/side-eye-light.webp"
+  detail: "Can I get a ping-pong ball to give me the side-eye?"
+---
+
+I want to make an [eyeball](/projects/eyeball) that looks over at me, waits just a little too long, then looks away.
+
+How long is “just a little too long”?
+
+<figure class="idea-photo notebook-study"><picture><img src="/art/eye-rig.webp" width="1536" height="1024" alt="Concept model of a ping-pong ball in a folded cardboard stand. The pupil points left. One black paper eyebrow pivots on a brass fastener."></picture><figcaption>My target expression. A concept render for now. I want to see how little of this I actually have to build.</figcaption></figure>
+
+I studied animation for years. I spent over a decade working as a 3D modeler and animator doing accident reconstruction and aviation training and simulation. I know my way around a timeline.
+
+I've got *The Illusion of Life* and Richard Williams’ *The Animator’s Survival Kit*. I don't think I'm particularly good at character animation. I love it anyway.
+
+I'd like to get better at that. And now I want the damn thing sitting on my desk, looking at me.
+
+## First I have to make an eyebrow move
+
+I'm starting from scratch with the mechanics and electronics. I bought a ridiculous kit for prototyping with cardboard and the first thing I'm going to do is [cut up a cereal box](/projects/eyeball/four-bar-linkage).
+
+Four strips of card, four brass fasteners. Turn one strip and the eyebrow goes up. Now I can stop my hand, wait a beat and keep turning. I can play with the timing before I know how to wire a motor.
+
+I spent fifteen years designing ways for people to learn software. This time I wrote [six sessions](/projects/eyeball) for myself. These are the notes I want open on the bench. Where does that pin go? What did I think would happen? Where did the thing actually get stuck?
+
+## What I want to get on camera
+
+I love watching Adam Savage work out how he's going to make something. Somewhere between MythBusters and the [quiet shop videos](/maker) is the sort of thing I'd like to make.
+
+I want the camera running the first time I turn the crank. Once I know what happens I can't go back and get that shot.
+
+I've been collecting clips about making things and putting them on [YouTube](https://www.youtube.com/@JoelHooks). This one is from Colin and Samir's episode with Max Joseph, [The Price of Making Art on YouTube](https://www.youtube.com/watch?v=IeNjttIZtzo).
+
+<video-player provider="mux" video-id="IT7zSye02cbScV6900T700585sEbjSdo01l41OzTJ32AXZI" title="Max Joseph: You need time, not money, to make something great" poster-time="18" caption-id="TcvKQi6GqKHv4kH6im5eI2W00f02Mxv02YfceKUs9t15pMqkqG39ddnrQ" caption-language="en" caption-label="English"></video-player>
+
+[Watch clip (MP4)](https://stream.mux.com/IT7zSye02cbScV6900T700585sEbjSdo01l41OzTJ32AXZI/highest.mp4)
+
+And Aziz Ansari on Frank Ocean:
+
+<video-player provider="mux" video-id="BUXuDBpFVeZgQPRim02p00THiv3EGaK01II00KnjoddLPSE" title="Aziz Ansari on Frank Ocean making less money" poster-time="15" caption-id="k2D5x6rdOCtTSgPa5qTxACTlpCYvlRDO01L6YQpvsoZAr8rdfAO54pw" caption-language="en" caption-label="English"></video-player>
+
+[Watch clip (MP4)](https://stream.mux.com/BUXuDBpFVeZgQPRim02p00THiv3EGaK01II00KnjoddLPSE/highest.mp4)
+
+Theo talks about [thinking bigger](https://www.youtube.com/watch?v=WBT-z_-OPhw):
+
+<video-player provider="mux" video-id="u4V4uftUJf2omMMaCbj00QGVfpGLBb01HHc4f7601Zt1dY" title="Theo: Push until you hit the wall" poster-time="12" caption-id="2IhpINnr01N1cBqX6oKSzCxdSOck826Dyqq1kq2zsqITjEe91rW1uOw" caption-language="en" caption-label="English"></video-player>
+
+[Watch clip (MP4)](https://stream.mux.com/u4V4uftUJf2omMMaCbj00QGVfpGLBb01HHc4f7601Zt1dY/highest.mp4)
+
+Marques Brownlee is really doing it, and you can see it in [his studio build](https://www.youtube.com/watch?v=-Cd_JmKG1SM):
+
+<video-player provider="mux" video-id="qumZ01s101luhA86fppVvaqdiANqFKJ9fe19yZByzEMMg" title="Marques Brownlee: Building the dream video studio" poster-time="16" caption-id="nvJryH7lfT6NpBp79EA2DKSl5YRUGkgyvDrMuCbDgWXKQ00z01i2rNLQ" caption-language="en" caption-label="English"></video-player>
+
+[Watch clip (MP4)](https://stream.mux.com/qumZ01s101luhA86fppVvaqdiANqFKJ9fe19yZByzEMMg/highest.mp4)
+
+## What would I do with a bigger shop?
+
+One idea I keep coming back to is a tiny automated factory. I want to build the machines that make the parts, too.
+
+**Desk (50–150 sq ft).** A standard outlet, quiet, low-mess. 3D printer, soldering station, bench power supply, and an always-ready camera and mic. This is where I’m starting.
+
+**Garage (400–800 sq ft).** Dedicated circuits, shop air, fume and chip extraction, wet mess okay. Benchtop CNC mill, wire EDM tank, injection molder, pick-and-place bench, fixed shop cameras.
+
+**Flex (3,000–6,000 sq ft).** Three-phase power, hard-plumbed air, fume hoods, open test floor, permanent overhead lighting. Multi-station assembly lines, fenced robot cells, filming bays beside live stations.
+
+I don't have a garage for this, and commercial leases are weird. Jumping straight into a flex space is the riskiest option because it's bigger, but it also leaves the most room to grow. If you're signing a five-year lease, you don't want to sign something too small. Better to have ample space than be crowded.
+
+Ultimately Weird Robots needs a prototyping lab with "stations" and plenty of room for the studio side. Not sure yet what's essential versus nice to have. Plenty of padding, physical white space.
+
+The [skill tree](/skills) maps every build to the rung it needs, using [parametric learning](/parametric-learning) to solve each build around the space and gear already on the bench.
+
+## Opportunities for artist collaboration
+
+Weird Robots can run artist residencies, with the media side built in.
+
+We'd bring in friends and people from our developer network: creative people, artists, musicians. Put them up in Portland, an Airbnb or whatever, give them access to the shop, and build exhibit-level projects together.
+
+We document the build as a story, collaborate across media, and everybody gets paid. What the end looks like and how we involve other people is wide open.
+
+I'm the continuous thread. Somebody has to persist and do this for the long term, and that's something I'm good at. I love the edutainment side of it. I have time.
+
+## Animatronics is the arc
+
+I'm building a [6-axis arm](/projects/parol6). Then an animatronics channel gave me a huge light-bulb moment.
+
+I want to start with [one eye that can turn](/projects/eyeball/hand-driven-eye) and [one lid that can blink](/projects/eyeball/blinking-lid). For now those are two separate ping-pong balls.
+
+Then it works its way up, piece by piece, all the way to Chuck E. Cheese. But weird.
+
+I want to make interactive robot creatures powered by AI. Multiplayer, weird and fun.
+
+Miller would love it.
+
+## Inspo
+
+<video-player provider="youtube" video-id="IeNjttIZtzo" title="The Price of Making Art on YouTube" loading="lazy"></video-player>
+
+[The Price of Making Art on YouTube](https://www.youtube.com/watch?v=IeNjttIZtzo)
+
+<video-player provider="youtube" video-id="-Cd_JmKG1SM" title="I've Been Keeping This A Secret" loading="lazy"></video-player>
+
+[I've Been Keeping This A Secret](https://www.youtube.com/watch?v=-Cd_JmKG1SM)
+
+<video-player provider="youtube" video-id="WBT-z_-OPhw" title="It's time to go bigger" loading="lazy"></video-player>
+
+[It's time to go bigger](https://www.youtube.com/watch?v=WBT-z_-OPhw)

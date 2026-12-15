@@ -1,0 +1,26 @@
+---
+title: "CNC mill part 1: base and column: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/sea2shed/breakdown) · [Watch on YouTube: Building a CNC Milling Machine From Scratch | Part 1](https://www.youtube.com/watch?v=lFhifZHkn7Q)
+
+Sea 2 Shed starts a scratch-built CNC mill by fabricating the base and column, leaving mounting and rail work for a later episode.
+
+Runtime: 20:32. Views: 71,001 (Nov 24, 2026).
+
+## Build and payoff
+
+- [00:14](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=14s) The maker states the uncertainty of taking on the whole build; the first work is limited to the base.
+- [00:58](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=58s) Sea 2 Shed starts the weld-up after leaving the rest of the CAD unfinished.
+- [11:03](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=663s) With welding complete on the base, the maker lets it cool before machining the surfaces and starts work on the column.
+- [16:59](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=1019s) Sea 2 Shed plans internal stiffeners for the column section and explains why they are going inside.
+- [19:46](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=1186s) The closing list includes machining the faces and fitting linear rails. A stand and casters are also still to come.
+
+## Patterns
+
+- [Say what's next](/patterns/whats-next) at [19:46](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=1186s): Sea 2 Shed closes by identifying the faces still to machine and the linear rails still to fit.
+
+## What to borrow
+
+End the first installment at a recognizable assembly, then point to the unfinished surfaces the next installment will pick up.

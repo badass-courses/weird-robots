@@ -1,0 +1,33 @@
+---
+title: "Jubilee3D"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "UW Machine Agency open-source CoreXY automatic toolchanging gantry (~$1,350 base BOM) for multi-process desktop automation."
+---
+
+Status: <span class="project-badge">Tier 3 · Shop machine</span> · Shortlisted · Machined aluminum + extrusion + linear rails · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/jubilee3d-dark.svg" width="880" height="360"><img src="/ideas/blueprints/jubilee3d.svg" alt="Two-panel schematic of UW Machine Agency Jubilee3D: Panel A CoreXY motion bed with 409 mm horizontal tool-rack bar; Panel B enlarged 3-ball / 3-V-groove Maxwell kinematic coupling constraining 6 DOF exactly." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of UW Machine Agency Jubilee3D: Panel A CoreXY motion bed with 409 mm horizontal tool-rack bar; Panel B enlarged 3-ball / 3-V-groove Maxwell kinematic coupling constraining 6 DOF exactly.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/jubilee.jpg" alt="Jubilee3D open-source automatic toolchanging motion platform" width="960" height="540" loading="lazy"><figcaption>Jubilee kinematic toolchanger gantry (frame: Sonya Vasquez / Machine Agency)</figcaption></figure>
+
+<video-player provider="youtube" video-id="7jGilt5ijQo" title="Jubilee CAD File Release and Toolchanging Update"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=7jGilt5ijQo) · Toolchanging walkthrough (4:44) · Also see [Machine Agency 30 s overview](https://www.youtube.com/watch?v=TfB29j_LmQw)
+
+An open-source, extensible CoreXY **automatic toolchanging gantry** developed at the University of Washington’s Machine Agency, engineered to swap arbitrary non-loadbearing tools (dispensers, vacuum nozzles, cameras, grippers, probes, extruders) mid-job over a single kinematically coupled bed.
+
+- **Sources:** [machineagency/jubilee](https://github.com/machineagency/jubilee) (630 stars, 126 forks, SolidWorks + STEP + assembly PDFs), [machineagency/science-jubilee](https://github.com/machineagency/science-jubilee) (MIT, Python control API, pushed Apr 23, 2026), and [jubilee3d.com](https://jubilee3d.com/).
+- **Cost & specs:** Roughly **~$1,350 base BOM** (excluding custom tools) for a **300 × 300 × 300 mm** work envelope, **409 mm** horizontal tool-rack bar, E3D-compatible kinematic lock toolplates, 3-point auto-tramming bed, and Duet G-code / Python control.
+- **Why it stands out:** Teaches CoreXY motion, kinematic coupling, and multi-process automation on one bed — pick a component with tool 1, dispense paste or glue with tool 2, inspect alignment with a camera on tool 3.
+- **Tradeoffs:** Designed for non-loadbearing automation (not heavy milling forces); custom end-effector tools and calibration scripts still require DIY fabrication and tuning.
+
+## Degrees of freedom and bench progression
+
+CoreXY couples two stationary belts for low-mass `X/Y` motion over a 3-point auto-tramming `Z` bed, while a **Maxwell kinematic coupling** (3 balls seating into 3 V-grooves) constrains all 6 rigid-body [DOF](/glossary/dof) with exact repeatability every time a tool docks. Test a 3-ball / 3-groove kinematic coupling in 3D-printed plastic or wooden dowels by hand first to feel why six exact contact points repeat without jamming.
+
+## Graph connections
+
+- **Automation & cell siblings:** Connects directly to [Feeders, conveyors & Botrail](/projects/ideas/feeders-conveyors-botrail), [Annin Robotics AR4](/projects/ideas/annin-ar4), [Opulo LumenPnP v4](/projects/ideas/lumenpnp), and vacuum tooling in [Programmable Air](/projects/ideas/programmable-air).
+- **Skill tree:** Anchors `industrial-cell-arms` on [Skill tree](/skills).

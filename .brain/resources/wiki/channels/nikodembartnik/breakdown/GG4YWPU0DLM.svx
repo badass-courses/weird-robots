@@ -1,0 +1,25 @@
+---
+title: "Rebuilding an outdoor weather station after 500 days: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/nikodembartnik/breakdown) · [Watch: I left my 3D-printed weather station outside for 500 days. Let’s look inside](https://www.youtube.com/watch?v=GG4YWPU0DLM)
+
+Published Aug 12, 2026 · 10,582 views on Nov 27, 2026 · 912 seconds.
+
+Nikodem Bartnik opens a weather station after more than 500 days outdoors and rebuilds the parts that gave trouble.
+
+## Build and payoff
+
+- [01:06](https://www.youtube.com/watch?v=GG4YWPU0DLM&t=66s) The enclosure shows no visible sign of water inside, but some exposed sensor parts have rusted.
+- [02:33](https://www.youtube.com/watch?v=GG4YWPU0DLM&t=153s) The station uploads data when connected to a bench supply, directing the diagnosis to the battery rather than the controller.
+- [07:51](https://www.youtube.com/watch?v=GG4YWPU0DLM&t=471s) Bartnik tests the replacement charging module with the solar panel before returning the station outdoors.
+- [12:40](https://www.youtube.com/watch?v=GG4YWPU0DLM&t=760s) Bartnik reinstalls the weather station and attaches the solar panel.
+
+## Patterns
+
+[Redesign episode](/patterns/second-pass) · [00:14](https://www.youtube.com/watch?v=GG4YWPU0DLM&t=14s): Bartnik returns to the weather station from an earlier video and uses an inspection to decide what needs replacing.
+
+## What to borrow
+
+Start a repair sequel with an inspection of what survived as well as what failed. That gives each replacement a reason.

@@ -1,0 +1,24 @@
+---
+title: "Introducing the Coglet desktop robot: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/willcogley/breakdown) · [Watch the video](https://www.youtube.com/watch?v=k_1Paexlc_A)
+
+Will Cogley introduces Coglet, a printable desktop robot companion. This is a demonstration and campaign introduction, not a build guide.
+
+## Build and payoff
+
+- [00:18](https://www.youtube.com/watch?v=k_1Paexlc_A&t=18s) The robot’s scripted introduction separates what its two cameras are for: tracking and image recognition.
+- [00:25](https://www.youtube.com/watch?v=k_1Paexlc_A&t=25s) The demonstration gives the robot a written arithmetic problem and plays its spoken answer.
+- [00:43](https://www.youtube.com/watch?v=k_1Paexlc_A&t=43s) The video contrasts voices and personalities rather than describing expression only as a feature.
+- [00:50](https://www.youtube.com/watch?v=k_1Paexlc_A&t=50s) The maker shows the printable body and alternatives.
+- [00:57](https://www.youtube.com/watch?v=k_1Paexlc_A&t=57s) The campaign introduction distinguishes the planned preassembled, kit and electronics-only options.
+
+## Patterns
+
+[Product](/patterns/product): the product introduces itself through actions the viewer can see and hear. The closing describes campaign options, not shipping status.
+
+## What to borrow
+
+Pick one exchange that shows what the robot does. Save the list of kit options until after the demonstration.

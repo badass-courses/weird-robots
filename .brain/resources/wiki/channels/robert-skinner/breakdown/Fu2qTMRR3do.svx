@@ -1,0 +1,26 @@
+---
+title: "From a cardboard reflection demo to a moving display: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/robert-skinner/breakdown) · [Watch on YouTube: I Built a Hologram](https://www.youtube.com/watch?v=Fu2qTMRR3do)
+
+Robert Skinner builds a display that uses a reflected screen image to create the appearance of a floating object, then puts the effect in a moving frame.
+
+Runtime: 13:49.
+
+## Build and payoff
+
+- [00:37](https://www.youtube.com/watch?v=Fu2qTMRR3do&t=37s) Skinner starts with a clear sheet, a cardboard support and a video, isolating the reflection effect before building the larger display.
+- [05:51](https://www.youtube.com/watch?v=Fu2qTMRR3do&t=351s) The moving assembly uses a central sun gear and surrounding planet gears.
+- [08:46](https://www.youtube.com/watch?v=Fu2qTMRR3do&t=526s) A rotating tab holds the monitors while preserving a way to take them out later.
+- [11:33](https://www.youtube.com/watch?v=Fu2qTMRR3do&t=693s) Skinner explains that the acrylic screen moves in two directions.
+- [12:56](https://www.youtube.com/watch?v=Fu2qTMRR3do&t=776s) One payoff is a floating astronaut animation reflected above the monitors.
+
+## Patterns
+
+- [A smaller machine first](/patterns/smaller-machine-first) at [00:37](https://www.youtube.com/watch?v=Fu2qTMRR3do&t=37s): The cardboard box establishes the reflection effect with a clear sheet before the episode commits to the larger geared display.
+
+## What to borrow
+
+Show the smallest version that reproduces the effect first. Viewers can then tell what the larger mechanism adds and what the simple version already does.

@@ -1,0 +1,25 @@
+---
+title: "Three cutters on the same stock-removal job: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/donniehinske/breakdown) · [Watch: THREE Tools, ONE Winner](https://www.youtube.com/watch?v=iTp4RlU8nI0)
+
+Published Nov 6, 2026 · 78,667 views on Nov 27, 2026 · 551 seconds.
+
+Donnie Hinske compares three ways to remove the same amount of material on the subspindle side of a machine.
+
+## Build and payoff
+
+- [00:00](https://www.youtube.com/watch?v=iTp4RlU8nI0&t=0s) Hinske names the face mill, high-feed mill and end mill comparison and holds stock removal constant rather than using the original, dissimilar toolpaths.
+- [01:11](https://www.youtube.com/watch?v=iTp4RlU8nI0&t=71s) The face mill gets a different toolpath because Hinske does not use a high-feed strategy with it.
+- [03:16](https://www.youtube.com/watch?v=iTp4RlU8nI0&t=196s) Hinske labels the face mill as the slowest of the three and moves on to the high-feed mill.
+- [05:56](https://www.youtube.com/watch?v=iTp4RlU8nI0&t=356s) Hinske names the end mill the winner of this comparison. The final decision for the customer's machine is still open at the end.
+
+## Patterns
+
+[Test and verdict](/patterns/test-and-verdict) · [05:56](https://www.youtube.com/watch?v=iTp4RlU8nI0&t=356s): Hinske identifies the end mill as the winner of the equal-stock comparison and leaves the customer-machine choice open.
+
+## What to borrow
+
+Say what stays fixed in a comparison and what has to change with each option. Keep the bench winner separate from the deployment choice.

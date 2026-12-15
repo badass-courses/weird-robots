@@ -1,0 +1,53 @@
+---
+title: "Class 1: Cardboard and paper mechanics"
+---
+
+I'm making three things by hand. An eyebrow that goes up, an eye that turns and a lid that closes. Each gets its own little rig so I can play with the timing of one movement at a time.
+
+I only need the cereal box and basic supplies for the first one. The two ping-pong balls can wait.
+
+**[Start with the four strips and a spare](/projects/eyeball/four-bar-linkage)** · [Letter pack](https://weirdrobots.com/eyeball/first-build.pdf) · [A4 pack](https://weirdrobots.com/eyeball/first-build-a4.pdf). Page one is for cutting. Keep page two flat for measuring.
+
+## Three ways to move
+
+Follow the force from my fingers to the face. Which part stays still? Which part turns? When something catches, disconnect the last piece I added and try the movement again.
+
+<figure class="idea-photo"><picture class="ink"><source media="screen and (prefers-color-scheme: dark) and (max-width: 639.98px)" srcset="/eyeball/class-1-overview-mobile-dark.svg" width="420" height="876"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/class-1-overview-dark.svg" width="880" height="360"><source media="screen and (max-width: 639.98px)" srcset="/eyeball/class-1-overview-mobile.svg" width="420" height="876"><img src="/eyeball/class-1-overview.svg" alt="Three-panel Class 1 progression showing Session 1.1 flat four-bar linkage strips (100/30/90/70 mm) driving a swinging arm, Session 1.2 rear-steered Ø40 mm cardboard eyeball (±35° yaw), and Session 1.3 curved cardboard blinking lid sweeping 65° over a Ø40 mm ball" width="880" height="360" loading="lazy"></picture><figcaption>How Class 1 builds the real eye in card: a flat crank-rocker loop (1.1), a rear-steered eyeball (1.2), and a centered blinking lid (1.3).</figcaption></figure>
+
+| Session | Printable sheet (1:1 US Letter / A4) | What you build and prove |
+| --- | --- | --- |
+| **1.1** [Four-bar linkage](/projects/eyeball/four-bar-linkage) | Cut sheet and mat · [US Letter](https://weirdrobots.com/eyeball/first-build.pdf) · [A4](https://weirdrobots.com/eyeball/first-build-a4.pdf) | Four flat card strips on a shipping-box base; prove continuous `360°` crank rotation, measure the right arm's swing, and test what the `65 mm` swap strip does. |
+| **1.2** [Hand-driven eye](/projects/eyeball/hand-driven-eye) | Sheet 1: [US Letter (8.5×11)](https://weirdrobots.com/eyeball/cardboard-hand-eye.svg) · [A4](https://weirdrobots.com/eyeball/cardboard-hand-eye-a4.svg) | A `Ø40 mm` ping-pong ball on folded cheek shelves, turned by hand first. Add the straw and compare two holes. |
+| **1.3** [Blinking lid](/projects/eyeball/blinking-lid) | Sheet 2: [US Letter (8.5×11)](https://weirdrobots.com/eyeball/cardboard-blink-lid.svg) · [A4](https://weirdrobots.com/eyeball/cardboard-blink-lid-a4.svg) | A curved card eyelid sweeping `65°` over the ball, plus a 5 mm offset test on a scrap ear. |
+
+## Check your printer before you cut
+
+All three templates (plus the teardown worksheet: [US Letter (8.5×11)](https://weirdrobots.com/eyeball/teardown-template.svg) · [A4](https://weirdrobots.com/eyeball/teardown-template-a4.svg)) are monochrome 1:1 US Letter (8.5×11) / A4 landscape SVGs drawn at **1:1 scale**.
+
+1. Print at **100% scale** (*Actual Size* — never *Fit to Page* or *Shrink to Printable Area*).
+2. Lay a metric ruler across the **100 mm calibration bar** before cutting a single line.
+3. If the bar measures `96 mm` or `104 mm` instead of `99.5–100.5 mm`, fix your printer scaling first. A 4% scaling error is enough to make the cheek shelves bind on the ping-pong ball.
+
+## Tools and materials
+
+**For the eyebrow** I need a cereal box, a flat piece of shipping box for the base, the two printed pages, four brass paper fasteners, scissors, a metric ruler, a pencil, a glue stick, tape, a pushpin and a thick scrap pad.
+
+**For the eye and lid** I’ll add two ping-pong balls, a protractor, a paper strip, a marker, a drinking straw, bamboo skewers, a round toothpick, a few more fasteners, extra card and board, low-temp hot glue, a light rubber band, thread and a 50 mm drinking glass to curl the lid around. An awl or punch helps with the larger holes. The [bench kit](/projects/eyeball/bench-kit) lists the fancier tools if I need them.
+
+## Optional cardboard side quests
+
+If you want one more round with card and scissors before moving to motors, try either of these using your finished sheets:
+
+- **Creature transfer:** Keep the exact `100/30/90/70 mm` strips from `Sheet 0`, glue a folded cardboard bird beak or floppy ear onto the `70 mm` rocker, and see how shifting where the coupler attaches changes the snap.
+- **Stop-motion eyebrow.** Fix the camera overhead. Take a photo with the eyebrow down, one halfway up and one at the top. Play them forward and backward. Then leave the top pose on screen for six extra frames at 12 frames per second. What did that half second do?
+
+## What I want from a motor
+
+I'd like to play back the exact same glance twice and move the blink a little earlier on the second pass. [Class 2](/projects/eyeball/class-2-alpha-1) starts with getting one servo to move predictably.
+
+> [!SIDEQUEST] Materials and manufacturing trade-offs
+> Curious what changes as you step from cereal-box card up to PLA, PETG, SLA resin, TPU flexures, aluminum, and molds? Read the skippable [Materials and manufacturing trade-offs](/projects/eyeball/materials-and-manufacturing) side quest.
+
+---
+
+[← Project hub: Animatronic eyeball](/projects/eyeball) · [Start Session 1.1: Four-bar linkage →](/projects/eyeball/four-bar-linkage)

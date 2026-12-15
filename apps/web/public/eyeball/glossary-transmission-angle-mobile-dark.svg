@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 836" width="420" height="836" role="img" aria-labelledby="gtrm-t gtrm-d">
+<title id="gtrm-t">TRANSMISSION ANGLE (μ) · TORQUE VS JAM</title>
+<desc id="gtrm-d">Mobile portrait three-panel kinematic comparison of linkage transmission angle mu between coupler force F and rocker arm R: Panel A optimal mu=90 deg (100% tangential torque), Panel B safe limit mu=35-45 deg (force decomposition into F_t and F_r), and Panel C toggle/jam mu approaching 0 deg (force pushes into pivot pin, lockup).</desc>
+<style>svg{color-scheme:dark;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#1e1e2e;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#1e1e2e;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#cdd6f4;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#cdd6f4;}text:not([fill]){fill:#cdd6f4;}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="gtrm-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="gtrm-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="gtrm-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="gtrm-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="0.75" fill="#000"/></pattern>
+<pattern id="gtrm-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16,0 H0 V16" fill="none" stroke="#000" stroke-width="0.35"/></pattern>
+<marker id="gtrm-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="gtrm-open-arrow" viewBox="0 0 8 7" refX="7.0" refY="3.5" markerWidth="7.5" markerHeight="6.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M1,1 L7,3.5 L1,6" fill="none" stroke="#000" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/></marker>
+<marker id="gtrm-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="gtrm-slash" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto"><path d="M1.5,8.5 L8.5,1.5" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect width="420" height="836" fill="#fff"/>
+<rect x="8.0" y="8.0" width="404.0" height="820.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<rect x="16.0" y="16.0" width="388.0" height="804.0" fill="none" stroke="#000" stroke-width="2.1"/>
+<line x1="105.0" y1="8.0" x2="105.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="105.0" y1="820.0" x2="105.0" y2="828.0" stroke="#000" stroke-width="0.6"/>
+<line x1="210.0" y1="8.0" x2="210.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="210.0" y1="820.0" x2="210.0" y2="828.0" stroke="#000" stroke-width="0.6"/>
+<line x1="315.0" y1="8.0" x2="315.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="315.0" y1="820.0" x2="315.0" y2="828.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="292.6" x2="16.0" y2="292.6" stroke="#000" stroke-width="0.6"/>
+<line x1="404.0" y1="292.6" x2="412.0" y2="292.6" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="568.5" x2="16.0" y2="568.5" stroke="#000" stroke-width="0.6"/>
+<line x1="404.0" y1="568.5" x2="412.0" y2="568.5" stroke="#000" stroke-width="0.6"/>
+<line x1="16.0" y1="50.0" x2="404.0" y2="50.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="23.5" width="54.0" height="19.0" fill="#000"/><text x="53.0" y="37.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">GLOS 02</text>
+<text x="90.0" y="36.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#000" text-anchor="start">TRANSMISSION ANGLE (μ) · TORQUE VS JAM</text>
+<line x1="16.0" y1="770.0" x2="404.0" y2="770.0" stroke="#000" stroke-width="1.25"/>
+<text x="210.0" y="787.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">EFFECTIVE TORQUE = F · R · SIN(μ) · KINEMATIC</text>
+<text x="210.0" y="802.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">SH 0 FOUR-BAR: μ_MIN = 49.99° · SH 1: μ_MIN = 55.00°</text>
+<line x1="16.0" y1="290.0" x2="404.0" y2="290.0" stroke="#000" stroke-width="1.25"/>
+<line x1="16.0" y1="530.0" x2="404.0" y2="530.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="58.0" width="22.0" height="18.0" fill="#000"/><text x="37.0" y="71.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="56.0" y="71.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="start">OPTIMAL (μ = 90°)</text>
+<line x1="68.0" y1="142.0" x2="186.0" y2="142.0" stroke="#000" stroke-width="1.75"/>
+<line x1="86.0" y1="129.0" x2="170.0" y2="129.0" stroke="#000" stroke-width="1.25" marker-end="url(#gtrm-open-arrow)"/>
+<text x="124.0" y="121.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">F (COUPLER)</text>
+<line x1="186.0" y1="232.0" x2="186.0" y2="142.0" stroke="#000" stroke-width="2.6"/>
+<text x="171.0" y="191.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="middle">R</text>
+<path d="M174.0,142.0 V154.0 H186.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<text x="152.0" y="164.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">μ=90°</text>
+<line x1="190.0" y1="142.0" x2="280.0" y2="142.0" stroke="#000" stroke-width="2.6" marker-end="url(#gtrm-open-arrow)"/>
+<text x="240.0" y="131.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">F_t = 100% F</text>
+<text x="240.0" y="162.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">F_r = 0%</text>
+<path d="M190.0,194.2 A38.0,38.0 0 0 1 210.4,202.9" fill="none" stroke="#000" stroke-width="1.25" marker-end="url(#gtrm-open-arrow)"/>
+<line x1="189.7" y1="197.2" x2="190.3" y2="191.2" stroke="#000" stroke-width="0.6"/>
+<line x1="208.5" y1="205.2" x2="212.4" y2="200.6" stroke="#000" stroke-width="0.6"/>
+<text x="234.0" y="208.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">MAX TORQUE</text>
+<path d="M186.0,232.0 L178.0,243.0 H194.0 Z" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<rect x="175.0" y="243.0" width="22.0" height="6.0" fill="#fff"/>
+<rect x="175.0" y="243.0" width="22.0" height="6.0" fill="url(#gtrm-hatch45)" stroke="#000" stroke-width="0.85"/>
+<line x1="174.0" y1="243.0" x2="198.0" y2="243.0" stroke="#000" stroke-width="1.75"/>
+<circle cx="186.0" cy="232.0" r="3.2" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="186.0" cy="232.0" r="1.1" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="186.0" cy="142.0" r="3.5" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="186.0" cy="142.0" r="1.1" fill="#000" stroke="none" stroke-width="0"/>
+<text x="210.0" y="276.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">ALL FORCE TURNS THE ROCKER</text>
+<rect x="26.0" y="298.0" width="22.0" height="18.0" fill="#000"/><text x="37.0" y="311.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="56.0" y="311.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="start">SAFE LIMIT (μ = 35°–45°)</text>
+<line x1="186.0" y1="476.0" x2="186.0" y2="386.0" stroke="#000" stroke-width="2.6"/>
+<text x="170.0" y="462.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="middle">R</text>
+<line x1="147.4" y1="340.0" x2="186.0" y2="386.0" stroke="#000" stroke-width="1.75"/>
+<text x="139.4" y="350.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="end">F</text>
+<line x1="186.0" y1="386.0" x2="231.0" y2="439.6" stroke="#000" stroke-width="2.6" marker-end="url(#gtrm-open-arrow)"/>
+<line x1="186.0" y1="386.0" x2="231.0" y2="386.0" stroke="#000" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#gtrm-open-arrow)"/>
+<line x1="186.0" y1="386.0" x2="186.0" y2="439.6" stroke="#000" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#gtrm-open-arrow)"/>
+<line x1="231.0" y1="386.0" x2="231.0" y2="439.6" stroke="#000" stroke-width="0.6" stroke-dasharray="4 3"/>
+<line x1="186.0" y1="439.6" x2="231.0" y2="439.6" stroke="#000" stroke-width="0.6" stroke-dasharray="4 3"/>
+<path d="M186.0,414.0 A28.0,28.0 0 0 0 204.0,407.4" fill="none" stroke="#000" stroke-width="0.85"/>
+<text x="201.0" y="424.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">μ</text>
+<text x="241.0" y="388.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">F_t = F·sinμ</text>
+<text x="241.0" y="403.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">(TORQUE)</text>
+<text x="174.0" y="415.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="end">F_r = F·cosμ</text>
+<text x="174.0" y="430.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="end">(PIN LOAD)</text>
+<text x="238.0" y="443.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">F</text>
+<path d="M186.0,476.0 L178.0,487.0 H194.0 Z" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<rect x="175.0" y="487.0" width="22.0" height="6.0" fill="#fff"/>
+<rect x="175.0" y="487.0" width="22.0" height="6.0" fill="url(#gtrm-hatch45)" stroke="#000" stroke-width="0.85"/>
+<line x1="174.0" y1="487.0" x2="198.0" y2="487.0" stroke="#000" stroke-width="1.75"/>
+<circle cx="186.0" cy="476.0" r="3.2" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="186.0" cy="476.0" r="1.1" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="186.0" cy="386.0" r="3.5" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="186.0" cy="386.0" r="1.1" fill="#000" stroke="none" stroke-width="0"/>
+<text x="210.0" y="516.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">BENCH FLOOR: μ ≥ 30°–45°</text>
+<rect x="26.0" y="538.0" width="22.0" height="18.0" fill="#000"/><text x="37.0" y="551.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">C</text>
+<text x="56.0" y="551.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="start">TOGGLE / JAM (μ → 0°)</text>
+<line x1="128.0" y1="716.0" x2="128.0" y2="626.0" stroke="#000" stroke-width="2.6"/>
+<line x1="121.3" y1="578.5" x2="128.0" y2="626.0" stroke="#000" stroke-width="1.75"/>
+<text x="111.3" y="588.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="end">F</text>
+<line x1="142.0" y1="628.0" x2="142.0" y2="700.0" stroke="#000" stroke-width="2.6" marker-end="url(#gtrm-open-arrow)"/>
+<text x="158.0" y="658.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">F_r ≈ 100% F</text>
+<text x="158.0" y="674.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">INTO PIVOT PIN</text>
+<line x1="128.0" y1="626.0" x2="140.0" y2="626.0" stroke="#000" stroke-width="0.85" stroke-dasharray="4 3"/>
+<text x="158.0" y="630.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">F_t → 0</text>
+<path d="M128.0,716.0 L120.0,727.0 H136.0 Z" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<rect x="117.0" y="727.0" width="22.0" height="6.0" fill="#fff"/>
+<rect x="117.0" y="727.0" width="22.0" height="6.0" fill="url(#gtrm-hatch45)" stroke="#000" stroke-width="0.85"/>
+<line x1="116.0" y1="727.0" x2="140.0" y2="727.0" stroke="#000" stroke-width="1.75"/>
+<circle cx="128.0" cy="716.0" r="3.2" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="128.0" cy="716.0" r="1.1" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="128.0" cy="626.0" r="3.5" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="128.0" cy="626.0" r="1.1" fill="#000" stroke="none" stroke-width="0"/>
+<line x1="112.0" y1="710.0" x2="118.0" y2="716.0" stroke="#000" stroke-width="1.75"/>
+<line x1="112.0" y1="722.0" x2="118.0" y2="716.0" stroke="#000" stroke-width="1.75"/>
+<line x1="144.0" y1="710.0" x2="138.0" y2="716.0" stroke="#000" stroke-width="1.75"/>
+<line x1="144.0" y1="722.0" x2="138.0" y2="716.0" stroke="#000" stroke-width="1.75"/>
+<rect x="216.0" y="694.0" width="164.0" height="24.0" fill="#fff"/>
+<rect x="216.0" y="694.0" width="26.0" height="24.0" fill="url(#gtrm-hatch45)"/>
+<line x1="242.0" y1="694.0" x2="242.0" y2="718.0" stroke="#000" stroke-width="1.25"/>
+<rect x="224.0" y="701.0" width="10.0" height="10.0" fill="#fff"/>
+<line x1="225.8" y1="702.8" x2="232.2" y2="709.2" stroke="#000" stroke-width="1.75"/>
+<line x1="225.8" y1="709.2" x2="232.2" y2="702.8" stroke="#000" stroke-width="1.75"/>
+<rect x="216.0" y="694.0" width="164.0" height="24.0" fill="none" stroke="#000" stroke-width="1.75"/>
+<text x="311.0" y="709.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">BIND / LOCKUP</text>
+<text x="210.0" y="756.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">COLLINEAR LINKS CANNOT DRIVE</text>
+</svg>

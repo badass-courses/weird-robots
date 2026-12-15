@@ -1,0 +1,89 @@
+---
+title: "1.3 Blinking lid"
+preview:
+  kind: "Weird Robots"
+  detail: "Pull the lid down. Can I make it open on its own?"
+  art: "/art/side-eye-light.webp"
+---
+
+- **Yield:** One pull closes a cardboard lid. Let go and it opens by itself.
+
+**[Sheet 2 · US Letter](https://weirdrobots.com/eyeball/cardboard-blink-lid.svg)** · [A4](https://weirdrobots.com/eyeball/cardboard-blink-lid-a4.svg)
+
+Keep the [steering eye](/projects/eyeball/hand-driven-eye) intact. This ball stays still. A lid turns around a horizontal skewer through its center. I want the lid close enough to cover the eye without touching it.
+
+## Sketch it out
+
+Draw the ball and the lid from the side on your [teardown worksheet](https://weirdrobots.com/eyeball/teardown-template.svg) or a scrap of paper. Now move the lid's skewer `5 mm` back, behind the ball's center, and draw the lid closed. What happens to the even `~3 mm` gap at the top and back of the eye, and along the front edge? Commit your drawing before you use the simulator.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/sketch-blink-lid-dark.webp"><img src="/eyeball/sketch-blink-lid-light.webp" alt="Side views of a lid over a 40 mm ball. One axle runs through the center. The other sits 5 mm behind it. Question marks mark the gap above the ball and the front lip." width="1536" height="1024" loading="lazy"></picture><figcaption>Trace the lip with a fingertip as the lid closes. What happens to the gap when you move the axle back?</figcaption></figure>
+
+## Set up your bench
+
+- **Keep the tools from 1.2.** Scissors, a [metric ruler](/gear/mitutoyo-150mm-rule), protractor, paper strip, pencil, marker, pushpin, thick pad, masking tape, glue stick and [low-temp glue](/gear/surebonder-l-270).
+- **Add** cereal-box card, a flat box base, a fresh 40 mm ball, a 3 mm skewer and a 55 mm toothpick. Keep a scrap for the pivot test.
+- **Find** a glass about 50 mm across to curl the band, a light rubber band and thread. Two quarters can stand in for the band. The [bench kit](/projects/eyeball/bench-kit) lists optional punches.
+
+> [!TIP] Before cutting
+> Print landscape at actual size. Check the 100 mm bar reads 99.5–100.5 mm. Stick the sheet to card. Pierce into the pad, clear of your fingers. Keep your face away from the stretched band.
+
+## Build it on the bench
+
+**Your goal.** Build a lid that closes when you pull the thread and opens again by itself when you let go. Keep the steering eye from 1.2 whole and use a second ball here.
+
+Three things have to hold. The skewer runs through the exact middle of the ball. The lid keeps about `3 mm` of gap across the full `65°`. And the lid passes a dry test, swung by hand with nothing stretched, before you add the band or the quarters.
+
+Try it from Sheet 2 alone if you feel ready. Its parts and notes cover the whole rig. Use any of the steps below when you get stuck, and skip the ones you don't need.
+
+### Step help
+
+1. **Mark and pierce the ball.** Use the folded strip from 1.2 to put two dots exactly opposite each other on the widest circle. Mark a pupil halfway around the arc between the dots. Sit the ball in a tape roll on the scrap pad, hold it by the sides, and twist the pushpin or awl into each dot from the outside. Keep your fingers out of the point's path. Widen both holes with the skewer tip.
+2. **Build the X-stand and fix the ball.** Cut `G1` and `G2` once each. Slot `G1`'s top slot into `G2`'s bottom slot to make the X-stand. Push the skewer through the ball so it sits level. Point the pupil forward, away from the hook. Seat the ball in the `R20` cradle (`38 mm` to ball center), and glue the ball to the stand with low-temp glue. **Tape the stand's feet flat to the base board** so pulling the thread can't lift the `~15 g` stand off the table.
+3. **Curl the lid band `F`.** Roll `F` (`56 × 38 mm`) around the `Ø50 mm` glass until it holds a smooth `R23–R25` curve with no flat creases. Snip the `6 mm` tabs along both edges and fold them inward.
+4. **Glue `F` between ears `D` and `E`.** Cut both ears. Make the `Ø3.5 mm` pivot holes so they spin freely on the `Ø3 mm` skewer, and the `Ø2.5 mm` tail holes. Line up `F`'s tabs on the dashed `R23.5` arcs inside each ear, keep the `44 mm` clear span between the ears, and glue them square.
+5. **Lock the U-frame and fit it over the ball.** Push the `55 mm` toothpick through both `Ø2.5 mm` tail holes so the two ears move as one. Pull the skewer out of the glued ball, lower the frame over it, and push the skewer back through **ear `D` → ball → ear `E`**. Wrap masking-tape collars on the skewer outside each ear so the frame can't slide sideways.
+
+<figure class="idea-photo bench-view"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/lid-frame-dark.svg" width="420" height="353"><img src="/eyeball/lid-frame.svg" alt="Rear view of the curved lid between two ears, with the skewer through the ball, collars outside and the pull at the center of the lower rear crossbar." width="420" height="353" loading="lazy"></picture><figcaption>Check from the back. Both ears should be parallel. Add the thread only after the lid swings freely.</figcaption></figure>
+
+6. **Dry test with nothing stretched.** Hold the tail and swing the lid by hand through the full `65°` with a protractor beside the ear. Center it on the skewer and track the line from skewer to crossbar, starting at zero. Watch from the side for an even gap. If it touches anywhere, stop and run the scrape checks below before you trim any card.
+7. **Add the return and the pull.** Hook the light rubber band from the rear crossbar down to `G1`'s rear hook (`X = -32 mm`) so it holds the lid open. For a gravity return instead, tape two U.S. quarters to the tail crossbar. Tie the pull thread to the center of the crossbar. Pull up and the lid closes across `65°`. Let go and it should open by itself.
+
+### Check and change one thing
+
+- **Quick scrape diagnosis.** If the lid touches or drags, stop before trimming card. Hold the rig side-on and check three things in order.
+  - Does the skewer pass straight through the ball's exact center?
+  - Does `F` hold a full `44 mm` clear span and a smooth `R23–R25` curve without a flat spot?
+  - Does the `55 mm` crossbar lock both ears parallel so the lid cannot twist?
+- **Check speed (optional stopwatch).** Pull a few clean blinks. Film them in your phone's `120` or `240 fps` slow-mo mode. Count frames from first motion to full close, work out `(frames / fps) × 1000` for milliseconds, and compare with a real human blink (`100–150 ms`).
+- **Offset the pivot on purpose.** Cut a quick **scrap ear** from spare card, matching Sheet 2's test note, with no third ball needed. Punch its `Ø3.5 mm` pivot hole **`5 mm` off-center** so the hinge sits `5 mm` behind the ball's center. Hold the scrap ear beside your mounted ball (or set `−5 mm` in the simulator) and sweep it through `65°`. Watch the top gap, the rear gap and the front edge.
+
+## Done check
+
+- **Bench test.** Starting with the lid at rest and open, pull five smooth `65°` blinks on the centered pivot. The gap stays an even `~3 mm`, and the lid opens again by itself each time. Then run the `5 mm` off-center test with your scrap ear. *(Optional. Check your fastest clean pull against `100–150 ms` with phone slow-mo.)*
+- **Note.** Jot one line on paper or in the bench notebook with your off-center guess, what the scrap ear showed, and which return you used.
+- **Worksheet (optional).** On the [teardown worksheet](https://weirdrobots.com/eyeball/teardown-template.svg), fill in **`[2] DOF`** (`M = 1` hinge once the rear crossbar locks both ears, [DOF](/glossary/dof)), **`[3] PART LEDGER`**, and the **blink-time row** (`ms`) if you timed it.
+
+> [!CHECK] Debrief your guess
+> In the simulator, moving the hinge `5 mm` back makes the front lip cut into the ball even while open. The rear gap grows. A [concentric pivot](/glossary/concentric-pivot) keeps the lid centered through the turn. A flat scrap ear lets you explore the arc. Only a real fitted lid can tell you how your card flexes.
+
+## Compare with the model (optional)
+
+<blueprint-sim kind="blink-lid" fallback="/eyeball/cardboard-blink-lid.svg" title="Interactive concentric blinking eyelid simulator with ~3 mm radial gap and adjustable pivot offset" caption="Sheet 2 interactive blinking lid (R23..R25 curved shell, ~3 mm even gap across 65° sweep). After sketching your guess above, trigger a 120 ms blink and slide the pivot offset toward −5 mm to see how the gap changes."></blueprint-sim>
+
+## If it goes sideways
+
+- **Lid twists sideways when pulled** → Confirm the `55 mm` crossbar locks both ears `D` and `E` rigidly and tie the pull thread dead center on that bar.
+- **Lid catches the ball even on the centered skewer** → Check `F`'s inner clear span is a full `44 mm` (`Ø40 mm` ball + `2 mm` per side) and widen the `Ø3.5 mm` ear holes so they spin freely on the `Ø3 mm` skewer.
+- **Lid stays shut or creeps back** → Take the band or quarters off and repeat the dry test. If the lid swings freely by hand, the return is too weak, so try a second quarter or a slightly firmer band. If it drags by hand, fix the rub first.
+
+## What does a long blink say? (optional)
+
+Use just the lid rig. Pull the thread until the lid closes and release it right away. Repeat the same pull, hold the lid closed for one beat, then release. Watch from the front.
+
+Did the eye get tired? Annoyed? Did it still look like a piece of cardboard? If one version feels worth keeping, jot down how long you held it. If you want one shot, film that version from the front.
+
+Keep both cardboard rigs whole. In Class 2 a servo takes over from your hand.
+
+---
+
+[← Previous · 1.2 Hand-driven eye](/projects/eyeball/hand-driven-eye) · [Next · Class 2: First powered single eye →](/projects/eyeball/class-2-alpha-1)

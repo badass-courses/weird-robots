@@ -1,0 +1,12 @@
+---
+title: "Software endstop"
+research: false
+---
+
+Software endstops are calibrated `min_us` and `max_us` [PWM pulse width](/glossary/pwm-pulse-width) limits in firmware that stop a servo short of physical contact so gears never stall or strip.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/napkin-software-endstop-dark.webp"><img src="/eyeball/napkin-software-endstop-light.webp" alt="At 1900 µs the servo horn hits a wall. A software limit of 1820 µs on this rig leaves a 3 mm gap." width="1536" height="1024" loading="lazy"></picture><figcaption>Find the limit on your own rig. Leave a gap before the horn can hit anything.</figcaption></figure>
+
+## Why it matters on the bench
+
+A hobby servo has no idea when an eyelid hits a cradle or a pushrod bottoms out; it will pull full stall current trying to reach a blocked command until it triggers a [brownout](/glossary/brownout) or shears its plastic gears. Stepping the pulse width carefully after [zeroing](/glossary/zeroing) and backing off 20–30 µs from the first hint of buzz keeps the servo inside a safe, quiet envelope beside its [deadband](/glossary/deadband). Set during bring-up in [Class 2: First powered single eye](/projects/eyeball/class-2-alpha-1).

@@ -1,0 +1,24 @@
+---
+title: "Moving a CNC machine into a garage: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/practicalmachinist/breakdown) · [Watch the video](https://www.youtube.com/watch?v=jMAkZnMfjHw)
+
+Practical Machinist follows a used CNC purchase through transport, garage installation and first checks.
+
+## Build and payoff
+
+- [04:22](https://www.youtube.com/watch?v=jMAkZnMfjHw&t=262s) The machine is too far away for an in-person look, so the presenter asks the seller for video of it running and cutting.
+- [07:57](https://www.youtube.com/watch?v=jMAkZnMfjHw&t=477s) The presenter explains how the bay door cleared both the machine and the forklift mast.
+- [21:29](https://www.youtube.com/watch?v=jMAkZnMfjHw&t=1289s) Photos and video of the driveway and garage are shared with the riggers along with details of the machine.
+- [26:03](https://www.youtube.com/watch?v=jMAkZnMfjHw&t=1563s) The presenter describes the threshold as a separate problem during delivery.
+- [30:01](https://www.youtube.com/watch?v=jMAkZnMfjHw&t=1801s) The story continues after the machine is inside: powering it up and checking its condition are still ahead.
+
+## Patterns
+
+[An insider’s industry voice](/patterns/industry-voice) · [26:03](https://www.youtube.com/watch?v=jMAkZnMfjHw&t=1563s). The presenter uses a real delivery to explain why the garage threshold mattered even after measuring the door opening.
+
+## What to borrow
+
+Break a delivery into what clears the door, what crosses the threshold, and what still has to work after arrival. Each is a different question.

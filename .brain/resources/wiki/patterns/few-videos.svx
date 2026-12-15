@@ -1,0 +1,25 @@
+---
+title: "1. FEW VIDEOS, HIGH CRAFT"
+---
+
+<!-- pattern-confidence: few-videos -->
+
+**Context.** At channel scale, the [library](/patterns) separates the size of a catalog from what can be measured about each upload.
+
+❖ ❖ ❖
+
+**A small catalog can contain widely viewed uploads. The upload count alone cannot tell you whether more work went into each one.**
+
+The channel rows establish the size of each catalog. They do not measure production effort or show that craft caused the views.
+
+## Evidence
+
+<!-- pattern-evidence: few-videos -->
+
+**Therefore:** Treat this as a research question, not a cadence recommendation. Compare production effort and audience response across uploads before treating high craft as the explanation.
+
+❖ ❖ ❖
+
+**Smaller patterns.** [A concrete promise in the title](/patterns/concrete-promise) can be checked on individual uploads. [Cadence](/playbook#cadence) in the playbook is context.
+
+In the Nov 23 pass, [Food For Robots](/channels/foodforrobots) had 9 videos, [Robert Skinner](/channels/robert-skinner) had 16, [Built by Andrew](/channels/built-by-andrew) had 2 and [InsideAI](/channels/weareinsideai) had 12.

@@ -1,0 +1,38 @@
+---
+title: "OpenSCARA & Vision Delta"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "The two signature factory assembly-line kinematics: 4-DOF selective-compliance SCARA insertion vs. high-speed parallel Delta conveyor picking."
+---
+
+Status: <span class="project-badge">Tier 2 · Factory kinematics</span> · Evaluating · 4-DOF SCARA & 3-arm parallel Delta · Evaluated Dec 6, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/openscara-delta-dark.svg" width="880" height="360"><img src="/ideas/blueprints/openscara-delta.svg" alt="Two-panel factory kinematics comparison: Panel A 4-DOF OpenSCARA showing horizontal planar compliance with rigid vertical Z quill; Panel B 3-arm parallel Delta keeping heavy motors stationary above a moving vision conveyor." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel factory kinematics comparison: Panel A 4-DOF OpenSCARA showing horizontal planar compliance with rigid vertical Z quill; Panel B 3-arm parallel Delta keeping heavy motors stationary above a moving vision conveyor.</figcaption></figure>
+
+Real assembly lines almost never deploy a 6-axis articulated arm where a **SCARA** or **Delta** robot wins on stiffness or speed. Pairing open-source **OpenSCARA / BioSCARA** with a vision-guided **Delta picker** teaches both canonical factory workhorse geometries side by side.
+
+- **Sources (verified Dec 6, 2026):**
+  - **SCARA:** [ggldnl/OpenSCARA](https://github.com/ggldnl/OpenSCARA) (GPL-3.0, 11 stars, active Apr 2025 — CAD, BOM, stepper control, PyBullet sim) and [DALSA-Lab/bioscara](https://github.com/DALSA-Lab/bioscara) (MIT, active Mar 2026 — STEP/STL CAD + ROS 2 lab assembly arm).
+  - **Delta:** [WinnerBishal/Delta-Robot](https://github.com/WinnerBishal/Delta-Robot) (MIT, 11 stars — SolidWorks/3D-printed parallel arms, Python FK/IK, YOLOv8 moving-conveyor sorting with vacuum cup).
+- **Why both belong on the board:** Our arm lineup (`PAROL6`, `reBot-DevArm`, `AR4`, `OpenArm`) is heavily 6-DOF serial articulated. SCARA and Delta show why **choosing the right kinematics beats throwing more torque at a general-purpose arm**.
+- **Tradeoffs:** Reported BOMs vary by NEMA 17 vs. NEMA 23 build size (not a single fixed retail kit). Delta robots need tight universal/ball-joint tolerances across all 6 parallel rods or end-effector tilt creeps in; SCARA belts/gears must minimize horizontal [backlash](/glossary/backlash) while preserving Z rigidity.
+
+## Degrees of freedom and the core physics
+
+Both machines solve 4-[DOF](/glossary/dof) pick-and-place (`X, Y, Z, θz`) with opposite mechanical bets:
+
+- **SCARA (`θ1, θ2, Z, θz`) = [selective compliance](/glossary/selective-compliance):** Two horizontal revolute joints position a rigid vertical Z quill. Under vertical press-fit, screwdriving, or heat-set insert loads, the arm barely deflects vertically while yielding slightly in `XY` so parts self-align instead of jamming.
+- **Delta (`3 parallel biceps + 6 forearm rods`) = minimum moving inertia:** All heavy motors bolt to the stationary top plate. Three parallelogram rod pairs constrain the moving platform to stay flat (pure translation `X, Y, Z`) so featherweight carbon rods can accelerate rapidly enough to intercept parts on a moving conveyor belt.
+- **Conveyor-tracking math:** A vision camera spots a part at `(x0, y0, t0)` on a belt moving at velocity $v_x$; the Delta computes an intercept pose `(x0 + v_x * Δt, y0)` without stopping the belt.
+
+## From cardboard to the full build
+
+1. **Cardboard 2-link SCARA vs. 1-parallelogram Delta proof:** Cut two cardboard strips with brads to feel SCARA's two-elbow-pose (lefty/righty) inverse kinematics, and build one cardboard 4-bar [parallelogram linkage](/glossary/parallelogram-linkage) to see why a Delta platform never tilts as its arm swings.
+2. **PyBullet / Python IK verify:** Run `OpenSCARA`'s PyBullet simulation or `Delta-Robot`'s Python FK/IK solver to map singularities and workspace envelopes before printing.
+3. **Desktop SCARA or Delta build:** Print PETG/ABS arms with flanged bearings and NEMA 17 + TMC2209 drivers; test repeatable vertical peg insertion (SCARA) or 30+ picks/minute vacuum sorting over a mini belt (Delta).
+
+## Graph connections
+
+- **Assembly-line siblings:** Pairs with [Feeders, conveyors & Botrail](/projects/ideas/feeders-conveyors-botrail) and [Open Industry Project + OpenPLC](/projects/ideas/open-industry-plc) for conveyor cells, and contrasts with 6-DOF tending in [Annin Robotics AR4](/projects/ideas/annin-ar4) and [PAROL6](/projects/parol6).
+- **Glossary & skill tree:** Anchors [Selective compliance](/glossary/selective-compliance) and connects to `kinematics-frames`, `camera-vision`, and `industrial-cell-arms` on [Skill tree](/skills).

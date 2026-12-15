@@ -1,0 +1,694 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 297 210" width="297mm" height="210mm" role="img" aria-labelledby="tp-t tp-d">
+<title id="tp-t">Teardown schematic template</title>
+<desc id="tp-d">Blank monochrome A4 (297×210 mm) landscape blueprint worksheet with a true-scale 5 mm dot-grid motion map, planar degrees-of-freedom calculation, part ledger, guess-then-measure table, change-one-thing log and kinematic symbol key.</desc>
+<style>@page{size:A4 landscape;margin:0;}@media screen and (prefers-color-scheme: dark){svg{color-scheme:dark;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#1e1e2e;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#1e1e2e;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#cdd6f4;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#cdd6f4;}text:not([fill]){fill:#cdd6f4;}}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="tp-hatch" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="2" stroke="#000" stroke-width="0.25"/></pattern>
+<pattern id="tp-xhatch" width="1.6" height="1.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V1.6 M0,0 H1.6" stroke="#000" stroke-width="0.22"/></pattern>
+<pattern id="tp-grid" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M5,0 H0 V5" fill="none" stroke="#000" stroke-width="0.08"/></pattern>
+<marker id="tp-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="5" markerHeight="3.8" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="tp-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="12" markerHeight="9" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+</defs>
+<rect width="297" height="210" fill="#fff"/>
+<rect x="8.00" y="8.00" width="281.00" height="194.00" fill="none" stroke="#000" stroke-width="0.25"/>
+<rect x="11.50" y="11.50" width="274.00" height="187.00" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="34.33" y="10.47" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">1</text>
+<text x="34.33" y="200.97" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">1</text>
+<text x="80.00" y="10.47" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">2</text>
+<text x="80.00" y="200.97" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">2</text>
+<line x1="57.17" y1="8.00" x2="57.17" y2="11.50" stroke="#000" stroke-width="0.18"/>
+<line x1="57.17" y1="198.50" x2="57.17" y2="202.00" stroke="#000" stroke-width="0.18"/>
+<text x="125.67" y="10.47" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">3</text>
+<text x="125.67" y="200.97" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">3</text>
+<line x1="102.83" y1="8.00" x2="102.83" y2="11.50" stroke="#000" stroke-width="0.18"/>
+<line x1="102.83" y1="198.50" x2="102.83" y2="202.00" stroke="#000" stroke-width="0.18"/>
+<text x="171.33" y="10.47" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">4</text>
+<text x="171.33" y="200.97" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">4</text>
+<line x1="148.50" y1="8.00" x2="148.50" y2="11.50" stroke="#000" stroke-width="0.18"/>
+<line x1="148.50" y1="198.50" x2="148.50" y2="202.00" stroke="#000" stroke-width="0.18"/>
+<text x="217.00" y="10.47" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">5</text>
+<text x="217.00" y="200.97" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">5</text>
+<line x1="194.17" y1="8.00" x2="194.17" y2="11.50" stroke="#000" stroke-width="0.18"/>
+<line x1="194.17" y1="198.50" x2="194.17" y2="202.00" stroke="#000" stroke-width="0.18"/>
+<text x="262.67" y="10.47" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">6</text>
+<text x="262.67" y="200.97" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">6</text>
+<line x1="239.83" y1="8.00" x2="239.83" y2="11.50" stroke="#000" stroke-width="0.18"/>
+<line x1="239.83" y1="198.50" x2="239.83" y2="202.00" stroke="#000" stroke-width="0.18"/>
+<text x="9.75" y="35.59" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">A</text>
+<text x="287.25" y="35.59" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">A</text>
+<text x="9.75" y="82.34" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">B</text>
+<text x="287.25" y="82.34" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">B</text>
+<line x1="8.00" y1="58.25" x2="11.50" y2="58.25" stroke="#000" stroke-width="0.18"/>
+<line x1="285.50" y1="58.25" x2="289.00" y2="58.25" stroke="#000" stroke-width="0.18"/>
+<text x="9.75" y="129.09" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">C</text>
+<text x="287.25" y="129.09" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">C</text>
+<line x1="8.00" y1="105.00" x2="11.50" y2="105.00" stroke="#000" stroke-width="0.18"/>
+<line x1="285.50" y1="105.00" x2="289.00" y2="105.00" stroke="#000" stroke-width="0.18"/>
+<text x="9.75" y="175.84" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">D</text>
+<text x="287.25" y="175.84" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">D</text>
+<line x1="8.00" y1="151.75" x2="11.50" y2="151.75" stroke="#000" stroke-width="0.18"/>
+<line x1="285.50" y1="151.75" x2="289.00" y2="151.75" stroke="#000" stroke-width="0.18"/>
+<rect x="173.50" y="180.50" width="112.00" height="18.00" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<line x1="173.50" y1="189.50" x2="285.50" y2="189.50" stroke="#000" stroke-width="0.25"/>
+<line x1="229.50" y1="189.50" x2="229.50" y2="198.50" stroke="#000" stroke-width="0.25"/>
+<line x1="245.50" y1="189.50" x2="245.50" y2="198.50" stroke="#000" stroke-width="0.25"/>
+<text x="175.50" y="183.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="start">TITLE</text>
+<text x="175.50" y="188.10" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.0" font-weight="700" fill="#000" text-anchor="start">TEARDOWN SCHEMATIC TEMPLATE</text>
+<text x="175.50" y="192.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="start">PROJECT</text>
+<text x="175.50" y="197.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">WEIRDROBOTS.COM · ANIMATRONIC EYEBALL</text>
+<text x="231.50" y="192.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="start">SCALE</text>
+<text x="231.50" y="197.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.55" font-weight="700" fill="#000" text-anchor="start">1:1</text>
+<text x="247.50" y="192.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="start">SHEET</text>
+<text x="247.50" y="197.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="700" fill="#000" text-anchor="start">TEARDOWN SHEET</text>
+<text x="283.50" y="183.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="end">PRINT AT 100% · A4 (297×210 MM)</text>
+<text x="15.00" y="19.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="5.0" font-weight="700" fill="#000" text-anchor="start">TEARDOWN SCHEMATIC TEMPLATE</text>
+<text x="15.00" y="23.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.7" font-weight="400" fill="#000" text-anchor="start" font-style="italic">One sheet per subsystem: map it, count it, explain it, measure it, change it</text>
+<line x1="15.00" y1="26.20" x2="282.00" y2="26.20" stroke="#000" stroke-width="0.25"/>
+<rect x="148.00" y="13.30" width="134.00" height="11.10" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<text x="150.00" y="16.40" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="700" fill="#000" text-anchor="start">SUBSYSTEM</text>
+<line x1="200.00" y1="13.30" x2="200.00" y2="24.40" stroke="#000" stroke-width="0.25"/>
+<text x="202.00" y="16.40" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="700" fill="#000" text-anchor="start">SOURCE / VERSION</text>
+<line x1="244.00" y1="13.30" x2="244.00" y2="24.40" stroke="#000" stroke-width="0.25"/>
+<text x="246.00" y="16.40" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="700" fill="#000" text-anchor="start">DATE · BUILD #</text>
+<rect x="15.00" y="28.50" width="6" height="5.4" fill="#000"/><text x="18.00" y="32.70" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.6" font-weight="700" fill="#fff" text-anchor="middle">1</text><text x="23.50" y="32.70" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.6" font-weight="700" fill="#000" text-anchor="start">MOTION MAP</text>
+<text x="165.00" y="32.70" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="400" fill="#000" text-anchor="end">side or top view · mark ground, links, pivots, input, output</text>
+<rect x="15.00" y="35.20" width="150.00" height="85.00" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<circle cx="20.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="20.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="20.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="20.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="20.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="20.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="20.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="20.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="20.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="20.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="20.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="20.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="20.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="20.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="20.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="20.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="25.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="25.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="25.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="25.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="25.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="25.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="25.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="25.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="25.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="25.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="25.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="25.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="25.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="25.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="25.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="25.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="30.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="30.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="30.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="30.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="30.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="30.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="30.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="30.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="30.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="30.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="30.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="30.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="30.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="30.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="30.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="30.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="35.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="35.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="35.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="35.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="35.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="35.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="35.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="35.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="35.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="35.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="35.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="35.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="35.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="35.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="35.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="35.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="40.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="40.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="40.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="40.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="40.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="40.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="40.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="40.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="40.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="40.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="40.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="40.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="40.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="40.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="40.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="40.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="45.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="45.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="45.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="45.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="45.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="45.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="45.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="45.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="45.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="45.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="45.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="45.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="45.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="45.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="45.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="45.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="50.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="50.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="50.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="50.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="50.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="50.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="50.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="50.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="50.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="50.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="50.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="50.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="50.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="50.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="50.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="50.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="55.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="55.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="55.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="55.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="55.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="55.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="55.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="55.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="55.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="55.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="55.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="55.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="55.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="55.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="55.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="55.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="60.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="60.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="60.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="60.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="60.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="60.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="60.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="60.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="60.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="60.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="60.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="60.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="60.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="60.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="60.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="60.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="65.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="65.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="65.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="65.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="65.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="65.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="65.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="65.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="65.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="65.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="65.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="65.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="65.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="65.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="65.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="65.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="70.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="70.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="70.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="70.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="70.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="70.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="70.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="70.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="70.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="70.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="70.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="70.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="70.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="70.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="70.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="70.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="75.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="75.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="75.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="75.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="75.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="75.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="75.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="75.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="75.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="75.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="75.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="75.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="75.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="75.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="75.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="75.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="80.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="80.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="80.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="80.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="80.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="80.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="80.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="80.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="80.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="80.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="80.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="80.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="80.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="80.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="80.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="80.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="85.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="85.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="85.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="85.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="85.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="85.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="85.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="85.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="85.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="85.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="85.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="85.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="85.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="85.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="85.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="85.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="90.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="90.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="90.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="90.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="90.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="90.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="90.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="90.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="90.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="90.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="90.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="90.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="90.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="90.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="90.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="90.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="95.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="95.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="95.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="95.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="95.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="95.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="95.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="95.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="95.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="95.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="95.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="95.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="95.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="95.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="95.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="95.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="100.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="100.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="100.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="100.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="100.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="100.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="100.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="100.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="100.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="100.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="100.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="100.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="100.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="100.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="100.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="100.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="105.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="105.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="105.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="105.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="105.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="105.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="105.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="105.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="105.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="105.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="105.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="105.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="105.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="105.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="105.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="105.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="110.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="110.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="110.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="110.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="110.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="110.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="110.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="110.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="110.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="110.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="110.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="110.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="110.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="110.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="110.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="110.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="115.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="115.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="115.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="115.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="115.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="115.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="115.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="115.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="115.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="115.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="115.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="115.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="115.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="115.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="115.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="115.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="120.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="120.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="120.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="120.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="120.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="120.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="120.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="120.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="120.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="120.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="120.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="120.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="120.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="120.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="120.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="120.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="125.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="125.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="125.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="125.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="125.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="125.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="125.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="125.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="125.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="125.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="125.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="125.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="125.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="125.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="125.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="125.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="130.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="130.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="130.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="130.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="130.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="130.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="130.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="130.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="130.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="130.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="130.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="130.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="130.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="130.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="130.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="130.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="135.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="135.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="135.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="135.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="135.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="135.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="135.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="135.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="135.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="135.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="135.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="135.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="135.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="135.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="135.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="135.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="140.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="140.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="140.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="140.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="140.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="140.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="140.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="140.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="140.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="140.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="140.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="140.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="140.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="140.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="140.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="140.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="145.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="145.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="145.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="145.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="145.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="145.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="145.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="145.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="145.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="145.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="145.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="145.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="145.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="145.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="145.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="145.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="150.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="150.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="150.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="150.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="150.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="150.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="150.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="150.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="150.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="150.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="150.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="150.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="150.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="150.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="150.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="150.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="155.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="155.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="155.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="155.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="155.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="155.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="155.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="155.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="155.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="155.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="155.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="155.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="155.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="155.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="155.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="155.00" cy="115.20" r="0.20" fill="#000"/>
+<circle cx="160.00" cy="40.20" r="0.20" fill="#000"/>
+<circle cx="160.00" cy="45.20" r="0.20" fill="#000"/>
+<circle cx="160.00" cy="50.20" r="0.20" fill="#000"/>
+<circle cx="160.00" cy="55.20" r="0.20" fill="#000"/>
+<circle cx="160.00" cy="60.20" r="0.20" fill="#000"/>
+<circle cx="160.00" cy="65.20" r="0.20" fill="#000"/>
+<circle cx="160.00" cy="70.20" r="0.20" fill="#000"/>
+<circle cx="160.00" cy="75.20" r="0.20" fill="#000"/>
+<circle cx="160.00" cy="80.20" r="0.20" fill="#000"/>
+<circle cx="160.00" cy="85.20" r="0.20" fill="#000"/>
+<circle cx="160.00" cy="90.20" r="0.20" fill="#000"/>
+<circle cx="160.00" cy="95.20" r="0.20" fill="#000"/>
+<circle cx="160.00" cy="100.20" r="0.20" fill="#000"/>
+<circle cx="160.00" cy="105.20" r="0.20" fill="#000"/>
+<circle cx="160.00" cy="110.20" r="0.20" fill="#000"/>
+<circle cx="160.00" cy="115.20" r="0.20" fill="#000"/>
+<line x1="25.00" y1="35.20" x2="25.00" y2="36.50" stroke="#000" stroke-width="0.18"/>
+<line x1="25.00" y1="118.90" x2="25.00" y2="120.20" stroke="#000" stroke-width="0.18"/>
+<line x1="35.00" y1="35.20" x2="35.00" y2="36.50" stroke="#000" stroke-width="0.18"/>
+<line x1="35.00" y1="118.90" x2="35.00" y2="120.20" stroke="#000" stroke-width="0.18"/>
+<line x1="45.00" y1="35.20" x2="45.00" y2="36.50" stroke="#000" stroke-width="0.18"/>
+<line x1="45.00" y1="118.90" x2="45.00" y2="120.20" stroke="#000" stroke-width="0.18"/>
+<line x1="55.00" y1="35.20" x2="55.00" y2="36.50" stroke="#000" stroke-width="0.18"/>
+<line x1="55.00" y1="118.90" x2="55.00" y2="120.20" stroke="#000" stroke-width="0.18"/>
+<line x1="65.00" y1="35.20" x2="65.00" y2="36.50" stroke="#000" stroke-width="0.18"/>
+<line x1="65.00" y1="118.90" x2="65.00" y2="120.20" stroke="#000" stroke-width="0.18"/>
+<line x1="75.00" y1="35.20" x2="75.00" y2="36.50" stroke="#000" stroke-width="0.18"/>
+<line x1="75.00" y1="118.90" x2="75.00" y2="120.20" stroke="#000" stroke-width="0.18"/>
+<line x1="85.00" y1="35.20" x2="85.00" y2="36.50" stroke="#000" stroke-width="0.18"/>
+<line x1="85.00" y1="118.90" x2="85.00" y2="120.20" stroke="#000" stroke-width="0.18"/>
+<line x1="95.00" y1="35.20" x2="95.00" y2="36.50" stroke="#000" stroke-width="0.18"/>
+<line x1="95.00" y1="118.90" x2="95.00" y2="120.20" stroke="#000" stroke-width="0.18"/>
+<line x1="105.00" y1="35.20" x2="105.00" y2="36.50" stroke="#000" stroke-width="0.18"/>
+<line x1="105.00" y1="118.90" x2="105.00" y2="120.20" stroke="#000" stroke-width="0.18"/>
+<line x1="115.00" y1="35.20" x2="115.00" y2="36.50" stroke="#000" stroke-width="0.18"/>
+<line x1="115.00" y1="118.90" x2="115.00" y2="120.20" stroke="#000" stroke-width="0.18"/>
+<line x1="125.00" y1="35.20" x2="125.00" y2="36.50" stroke="#000" stroke-width="0.18"/>
+<line x1="125.00" y1="118.90" x2="125.00" y2="120.20" stroke="#000" stroke-width="0.18"/>
+<line x1="135.00" y1="35.20" x2="135.00" y2="36.50" stroke="#000" stroke-width="0.18"/>
+<line x1="135.00" y1="118.90" x2="135.00" y2="120.20" stroke="#000" stroke-width="0.18"/>
+<line x1="145.00" y1="35.20" x2="145.00" y2="36.50" stroke="#000" stroke-width="0.18"/>
+<line x1="145.00" y1="118.90" x2="145.00" y2="120.20" stroke="#000" stroke-width="0.18"/>
+<line x1="155.00" y1="35.20" x2="155.00" y2="36.50" stroke="#000" stroke-width="0.18"/>
+<line x1="155.00" y1="118.90" x2="155.00" y2="120.20" stroke="#000" stroke-width="0.18"/>
+<line x1="15.00" y1="45.20" x2="16.30" y2="45.20" stroke="#000" stroke-width="0.18"/>
+<line x1="163.70" y1="45.20" x2="165.00" y2="45.20" stroke="#000" stroke-width="0.18"/>
+<line x1="15.00" y1="55.20" x2="16.30" y2="55.20" stroke="#000" stroke-width="0.18"/>
+<line x1="163.70" y1="55.20" x2="165.00" y2="55.20" stroke="#000" stroke-width="0.18"/>
+<line x1="15.00" y1="65.20" x2="16.30" y2="65.20" stroke="#000" stroke-width="0.18"/>
+<line x1="163.70" y1="65.20" x2="165.00" y2="65.20" stroke="#000" stroke-width="0.18"/>
+<line x1="15.00" y1="75.20" x2="16.30" y2="75.20" stroke="#000" stroke-width="0.18"/>
+<line x1="163.70" y1="75.20" x2="165.00" y2="75.20" stroke="#000" stroke-width="0.18"/>
+<line x1="15.00" y1="85.20" x2="16.30" y2="85.20" stroke="#000" stroke-width="0.18"/>
+<line x1="163.70" y1="85.20" x2="165.00" y2="85.20" stroke="#000" stroke-width="0.18"/>
+<line x1="15.00" y1="95.20" x2="16.30" y2="95.20" stroke="#000" stroke-width="0.18"/>
+<line x1="163.70" y1="95.20" x2="165.00" y2="95.20" stroke="#000" stroke-width="0.18"/>
+<line x1="15.00" y1="105.20" x2="16.30" y2="105.20" stroke="#000" stroke-width="0.18"/>
+<line x1="163.70" y1="105.20" x2="165.00" y2="105.20" stroke="#000" stroke-width="0.18"/>
+<line x1="15.00" y1="115.20" x2="16.30" y2="115.20" stroke="#000" stroke-width="0.18"/>
+<line x1="163.70" y1="115.20" x2="165.00" y2="115.20" stroke="#000" stroke-width="0.18"/>
+<line x1="15.00" y1="121.20" x2="15.00" y2="125.10" stroke="#000" stroke-width="0.18"/>
+<line x1="45.00" y1="121.20" x2="45.00" y2="125.10" stroke="#000" stroke-width="0.18"/>
+<path d="M15.00,123.60 L45.00,123.60" stroke="#000" stroke-width="0.18" marker-start="url(#tp-tick)" marker-end="url(#tp-tick)"/>
+<g transform="translate(30.00,125.00) rotate(0.00)"><rect x="-3.60" y="-1.91" width="7.20" height="2.48" fill="#fff"/><text x="0.00" y="0.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.25" font-weight="400" fill="#000" text-anchor="middle">30 mm</text></g>
+<text x="48.50" y="125.10" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="400" fill="#000" text-anchor="start">5 mm grid (1:1) · 10 mm ticks</text>
+<text x="118.00" y="125.10" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="700" fill="#000" text-anchor="start">VIEW:</text>
+<rect x="127.50" y="123.05" width="2.35" height="2.35" fill="#fff" stroke="#000" stroke-width="0.35"/><text x="130.95" y="125.10" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="400" fill="#000" text-anchor="start">side</text>
+<rect x="141.00" y="123.05" width="2.35" height="2.35" fill="#fff" stroke="#000" stroke-width="0.35"/><text x="144.45" y="125.10" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="400" fill="#000" text-anchor="start">top</text>
+<rect x="153.50" y="123.05" width="2.35" height="2.35" fill="#fff" stroke="#000" stroke-width="0.35"/><text x="156.95" y="125.10" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="400" fill="#000" text-anchor="start">front</text>
+<rect x="170.50" y="28.50" width="6" height="5.4" fill="#000"/><text x="173.50" y="32.70" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.6" font-weight="700" fill="#fff" text-anchor="middle">2</text><text x="179.00" y="32.70" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.6" font-weight="700" fill="#000" text-anchor="start">DEGREES OF FREEDOM</text>
+<text x="282.00" y="32.70" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.5" font-weight="400" fill="#000" text-anchor="end">planar</text>
+<rect x="170.50" y="35.20" width="111.50" height="35.00" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="173.30" y="40.60" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="400" fill="#000" text-anchor="start">links n (incl. ground) =</text>
+<line x1="210.00" y1="41.00" x2="224.00" y2="41.00" stroke="#000" stroke-width="0.25"/>
+<text x="226.50" y="40.60" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="400" fill="#000" text-anchor="start">pin joints j1 =</text>
+<line x1="250.30" y1="41.00" x2="279.20" y2="41.00" stroke="#000" stroke-width="0.25"/>
+<text x="173.30" y="46.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="400" fill="#000" text-anchor="start">slides / cam j2 =</text>
+<line x1="199.50" y1="47.20" x2="224.00" y2="47.20" stroke="#000" stroke-width="0.25"/>
+<text x="226.50" y="46.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="400" fill="#000" text-anchor="start" font-style="italic">(higher pairs)</text>
+<text x="173.30" y="54.10" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.85" font-weight="700" fill="#000" text-anchor="start">M = 3(n − 1) − 2·j1 − j2 =</text>
+<rect x="221.50" y="49.80" width="19.00" height="5.80" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<text x="243.50" y="53.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="700" fill="#000" text-anchor="start">DOF</text>
+<line x1="173.00" y1="57.60" x2="279.50" y2="57.60" stroke="#000" stroke-width="0.18"/>
+<text x="173.30" y="61.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.45" font-weight="400" fill="#000" text-anchor="start">Does M match the number of motors? If not, why?</text>
+<line x1="173.30" y1="67.80" x2="279.20" y2="67.80" stroke="#000" stroke-width="0.25"/>
+<rect x="170.50" y="74.00" width="6" height="5.4" fill="#000"/><text x="173.50" y="78.20" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.6" font-weight="700" fill="#fff" text-anchor="middle">3</text><text x="179.00" y="78.20" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.6" font-weight="700" fill="#000" text-anchor="start">PART LEDGER</text>
+<text x="282.00" y="78.20" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.45" font-weight="400" fill="#000" text-anchor="end">allows · blocks · carries</text>
+<rect x="170.50" y="80.70" width="111.50" height="43.50" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<line x1="170.50" y1="86.70" x2="282.00" y2="86.70" stroke="#000" stroke-width="0.4"/>
+<text x="172.70" y="84.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="700" fill="#000" text-anchor="start">PART</text>
+<line x1="199.49" y1="80.70" x2="199.49" y2="124.20" stroke="#000" stroke-width="0.25"/>
+<text x="201.69" y="84.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="700" fill="#000" text-anchor="start">ALLOWS</text>
+<line x1="227.37" y1="80.70" x2="227.37" y2="124.20" stroke="#000" stroke-width="0.25"/>
+<text x="229.56" y="84.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="700" fill="#000" text-anchor="start">BLOCKS</text>
+<line x1="255.24" y1="80.70" x2="255.24" y2="124.20" stroke="#000" stroke-width="0.25"/>
+<text x="257.44" y="84.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="700" fill="#000" text-anchor="start">LOAD</text>
+<line x1="170.50" y1="92.95" x2="282.00" y2="92.95" stroke="#000" stroke-width="0.18"/>
+<line x1="170.50" y1="99.20" x2="282.00" y2="99.20" stroke="#000" stroke-width="0.18"/>
+<line x1="170.50" y1="105.45" x2="282.00" y2="105.45" stroke="#000" stroke-width="0.18"/>
+<line x1="170.50" y1="111.70" x2="282.00" y2="111.70" stroke="#000" stroke-width="0.18"/>
+<line x1="170.50" y1="117.95" x2="282.00" y2="117.95" stroke="#000" stroke-width="0.18"/>
+<rect x="15.00" y="128.00" width="6" height="5.4" fill="#000"/><text x="18.00" y="132.20" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.6" font-weight="700" fill="#fff" text-anchor="middle">4</text><text x="23.50" y="132.20" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.6" font-weight="700" fill="#000" text-anchor="start">MEASURE</text>
+<text x="157.00" y="132.20" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.45" font-weight="400" fill="#000" text-anchor="end">guess first, then measure</text>
+<rect x="15.00" y="134.70" width="142.00" height="42.00" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<line x1="15.00" y1="140.70" x2="157.00" y2="140.70" stroke="#000" stroke-width="0.4"/>
+<text x="17.20" y="138.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="700" fill="#000" text-anchor="start">QUANTITY</text>
+<line x1="64.70" y1="134.70" x2="64.70" y2="176.70" stroke="#000" stroke-width="0.25"/>
+<text x="66.90" y="138.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="700" fill="#000" text-anchor="start">GUESS</text>
+<line x1="97.36" y1="134.70" x2="97.36" y2="176.70" stroke="#000" stroke-width="0.25"/>
+<text x="99.56" y="138.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="700" fill="#000" text-anchor="start">MEASURED</text>
+<line x1="130.02" y1="134.70" x2="130.02" y2="176.70" stroke="#000" stroke-width="0.25"/>
+<text x="132.22" y="138.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="700" fill="#000" text-anchor="start">UNITS</text>
+<text x="17.20" y="144.72" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.5" font-weight="400" fill="#000" text-anchor="start">input range</text>
+<line x1="15.00" y1="146.70" x2="157.00" y2="146.70" stroke="#000" stroke-width="0.18"/>
+<text x="17.20" y="150.72" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.5" font-weight="400" fill="#000" text-anchor="start">output range</text>
+<line x1="15.00" y1="152.70" x2="157.00" y2="152.70" stroke="#000" stroke-width="0.18"/>
+<text x="17.20" y="156.72" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.5" font-weight="400" fill="#000" text-anchor="start">ratio out/in</text>
+<line x1="15.00" y1="158.70" x2="157.00" y2="158.70" stroke="#000" stroke-width="0.18"/>
+<text x="17.20" y="162.72" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.5" font-weight="400" fill="#000" text-anchor="start">backlash</text>
+<line x1="15.00" y1="164.70" x2="157.00" y2="164.70" stroke="#000" stroke-width="0.18"/>
+<text x="17.20" y="168.72" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.5" font-weight="400" fill="#000" text-anchor="start">clearance (min)</text>
+<line x1="15.00" y1="170.70" x2="157.00" y2="170.70" stroke="#000" stroke-width="0.18"/>
+<text x="17.20" y="174.72" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.5" font-weight="400" fill="#000" text-anchor="start">blink time</text>
+<rect x="161.50" y="128.00" width="6" height="5.4" fill="#000"/><text x="164.50" y="132.20" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.6" font-weight="700" fill="#fff" text-anchor="middle">5</text><text x="170.00" y="132.20" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.6" font-weight="700" fill="#000" text-anchor="start">CHANGE ONE THING</text>
+<rect x="161.50" y="134.70" width="59.50" height="42.00" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<text x="163.70" y="138.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="700" fill="#000" text-anchor="start">CHANGED:</text>
+<line x1="161.50" y1="148.70" x2="221.00" y2="148.70" stroke="#000" stroke-width="0.25"/>
+<text x="163.70" y="152.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="700" fill="#000" text-anchor="start">EXPECTED:</text>
+<line x1="161.50" y1="162.70" x2="221.00" y2="162.70" stroke="#000" stroke-width="0.25"/>
+<text x="163.70" y="166.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="700" fill="#000" text-anchor="start">HAPPENED:</text>
+<rect x="225.50" y="128.00" width="56.50" height="48.70" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<line x1="225.50" y1="134.70" x2="282.00" y2="134.70" stroke="#000" stroke-width="0.4"/>
+<text x="227.70" y="132.20" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="700" fill="#000" text-anchor="start">KEY · KINEMATIC SYMBOLS</text>
+<rect x="228.10" y="136.60" width="11.20" height="3.20" fill="url(#tp-hatch)" stroke="#000" stroke-width="0.4"/>
+<text x="241.70" y="139.05" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">ground (fixed)</text>
+<circle cx="233.70" cy="145.20" r="1.40" fill="#fff" stroke="#000" stroke-width="0.45"/><circle cx="233.70" cy="145.20" r="0.35" fill="#000" stroke="#000" stroke-width="0"/>
+<text x="241.70" y="146.05" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">pin joint (j1)</text>
+<line x1="228.10" y1="152.20" x2="239.30" y2="152.20" stroke="#000" stroke-width="0.4"/><rect x="230.70" y="150.60" width="6.00" height="3.20" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<text x="241.70" y="153.05" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">slider / cam (j2)</text>
+<line x1="229.30" y1="159.20" x2="238.10" y2="159.20" stroke="#000" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="229.30" y1="159.20" x2="238.10" y2="159.20" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+<text x="241.70" y="160.05" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">rigid link</text>
+<path d="M228.10,166.20 L239.30,166.20" stroke="#000" stroke-width="0.5" fill="none" marker-end="url(#tp-arrow)"/>
+<text x="241.70" y="167.05" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">input (motor/hand)</text>
+<line x1="228.10" y1="173.20" x2="239.30" y2="173.20" stroke="#000" stroke-width="0.55" stroke-dasharray="0.01 1.1" stroke-linecap="round"/>
+<text x="241.70" y="174.05" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">output / load path</text>
+<rect x="16.50" y="188.00" width="10.00" height="2.60" fill="#000" stroke="#000" stroke-width="0.3"/>
+<rect x="26.50" y="188.00" width="10.00" height="2.60" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<rect x="36.50" y="188.00" width="10.00" height="2.60" fill="#000" stroke="#000" stroke-width="0.3"/>
+<rect x="46.50" y="188.00" width="10.00" height="2.60" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<rect x="56.50" y="188.00" width="10.00" height="2.60" fill="#000" stroke="#000" stroke-width="0.3"/>
+<rect x="66.50" y="188.00" width="10.00" height="2.60" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<rect x="76.50" y="188.00" width="10.00" height="2.60" fill="#000" stroke="#000" stroke-width="0.3"/>
+<rect x="86.50" y="188.00" width="10.00" height="2.60" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<rect x="96.50" y="188.00" width="10.00" height="2.60" fill="#000" stroke="#000" stroke-width="0.3"/>
+<rect x="106.50" y="188.00" width="10.00" height="2.60" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<line x1="16.50" y1="187.10" x2="16.50" y2="188.00" stroke="#000" stroke-width="0.18"/>
+<text x="16.50" y="186.40" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">0</text>
+<line x1="36.50" y1="187.10" x2="36.50" y2="188.00" stroke="#000" stroke-width="0.18"/>
+<text x="36.50" y="186.40" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">20</text>
+<line x1="56.50" y1="187.10" x2="56.50" y2="188.00" stroke="#000" stroke-width="0.18"/>
+<text x="56.50" y="186.40" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">40</text>
+<line x1="76.50" y1="187.10" x2="76.50" y2="188.00" stroke="#000" stroke-width="0.18"/>
+<text x="76.50" y="186.40" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">60</text>
+<line x1="96.50" y1="187.10" x2="96.50" y2="188.00" stroke="#000" stroke-width="0.18"/>
+<text x="96.50" y="186.40" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">80</text>
+<line x1="116.50" y1="187.10" x2="116.50" y2="188.00" stroke="#000" stroke-width="0.18"/>
+<text x="116.50" y="186.40" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">100</text>
+<text x="119.00" y="190.10" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="start">mm</text>
+<text x="16.50" y="195.20" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="start">100 mm CHECK BAR · measure after printing</text>
+</svg>

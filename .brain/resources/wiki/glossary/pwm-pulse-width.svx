@@ -1,0 +1,12 @@
+---
+title: "PWM pulse width"
+research: false
+---
+
+PWM pulse width is the 500–2500 µs control pulse sent at 50 Hz that tells a hobby servo what angle to hold, with 1500 µs as nominal center.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/napkin-pwm-pulse-width-dark.webp"><img src="/eyeball/napkin-pwm-pulse-width-light.webp" alt="Three signals repeat every 20 ms. Pulse widths of 1000, 1500 and 2000 µs point the example horn left 45°, straight up and right 45°." width="1536" height="1024" loading="lazy"></picture><figcaption>The pulse gets wider while the beat stays at 50 Hz. The angles are examples. Check where your own servo centers and stops.</figcaption></figure>
+
+## Why it matters on the bench
+
+Hobby servos do not read degrees directly — they measure how long the signal pin stays high every 20 ms and drive the motor until their internal potentiometer matches. Working in microseconds instead of generic degree guesses lets you perform exact [zeroing](/glossary/zeroing) before mounting horns, tune [software endstops](/glossary/software-endstop) right below mechanical stall, and stay clear of the [deadband](/glossary/deadband) buzz that wastes current and risks a [brownout](/glossary/brownout). Calibrated in [Class 2: First powered single eye](/projects/eyeball/class-2-alpha-1).

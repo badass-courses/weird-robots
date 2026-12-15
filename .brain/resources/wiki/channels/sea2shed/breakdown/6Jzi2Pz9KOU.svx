@@ -1,0 +1,26 @@
+---
+title: "CNC mill part 2: faces, stand and motion parts: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/sea2shed/breakdown) · [Watch on YouTube: Building My Own CNC Milling Machine – Part 2](https://www.youtube.com/watch?v=6Jzi2Pz9KOU)
+
+Sea 2 Shed works on the faces and motion hardware for the CNC mill and prepares a stand for the machine.
+
+Runtime: 18:20. Views: 62,283 (Nov 24, 2026).
+
+## Build and payoff
+
+- [00:17](https://www.youtube.com/watch?v=6Jzi2Pz9KOU&t=17s) The opening returns to the faces left to machine and explains how the center will become a reference for the rails and ballscrews.
+- [00:54](https://www.youtube.com/watch?v=6Jzi2Pz9KOU&t=54s) A tap snaps. Sea 2 Shed orders extractors instead of rushing the removal and risking the hole.
+- [02:07](https://www.youtube.com/watch?v=6Jzi2Pz9KOU&t=127s) The maker leaves the column-to-base surface as it is for now and asks viewers about the approach before committing to epoxy.
+- [14:57](https://www.youtube.com/watch?v=6Jzi2Pz9KOU&t=897s) The maker reports that the bearing blocks line up after bolting them down.
+- [17:43](https://www.youtube.com/watch?v=6Jzi2Pz9KOU&t=1063s) The X-axis plate needs a machining pass the current mill cannot make; that job is left for a larger mill.
+
+## Patterns
+
+- [Open build question](/patterns/ask-the-audience-mid-build) at [02:07](https://www.youtube.com/watch?v=6Jzi2Pz9KOU&t=127s): Sea 2 Shed leaves the mating surface as-is for now and asks for input on that surface before the epoxy decision is final.
+
+## What to borrow
+
+If a part needs work outside your shop, show what makes the existing setup inadequate. The next step then follows from the part, not the episode break.

@@ -1,0 +1,24 @@
+---
+title: "Rebuilding Division across versions: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/justcuzrobotics/breakdown) · [Watch the video](https://www.youtube.com/watch?v=v_e7W72rzpQ)
+
+Just ’Cuz Robotics reconstructs the evolution of the Division competition robot. Each version is a chapter in a retrospective, not a finished design presented without its history.
+
+## Build and payoff
+
+- [00:12](https://www.youtube.com/watch?v=v_e7W72rzpQ&t=12s) The narration names the latest version, then goes back to the first competition outing.
+- [03:17](https://www.youtube.com/watch?v=v_e7W72rzpQ&t=197s) The maker recalls getting the first robot fully assembled the night before the event.
+- [04:35](https://www.youtube.com/watch?v=v_e7W72rzpQ&t=275s) After recounting failures in the first outing, the maker says the next version started from scratch.
+- [09:25](https://www.youtube.com/watch?v=v_e7W72rzpQ&t=565s) The maker drops another version after its debut, then names what still carried forward.
+- [10:18](https://www.youtube.com/watch?v=v_e7W72rzpQ&t=618s) The latest version still has trouble at its first events. The narration keeps those outings in the story.
+
+## Patterns
+
+[Second pass](/patterns/second-pass) · [09:25](https://www.youtube.com/watch?v=v_e7W72rzpQ&t=565s). Just ’Cuz Robotics contrasts abandoning a version with carrying forward details that were worth keeping.
+
+## What to borrow
+
+Give each revision a decision: what was dropped, what was kept, and what the next outing still did not settle.

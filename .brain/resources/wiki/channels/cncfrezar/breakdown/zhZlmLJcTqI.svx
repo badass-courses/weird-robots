@@ -1,0 +1,26 @@
+---
+title: "A Carver 500 end mill test: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/cncfrezar/breakdown) · [Carver 500 End Mill Test | What Can It Do?](https://www.youtube.com/watch?v=zhZlmLJcTqI)
+
+CNC Frezar machines repeated slots in a test block to demonstrate the Carver 500 end mill.
+
+Published Oct 2, 2026 · 12:48 · 42,017 views (YouTube, Nov 27, 2026).
+
+## Build and payoff
+
+- [00:13](https://www.youtube.com/watch?v=zhZlmLJcTqI&t=13s) The opening shows the cutting area inside the machine.
+- [03:00](https://www.youtube.com/watch?v=zhZlmLJcTqI&t=180s) An on-screen model lays out the cuts before the view returns to the mill.
+- [04:45](https://www.youtube.com/watch?v=zhZlmLJcTqI&t=285s) The cutting shot carries an overlay of the cutter size, speed, feed and engagement settings.
+- [06:00](https://www.youtube.com/watch?v=zhZlmLJcTqI&t=360s) The block is shown after several passes so the channels can be compared.
+- [07:40](https://www.youtube.com/watch?v=zhZlmLJcTqI&t=460s) A later pass continues with the previous cuts still visible beside the tool.
+
+## Patterns
+
+[Model before metal](/patterns/model-before-metal). At [03:00](https://www.youtube.com/watch?v=zhZlmLJcTqI&t=180s) the block model gives viewers an outline to compare against the cuts on the mill table.
+
+## What to borrow
+
+Keep each setup’s parameters with its own cut. Leave the preceding cuts visible so the viewer can follow how the test progressed without assuming a result for every setting.

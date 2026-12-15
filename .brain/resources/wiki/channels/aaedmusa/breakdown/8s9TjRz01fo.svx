@@ -1,0 +1,24 @@
+---
+title: "A rope-driven robot dog: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/aaedmusa/breakdown) · [Watch the video](https://www.youtube.com/watch?v=8s9TjRz01fo)
+
+Aaed Musa builds Kara, a quadruped with rope-driven joints, and tests changes to its gait and balance.
+
+## Build and payoff
+
+- [00:14](https://www.youtube.com/watch?v=8s9TjRz01fo&t=14s) The opening reveals the distinction: the joints are driven by rope rather than gears or pulleys.
+- [02:13](https://www.youtube.com/watch?v=8s9TjRz01fo&t=133s) The maker credits comments for identifying that the ratio calculation needed to account for rope thickness, then describes testing drives to get closer to the target ratio.
+- [06:49](https://www.youtube.com/watch?v=8s9TjRz01fo&t=409s) The maker contrasts a constant-speed foot path with one that slows near the endpoint.
+- [15:05](https://www.youtube.com/watch?v=8s9TjRz01fo&t=905s) A rear leg link breaks during testing; the maker describes changes to parts that broke.
+- [17:43](https://www.youtube.com/watch?v=8s9TjRz01fo&t=1063s) The maker shows the balance response, with the body shifting when the robot is tipped.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise): the title names the robot and its unusual drive. The [on-camera response to comments](/patterns/answer-the-comments-on-camera) credits viewers for the diameter correction. The video does not identify a specific comment from the preceding upload.
+
+## What to borrow
+
+Cut from the failure to the part it changed. For a movement problem, show how the same motion looks before and after the change.

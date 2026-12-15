@@ -1,0 +1,35 @@
+---
+title: "Feeders, conveyors & Botrail"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Benchtop scale-model manufacturing blocks: 3D-printed vibratory bowl feeders, mini conveyors, and Botrail robot cells as code."
+---
+
+Status: <span class="project-badge">Tier 1–2 · Modular</span> · Shortlisted · 3D-printed + extrusion + Rust/Python cell studio · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/feeders-conveyors-botrail-dark.svg" width="880" height="360"><img src="/ideas/blueprints/feeders-conveyors-botrail.svg" alt="Two-panel schematic: Panel A 3D-printed vibratory bowl feeder on inclined leaf springs feeding a mini conveyor with beam-break sensor; Panel B Botrail deterministic Rust/Python cell simulation loop." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic: Panel A 3D-printed vibratory bowl feeder on inclined leaf springs feeding a mini conveyor with beam-break sensor; Panel B Botrail deterministic Rust/Python cell simulation loop.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/bowl-feeder.jpg" alt="Fraens Engineering 3D-printed vibratory bowl feeder system" width="960" height="540" loading="lazy"><figcaption>3D-printed vibratory bowl feeder for orienting small parts (frame: Fraens Engineering)</figcaption></figure>
+
+<video-player provider="youtube" video-id="ECx6L7z0T4Y" title="Building a 3D Printed Vibratory Feeder System"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=ECx6L7z0T4Y) · Fraens Engineering vibratory bowl feeder build (12:50)
+
+<figure class="idea-photo"><img src="/ideas/botrail-cell.jpg" alt="Botrail browser 3D studio simulating multi-arm assembly cell over a shuttle loop" width="960" height="595" loading="lazy"><figcaption>Botrail robot-cell-as-code assembly line simulation (image: botrail/botrail)</figcaption></figure>
+
+Modular scale-model-manufacturing building blocks you can learn one piece at a time and attach straight to [PAROL6](/projects/parol6): bulk part orienting (vibratory bowl feeders), station-to-station transport (benchtop conveyors), and deterministic multi-robot cell simulation.
+
+- **Vibratory bowl feeding:** Fraens Engineering’s 3D-printed vibratory bowl feeder uses tuned printed leaf springs, an electromagnet, and Arduino sine-wave drive to singulate and orient loose nuts, screws, or small parts into a repeatable pickup nest — replacing $3K–$15K industrial bowls on a hobby budget.
+- **Open-source mini conveyor:** [KAIKAKU-AI/conveyor-belt](https://github.com/KAIKAKU-AI/conveyor-belt) (MIT, 49 stars) publishes a full Onshape desktop conveyor belt designed specifically because commercial micro-conveyors start in the thousands; pair with beam-break sensors and an overhead webcam for tracked belt picks.
+- **Robot cells as code:** [botrail/botrail](https://github.com/botrail/botrail) (PolyForm Small Business / Noncommercial, pushed Nov 24, 2026, [live browser demo](https://botrail.github.io/botrail/demo/)) lets you define arms, conveyors, beam sensors, linear shuttles, and PLC sequences in Python/JSON on a Rust core (`pip install botrail` — no ROS or GPU required) with bit-identical deterministic timelines you can regression-test in CI before wiring hardware.
+- **Why it ranks early:** You can spin up `botrail` in ten minutes, print a single bowl feeder or mini belt over a weekend, and immediately turn an arm demo into a repeatable mini assembly cell ([series arc](/patterns/series-arc)).
+- **Tradeoffs:** Bowl feeder geometry is part-specific and fussy to tune for jam-free throughput; `KAIKAKU-AI/conveyor-belt` is archived (`v0.1.0`) as a CAD starting point rather than a turnkey kit; `botrail` is very young (46 stars) and uses a source-available PolyForm license rather than MIT/Apache.
+
+## Degrees of freedom and bench progression
+
+A vibratory bowl feeder uses tuned leaf springs and [stick-slip](/glossary/stick-slip) oscillation to orient loose fasteners without cameras or grippers; a mini belt adds 1-DOF linear transport; `botrail` lets you test multi-station timing deterministically in code before cutting extrusion. Start by simulating a 2-station pick-and-place timeline in `botrail`, then print one small vibratory track section to tune spring frequency on a single nut size before building a full bowl.
+
+## Graph connections
+
+- **Physics & cell siblings:** Shares vibration-driven [stick-slip](/glossary/stick-slip) motion with [Kilobot](/projects/ideas/kilobot), pairs directly with [PAROL6](/projects/parol6), [Annin Robotics AR4](/projects/ideas/annin-ar4), and [Jubilee3D](/projects/ideas/jubilee3d), and feeds the `feeders-conveyors` and `plc-cell-io` nodes on [Skill tree](/skills).

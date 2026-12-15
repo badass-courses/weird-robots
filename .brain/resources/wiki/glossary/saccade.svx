@@ -1,0 +1,12 @@
+---
+title: "Saccade"
+research: false
+---
+
+A saccade is a rapid, ballistic eye jump — typically 30–80 ms — between stationary fixation points, replacing smooth robotic sweeps with lifelike snap.
+
+<figure class="idea-photo"><picture class="ink"><source media="screen and (prefers-color-scheme: dark) and (max-width: 639.98px)" srcset="/eyeball/glossary-saccade-mobile-dark.svg" width="420" height="636"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/glossary-saccade-dark.svg" width="880" height="320"><source media="screen and (max-width: 639.98px)" srcset="/eyeball/glossary-saccade-mobile.svg" width="420" height="636"><img src="/eyeball/glossary-saccade.svg" alt="Gaze-angle versus time plots comparing a slow 400 ms robotic 50°/s linear or sine sweep against a human 50 ms ballistic saccade (~400°/s), an 800 ms dead-still fixation, and a ~120 ms coupled blink masking a large jump" width="880" height="320" loading="lazy"></picture><figcaption>A 50 ms ballistic jump into dead-still fixation reads as alive, while a steady 400 ms linear or sine ramp immediately reads as robotic.</figcaption></figure>
+
+## Why it matters on the bench
+
+Real eyes rarely glide at constant speed unless they are tracking a moving object; mostly they dart to a target and lock dead still. Programming crisp saccades paired with [eyelid-pitch coupling](/glossary/eyelid-pitch-coupling) makes even a bare desktop mechanism read as alive, while exposing every weakness in the build: mechanical [backlash](/glossary/backlash) causes visible bounce at the stop, and four servos accelerating together will trigger a [brownout](/glossary/brownout) if the power rail sags. Covered in [Animatronic eyeball](/projects/eyeball) and [Sketches and ideas](/projects/eyeball/sketches-and-ideas).

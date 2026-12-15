@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="880" height="320" role="img" aria-labelledby="ggrs-t ggrs-d">
+<title id="ggrs-t">GLOSSARY · GRASHOF CONDITION (s + l ≤ p + q)</title>
+<desc id="ggrs-d">Two-panel comparison of Grashof condition using Lesson 0 links (ground 100 mm, coupler 90 mm, rocker 70 mm): Panel A shows crank s=30 mm (30+100=130 &lt;= 160, +30 mm margin, full 360 deg crank rotation and 51.77 deg rocker swing), Panel B shows crank s=65 mm (65+100=165 &gt; 160, -5 mm deficit, stalling at +/-151 deg with a 58 deg hatched dead/lockup zone).</desc>
+<style>svg{color-scheme:light;}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="ggrs-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="ggrs-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="ggrs-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="ggrs-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="0.75" fill="#000"/></pattern>
+<pattern id="ggrs-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16,0 H0 V16" fill="none" stroke="#000" stroke-width="0.35"/></pattern>
+<marker id="ggrs-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="ggrs-open-arrow" viewBox="0 0 8 7" refX="7.0" refY="3.5" markerWidth="7.5" markerHeight="6.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M1,1 L7,3.5 L1,6" fill="none" stroke="#000" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/></marker>
+<marker id="ggrs-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="ggrs-slash" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto"><path d="M1.5,8.5 L8.5,1.5" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect width="880" height="320" fill="#fff"/>
+<rect x="8.0" y="8.0" width="864.0" height="304.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<rect x="16.0" y="16.0" width="848.0" height="288.0" fill="none" stroke="#000" stroke-width="2.1"/>
+<line x1="220.0" y1="8.0" x2="220.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="220.0" y1="304.0" x2="220.0" y2="312.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="8.0" x2="440.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="304.0" x2="440.0" y2="312.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="8.0" x2="660.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="304.0" x2="660.0" y2="312.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="112.0" x2="16.0" y2="112.0" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="112.0" x2="872.0" y2="112.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="217.6" x2="16.0" y2="217.6" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="217.6" x2="872.0" y2="217.6" stroke="#000" stroke-width="0.6"/>
+<line x1="16.0" y1="50.0" x2="864.0" y2="50.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="23.5" width="54.0" height="19.0" fill="#000"/><text x="53.0" y="37.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">GLOS 03</text>
+<text x="90.0" y="36.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#000" text-anchor="start">GLOSSARY · GRASHOF CONDITION (s + l ≤ p + q)</text>
+<text x="854.0" y="36.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="end">1.10 PX/MM · NOT TO PRINT SCALE</text>
+<line x1="16.0" y1="268.0" x2="864.0" y2="268.0" stroke="#000" stroke-width="1.25"/>
+<text x="440.0" y="285.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">s = SHORTEST · l = LONGEST · p, q = REMAINING TWO LINKS · BOUNDARY AT CRANK = 60.0 MM</text>
+<line x1="440.0" y1="50.0" x2="440.0" y2="268.0" stroke="#000" stroke-width="1.25"/>
+<rect x="28.0" y="58.0" width="22.0" height="18.0" fill="#000"/><text x="39.0" y="71.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="58.0" y="70.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">GRASHOF CRANK-ROCKER (s = 30 mm)</text>
+<line x1="86.0" y1="198.0" x2="266.0" y2="198.0" stroke="#000" stroke-width="0.6" stroke-dasharray="12 4 2.5 4"/>
+<circle cx="132.0" cy="198.0" r="33.0" fill="none" stroke="#000" stroke-width="1.25" stroke-dasharray="4 3"/>
+<path d="M99.1,170.4 A43.0,43.0 0 0 0 99.1,225.6" fill="none" stroke="#000" stroke-width="1.25" marker-end="url(#ggrs-open-arrow)"/>
+<line x1="99.1" y1="170.4" x2="99.1" y2="170.4" stroke="#000" stroke-width="0.6"/>
+<line x1="99.1" y1="225.6" x2="99.1" y2="225.6" stroke="#000" stroke-width="0.6"/>
+<text x="81.0" y="201.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">360°</text>
+<line x1="242.0" y1="198.0" x2="239.2" y2="121.0" stroke="#000" stroke-width="0.6" stroke-dasharray="4 3"/>
+<line x1="242.0" y1="198.0" x2="179.8" y2="152.5" stroke="#000" stroke-width="0.6" stroke-dasharray="4 3"/>
+<path d="M238.9,110.1 A88.0,88.0 0 0 0 171.0,146.0" fill="none" stroke="#000" stroke-width="1.25" marker-start="url(#ggrs-open-arrow)" marker-end="url(#ggrs-open-arrow)"/>
+<line x1="239.0" y1="113.6" x2="238.7" y2="106.6" stroke="#000" stroke-width="0.6"/>
+<line x1="173.8" y1="148.1" x2="168.1" y2="144.0" stroke="#000" stroke-width="0.6"/>
+<text x="208.0" y="99.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">51.77° SWEEP</text>
+<path d="M196.8,160.1 L197.9,158.8 L198.7,157.5 L199.4,156.3 L199.9,155.1 L200.1,153.9 L200.1,152.8 L200.0,151.8 L199.6,150.8 L199.0,149.8 L198.2,148.9 L197.2,148.1 L196.1,147.3 L194.8,146.6 L193.3,145.9 L191.8,145.4 L190.1,144.9 L188.3,144.5 L186.4,144.2 L184.4,144.1 L182.3,144.0 L180.2,144.0 L178.1,144.2 L175.9,144.5 L173.7,144.9 L171.5,145.4 L169.3,146.0 L167.1,146.7 L165.0,147.6 L162.9,148.6 L160.9,149.6 L158.9,150.8 L157.0,152.0 L155.1,153.4 L153.4,154.8 L151.8,156.2 L150.2,157.8 L148.8,159.3 L147.4,161.0 L146.2,162.6 L145.1,164.3 L144.2,166.0 L143.3,167.7 L142.6,169.4 L142.0,171.0 L141.5,172.7 L141.2,174.3 L141.0,175.8 L140.8,177.3 L140.9,178.8 L141.0,180.1 L141.2,181.5 L141.6,182.7 L142.1,183.8 L142.6,184.9 L143.3,185.9 L144.1,186.7 L144.9,187.5 L145.8,188.2 L146.9,188.7 L147.9,189.2 L149.1,189.5 L150.3,189.8 L151.6,189.9 L153.0,189.9 L154.4,189.8 L155.9,189.5 L157.4,189.2 L159.0,188.7 L160.6,188.2 L162.2,187.5 L163.9,186.7 L165.6,185.8 L167.3,184.8 L169.1,183.6 L170.9,182.4 L172.8,181.2 L174.6,179.8 L176.5,178.4 L178.3,176.9 L180.2,175.4 L182.1,173.8 L184.0,172.2 L185.8,170.6 L187.7,169.0 L189.4,167.4 L191.1,165.9 L192.7,164.4 L194.2,162.9 L195.6,161.5 Z" fill="none" stroke="#000" stroke-width="1.25" stroke-dasharray="1 4" stroke-linecap="round"/>
+<line x1="132.0" y1="198.0" x2="118.1" y2="168.1" stroke="#000" stroke-width="2.6"/>
+<line x1="118.1" y1="168.1" x2="208.8" y2="128.5" stroke="#000" stroke-width="1.75"/>
+<line x1="242.0" y1="198.0" x2="208.8" y2="128.5" stroke="#000" stroke-width="1.75"/>
+<path d="M132.0,198.0 L125.0,208.0 H139.0 Z" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<rect x="122.0" y="208.0" width="20.0" height="6.0" fill="#fff"/>
+<rect x="122.0" y="208.0" width="20.0" height="6.0" fill="url(#ggrs-hatch45)" stroke="#000" stroke-width="0.85"/>
+<line x1="121.0" y1="208.0" x2="143.0" y2="208.0" stroke="#000" stroke-width="1.75"/>
+<circle cx="132.0" cy="198.0" r="3.2" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="132.0" cy="198.0" r="1.1" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M242.0,198.0 L235.0,208.0 H249.0 Z" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<rect x="232.0" y="208.0" width="20.0" height="6.0" fill="#fff"/>
+<rect x="232.0" y="208.0" width="20.0" height="6.0" fill="url(#ggrs-hatch45)" stroke="#000" stroke-width="0.85"/>
+<line x1="231.0" y1="208.0" x2="253.0" y2="208.0" stroke="#000" stroke-width="1.75"/>
+<circle cx="242.0" cy="198.0" r="3.2" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="242.0" cy="198.0" r="1.1" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="118.1" cy="168.1" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="118.1" cy="168.1" r="1.1" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="208.8" cy="128.5" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="208.8" cy="128.5" r="1.1" fill="#000" stroke="none" stroke-width="0"/>
+<text x="104.0" y="152.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">s=30</text>
+<text x="151.4" y="132.3" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">q=90</text>
+<text x="252.0" y="167.3" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">p=70</text>
+<text x="216.0" y="226.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">l = 100 (GROUND)</text>
+<rect x="288.0" y="114.0" width="138.0" height="62.0" fill="#fff" stroke="#000" stroke-width="0.85"/>
+<text x="357.0" y="132.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">30 + 100 = 130</text>
+<text x="357.0" y="148.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">≤ 70 + 90 = 160</text>
+<text x="357.0" y="166.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">+30 mm MARGIN</text>
+<text x="228.0" y="256.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">FULL 360° CRANK · CLOSED COUPLER LOOP</text>
+<rect x="452.0" y="58.0" width="22.0" height="18.0" fill="#000"/><text x="463.0" y="71.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="482.0" y="70.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">NON-GRASHOF LOCKUP (s = 65 mm)</text>
+<line x1="478.5" y1="164.0" x2="700.0" y2="164.0" stroke="#000" stroke-width="0.6" stroke-dasharray="12 4 2.5 4"/>
+<path d="M503.4,198.6 A71.5,71.5 0 1 0 503.4,129.4" fill="none" stroke="#000" stroke-width="1.25" stroke-dasharray="4 3"/>
+<path d="M566.0,164.0 L503.4,129.4 A71.5,71.5 0 0 0 503.4,198.6 Z" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M566.0,164.0 L503.4,129.4 A71.5,71.5 0 0 0 503.4,198.6 Z" fill="url(#ggrs-hatch45)" stroke="#000" stroke-width="1.75"/>
+<line x1="566.0" y1="164.0" x2="503.4" y2="198.6" stroke="#000" stroke-width="0.85" stroke-dasharray="6 4"/>
+<line x1="566.0" y1="164.0" x2="503.4" y2="129.4" stroke="#000" stroke-width="2.6"/>
+<line x1="503.4" y1="129.4" x2="600.5" y2="148.9" stroke="#000" stroke-width="1.75"/>
+<line x1="600.5" y1="148.9" x2="676.0" y2="164.0" stroke="#000" stroke-width="1.75"/>
+<path d="M566.0,164.0 L559.0,174.0 H573.0 Z" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<rect x="556.0" y="174.0" width="20.0" height="6.0" fill="#fff"/>
+<rect x="556.0" y="174.0" width="20.0" height="6.0" fill="url(#ggrs-hatch45)" stroke="#000" stroke-width="0.85"/>
+<line x1="555.0" y1="174.0" x2="577.0" y2="174.0" stroke="#000" stroke-width="1.75"/>
+<circle cx="566.0" cy="164.0" r="3.2" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="566.0" cy="164.0" r="1.1" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M676.0,164.0 L669.0,174.0 H683.0 Z" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<rect x="666.0" y="174.0" width="20.0" height="6.0" fill="#fff"/>
+<rect x="666.0" y="174.0" width="20.0" height="6.0" fill="url(#ggrs-hatch45)" stroke="#000" stroke-width="0.85"/>
+<line x1="665.0" y1="174.0" x2="687.0" y2="174.0" stroke="#000" stroke-width="1.75"/>
+<circle cx="676.0" cy="164.0" r="3.2" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="676.0" cy="164.0" r="1.1" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="503.4" cy="129.4" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="503.4" cy="129.4" r="1.1" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="600.5" cy="148.9" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="600.5" cy="148.9" r="1.1" fill="#000" stroke="none" stroke-width="0"/>
+<text x="476.0" y="118.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">+151°</text>
+<text x="476.0" y="214.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">-151°</text>
+<rect x="496.7" y="157.9" width="50.6" height="12.2" fill="#fff" stroke="#000" stroke-width="0.6"/>
+<text x="522.0" y="167.1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">58° DEAD</text>
+<rect x="568.5" y="124.8" width="112.0" height="12.2" fill="#fff"/>
+<text x="624.5" y="133.9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">b+c = 160 STRETCHED</text>
+<rect x="714.0" y="96.0" width="138.0" height="62.0" fill="#fff" stroke="#000" stroke-width="0.85"/>
+<text x="783.0" y="114.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">65 + 100 = 165</text>
+<text x="783.0" y="130.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">&gt; 70 + 90 = 160</text>
+<text x="783.0" y="148.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">-5 mm DEFICIT</text>
+<rect x="702.0" y="206.0" width="150.0" height="23.0" fill="#fff"/>
+<rect x="702.0" y="206.0" width="26.0" height="23.0" fill="url(#ggrs-hatch45)"/>
+<line x1="728.0" y1="206.0" x2="728.0" y2="229.0" stroke="#000" stroke-width="1.25"/>
+<rect x="710.0" y="212.5" width="10.0" height="10.0" fill="#fff"/>
+<line x1="711.8" y1="214.3" x2="718.2" y2="220.7" stroke="#000" stroke-width="1.75"/>
+<line x1="711.8" y1="220.7" x2="718.2" y2="214.3" stroke="#000" stroke-width="1.75"/>
+<rect x="702.0" y="206.0" width="150.0" height="23.0" fill="none" stroke="#000" stroke-width="1.75"/>
+<text x="790.0" y="220.7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">LOCKUP · STALLS</text>
+<text x="652.0" y="256.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">STALLS AT ±151° · 58° UNREACHABLE ZONE</text>
+</svg>

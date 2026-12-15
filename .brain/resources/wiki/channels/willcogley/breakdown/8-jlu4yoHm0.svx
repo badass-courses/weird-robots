@@ -1,0 +1,24 @@
+---
+title: "Revisiting a 3D-printed animatronic heart: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/willcogley/breakdown) · [Watch the video](https://www.youtube.com/watch?v=8-jlu4yoHm0)
+
+Will Cogley revisits an earlier beating-heart mechanism and develops versions with a sewn cover and with a cast silicone skin.
+
+## Build and payoff
+
+- [01:11](https://www.youtube.com/watch?v=8-jlu4yoHm0&t=71s) The maker introduces the plush jacket as a lower-cost alternative to the silicone jacket.
+- [03:22](https://www.youtube.com/watch?v=8-jlu4yoHm0&t=202s) The maker shows what looked organic about the earlier mechanism before describing the changes.
+- [04:13](https://www.youtube.com/watch?v=8-jlu4yoHm0&t=253s) A complicated linkage gives way to a dual-shaft motor with a separate linkage on each side.
+- [06:48](https://www.youtube.com/watch?v=8-jlu4yoHm0&t=408s) In testing, the maker finds the mechanism moves the silicone skin more easily than the plush one.
+- [14:21](https://www.youtube.com/watch?v=8-jlu4yoHm0&t=861s) The maker shows and assesses the result of the silicone casting.
+
+## Patterns
+
+[Second pass](/patterns/second-pass): the video explicitly returns to a previous mechanism and explains what gets reused and what changes.
+
+## What to borrow
+
+Show how the same movement reads with two different coverings. The comparison makes a material choice visible instead of leaving it in the narration.

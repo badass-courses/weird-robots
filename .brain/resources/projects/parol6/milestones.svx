@@ -1,0 +1,76 @@
+---
+title: "The PAROL6 milestones"
+---
+
+The final job is a robot that does a useful thing to a synth, safely, and that Joel can explain. Each milestone is a smaller, complete version of that job.
+
+| Milestone                                       | What you'll build                                                                                                         | Based on            |
+| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ------------------- |
+| [M1. Bench it](/projects/parol6/m1-bench-it)               | Power the board, turn one motor, stop it safely                                                                           | Official docs       |
+| [M2. One joint end to end](/projects/parol6/m2-one-joint)  | Build the wrist, check its sensor, then measure a commanded move of joint 6                                               | Official docs       |
+| [M3. The whole arm moves](/projects/parol6/m3-whole-arm)   | Build the rest of the arm, wrist to base, then home, jog and check the alignment holes (witness marks)                                     | Official docs       |
+| [LeRobot, L0 to L5 (planned)](/projects/parol6/lerobot)    | Drive the arm from LeRobot, record demonstrations, train a learned control model (policy). Starts once M3 passes and runs alongside M4–M6 | Our design, planned |
+| [M4. Pick and place](/projects/parol6/m4-pick-and-place)   | Fit a gripper and measure a repeated loop                                                                                 | Official docs       |
+| [M5. Touch the skiff](/projects/parol6/m5-touch-the-skiff) | Register the synth case (skiff), turn a knob, press a button                                                                           | Our design          |
+| [M6. Patch a cable](/projects/parol6/m6-patch-a-cable)     | Insert a patch cable and verify it                                                                                        | Our design          |
+| [M7. Play it](/projects/parol6/m7-play-it)                 | Perform a short written piece                                                                                             | Our design          |
+
+Diagram: The seven milestones as a ladder: M1 to M4 follow the official manual, M5 to M7 are our design and go past it. Beside them, the planned LeRobot stage runs from L0 to L5 — L0 can run in simulation before the arm moves, L1 starts once M3 passes, and L2 to L5 run alongside M4–M6.
+
+```text
+  M7  Play it               ┐
+  M6  Patch a cable         │ our design       L5 ┐
+  M5  Touch the skiff       ┘                  L4 │
+  ─────────────────────────────────────           │ LeRobot,
+  M4  Pick and place        ┐               L2–L3 │ planned
+  M3  The whole arm moves   │ official manual  L1 │ (M4–M6)
+  M2  One joint end to end  │                  L0 ┘
+  M1  Bench it              ┘
+```
+
+> [!NOTE] In plain English: Scripted moves (M-track) vs. learned moves (L-track)
+> Milestones `M1`–`M7` drive the arm with explicit coordinates and Python scripts: you measure where a knob sits and tell the arm exactly how to turn it. The parallel LeRobot track (`L0`–`L5`) skips hand-coded paths — you drive the arm from a leader arm or phone ~50 times with cameras rolling (never back-drive open-loop steppers by hand), and a neural network learns to repeat the skill on its own.
+
+## Planned after M3: LeRobot
+
+[LeRobot: teaching PAROL6 by showing it](/projects/parol6/lerobot) is a planned stage with its own milestones, L0 to L5. It is not built yet.
+
+- **L0** (optional) runs in simulation before the arm moves.
+- **L1** starts once M3 passes: LeRobot connects to the arm through the official controller and jogs it slowly.
+- **L2 and L3** run alongside M4: teleoperation, recording, and a learned pick-and-place measured against M4's scripted loop.
+- **L4 and L5** run alongside M5 and M6: a vision-language policy (`SmolVLA`) and a learned synth move that presses a skiff button, turns a knob, or attempts a cable patch.
+
+## How each milestone is built
+
+Every milestone page has the same parts:
+
+- **What you'll build:** the working result for this stage.
+- **Parts:** what goes on the bench, with links to the official [bill of materials](https://docs.source-robotics.com/PAROL-docs/1.1/build/bill-of-materials/).
+- **Concepts:** the physical picture behind the steps.
+- **How-to:** the official page for each step, opened when that step comes up.
+- **Practice:** short drills for hand skills that come back in every milestone.
+- **Done check:** a cold-start bench check run without notes or help.
+- **Video:** the plan for the milestone's release, on its [video page](/projects/parol6/videos).
+
+Early milestones follow the official build manual step by step. Later milestones will start from our own starter scripts (planned — not written yet) and leave the final step open. Every milestone finishes with an unassisted bench check from a cold start.
+
+## What to read at each milestone
+
+The [learning map](/projects/parol6/learning-map) lists the free resources we would open at each milestone, one line each. They come from a public six-month robotics roadmap, which [our review](/projects/parol6/roadmap-review) checks against this build.
+
+## Honesty markers
+
+**needs\_source** marks a claim the official sources do not cover yet. **Our design** marks milestones 5 to 7, which go past the PAROL6 manual. **Planned** marks the LeRobot stage, which has no build or test yet. All three stay visible until a source or a measurement settles them.
+
+## Terms
+
+- **milestone**: one stage of the build, with a working bench result, a done check and a video.
+- **done check**: the milestone's final physical test on the bench, run from a cold start with no notes.
+
+## Sources
+
+1. [PAROL6 documentation 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/)
+   Source Robotics. The official manual that milestones 1 to 4 follow. Accessed 2026-11-07.
+
+> [!SIDEQUEST] Optional deep dives: Why steppers instead of brushless FOC?
+> Side quests are skippable detours that never block M1–M7. Curious why PAROL6 runs open-loop steppers instead of back-drivable brushless actuators? Read [Open-loop steppers vs. closed-loop FOC and QDD](/projects/parol6/steppers-vs-foc).

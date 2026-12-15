@@ -1,0 +1,24 @@
+---
+title: "Machining the wrist for a camera robot arm"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/cinema-mechanics/breakdown) · [Watch the video](https://www.youtube.com/watch?v=9atHsWxTKTE)
+
+Cinema Mechanics machines the wrist for a camera robot arm. The episode ends with a temporary assembly, not the completed arm.
+
+## Build and payoff
+
+- [00:45](https://www.youtube.com/watch?v=9atHsWxTKTE&t=45s) The maker shows the original arm and explains why it wasn't up to the camera move they wanted.
+- [02:49](https://www.youtube.com/watch?v=9atHsWxTKTE&t=169s) The maker sets up the design problem: the wrist has to be light without letting the camera flop.
+- [07:21](https://www.youtube.com/watch?v=9atHsWxTKTE&t=441s) The maker flips the top plate to cut its other side and uses a pocket in the spoilboard to line it up.
+- [14:58](https://www.youtube.com/watch?v=9atHsWxTKTE&t=898s) The maker explains why final assembly has to wait for the forearm and does a temporary fit instead.
+- [15:30](https://www.youtube.com/watch?v=9atHsWxTKTE&t=930s) The maker turns the assembled wrist and names the forearm as the next job.
+
+## Patterns
+
+[One milestone per episode](/patterns/one-milestone-per-episode) ([15:03](https://www.youtube.com/watch?v=9atHsWxTKTE&t=903s)). The installment closes the wrist machining job with a test assembly and leaves the forearm for a later episode.
+
+## What to borrow
+
+Give the subassembly a test of its own. A temporary fit can show the work paid off without pretending the whole arm is ready.

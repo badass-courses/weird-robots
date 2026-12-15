@@ -1,0 +1,24 @@
+---
+title: "Selecting a body for Max: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/weareinsideai/breakdown) · [Watch the video](https://www.youtube.com/watch?v=woTy4dTiT20)
+
+Inside AI follows a procurement step in the Max series: choosing and buying a humanoid platform. The episode leaves pickup for later rather than showing an assembled robot.
+
+## Build and payoff
+
+- [00:36](https://www.youtube.com/watch?v=woTy4dTiT20&t=36s) The presenter sets up the episode around picking a body for Max.
+- [03:56](https://www.youtube.com/watch?v=woTy4dTiT20&t=236s) During an earlier task the agent asks for access to email and contacts; the presenter expresses discomfort.
+- [05:10](https://www.youtube.com/watch?v=woTy4dTiT20&t=310s) The team visits a robotics forum to look at hardware before deciding.
+- [13:00](https://www.youtube.com/watch?v=woTy4dTiT20&t=780s) The episode reports a purchase and turns to pickup as the next step.
+- [13:58](https://www.youtube.com/watch?v=woTy4dTiT20&t=838s) The presenter says the robot is on its way.
+
+## Patterns
+
+[Series arc](/patterns/series-arc): [13:00](https://www.youtube.com/watch?v=woTy4dTiT20&t=780s) The purchase closes the selection step while leaving pickup and the hardware work for later.
+
+## What to borrow
+
+A procurement episode can end on a decision without implying an integrated prototype. Mark what is ordered, what has arrived, and what has yet to be demonstrated.

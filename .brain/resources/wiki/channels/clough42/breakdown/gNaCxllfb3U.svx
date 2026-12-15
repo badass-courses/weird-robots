@@ -1,0 +1,23 @@
+---
+title: "Modeling a CNC cabinet before assembly: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/clough42/breakdown) · [Watch the video](https://www.youtube.com/watch?v=gNaCxllfb3U)
+
+Clough42 lays out a CNC control cabinet in Fusion before buying parts or assembling the cabinet.
+
+## Build and payoff
+
+- [00:48](https://www.youtube.com/watch?v=gNaCxllfb3U&t=48s) Clough42 explains using the model to check available space and decide what to buy.
+- [01:59](https://www.youtube.com/watch?v=gNaCxllfb3U&t=119s) Clough42 starts with downloadable component models from suppliers.
+- [20:11](https://www.youtube.com/watch?v=gNaCxllfb3U&t=1211s) An extra constraint sets the position of a component on the rail so that it fits without overlapping the adjacent part.
+- [27:16](https://www.youtube.com/watch?v=gNaCxllfb3U&t=1636s) The final model is used to point out where cables enter and how different wiring runs can stay apart.
+
+## Patterns
+
+[An insider’s industry voice](/patterns/industry-voice) · [00:48](https://www.youtube.com/watch?v=gNaCxllfb3U&t=48s). Clough42 explains modeling the full cabinet before buying components to check fit and plan the purchase.
+
+## What to borrow
+
+Give a model walkthrough a physical decision to resolve. Show the space left for routes and connections, not just whether the parts fit on the panel.

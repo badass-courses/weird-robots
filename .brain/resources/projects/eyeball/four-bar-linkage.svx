@@ -1,0 +1,96 @@
+---
+title: "1.1 Four-bar linkage"
+preview:
+  kind: "Weird Robots"
+  detail: "Can I make a robot eyebrow wag with a cereal box?"
+  art: "/art/brow.webp"
+---
+
+Can you make a robot eyebrow wag with a cereal box?
+
+- **Yield:** Turn one strip in a circle and get another to wave back and forth. That's the motion we'll use to steer an eye.
+
+**[Print the two-page build pack · US Letter](https://weirdrobots.com/eyeball/first-build.pdf)** · [A4](https://weirdrobots.com/eyeball/first-build-a4.pdf)
+
+I'm setting aside half an hour plus setup. One free turn is a good place to stop. The measurements can wait.
+
+## Set up your bench
+
+- Flatten a cereal box. Find a separate flat piece of corrugated shipping box, a little bigger than the paper, for the base.
+- Get four brass paper fasteners. These are the little pins with two legs you spread apart. Test one through the box and two layers of thin card. You need enough leg left to fold back on both sides. Grab scissors, a glue stick, tape, a pencil and a metric ruler.
+- Use a pushpin to start each hole on a thick scrap pad. Widen it with a pencil tip. Keep your hands out from underneath. A 4 mm punch works too.
+
+> [!TIP] Print on two separate sheets
+> Choose landscape, single-sided, actual size (100%). Measure **both** 100 mm bars. Aim for 99.5–100.5 mm. If either is off, turn off “fit to page” and print again. No need to cut yet.
+
+No PDF viewer? Open Sheet 0 ([Letter](https://weirdrobots.com/eyeball/cardboard-four-bar.svg) · [A4](https://weirdrobots.com/eyeball/cardboard-four-bar-a4.svg)) and the measuring mat ([Letter](https://weirdrobots.com/eyeball/rocker-mat.svg) · [A4](https://weirdrobots.com/eyeball/rocker-mat-a4.svg)) separately.
+
+## Sketch it out
+
+Look at the assembly drawing on page one. Point to the short black arm on the left. That's the **crank** you'll turn. The **rocker** on the right will carry the eyebrow.
+
+1. Roughly how many degrees will the rocker swing? On the mat, draw two light lines from the right pin mark toward the scale. Where do you think the rocker will turn back? Guessing by eye is fine.
+2. If you replace the short crank with the long spare, can you still turn it all the way around? Circle Y or N on the mat.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/sketch-four-bar-dark.webp"><img src="/eyeball/sketch-four-bar-light.webp" alt="Two four-bar linkages have the same 100 mm base, 90 mm coupler and 70 mm rocker. Only the crank changes, from 30 to 65 mm." width="1536" height="1024" loading="lazy"></picture><figcaption>Mark where you think the rocker will stop at each end. Will the longer crank make it all the way around?</figcaption></figure>
+
+## Build it on the bench
+
+### Cut five strips
+
+1. Glue page one to the **thin** cereal box card. Let it dry flat. Tape page two, the measuring mat, to the **thick** box base. Leave the underside accessible.
+2. Write the names inside the rectangles before you cut. Cut **GROUND 100**, **COUPLER 90**, **ROCKER 70**, **CRANK 30** and **SWAP 65**. The spare is under “Guess before you cut.” Set it aside.
+3. Pierce the two end marks on each strip. Widen each just until a fastener turns freely. Leave the smaller middle marks alone. The numbers are distances **between hole centers**.
+
+### Make two hinges
+
+<figure class="idea-photo"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/fasteners-dark.svg" width="720" height="470"><img src="/eyeball/fasteners.svg" width="720" height="470" alt="Side views. Left base pin points up, right base pin points down. Both moving pins point up through two strips only."></picture><figcaption>Look from the edge of the box. The round head stays on the side where you start. Spread the two legs on the other side.</figcaption></figure>
+
+1. Lay GROUND on the dashed rectangle. Pierce the two marked centers through the mat and box. Lay CRANK on the left end and ROCKER on the right. Point both up toward the numbers.
+2. Push the **left** fastener up from under the box through GROUND and CRANK. Spread its legs flat on top. This keeps the round head out of the way.
+3. Push the **right** fastener down through ROCKER, GROUND and the box. Open its legs underneath. Wiggle each arm separately. If the card bends, loosen that pin a little.
+
+### Close the loop
+
+1. Lay COUPLER across the free ends. Push the pin **up** through CRANK and the left hole of COUPLER. Flatten the legs along the top strip so they clear GROUND. This pin goes through **two strips only**. Keep it clear of the base.
+2. Swing ROCKER until the remaining holes meet above GROUND. Push the last pin up through ROCKER and COUPLER. Spread the legs on top. You now have a [four-bar crank-rocker](/glossary/crank-rocker).
+3. If the box rocks, support its edges on two equal books with the pins hanging free. Steady the box. Nudge the left moving pin around its circle slowly. Watch the arm on the right. If anything catches, stop and find the contact.
+4. Cut a little eyebrow from scrap. Tape its middle to ROCKER, clear of both pins.
+
+<figure class="idea-photo bench-view"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/brow-dark.svg" width="420" height="314"><img src="/eyeball/brow.svg" alt="The black paper eyebrow crosses the right arm halfway between its two fasteners. A small piece of tape holds it to that arm alone." width="420" height="314" loading="lazy"></picture><figcaption>Leave both ends of the arch free so the tape moves with just one strip.</figcaption></figure>
+
+**First win.** Turn the crank. If the eyebrow waves, leave everything pinned together and take a break here.
+
+**Optional.** Raise the eyebrow and let it come straight back down. Do it again, only this time stop at the top for a beat. Did that scrap of paper just have an opinion? If the camera is running, keep both versions in the same shot.
+
+### Change one thing
+
+1. Remove the eyebrow. Turn slowly until ROCKER changes direction. Lay the edge of your ruler across the **centers of both rocker pins**. Follow that edge out to the numbered arc and mark the nearest tick.
+2. Repeat at the other reversal. Subtract the smaller number from the larger. Each little tick is 5°. A reading to the nearest tick is plenty.
+3. **Swap one part.** Take out just the two pins holding CRANK. Fit SWAP 65 in its place, starting pointed up. Keep the left base pin head underneath. Try another gentle turn. If it resists, stop and look. What changed?
+4. Restore CRANK 30 and try again. If the same spot catches with both strips, look for a rubbing pin.
+
+## If it goes sideways
+
+- **The whole thing is stuck.** Check that the two upper fasteners go through moving strips only.
+- **The strip bows at one point.** Look underneath for a projecting leg. Check that the round head of the left base pin sits below the box.
+- **The holes tear.** Tape both faces of a fresh scrap and pierce it again. This is a good time to compare your punch with the pushpin. The optional [bench kit](/projects/eyeball/bench-kit) includes a [steel rule](/gear/mitutoyo-150mm-rule) for checking spacing.
+
+## Done check
+
+- **Bench test:** Starting with your hands off, turn the short crank through a full circle without helping the rocker. Show where the rocker reverses. Compare the two cranks and jot down one observation. Keep the short crank in place. Next time that sideways motion will turn a ball.
+
+> [!CHECK] Debrief your guess
+> The ideal linkage swings about **52°** (51.77° in the model). A paper reading around 50° makes sense. Pin play and broad pencil marks matter.
+>
+> With the long crank pointing directly away from the right pivot, the gap would be 100 + 65 = 165 mm. The other two strips can reach only 90 + 70 = 160 mm, even in a straight line. That missing 5 mm stops the turn. See the [Grashof condition](/glossary/grashof-condition) for the general rule.
+
+## Try another turn (optional)
+
+For a pencil trace, pierce the small COUPLER mark **60 mm from CRANK**. Put the pencil tip through it, touch the mat lightly and turn the short crank. Compare your line with the dotted path below.
+
+<blueprint-sim kind="four-bar" fallback="/eyeball/cardboard-four-bar.svg" title="Interactive 100/30/90/70 mm four-bar crank-rocker simulator with 60 mm coupler trace and 65 mm swap crank" caption="Sheet 0 interactive linkage (100/30/90/70 mm). After jotting your two guesses above, drag crank pin B and switch to the 65 mm crank to see how both behave."></blueprint-sim>
+
+Want to keep a longer record? Use the [teardown worksheet](https://weirdrobots.com/eyeball/teardown-template.svg) ([A4](https://weirdrobots.com/eyeball/teardown-template-a4.svg)). Try naming the motor arm, [pushrod](/glossary/pushrod) and eye arm in your model.
+
+[← Class 1](/projects/eyeball/class-1-cardboard) · [Next · Steer a ping-pong eye →](/projects/eyeball/hand-driven-eye)

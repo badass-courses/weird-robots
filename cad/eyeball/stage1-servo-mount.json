@@ -1,0 +1,237 @@
+{
+  "commands": [
+    {
+      "command": "parameters.change",
+      "params": { "name": "servo_len", "expression": "22.8 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "servo_wid", "expression": "12.2 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "fit_clear", "expression": "0.4 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "ear_span", "expression": "27.6 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "clamp_x", "expression": "-17.0 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "stand_h", "expression": "30.0 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "base_t", "expression": "4.0 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "ear_bridge_h", "expression": "9.0 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "m2_pilot_d", "expression": "1.8 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "shaft_x", "expression": "-5.5 mm" }
+    },
+
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, 0, "base_t / 2"],
+        "length": 56,
+        "width": 42,
+        "height": "base_t",
+        "body_name": "Stage1_Servo_Stand"
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "body": "Stage1_Servo_Stand",
+        "edges": [
+          [28, 21, 2],
+          [-28, 21, 2],
+          [28, -21, 2],
+          [-28, -21, 2]
+        ],
+        "radius": 5,
+        "tangent_chain": false
+      }
+    },
+
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, 0, "stand_h / 2"],
+        "length": 42,
+        "width": 21,
+        "height": "stand_h",
+        "operation": "join",
+        "targets": ["Stage1_Servo_Stand"]
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "body": "Stage1_Servo_Stand",
+        "edges": [
+          [21, 10.5, 16],
+          [-21, 10.5, 16],
+          [21, -10.5, 16],
+          [-21, -10.5, 16]
+        ],
+        "radius": 3,
+        "tangent_chain": false
+      }
+    },
+    {
+      "command": "solid.fillet",
+      "params": {
+        "body": "Stage1_Servo_Stand",
+        "edges": [
+          [0, 10.5, 4],
+          [0, -10.5, 4],
+          [21, 0, 4],
+          [-21, 0, 4]
+        ],
+        "radius": 2.5,
+        "fit": "reduce"
+      }
+    },
+
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, 0, "base_t + (stand_h - base_t) / 2 + 1 mm"],
+        "length": "servo_len + fit_clear",
+        "width": "servo_wid + fit_clear",
+        "height": "stand_h - base_t + 2 mm",
+        "operation": "cut",
+        "targets": ["Stage1_Servo_Stand"]
+      }
+    },
+
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-12.95, 0, "base_t + (stand_h - base_t) / 2 + 1 mm"],
+        "length": 3.1,
+        "width": 5.0,
+        "height": "stand_h - base_t + 2 mm",
+        "operation": "cut",
+        "targets": ["Stage1_Servo_Stand"]
+      }
+    },
+
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, 0, "base_t + (stand_h - base_t - ear_bridge_h) / 2"],
+        "length": 48,
+        "width": 7.0,
+        "height": "stand_h - base_t - ear_bridge_h",
+        "operation": "cut",
+        "targets": ["Stage1_Servo_Stand"]
+      }
+    },
+
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "body": "Stage1_Servo_Stand",
+        "edges": [[-14.5, 0, 21]],
+        "distance": 1.5,
+        "tangent_chain": false
+      }
+    },
+    {
+      "command": "solid.chamfer",
+      "params": {
+        "body": "Stage1_Servo_Stand",
+        "edges": [
+          [0, 6.3, 30],
+          [0, -6.3, 30],
+          [11.6, 0, 30],
+          [-14.5, 0, 30]
+        ],
+        "distance": 0.6,
+        "tangent_chain": false
+      }
+    },
+
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": ["clamp_x", 0, "stand_h"],
+        "diameter": "m2_pilot_d",
+        "depth": "6.0 mm",
+        "targets": ["Stage1_Servo_Stand"]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": ["ear_span / 2", 0, "stand_h"],
+        "diameter": "m2_pilot_d",
+        "depth": "6.0 mm",
+        "targets": ["Stage1_Servo_Stand"]
+      }
+    },
+
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [-22, -15, "base_t"],
+        "clearance": "M3",
+        "fit": "normal",
+        "targets": ["Stage1_Servo_Stand"]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [22, -15, "base_t"],
+        "clearance": "M3",
+        "fit": "normal",
+        "targets": ["Stage1_Servo_Stand"]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [-22, 15, "base_t"],
+        "clearance": "M3",
+        "fit": "normal",
+        "targets": ["Stage1_Servo_Stand"]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [22, 15, "base_t"],
+        "clearance": "M3",
+        "fit": "normal",
+        "targets": ["Stage1_Servo_Stand"]
+      }
+    },
+
+    {
+      "command": "solid.box",
+      "params": {
+        "center": ["shaft_x", 8.8, "stand_h"],
+        "length": 1.6,
+        "width": 4.2,
+        "height": 1.6,
+        "operation": "cut",
+        "targets": ["Stage1_Servo_Stand"]
+      }
+    }
+  ]
+}

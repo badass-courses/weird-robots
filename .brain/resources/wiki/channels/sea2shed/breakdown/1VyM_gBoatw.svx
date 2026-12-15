@@ -1,0 +1,24 @@
+---
+title: "Building a mobile workshop gantry crane: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/sea2shed/breakdown) · [Watch the video](https://www.youtube.com/watch?v=1VyM_gBoatw)
+
+Sea 2 Shed fabricates a rolling gantry for the workshop and tries the hoist and trolley on the assembled frame.
+
+## Build and payoff
+
+- [00:25](https://www.youtube.com/watch?v=1VyM_gBoatw&t=25s) The opening uses a CAD model to show the frame before the metalwork starts.
+- [02:35](https://www.youtube.com/watch?v=1VyM_gBoatw&t=155s) The maker drills into a steel tube in the fabrication sequence.
+- [05:05](https://www.youtube.com/watch?v=1VyM_gBoatw&t=305s) The frame is standing in the shop while the maker checks its alignment.
+- [10:25](https://www.youtube.com/watch?v=1VyM_gBoatw&t=625s) The maker checks how the carriage fits the beam before painting.
+- [15:40](https://www.youtube.com/watch?v=1VyM_gBoatw&t=940s) The closing shows the assembled gantry in use in the shop. The demonstration does not establish a rated lifting capacity.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise): the title names a mobile crane for a workshop. The footage shows the assembled frame in the space it was made for.
+
+## What to borrow
+
+Show the frame in its intended space before the final finish. Distinguish a first lift from a capacity test.

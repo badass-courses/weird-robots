@@ -1,0 +1,766 @@
+{
+  "commands": [
+    {
+      "command": "material.create",
+      "params": {
+        "name": "Cardboard",
+        "density_g_cm3": 0.68,
+        "color": "#c9a276",
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.88,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "material.create",
+      "params": {
+        "name": "PingPong_Shell",
+        "density_g_cm3": 0.081,
+        "color": "#f6f3ea",
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.42,
+          "dielectric_ior": 1.54
+        }
+      }
+    },
+    {
+      "command": "component.create",
+      "params": {
+        "name": "Fixed_Base",
+        "parent": 0,
+        "activate": true,
+        "grounded": true
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [-65.0, -32.0, 0.0],
+        "length": 110.0,
+        "width": 64.0,
+        "height": 4.0,
+        "body_name": "Fixed_Base_Body"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [-35.0, -4.0, 3.5],
+        "length": 6.0,
+        "width": 8.0,
+        "height": 4.0,
+        "operation": "join",
+        "targets": ["Fixed_Base_Body"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [-36.0, -5.0, 7.5],
+        "length": 8.0,
+        "width": 10.0,
+        "height": 1.5,
+        "operation": "join",
+        "targets": ["Fixed_Base_Body"]
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["Fixed_Base_Body"],
+        "material": "Oak"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["Fixed_Base_Body"],
+        "color": "#7c5e42",
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.9,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "component.create",
+      "params": {
+        "name": "Ball_Stand",
+        "parent": 0,
+        "activate": true,
+        "grounded": false
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [-9.0, -8.0, 4.0],
+        "length": 18.0,
+        "width": 16.0,
+        "height": 17.0,
+        "body_name": "Ball_Stand_Body"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0.0, 0.0, 38.0],
+        "diameter": 40.1,
+        "operation": "cut",
+        "targets": ["Ball_Stand_Body"]
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["Ball_Stand_Body"],
+        "material": "Cardboard"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["Ball_Stand_Body"],
+        "color": "#b5895a",
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.85,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "component.create",
+      "params": {
+        "name": "Ping_Pong_Ball",
+        "parent": 0,
+        "activate": true,
+        "grounded": false
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0.0, 0.0, 38.0],
+        "diameter": 40.0,
+        "body_name": "Ping_Pong_Ball_Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0.0, -22.0, 38.0],
+        "axis": "Y",
+        "diameter": 3.1,
+        "height": 44.0,
+        "operation": "cut",
+        "targets": ["Ping_Pong_Ball_Body"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [18.4, 0.0, 38.0],
+        "axis": "X",
+        "diameter": 12.44,
+        "height": 3.0,
+        "operation": "cut",
+        "targets": ["Ping_Pong_Ball_Body"]
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0.0, 0.0, 38.0],
+        "diameter": 40.0,
+        "body_name": "Iris_Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [18.45, 0.0, 38.0],
+        "axis": "X",
+        "diameter": 12.36,
+        "height": 3.0,
+        "operation": "intersect",
+        "targets": ["Iris_Body"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [18.3, 0.0, 38.0],
+        "axis": "X",
+        "diameter": 5.64,
+        "height": 3.0,
+        "operation": "cut",
+        "targets": ["Iris_Body"]
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0.0, 0.0, 38.0],
+        "diameter": 40.0,
+        "body_name": "Pupil_Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [18.45, 0.0, 38.0],
+        "axis": "X",
+        "diameter": 5.56,
+        "height": 3.0,
+        "operation": "intersect",
+        "targets": ["Pupil_Body"]
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["Ping_Pong_Ball_Body"],
+        "material": "PingPong_Shell"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["Iris_Body", "Pupil_Body"],
+        "material": "ABS Plastic"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["Ping_Pong_Ball_Body"],
+        "color": "#f6f3ea",
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.42,
+          "dielectric_ior": 1.54
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["Iris_Body"],
+        "color": "#287c9e",
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.35,
+          "dielectric_ior": 1.54
+        }
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["Pupil_Body"],
+        "color": "#12151b",
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.25,
+          "dielectric_ior": 1.54
+        }
+      }
+    },
+    {
+      "command": "component.create",
+      "params": {
+        "name": "Horizontal_Skewer",
+        "parent": 0,
+        "activate": true,
+        "grounded": false
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0.0, -38.0, 38.0],
+        "axis": "Y",
+        "diameter": 3.0,
+        "height": 76.0,
+        "body_name": "Horizontal_Skewer_Body"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["Horizontal_Skewer_Body"],
+        "material": "Oak"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["Horizontal_Skewer_Body"],
+        "color": "#d9b98b",
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.78,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "component.create",
+      "params": {
+        "name": "Ear_Left",
+        "parent": 0,
+        "activate": true,
+        "grounded": false
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": {
+          "origin": [0.0, 22.0, 38.0],
+          "x_dir": [1, 0, 0],
+          "y_dir": [0, 0, 1]
+        },
+        "name": "Ear_Left_Profile"
+      }
+    },
+    {
+      "command": "sketch.arc.center_point",
+      "params": {
+        "center": [0.0, 0.0],
+        "start": [22.657694675916247, 10.565456543517486],
+        "end": [-10.565456543517483, 22.65769467591625],
+        "clockwise": false
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [-10.565456543517483, 22.65769467591625],
+          [-0.08619874341138978, 8.685350942441458],
+          [-41.00000000000001, -21.999999999999996],
+          [-32.6, -33.199999999999996],
+          [13.8, 1.5999999999999988],
+          [22.657694675916247, 10.565456543517486]
+        ],
+        "closed": false
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "distance": 2.0,
+        "direction": "negative",
+        "body_name": "Ear_Left_Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0.0, 21.5, 38.0],
+        "axis": "Y",
+        "diameter": 3.2,
+        "height": 3.0,
+        "operation": "cut",
+        "targets": ["Ear_Left_Body"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-32.0, 21.5, 14.0],
+        "axis": "Y",
+        "diameter": 2.5,
+        "height": 3.0,
+        "operation": "cut",
+        "targets": ["Ear_Left_Body"]
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["Ear_Left_Body"],
+        "material": "Cardboard"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["Ear_Left_Body"],
+        "color": "#d8b488",
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.88,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "component.create",
+      "params": {
+        "name": "Ear_Right",
+        "parent": 0,
+        "activate": true,
+        "grounded": false
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": {
+          "origin": [0.0, -22.0, 38.0],
+          "x_dir": [1, 0, 0],
+          "y_dir": [0, 0, 1]
+        },
+        "name": "Ear_Right_Profile"
+      }
+    },
+    {
+      "command": "sketch.arc.center_point",
+      "params": {
+        "center": [0.0, 0.0],
+        "start": [22.657694675916247, 10.565456543517486],
+        "end": [-10.565456543517483, 22.65769467591625],
+        "clockwise": false
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [-10.565456543517483, 22.65769467591625],
+          [-0.08619874341138978, 8.685350942441458],
+          [-41.00000000000001, -21.999999999999996],
+          [-32.6, -33.199999999999996],
+          [13.8, 1.5999999999999988],
+          [22.657694675916247, 10.565456543517486]
+        ],
+        "closed": false
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "distance": 2.0,
+        "direction": "positive",
+        "body_name": "Ear_Right_Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0.0, -24.5, 38.0],
+        "axis": "Y",
+        "diameter": 3.2,
+        "height": 3.0,
+        "operation": "cut",
+        "targets": ["Ear_Right_Body"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-32.0, -24.5, 14.0],
+        "axis": "Y",
+        "diameter": 2.5,
+        "height": 3.0,
+        "operation": "cut",
+        "targets": ["Ear_Right_Body"]
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["Ear_Right_Body"],
+        "material": "Cardboard"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["Ear_Right_Body"],
+        "color": "#d8b488",
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.88,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "component.create",
+      "params": {
+        "name": "Lid_Band",
+        "parent": 0,
+        "activate": true,
+        "grounded": false
+      }
+    },
+    {
+      "command": "sketch.create",
+      "params": {
+        "plane": {
+          "origin": [0.0, 0.0, 38.0],
+          "x_dir": [1, 0, 0],
+          "y_dir": [0, 0, 1]
+        },
+        "name": "Lid_Band_Profile"
+      }
+    },
+    {
+      "command": "sketch.arc.center_point",
+      "params": {
+        "center": [0.0, 0.0],
+        "start": [22.204540782397924, 10.354147412647137],
+        "end": [-10.354147412647134, 22.204540782397928],
+        "clockwise": false
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [-10.354147412647134, 22.204540782397928],
+          [-9.720220020036084, 20.845079101842952]
+        ],
+        "closed": false
+      }
+    },
+    {
+      "command": "sketch.arc.center_point",
+      "params": {
+        "center": [0.0, 0.0],
+        "start": [-9.720220020036084, 20.845079101842952],
+        "end": [20.84507910184295, 9.720220020036088],
+        "clockwise": true
+      }
+    },
+    {
+      "command": "sketch.line",
+      "params": {
+        "points": [
+          [20.84507910184295, 9.720220020036088],
+          [22.204540782397924, 10.354147412647137]
+        ],
+        "closed": false
+      }
+    },
+    {
+      "command": "sketch.finish",
+      "params": {}
+    },
+    {
+      "command": "solid.extrude",
+      "params": {
+        "distance": 44.0,
+        "direction": "symmetric",
+        "body_name": "Lid_Band_Body"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["Lid_Band_Body"],
+        "material": "Cardboard"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["Lid_Band_Body"],
+        "color": "#34414e",
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.85,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "component.create",
+      "params": {
+        "name": "Tail_Crossbar",
+        "parent": 0,
+        "activate": true,
+        "grounded": false
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-32.0, -27.0, 14.0],
+        "axis": "Y",
+        "diameter": 2.4,
+        "height": 54.0,
+        "body_name": "Tail_Crossbar_Body"
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["Tail_Crossbar_Body"],
+        "material": "Oak"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["Tail_Crossbar_Body"],
+        "color": "#e3c598",
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.78,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "component.activate",
+      "params": {
+        "component": 0
+      }
+    },
+    {
+      "command": "joint.rigid_group",
+      "params": {
+        "occurrences": [
+          "Fixed_Base",
+          "Ball_Stand",
+          "Ping_Pong_Ball",
+          "Horizontal_Skewer"
+        ]
+      }
+    },
+    {
+      "command": "joint.rigid_group",
+      "params": {
+        "occurrences": ["Ear_Left", "Ear_Right", "Lid_Band", "Tail_Crossbar"]
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "name": "J_Lid_Pivot",
+        "type": "revolute",
+        "a": "Horizontal_Skewer",
+        "b": "Ear_Left",
+        "at": {
+          "point": [0.0, 0.0, 38.0],
+          "z": [0, 1, 0]
+        },
+        "limits": [[0.0, 65.0]]
+      }
+    },
+    {
+      "command": "motion.study",
+      "params": {
+        "name": "Blink_65deg",
+        "steps": 130,
+        "keys": [
+          {
+            "joint": "J_Lid_Pivot",
+            "points": [
+              [0, 0.0],
+              [65, 65.0],
+              [130, 0.0]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "command": "motion.trace.keep",
+      "params": {
+        "name": "Lid_Front_Lip_Trace",
+        "occurrence": "Lid_Band",
+        "point": [20.84507910184295, 0.0, 47.72022002003609],
+        "study": "Blink_65deg",
+        "samples": 131
+      }
+    },
+    {
+      "command": "motion.trace.keep",
+      "params": {
+        "name": "Tail_Crossbar_Trace",
+        "occurrence": "Tail_Crossbar",
+        "point": [-32.0, 0.0, 14.0],
+        "study": "Blink_65deg",
+        "samples": 131
+      }
+    },
+    {
+      "command": "joint.list",
+      "params": {
+        "summary": true
+      }
+    },
+    {
+      "command": "assembly.mass_properties",
+      "params": {}
+    },
+    {
+      "command": "inspect.measure",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {}
+    },
+    {
+      "command": "motion.plot",
+      "params": {
+        "study": "Blink_65deg",
+        "joints": ["J_Lid_Pivot"],
+        "occurrence": "Tail_Crossbar",
+        "point": [-32.0, 0.0, 14.0],
+        "samples": 131
+      }
+    },
+    {
+      "command": "motion.trace",
+      "params": {
+        "occurrence": "Lid_Band",
+        "point": [20.84507910184295, 0.0, 47.72022002003609],
+        "study": "Blink_65deg",
+        "samples": 131
+      }
+    },
+    {
+      "command": "motion.trace",
+      "params": {
+        "occurrence": "Ear_Left",
+        "point": [-32.6, 23.0, 4.800000000000004],
+        "study": "Blink_65deg",
+        "samples": 131
+      }
+    },
+    {
+      "command": "motion.interference",
+      "params": {
+        "study": "Blink_65deg",
+        "samples": 131,
+        "budget_s": 60.0
+      }
+    },
+    {
+      "command": "file.export_mjcf",
+      "params": {
+        "path": "out/sheet3-blink-lid.mjcf"
+      }
+    }
+  ]
+}

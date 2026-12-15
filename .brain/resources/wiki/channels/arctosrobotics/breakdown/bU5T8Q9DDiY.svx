@@ -1,0 +1,25 @@
+---
+title: "Measuring a printed gearbox from both sides: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/arctosrobotics/breakdown) · [Watch the video](https://www.youtube.com/watch?v=bU5T8Q9DDiY)
+
+Arctos Robotics demonstrates a controller that reads the motor and the gearbox output separately. A repeated move shows what changes as feedback is added.
+
+## Build and payoff
+
+- [00:51](https://www.youtube.com/watch?v=bU5T8Q9DDiY&t=51s) The maker identifies play in the printed gearbox as the problem.
+- [01:40](https://www.youtube.com/watch?v=bU5T8Q9DDiY&t=100s) The controller is introduced with separate measurements at the motor and at the output.
+- [04:41](https://www.youtube.com/watch?v=bU5T8Q9DDiY&t=281s) The first comparison repeats the same move, starting with open loop and then adding motor-side feedback.
+- [05:08](https://www.youtube.com/watch?v=bU5T8Q9DDiY&t=308s) The output encoder first watches the joint without controlling it; the next trial uses it for feedback.
+- [07:17](https://www.youtube.com/watch?v=bU5T8Q9DDiY&t=437s) The maker points to the published schematics, board design files and firmware.
+- [07:35](https://www.youtube.com/watch?v=bU5T8Q9DDiY&t=455s) Testing the controller on the arm is still a next step. The comparison in this video is a bench test.
+
+## Patterns
+
+The broad title is not a [concrete promise](/patterns/concrete-promise) on its own. The opening supplies the missing detail: the board is meant to address play in a printed gearbox.
+
+## What to borrow
+
+Keep the motion the same across trials and change one part of the control loop at a time. Label which sensor is observing and which is controlling the move.

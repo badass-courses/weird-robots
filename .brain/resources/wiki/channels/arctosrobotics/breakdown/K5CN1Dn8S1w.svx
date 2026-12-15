@@ -1,0 +1,26 @@
+---
+title: "Comparing robot attachments in simulation: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/arctosrobotics/breakdown) · [Robot that evolves and 3D prints its own tools](https://www.youtube.com/watch?v=K5CN1Dn8S1w)
+
+Published Oct 21, 2026 · 1,396 views as of Nov 27, 2026 · 5:23 runtime.
+
+Arctos Robotics uses rendered trials to compare gripper designs and show a robot changing attachments around a printer cell. The footage does not establish that a physical robot fabricated or tested the tools.
+
+## Build and payoff
+
+- [00:25](https://www.youtube.com/watch?v=K5CN1Dn8S1w&t=25s) An early rendered trial shows the gripper handling a cone.
+- [01:55](https://www.youtube.com/watch?v=K5CN1Dn8S1w&t=115s) A second task shows the gripper placing a parcel inside a box.
+- [03:36](https://www.youtube.com/watch?v=K5CN1Dn8S1w&t=216s) A paired held-out trial puts the original fingers and a V-shaped cradle side by side.
+- [04:55](https://www.youtube.com/watch?v=K5CN1Dn8S1w&t=295s) The rendered printer sequence shows the arm opening a second printer with a hook attachment.
+- [05:15](https://www.youtube.com/watch?v=K5CN1Dn8S1w&t=315s) The last task shows the arm placing an assembled unit in a tray.
+
+## Patterns
+
+[Finding the limit](/patterns/find-the-limit) · [03:36](https://www.youtube.com/watch?v=K5CN1Dn8S1w&t=216s). The paired virtual trial compares two gripper designs on the same task without presenting that comparison as physical validation.
+
+## What to borrow
+
+Show the baseline and the alternative together. Label what is simulated and leave a separate place for results from hardware.

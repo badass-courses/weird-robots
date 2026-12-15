@@ -1,0 +1,37 @@
+---
+title: "AutoProber & PROBoter"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Open-source CNC flying-probe PCB testers combining microscope vision, spring-loaded pogo pins, and agent-driven electrical verification."
+---
+
+Status: <span class="project-badge">Tier 2–3 · Automated PCB QA</span> · Evaluating · Flying-probe PCB tester · Evaluated Dec 6, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/autoprober-dark.svg" width="880" height="360"><img src="/ideas/blueprints/autoprober.svg" alt="Two-panel schematic of AutoProber and PROBoter: Panel A 3-axis gantry positioning a microscope and spring-loaded pogo probes over a live PCB; Panel B agent-driven pad mapping, safety-monitored touch, and continuity/UART test loop." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of AutoProber and PROBoter: Panel A 3-axis gantry positioning a microscope and spring-loaded pogo probes over a live PCB; Panel B agent-driven pad mapping, safety-monitored touch, and continuity/UART test loop.</figcaption></figure>
+
+Once a desktop SMT line like [Opulo LumenPnP v4](/projects/ideas/lumenpnp) populates a batch of 25 robot PCBs, hand-probing every power rail and UART header becomes the bottleneck. **AutoProber** and **PROBoter** are open-source CNC **flying-probe PCB testers** that map board pads under a microscope camera and land spring-loaded pogo probes automatically — no custom bed-of-nails fixture per PCB revision.
+
+- **Sources (verified Dec 6, 2026):** [GainSec/AutoProber](https://github.com/GainSec/AutoProber) (346 stars, active Apr 2026 — agent-driven target discovery, microscope mapping, and safety-monitored CNC probing; check repo license notice) and [schutzwerk/PROBoter](https://github.com/schutzwerk/PROBoter) (GPL-3.0, 62 stars — multi-probe automated PCB analysis platform).
+- **Why it closes the electronics factory loop:** Together with [Opulo LumenPnP v4](/projects/ideas/lumenpnp), a reflow oven, and [bstrip](/projects/ideas/bstrip), a flying prober completes a real desktop PCBA factory: place → reflow → verify rails/firmware → bin good vs. faulty boards.
+- **Tradeoffs:** Reported BOM cost is not standardized as a single commercial kit. Zero cutting force keeps mechanics light (desktop CNC / 3D-printer hardware works), but Z-axis touch detection and camera-to-probe offset calibration must be dead accurate so a probe never crashes into a `0402` capacitor or QFN lead.
+
+## Degrees of freedom and the core physics
+
+Each probe head is a lightweight **3-[DOF](/glossary/dof) Cartesian (`X, Y, Z`)** zero-force positioner paired with optical metrology:
+
+- **Zero cutting force, high optical precision:** Because spring-loaded pogo pins exert only tens of grams of force, stiffness requirements are low — accuracy comes from **camera-to-probe registration**, fiducial homography (the exact math used in OpenPnP), and repeatable micro-stepping.
+- **Safe Z-contact guard:** Touching down blindly bends pogo tips or cracks ceramic caps. A compliant spring plunger + electrical continuity/force touch-off + software Z-floor prevents board damage.
+- **Agent-in-the-loop QA:** `AutoProber` specifically explores letting an AI/vision agent map silkscreen/IC pins from microscope imagery and run guarded continuity, power-rail short, and UART/SWD discovery sequences.
+
+## From cardboard to the full build
+
+1. **Vision homography on paper:** Tape a printed PCB layout on the desk under a cheap USB microscope; write a Python/OpenCV script that detects 3 fiducials and converts pixel coordinates into exact millimeter pad coordinates.
+2. **Single pogo Z-touch jig:** Mount one spring-loaded pogo pin on a single stepper Z axis with a continuity buzzer to test repeatable soft touchdown on a scrap board.
+3. **1-probe Cartesian tester:** Repurpose a small 3-axis desktop CNC or 3D-printer gantry with a USB microscope + 1 pogo probe to run automated rail-short and voltage-check passes on your own robot carrier boards.
+4. **Dual-probe / AutoProber cell:** Add a second independent probe head (or ground clip + flying probe) and integrate automated board testing downstream of [LumenPnP v4](/projects/ideas/lumenpnp).
+
+## Graph connections
+
+- **Electronics fab siblings:** Directly follows [Opulo LumenPnP v4 + OpenPnP](/projects/ideas/lumenpnp) for testing batches of micro-PCBs like [Kilobot](/projects/ideas/kilobot), [Zooids](/projects/ideas/zooids), or [ElectroPup](/projects/ideas/electropup) carrier boards.
+- **Skill tree:** Connects to `smt-pick-and-place`, `camera-vision`, and `bench-power` on [Skill tree](/skills).

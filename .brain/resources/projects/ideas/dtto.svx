@@ -1,0 +1,62 @@
+---
+title: "Dtto"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "3D-printed magnetically aligning, servo-latching modular robot — chain three modules into a snake, rolling wheel, or walker."
+---
+
+Status: <span class="project-badge">Tier 2 · Multi-weekend modular</span> · Evaluating · 3D-printed + 5 micro servos + 24 magnets per module · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/dtto-dark.svg" width="880" height="360"><img src="/ideas/blueprints/dtto.svg" alt="Two-panel schematic of Dtto: Panel A single 64x64x130 mm dual-cube module showing 2 pitch servos, 3 hook latches, and 24 alignment magnets; Panel B 3-module snake wave morphing into a closed rolling wheel." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Dtto: Panel A single 64x64x130 mm dual-cube module showing 2 pitch servos, 3 hook latches, and 24 alignment magnets; Panel B 3-module snake wave morphing into a closed rolling wheel.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/dtto.jpg" alt="Dtto v1.0 3D-printed modular self-reconfigurable robot modules" width="500" height="397" loading="lazy"><figcaption>Dtto modular self-reconfigurable robot (photo: Alberto Molina Perez / otrebla333/Dtto-Modular-Robot, CC-BY-SA-4.0)</figcaption></figure>
+
+<video-player provider="youtube" video-id="pWOIe7kMd5U" title="Dtto v1: Rolling - 2016HackadayPrize"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=pWOIe7kMd5U) · Three modules rolling · Also see [one module coupling mechanism](https://www.youtube.com/watch?v=O0k1wR8lxH4) and [two modules connecting & snake](https://www.youtube.com/watch?v=2cLM48vNh7w)
+
+Dtto is an open-source (`CC-BY-SA-4.0`), 3D-printed **modular self-reconfigurable robot** created by Alberto Molina Perez (inspired by AIST’s MTRAN III) where identical `64 × 64 × 130 mm` blocks snap together with magnets and mechanical hooks, then reconfigure into a crawling snake, a rolling wheel, or a multi-legged walker. It fills the self-assembling modular gap on the [Idea board](/projects/ideas) while staying squarely at desk-printer scale.
+
+## Degrees of freedom and the core physics
+
+Every Dtto module has two linked cubic halves (male and female) carrying **2 active locomotion [DOF](/glossary/dof)** (two main joint servos that bend the module like a double hinge) plus **3 mechanical-latch DOF** (three smaller `SG90` servos that swing locking hooks on the base, left, and right faces). Chaining `N` modules yields `2N` coordinated body joints.
+
+Two mechanical design insights make Dtto far smarter than a plain servo snake:
+
+- **Magnets align; mechanical hooks hold.** Twenty-four `4 × 3 mm` neodymium disc magnets pull two approaching module faces smoothly into square registration — forgiving several millimeters of pose error. Once aligned, servo-driven hooks latch mechanically to carry cantilever bending loads that would peel pure magnetic couplings right apart.
+- **Morphology changes the locomotion physics.** The exact same three modules crawl via traveling sine waves when open in a line (snake), turn continuous phase-shifted bending into smooth circular rotation when latched nose-to-tail (rolling wheel), or branch sideways into a walker when latched onto side faces.
+- **Distributed radios keep chains tether-free.** Each module runs its own `Arduino Nano` and `NRF24L01+` radio; only one master module carries a Bluetooth radio (`HC-06` / `HC-05`) to relay high-level gait commands to the whole chain.
+
+## From cardboard to the full build
+
+Printing five servos’ worth of tiny tolerances before feeling modular kinematics and magnetic peel failure is doing it backwards. This proposed ladder builds intuition from one cardboard hinge up:
+
+1. **Folded cardboard double-cube chain:** Cut and fold three pairs of `64 mm` cardstock cubes hinged with cloth tape or brass brads (matching Dtto’s two-joint pitch geometry). Wave the 3-module chain by hand across a desk to feel how a snake gait shifts friction, then bend the ends together into a closed hex loop to see how a rolling wheel shifts its center of mass forward.
+2. **Magnet alignment vs. cantilever peel test:** Glue four `4 × 3 mm` neodymium magnets onto two cardboard faces and test how easily they snap into alignment when slid close — then hold one box horizontally and hang a `200 g` weight (one module’s mass!) off the neighbor. Feel it peel open immediately, then add a simple cardboard hook latch to see why Dtto pairs both.
+3. **One powered module on the bench:** Print one module’s male/female halves, install the two main metal-gear servos (`MG92B` or `SG92R`), and run the self-test sketch on an `Arduino Nano` — checking [zeroing](/glossary/zeroing), [software endstops](/glossary/software-endstop), and power rail [brownout](/glossary/brownout) under load (reusing habits from [Your first powered servo](/projects/eyeball/first-servo)).
+4. **Three-module snake and rolling wheel:** Multiply to three modules (only the master gets the Bluetooth module), verify `NRF24L01+` packet sync, and tune sine-wave phase offsets for crawling and rolling.
+5. **Autonomous dock and undock cycle:** Wire and calibrate the three `SG90` coupling hook servos per module, then command two modules to approach, self-align on magnets, latch mechanically, move as one chain, and unlatch cleanly.
+
+## Foundational disciplines and AI leverage
+
+- **Mechanical:** Modular interface symmetry (hermaphroditic vs. male/female faces), magnetic polarity keying so modules cannot snap backwards, cantilever joint torque budgeting (`210 g` per module), and hook latch clearances.
+- **Electrical and power:** Packing 5 servos, an `Arduino Nano`, `NRF24L01+`, LED, and battery inside a `64 × 64 mm` footprint while preventing 2.4 GHz radio brownouts when two joint servos stall together.
+- **Kinematics and gait control:** Central pattern generators (phase-shifted sine waves across `2N` joints), master-slave mesh messaging, and gait transitions between open chains and closed loops.
+- **Where AI helps vs. where the bench wins:** LLMs and MuJoCo / Python simulators make it effortless to sweep phase-offset tables for 3-, 4-, and 6-module gaits and modernize the 2017 Arduino sketch (`Dtto_Program_03.ino`). Only assembling one real module exposes magnet polarity mistakes, servo-horn [backlash](/glossary/backlash), and tight internal wire routing inside a 64 mm cube.
+
+## Reference design, specs, and sources
+
+Checked Dec 6, 2026 from [otrebla333/Dtto-Modular-Robot](https://github.com/otrebla333/Dtto-Modular-Robot) (**CC-BY-SA-4.0**, 73 stars, 20 forks, last push Jun 15, 2017; Alberto Molina Perez, Universitat Rovira i Virgili), [Hackaday project #9976](https://hackaday.io/project/9976-dtto-explorer-modular-robot), and the modern v2.0.1 build-guide refresh [ToolKnox/hawkridge-dtto-modular-robot](https://github.com/ToolKnox/hawkridge-dtto-modular-robot) (0 stars, last push Nov 30, 2026).
+
+- **Per-module dimensions & mass:** `64 × 64 × 130 mm`, **~210 g**, designed in FreeCAD (upstream printed ABS at `0.2–0.25 mm` layers).
+- **Actuators & docking (per module):** `2 ×` main joint servos (`SG92R` 2.5 kg·cm in v1; `MG92B` metal-gear in v2.0.1 remix), `3 ×` coupling-hook servos (`SG90`, 1.8 kg·cm), `24 ×` `4 × 3 mm` neodymium disc alignment magnets.
+- **Compute & comms:** `Arduino Nano v3.0` (`ATmega328P`), `NRF24L01+` radio, `HC-06` or `HC-05` Bluetooth (master module only), `1 × WS2812` RGB LED.
+- **Reported cost:** Under **$55 per module** (2016 Hackaday Prize entry); snake, rolling-wheel, and walker shapes require **3 or more modules** (build and self-test one first, then multiply).
+- **Tradeoffs:** Original upstream files date from 2017 (`Arduino Nano` + `HC-06` + open-loop PWM servos with no joint position feedback), 5 servos per module multiplies soldering and wire packing fast, and clone Nanos often require old-bootloader troubleshooting.
+
+## Graph connections
+
+- **Swarm & multi-agent siblings:** Compare physically latched modules here against unlinked tabletop swarms in [Zooids](/projects/ideas/zooids) and [Kilobot](/projects/ideas/kilobot).
+- **Servo-build siblings:** Directly shares `MG92B` micro-servo habits with [RookiDroid Mochi](/projects/ideas/rookidroid-mochi) and single-servo bench bring-up in [Animatronic eyeball](/projects/eyeball/first-servo) and [Servo types and design decisions](/projects/eyeball/servo-types).
+- **Maker patterns:** Building one module to prove the latch, then multiplying to three so it rolls across the bench as a wheel is pure [prove one part](/patterns/prove-one-part), [opening result](/patterns/opening-result), and [series arc](/patterns/series-arc) — matching the playful mechanical storytelling of [Will Cogley](/channels/willcogley) and [Aaed Musa](/channels/aaedmusa).

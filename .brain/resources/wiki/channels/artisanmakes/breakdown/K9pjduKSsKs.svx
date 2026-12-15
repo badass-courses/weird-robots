@@ -1,0 +1,24 @@
+---
+title: "Testing a budget CNC kit after assembly: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/artisanmakes/breakdown) · [Watch the video](https://www.youtube.com/watch?v=K9pjduKSsKs)
+
+Artisan Makes assembles a small CNC mill kit and tests what the stock machine can cut.
+
+## Build and payoff
+
+- [00:46](https://www.youtube.com/watch?v=K9pjduKSsKs&t=46s) The maker identifies the machine as a kit that needs assembly.
+- [06:31](https://www.youtube.com/watch?v=K9pjduKSsKs&t=391s) The assembled axes move in the initial check.
+- [11:12](https://www.youtube.com/watch?v=K9pjduKSsKs&t=672s) The maker calls out play in the vertical axis before the cutting tests.
+- [14:04](https://www.youtube.com/watch?v=K9pjduKSsKs&t=844s) The wood engraving gets a pass; the maker then tries the same code in aluminum.
+- [18:52](https://www.youtube.com/watch?v=K9pjduKSsKs&t=1132s) The maker recommends sticking to wood and plastic on the stock machine and leaves upgrades for later.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise): [00:22](https://www.youtube.com/watch?v=K9pjduKSsKs&t=22s) The maker sets the review's benchmark early: see what this particular low-cost kit can actually make.
+
+## What to borrow
+
+Reuse a test across materials. Show the contrast in the finished cuts before giving a qualified verdict on the stock machine.

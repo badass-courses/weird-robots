@@ -1,0 +1,24 @@
+---
+title: "Prince and Phantom at Summer Bash: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/justcuzrobotics/breakdown) · [Watch the video](https://www.youtube.com/watch?v=YDP_lxaOSOI)
+
+Just ’Cuz Robotics follows Prince and Phantom through the Summer Bash bracket. The event recap is not a controlled comparison of motors.
+
+## Build and payoff
+
+- [01:13](https://www.youtube.com/watch?v=YDP_lxaOSOI&t=73s) The maker introduces Summer Bash and later explains the filming constraints at the outdoor event.
+- [02:10](https://www.youtube.com/watch?v=YDP_lxaOSOI&t=130s) The recap names the two robots it will follow.
+- [03:54](https://www.youtube.com/watch?v=YDP_lxaOSOI&t=234s) The maker identifies an entry using drive motors from Just ’Cuz Robotics and sets up the match coverage.
+- [28:47](https://www.youtube.com/watch?v=YDP_lxaOSOI&t=1727s) The two semifinal result lines converge: Prince and Phantom will meet in the final.
+- [33:32](https://www.youtube.com/watch?v=YDP_lxaOSOI&t=2012s) The maker says both robots had problems in the final and reports that Prince won, with Phantom second.
+
+## Patterns
+
+[A channel that feeds a product](/patterns/product) · [03:54](https://www.youtube.com/watch?v=YDP_lxaOSOI&t=234s). Just ’Cuz Robotics identifies an entry using the channel’s drive motors and follows it through a tournament.
+
+## What to borrow
+
+Track a small number of entrants through the bracket so the final pays off earlier matches. Keep match results separate from claims about what caused them.

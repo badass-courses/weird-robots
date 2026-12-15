@@ -1,0 +1,43 @@
+---
+title: "Jumper (22-DoF crab robot)"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "22-DoF crab robot (2×5-DoF claws + 4×3-DoF legs) with Apache-2.0 MuJoCo/mjlab RL toolkit and interactive 3D X-ray wiring viewer."
+---
+
+Status: <span class="project-badge">Tier 2 · Sim-first / hybrid kit</span> · Evaluating · 22-[DOF](/glossary/dof) crab robot & X-ray harness pattern · Evaluated Dec 6, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/jumper-crab-dark.svg" width="880" height="360"><img src="/ideas/blueprints/jumper-crab.svg" alt="Two-panel schematic of KingKong Robotics Jumper: Panel A top-down X-ray of the 22-DoF crab topology from jumper.xml (two 5-DoF front manipulator claws plus four 3-DoF walking legs around an RK3576 core); Panel B compute, sensor array, and MuJoCo/mjlab RL bundle pipeline." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of KingKong Robotics Jumper: Panel A top-down X-ray of the 22-DoF crab topology from jumper.xml (two 5-DoF front manipulator claws plus four 3-DoF walking legs around an RK3576 core); Panel B compute, sensor array, and MuJoCo/mjlab RL bundle pipeline.</figcaption></figure>
+
+**Jumper** is a 22-DOF crab robot from KingKong Robotics pairing **two 5-DOF articulated front manipulator claws** (`LF`, `RF`) with **four 3-DOF walking legs** (`LM`, `RM`, `LR`, `RR`), an onboard Rockchip RK3576 (`6 TOPS` NPU), a `54 × 42` dToF depth array, dual `0.9"` round eye displays, and an Apache-2.0 `mjlab` / MuJoCo reinforcement-learning and `.skin`/`.map` design toolkit.
+
+- **Primary sources (verified Dec 6, 2026):** [KingKongRobotics/jumper](https://github.com/KingKongRobotics/jumper) (Apache-2.0, 3,325 stars, 391 forks, `assets/jumper/jumper.xml`, `docs/HARDWARE.md`), [KingKongRobotics/jumper-design](https://github.com/KingKongRobotics/jumper-design) (Apache-2.0, 93 stars), and [kingkong.tech/jumper](https://kingkong.tech/jumper). Community X-ray wiring viewer inspiration: [Praveen Kumar Verma sharing `@Yeq6X`'s 3D hardware viewer](https://x.com/Alacritic_Super/status/2129452747837915137).
+- **Space & budget:** Desk + indoor floor (`400 × 400 × 200 mm`, `1.8 kg` production / `2.8 kg` prototype, `1 kg` max grasp load). Zero cost to train gaits, design skins, and inspect the URDF/MJCF in MuJoCo; physical hardware pricing is Not recorded.
+
+## Interactive 3D X-ray wiring & kinematics viewer
+
+Drag directly across the 3D viewport to orbit Jumper, sweep the **Shell X-ray** slider from opaque carapace to full internal cutaway, and isolate the **6 limb bus chains**, **25.2 V power backbone**, or **sensor + eye links**. Every limb coordinate (`LF`/`RF` 5-DOF claws and `LM`/`RM`/`LR`/`RR` 3-DOF legs) comes directly from `assets/jumper/jumper.xml`.
+
+<blueprint-sim kind="jumper-xray" fallback="/ideas/blueprints/jumper-crab.svg" title="Interactive 3D X-ray wiring and 22-DoF kinematics viewer for Jumper showing exact jumper.xml limb chains, orbit drag, shell cutaway slider, harness layer toggles, and live tripod/sidestep/grasp gaits" caption="Interactive 3D X-ray viewer (SIM 05) using exact millimeter link offsets from jumper.xml. Drag to orbit, slide Shell X-ray from 0% to 100%, switch wiring layers, and toggle between tripod walk, crab sidestep, claw grasp, and crouch poses."></blueprint-sim>
+
+> [!NOTE] Open simulation vs. proprietary physical hardware
+> KingKong Robotics open-sourced the Apache-2.0 MJCF/URDF geometry, collision meshes, `mjlab`/`rsl_rl` RL training code, and `.skin`/`.map` tooling. The physical 22 tactile dual-encoder servos, carrier PCB, and internal wiring schematics are proprietary — the harness overlay above is a conceptual 6-branch daisy-chain routing model built to prototype X-ray wiring views for our own open builds.
+
+## Specs & kinematic topology (from `jumper.xml` & `HARDWARE.md`)
+
+- **22 actuated joints (`±2 N·m` each):**
+  - **Front manipulator claws (`LF`, `RF`) — 5 DOF × 2 = 10 DOF:** shoulder yaw (`J0`, axis `Z`), upper-arm tilt (`J1`, axis `Y`), forearm bend (`J2`, axis `X`), palm wrist (`J3`, axis `X`), and opposable finger (`J4`, axis `X`, `106 mm` finger vs `141.5 mm` palm pad). The claws double as front stance limbs during tripod walking and lift to grasp up to `1 kg`.
+  - **Middle & rear legs (`LM`, `RM`, `LR`, `RR`) — 3 DOF × 4 = 12 DOF:** hip yaw (`J0`, axis `Z`), thigh lift (`J1`, axis `X`, `56.1 mm` hip offset), and calf knee (`J2`, axis `X`, `50 mm` thigh + `120.9 mm` calf).
+- **Compute, sensing & power:** Rockchip RK3576 (4× A72 + 4× A53, 6 TOPS NPU, 4 GB RAM, 64 GB storage), `54 × 42` dToF depth array (2,268 points, `5 cm–8.8 m`, VL53L9CX reference), `5 MP` 162.2° camera (OV16880 reference), 6-axis IMU, 2× `0.9"` round eye displays, 4 MEMS mics, 2 speakers, and a removable `25.2 V / 3,000 mAh` pack with USB-C PD 3.1 up to `140 W`.
+
+## First-principles build ladder
+
+1. **Zero-hardware RL & `.skin` sprint (Day 1):** Clone `KingKongRobotics/jumper`, run `mjlab` / MuJoCo Warp in simulation, train a tripod walk or lateral crab sidestep policy, and export an `.app` bundle before buying a single actuator.
+2. **X-ray harness & single-limb bench test (Weekend):** Build one open 3-DOF serial-bus leg (`Feetech STS3215` or similar half-duplex bus servos) to feel real daisy-chain cable flex, strain relief, and [zeroing](/glossary/zeroing) across moving joints.
+3. **Full open crab derivative (Multi-weekend):** Pair [RookiDroid Mochi](/projects/ideas/rookidroid-mochi)'s open 3D-printed 6-leg chassis discipline with Jumper's `2×5-DOF claw + 4×3-DOF leg` layout and [Open Duck Mini v2](/projects/ideas/open-duck-mini)'s ONNX sim-to-real deployment loop.
+
+## Graph connections
+
+- **Related builds:** Pairs naturally with [RookiDroid Mochi](/projects/ideas/rookidroid-mochi) (open 18-DOF hexapod hardware), [Open Duck Mini v2](/projects/ideas/open-duck-mini) (MuJoCo RL → ONNX sim-to-real), [Reachy Mini](/projects/ideas/reachy-mini) (agent-first MuJoCo companion), and [bstrip](/projects/ideas/bstrip) (automated harness prep for multi-limb bus cabling).
+- **Skill tree & field control:** Connects to `sim-agent-loops`, `servo-streaming`, and `sim-to-real-rl` on [Skill tree](/skills), and pairs cleanly with [Steam Deck as a robot controller](/steam-deck) for live tripod/sidestep gait and claw teleop.

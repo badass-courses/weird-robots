@@ -1,0 +1,12 @@
+---
+title: "Transmission angle"
+research: false
+---
+
+The transmission angle (written `μ`) is the angle between the coupler [pushrod](/glossary/pushrod) and the output rocker or [tiller](/glossary/tiller).
+
+<figure class="idea-photo"><picture class="ink"><source media="screen and (prefers-color-scheme: dark) and (max-width: 639.98px)" srcset="/eyeball/glossary-transmission-angle-mobile-dark.svg" width="420" height="836"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/glossary-transmission-angle-dark.svg" width="880" height="320"><source media="screen and (max-width: 639.98px)" srcset="/eyeball/glossary-transmission-angle-mobile.svg" width="420" height="836"><img src="/eyeball/glossary-transmission-angle.svg" alt="Three-panel kinematic force breakdown of transmission angle μ showing 100% torque transfer at μ = 90°, split torque F·sin(μ) and pin load F·cos(μ) near the 35°–45° safe limit, and collinear toggle bind as μ approaches 0°" width="880" height="320" loading="lazy"></picture><figcaption>Effective rocker torque scales with sin(μ): keep μ comfortably above 35°–45° so coupler force turns the link instead of jamming the pivot pin.</figcaption></figure>
+
+## Why it matters on the bench
+
+At 90°, nearly all the pushrod’s force turns the output link smoothly; as `μ` drops toward 0° or rises toward 180°, more of that force jams straight into the pivot bearings instead of producing torque. Keeping `μ` comfortably above 45–55° across the full stroke keeps a [crank-rocker](/glossary/crank-rocker) or [parallelogram linkage](/glossary/parallelogram-linkage) feeling crisp rather than sticky, especially near a [dead point](/glossary/dead-point) or a tight [Grashof condition](/glossary/grashof-condition). Measured directly in [Class 1: Cardboard and paper mechanics](/projects/eyeball/class-1-cardboard).

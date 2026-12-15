@@ -1,0 +1,24 @@
+---
+title: "The mini rally car at Rallye Monte-Carlo: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/garageavenger/breakdown) · [Watch the video](https://www.youtube.com/watch?v=vVTop-gRPs4)
+
+Garage Avenger takes the completed mini rally car to Rallye Monte-Carlo for an outing rather than another fabrication episode.
+
+## Build and payoff
+
+- [00:05](https://www.youtube.com/watch?v=vVTop-gRPs4&t=5s) The empty garage opens the story: the car has already been picked up for transport.
+- [04:06](https://www.youtube.com/watch?v=vVTop-gRPs4&t=246s) The maker explains the plan to drive the mini on a rally stage in the French Alps.
+- [07:46](https://www.youtube.com/watch?v=vVTop-gRPs4&t=466s) The post-drive interview looks back at taking the mini out on the closed road.
+- [11:21](https://www.youtube.com/watch?v=vVTop-gRPs4&t=681s) A separate plan brings the mini into the service area beside the full-size cars.
+- [19:36](https://www.youtube.com/watch?v=vVTop-gRPs4&t=1176s) The maker explains that a later Monaco track outing did not go ahead after red flags.
+
+## Patterns
+
+[Series arc](/patterns/series-arc): [00:05](https://www.youtube.com/watch?v=vVTop-gRPs4&t=5s) The garage opening uses the absence of the car to move the same build from the workshop to its rally outing.
+
+## What to borrow
+
+When an outing has several legs, give each its own result. Keep a canceled run distinct from the drive that did happen.

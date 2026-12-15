@@ -1,0 +1,34 @@
+---
+title: "ElectroPup"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "4.5 kg 3D-printed PLA + carbon-fiber BLDC quadruped (~$2,026 BOM) running single-process Python, MuJoCo, and a live sim/real browser overlay."
+---
+
+Status: <span class="project-badge">Tier 3 · Printed BLDC</span> · Shortlisted · 3D-printed PLA + carbon-fiber tube frame · Evaluated Dec 6, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/electropup-dark.svg" width="880" height="360"><img src="/ideas/blueprints/electropup.svg" alt="Two-panel schematic of ElectroPup: Panel A side elevation of carbon-fiber tube spine and 12 geared BLDC leg actuators; Panel B 4-leg CAN carrier split and live sim-over-real browser feedback loop." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of ElectroPup: Panel A side elevation of carbon-fiber tube spine and 12 geared BLDC leg actuators; Panel B 4-leg CAN carrier split and live sim-over-real browser feedback loop.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/electro-pup.jpg" alt="ElectroPup red 3D-printed quadruped robot with black BLDC actuators and carbon-fiber tube body" width="960" height="720" loading="lazy"><figcaption>ElectroPup (photo: Reuben / reubenstr/ElectroPup)</figcaption></figure>
+
+<video-player provider="youtube" video-id="YjTVNw8BXlM" title="ElectroPup in motion!"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=YjTVNw8BXlM) · Walking, turning & strafing (0:17) · Also see [kinematic poses](https://www.youtube.com/watch?v=AJn_wCcWlwo) (0:10)
+
+A DIY 3D-printed quadruped (**4.5 kg**) driven by 12 “low cost” geared BLDC actuators on CAN, with a Raspberry Pi 5 running a single-process Python control stack instead of ROS 2, a MuJoCo simulation, and a browser UI that overlays the simulated robot on the real one from motor feedback.
+
+- **Sources:** [reubenstr/ElectroPup](https://github.com/reubenstr/ElectroPup) (no license file, 282 stars, 39 forks, last push Jul 30, 2026), including `docs/bom.ods`, `docs/setup.md`, `docs/notes.txt`, `docs/design.txt`, and `docs/motors/`. The author’s earlier ROS 2 quadruped is [reubenstr/zuko](https://github.com/reubenstr/zuko).
+- **Actuators & electronics:** 12 × **LingKong (LKMTECH) MG4010E-i10v3** (1:10 reduction, **2.5 N·m** rated / **4.5 N·m** max, CAN 1 Mbps, 238 g each). A KiCad v8 Power Carrier PCB (JLCPCB) splits one CAN network per leg, with solder jumpers to merge them into front and rear pairs for a Waveshare 2-channel CAN HAT; the repo reports ~70 Hz average update per motor with six motors per controller. Optional STM32 auxiliary board adds an LCD, buzzer, NeoPixels, and BNO055 IMU breakout; control is a PS4 gamepad.
+- **Cost & build scope:** BOM spreadsheet totals an estimated **~$2,026**, of which **$1,608** is the 12 actuators ($134 each from AliExpress). Frame is ~25 h / 742 g plus ~3.6 h / 92 g of Polymaker PolyMax Tough PLA on four 12 mm carbon-fiber tubes, and the battery is a hand-built **6S1P 18650 Li-ion (~72 Wh)** pack with a balancing BMS, so the tool list includes a nickel welder and JST crimper.
+- **Why it ranks here:** It reuses the CAN brushless skills from [reBot-DevArm](/projects/ideas/rebot-devarm) but needs only a printer, soldering, and two ordered PCBs — no sheet-metal fab or machining — making it the home-printable step between servo walkers like [Mochi](/projects/ideas/rookidroid-mochi) and [Open Duck Mini](/projects/ideas/open-duck-mini) and the metal quadrupeds [MEVIUS2](/projects/ideas/mevius2) and [mjbots quad A1](/projects/ideas/mjbots-quad-a1). The sim-first workflow and the sim/real UI overlay suit [learning in public](/patterns/learning-in-public), and a walking BLDC dog is a natural [series arc](/patterns/series-arc).
+- **Tradeoffs:** **No license file** in the repo, so reuse and redistribution rights are unstated. Gaits are hand-built inverse kinematics with Bezier and arc trajectories, not RL; the IMU is not yet used for balance, there are no foot contact sensors, and the MuJoCo model lacks approximate masses and inertia (the author calls it “rather bouncy”). The actuators use closed-source firmware and a Windows-only configuration tool, and some parameters (torque limits, error thresholds) need UART rather than CAN. The single-service design means sitting and standing the robot on every software change, and the author notes the carbon rods twist during the run gait. The BOM lists a Raspberry Pi 4 while the README specifies a Pi 5.
+
+## Degrees of freedom and bench progression
+
+Four legs × 3 geared brushless joints give **12 active [DOF](/glossary/dof)** on a rigid carbon-tube spine (`4.5 kg`). Before ordering twelve `$134` actuators, run the MuJoCo model and browser UI locally, build a 1-leg bench jig on a single CAN channel to check `MG4010E-i10v3` UART/CAN setup and current draw, and test carbon-tube torsional stiffness under a static twist load (the author flags rod twist during running gaits).
+
+## Graph connections
+
+- **Legged & CAN siblings:** Reuses CAN brushless habits from [reBot-DevArm B601](/projects/ideas/rebot-devarm), bridges servo walkers ([RookiDroid Mochi](/projects/ideas/rookidroid-mochi), [Open Duck Mini v2](/projects/ideas/open-duck-mini)) up to metal quadrupeds ([MEVIUS2](/projects/ideas/mevius2), [mjbots quad A1](/projects/ideas/mjbots-quad-a1)), and shares custom 18650 lithium-pack welding with [TinkerSub KB-1](/projects/ideas/tinkersub-kb1).
+- **Skill tree & field control:** Connects to `can-qdd-foc` on [Skill tree](/skills); its live browser UI overlay makes [Steam Deck as a robot controller](/steam-deck) a natural single-device field cockpit.

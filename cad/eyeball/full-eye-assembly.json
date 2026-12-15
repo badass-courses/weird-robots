@@ -1,0 +1,1447 @@
+{
+  "commands": [
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "eye_od",
+        "expression": "30 mm"
+      }
+    },
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "eye_wall",
+        "expression": "2.0 mm"
+      }
+    },
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "lid_gap",
+        "expression": "0.8 mm"
+      }
+    },
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "lid_thick",
+        "expression": "1.6 mm"
+      }
+    },
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "iris_d",
+        "expression": "14 mm"
+      }
+    },
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "pivot_d",
+        "expression": "2.4 mm"
+      }
+    },
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "m2_pilot_d",
+        "expression": "1.8 mm"
+      }
+    },
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "servo_len",
+        "expression": "22.8 mm"
+      }
+    },
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "servo_wid",
+        "expression": "12.2 mm"
+      }
+    },
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "fit_clear",
+        "expression": "0.4 mm"
+      }
+    },
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "base_z",
+        "expression": "-28.5 mm"
+      }
+    },
+    {
+      "command": "parameters.change",
+      "params": {
+        "name": "base_t",
+        "expression": "4.0 mm"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od",
+        "body_name": "Eyeball_Sclera"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od - 2 * eye_wall",
+        "body_name": "Sclera_Void"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, 18.6, 0],
+        "length": 30,
+        "width": 16,
+        "height": 30,
+        "operation": "cut",
+        "targets": ["Sclera_Void"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-14.0, 0, 0],
+        "axis": "X",
+        "diameter": 5.2,
+        "height": 9.2,
+        "operation": "cut",
+        "targets": ["Sclera_Void"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [4.8, 0, 0],
+        "axis": "X",
+        "diameter": 5.2,
+        "height": 9.2,
+        "operation": "cut",
+        "targets": ["Sclera_Void"]
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Eyeball_Sclera",
+        "tools": ["Sclera_Void"],
+        "operation": "cut"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0, 12.2, 0],
+        "axis": "Y",
+        "diameter": "iris_d",
+        "height": "6 mm",
+        "operation": "cut",
+        "targets": ["Eyeball_Sclera"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0, -17.0, 0],
+        "axis": "Y",
+        "diameter": "19.0 mm",
+        "height": "9 mm",
+        "operation": "cut",
+        "targets": ["Eyeball_Sclera"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-12.5, 0, 0],
+        "axis": "X",
+        "diameter": "pivot_d",
+        "height": 25.0,
+        "operation": "cut",
+        "targets": ["Eyeball_Sclera"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [9.8, -12.5, 4.2],
+        "axis": "Z",
+        "diameter": 4.0,
+        "height": 3.6,
+        "operation": "join",
+        "targets": ["Eyeball_Sclera"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [7.4, -9.4, 4.5],
+        "axis": [9.8, -12.5, 6.0],
+        "diameter": 3.2,
+        "height": 4.4,
+        "operation": "join",
+        "targets": ["Eyeball_Sclera"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [9.8, -12.5, 3.8],
+        "axis": "Z",
+        "diameter": "m2_pilot_d",
+        "height": 4.6,
+        "operation": "cut",
+        "targets": ["Eyeball_Sclera"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-1.8, -12.5, 11.8],
+        "axis": "X",
+        "diameter": 4.0,
+        "height": 3.6,
+        "operation": "join",
+        "targets": ["Eyeball_Sclera"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0.0, -9.5, 9.0],
+        "axis": [0.0, -12.5, 11.8],
+        "diameter": 3.2,
+        "height": 4.4,
+        "operation": "join",
+        "targets": ["Eyeball_Sclera"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-2.2, -12.5, 11.8],
+        "axis": "X",
+        "diameter": "m2_pilot_d",
+        "height": 4.6,
+        "operation": "cut",
+        "targets": ["Eyeball_Sclera"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0, 12.25, 0],
+        "axis": "Y",
+        "diameter": "iris_d - 0.4 mm",
+        "height": "0.6 mm",
+        "body_name": "Iris_Insert"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od",
+        "body_name": "Cornea_Cap"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0, 12.9, 0],
+        "axis": "Y",
+        "diameter": "iris_d - 0.4 mm",
+        "height": "5.0 mm",
+        "operation": "intersect",
+        "targets": ["Cornea_Cap"]
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": 9.2,
+        "body_name": "Central_Gimbal_Spider"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, 0, 0],
+        "length": 8.0,
+        "width": 8.0,
+        "height": 8.0,
+        "operation": "intersect",
+        "targets": ["Central_Gimbal_Spider"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-5.0, 0, 0],
+        "axis": "X",
+        "diameter": "pivot_d",
+        "height": 10.0,
+        "operation": "cut",
+        "targets": ["Central_Gimbal_Spider"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0, 0, -5.0],
+        "axis": "Z",
+        "diameter": "pivot_d",
+        "height": 10.0,
+        "operation": "cut",
+        "targets": ["Central_Gimbal_Spider"]
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od + 2 * lid_gap + 2 * lid_thick",
+        "body_name": "Upper_Eyelid"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od + 2 * lid_gap",
+        "operation": "cut",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, 0, -24.2],
+        "length": 60,
+        "width": 60,
+        "height": 50,
+        "operation": "cut",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, -22.5, 0],
+        "length": 60,
+        "width": 40,
+        "height": 60,
+        "operation": "cut",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [16.35, 0, 0],
+        "axis": "X",
+        "diameter": 7.2,
+        "height": 4.0,
+        "operation": "cut",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-20.35, 0, 0],
+        "axis": "X",
+        "diameter": 7.2,
+        "height": 4.0,
+        "operation": "cut",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-8.5, -3.2, 14.5],
+        "length": 2.4,
+        "width": 4.6,
+        "height": 4.2,
+        "operation": "join",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-9.7, -5.0, 14.5],
+        "axis": "X",
+        "diameter": 4.2,
+        "height": 2.4,
+        "operation": "join",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od + 2 * lid_gap",
+        "operation": "cut",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [15.3, 0, 0],
+        "axis": "X",
+        "diameter": 6.4,
+        "height": 1.05,
+        "operation": "join",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-16.35, 0, 0],
+        "axis": "X",
+        "diameter": 6.4,
+        "height": 1.05,
+        "operation": "join",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-10.5, -5.0, 14.5],
+        "axis": "X",
+        "diameter": "m2_pilot_d",
+        "height": 4.0,
+        "operation": "cut",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-20.0, 0, 0],
+        "axis": "X",
+        "diameter": "pivot_d",
+        "height": 40.0,
+        "operation": "cut",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od + 2 * lid_gap + 2 * lid_thick",
+        "body_name": "Lower_Eyelid"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od + 2 * lid_gap",
+        "operation": "cut",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, 0, 24.2],
+        "length": 60,
+        "width": 60,
+        "height": 50,
+        "operation": "cut",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, -22.5, 0],
+        "length": 60,
+        "width": 40,
+        "height": 60,
+        "operation": "cut",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-16.55, 0, 0],
+        "axis": "X",
+        "diameter": 7.2,
+        "height": 33.1,
+        "operation": "cut",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [16.55, 0, 0],
+        "axis": "X",
+        "diameter": 6.4,
+        "height": 1.05,
+        "operation": "join",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-17.6, 0, 0],
+        "axis": "X",
+        "diameter": 6.4,
+        "height": 1.05,
+        "operation": "join",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [16.85, 0.0, -3.9],
+        "length": 1.5,
+        "width": 4.0,
+        "height": 2.2,
+        "operation": "join",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-16.85, 0.0, -3.9],
+        "length": 1.5,
+        "width": 4.0,
+        "height": 2.2,
+        "operation": "join",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-8.5, -3.2, -14.5],
+        "length": 2.4,
+        "width": 4.6,
+        "height": 4.2,
+        "operation": "join",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-9.7, -5.0, -14.5],
+        "axis": "X",
+        "diameter": 4.2,
+        "height": 2.4,
+        "operation": "join",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od + 2 * lid_gap",
+        "operation": "cut",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-16.55, 0, 0],
+        "axis": "X",
+        "diameter": 7.2,
+        "height": 33.1,
+        "operation": "cut",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-10.5, -5.0, -14.5],
+        "axis": "X",
+        "diameter": "m2_pilot_d",
+        "height": 4.0,
+        "operation": "cut",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-20.0, 0, 0],
+        "axis": "X",
+        "diameter": "pivot_d",
+        "height": 40.0,
+        "operation": "cut",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, -49.5, -26.5],
+        "length": 57.6,
+        "width": 34.0,
+        "height": 4.0,
+        "body_name": "EyeMech_Chassis"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, -25.5, -26.5],
+        "length": 38.0,
+        "width": 15.0,
+        "height": 4.0,
+        "operation": "join",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [17.5, -25.5, -10.45],
+        "length": 3.0,
+        "width": 13.0,
+        "height": 28.1,
+        "operation": "join",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-17.5, -25.5, -10.45],
+        "length": 3.0,
+        "width": 13.0,
+        "height": 28.1,
+        "operation": "join",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [17.5, -32.0, -15.0],
+        "length": 3.0,
+        "width": 2.0,
+        "height": 19.0,
+        "operation": "join",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-17.5, -32.0, -15.0],
+        "length": 3.0,
+        "width": 2.0,
+        "height": 19.0,
+        "operation": "join",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [17.5, -11.9, 0.0],
+        "length": 3.0,
+        "width": 16.2,
+        "height": 7.2,
+        "operation": "join",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-17.5, -11.9, 0.0],
+        "length": 3.0,
+        "width": 16.2,
+        "height": 7.2,
+        "operation": "join",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [18.4, -2.1, 0.0],
+        "length": 1.2,
+        "width": 4.2,
+        "height": 7.2,
+        "operation": "join",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-18.4, -2.1, 0.0],
+        "length": 1.2,
+        "width": 4.2,
+        "height": 7.2,
+        "operation": "join",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [17.8, 0, 0],
+        "axis": "X",
+        "diameter": 7.2,
+        "height": 1.2,
+        "operation": "join",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-19.0, 0, 0],
+        "axis": "X",
+        "diameter": 7.2,
+        "height": 1.2,
+        "operation": "join",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-21.0, 0, 0],
+        "axis": "X",
+        "diameter": "pivot_d",
+        "height": 42.0,
+        "operation": "cut",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, -22.5, -12.0],
+        "length": 6.0,
+        "width": 6.0,
+        "height": 25.0,
+        "operation": "join",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0, -23.0, 0],
+        "axis": "Y",
+        "diameter": 4.4,
+        "height": 16.6,
+        "operation": "join",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, -6.8, 0],
+        "length": 4.8,
+        "width": 1.8,
+        "height": 12.8,
+        "operation": "join",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, -2.5, 5.4],
+        "length": 4.8,
+        "width": 10.2,
+        "height": 2.0,
+        "operation": "join",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, -2.5, -5.4],
+        "length": 4.8,
+        "width": 10.2,
+        "height": 2.0,
+        "operation": "join",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0, 0, -7.0],
+        "axis": "Z",
+        "diameter": "pivot_d",
+        "height": 14.0,
+        "operation": "cut",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, -49.5, -12.75],
+        "length": 57.6,
+        "width": 34.0,
+        "height": 23.5,
+        "operation": "join",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-20.7, -49.0, -12.5],
+        "length": 12.6,
+        "width": 23.2,
+        "height": 24.0,
+        "operation": "cut",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-6.9, -49.0, -4.0],
+        "length": 12.6,
+        "width": 34.5,
+        "height": 8.0,
+        "operation": "cut",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-6.9, -49.0, -16.0],
+        "length": 12.6,
+        "width": 23.2,
+        "height": 17.0,
+        "operation": "cut",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-6.9, -38.0, -18.0],
+        "length": 12.6,
+        "width": 14.0,
+        "height": 13.0,
+        "operation": "cut",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [6.9, -49.0, -12.5],
+        "length": 12.6,
+        "width": 23.2,
+        "height": 24.0,
+        "operation": "cut",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [20.7, -49.0, -2.75],
+        "length": 12.6,
+        "width": 34.5,
+        "height": 5.5,
+        "operation": "cut",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [20.7, -49.0, -14.75],
+        "length": 12.6,
+        "width": 23.2,
+        "height": 19.5,
+        "operation": "cut",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, -61.5, -22.15],
+        "length": 46.0,
+        "width": 12.0,
+        "height": 4.7,
+        "operation": "cut",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [-20.7, -62.8, -1.0],
+        "diameter": "m2_pilot_d",
+        "depth": "6.0 mm",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [-20.7, -35.2, -1.0],
+        "diameter": "m2_pilot_d",
+        "depth": "6.0 mm",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [-6.9, -62.8, -8.0],
+        "diameter": "m2_pilot_d",
+        "depth": "3.0 mm",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [-6.9, -35.2, -8.0],
+        "diameter": "m2_pilot_d",
+        "depth": "3.0 mm",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [6.9, -62.8, -1.0],
+        "diameter": "m2_pilot_d",
+        "depth": "6.0 mm",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [6.9, -35.2, -1.0],
+        "diameter": "m2_pilot_d",
+        "depth": "6.0 mm",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [20.7, -62.8, -5.5],
+        "diameter": "m2_pilot_d",
+        "depth": "6.0 mm",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [20.7, -35.2, -5.5],
+        "diameter": "m2_pilot_d",
+        "depth": "6.0 mm",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-25.5, -64.0, -29.0],
+        "axis": "Z",
+        "diameter": 3.4,
+        "height": 5.0,
+        "operation": "cut",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [25.5, -64.0, -29.0],
+        "axis": "Z",
+        "diameter": 3.4,
+        "height": 5.0,
+        "operation": "cut",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-11.0, -22.0, -29.0],
+        "axis": "Z",
+        "diameter": 3.4,
+        "height": 5.0,
+        "operation": "cut",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [11.0, -22.0, -29.0],
+        "axis": "Z",
+        "diameter": 3.4,
+        "height": 5.0,
+        "operation": "cut",
+        "targets": ["EyeMech_Chassis"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-20.7, -49.0, -10.25],
+        "length": "servo_wid",
+        "width": "servo_len",
+        "height": 18.5,
+        "body_name": "MG90S_Upper_Lid"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-20.7, -49.0, 0.25],
+        "length": "servo_wid",
+        "width": 32.2,
+        "height": 2.5,
+        "operation": "join",
+        "targets": ["MG90S_Upper_Lid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-20.7, -49.0, 4.0],
+        "length": "servo_wid",
+        "width": "servo_len",
+        "height": 5.0,
+        "operation": "join",
+        "targets": ["MG90S_Upper_Lid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-20.7, -43.5, 6.5],
+        "axis": "Z",
+        "diameter": 4.8,
+        "height": 4.5,
+        "operation": "join",
+        "targets": ["MG90S_Upper_Lid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-20.7, -43.5, 9.5],
+        "axis": "Z",
+        "diameter": 6.4,
+        "height": 2.0,
+        "operation": "join",
+        "targets": ["MG90S_Upper_Lid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-16.2, -43.5, 9.5],
+        "axis": "Z",
+        "diameter": 3.8,
+        "height": 2.0,
+        "operation": "join",
+        "targets": ["MG90S_Upper_Lid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-18.45, -43.5, 10.5],
+        "length": 5.5,
+        "width": 3.6,
+        "height": 2.0,
+        "operation": "join",
+        "targets": ["MG90S_Upper_Lid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-6.9, -49.0, 3.75],
+        "length": "servo_wid",
+        "width": "servo_len",
+        "height": 18.5,
+        "body_name": "MG90S_Lower_Lid"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-6.9, -49.0, -6.75],
+        "length": "servo_wid",
+        "width": 32.2,
+        "height": 2.5,
+        "operation": "join",
+        "targets": ["MG90S_Lower_Lid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-6.9, -49.0, -10.5],
+        "length": "servo_wid",
+        "width": "servo_len",
+        "height": 5.0,
+        "operation": "join",
+        "targets": ["MG90S_Lower_Lid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-6.9, -43.5, -17.5],
+        "axis": "Z",
+        "diameter": 4.8,
+        "height": 4.5,
+        "operation": "join",
+        "targets": ["MG90S_Lower_Lid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-6.9, -43.5, -17.5],
+        "axis": "Z",
+        "diameter": 6.4,
+        "height": 2.0,
+        "operation": "join",
+        "targets": ["MG90S_Lower_Lid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-6.9, -37.5, -17.5],
+        "axis": "Z",
+        "diameter": 3.8,
+        "height": 2.0,
+        "operation": "join",
+        "targets": ["MG90S_Lower_Lid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [-6.9, -40.5, -16.5],
+        "length": 3.6,
+        "width": 7.0,
+        "height": 2.0,
+        "operation": "join",
+        "targets": ["MG90S_Lower_Lid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [6.9, -49.0, -10.25],
+        "length": "servo_wid",
+        "width": "servo_len",
+        "height": 18.5,
+        "body_name": "MG90S_Pitch"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [6.9, -49.0, 0.25],
+        "length": "servo_wid",
+        "width": 32.2,
+        "height": 2.5,
+        "operation": "join",
+        "targets": ["MG90S_Pitch"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [6.9, -49.0, 4.0],
+        "length": "servo_wid",
+        "width": "servo_len",
+        "height": 5.0,
+        "operation": "join",
+        "targets": ["MG90S_Pitch"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [6.9, -43.5, 6.5],
+        "axis": "Z",
+        "diameter": 4.8,
+        "height": 4.5,
+        "operation": "join",
+        "targets": ["MG90S_Pitch"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [6.9, -43.5, 9.5],
+        "axis": "Z",
+        "diameter": 6.4,
+        "height": 2.0,
+        "operation": "join",
+        "targets": ["MG90S_Pitch"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [4.2, -43.5, 9.5],
+        "axis": "Z",
+        "diameter": 3.8,
+        "height": 2.0,
+        "operation": "join",
+        "targets": ["MG90S_Pitch"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [5.550000000000001, -43.5, 10.5],
+        "length": 3.7,
+        "width": 3.6,
+        "height": 2.0,
+        "operation": "join",
+        "targets": ["MG90S_Pitch"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [20.7, -49.0, -14.75],
+        "length": "servo_wid",
+        "width": "servo_len",
+        "height": 18.5,
+        "body_name": "MG90S_Yaw"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [20.7, -49.0, -4.25],
+        "length": "servo_wid",
+        "width": 32.2,
+        "height": 2.5,
+        "operation": "join",
+        "targets": ["MG90S_Yaw"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [20.7, -49.0, -0.5],
+        "length": "servo_wid",
+        "width": "servo_len",
+        "height": 5.0,
+        "operation": "join",
+        "targets": ["MG90S_Yaw"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [20.7, -43.5, 2.0],
+        "axis": "Z",
+        "diameter": 4.8,
+        "height": 4.5,
+        "operation": "join",
+        "targets": ["MG90S_Yaw"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [20.7, -43.5, 5.0],
+        "axis": "Z",
+        "diameter": 6.4,
+        "height": 2.0,
+        "operation": "join",
+        "targets": ["MG90S_Yaw"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [16.2, -43.5, 5.0],
+        "axis": "Z",
+        "diameter": 3.8,
+        "height": 2.0,
+        "operation": "join",
+        "targets": ["MG90S_Yaw"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [18.45, -43.5, 6.0],
+        "length": 5.5,
+        "width": 3.6,
+        "height": 2.0,
+        "operation": "join",
+        "targets": ["MG90S_Yaw"]
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [-16.2, -43.5, 13.6],
+        "diameter": 3.6,
+        "body_name": "Pushrod_Upper_Lid"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [-11.8, -5.0, 14.5],
+        "diameter": 3.6,
+        "operation": "join",
+        "targets": ["Pushrod_Upper_Lid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-16.2, -43.5, 13.6],
+        "axis": [4.399999999999999, 38.5, 0.9000000000000004],
+        "diameter": 2.0,
+        "height": 38.76106293692163,
+        "operation": "join",
+        "targets": ["Pushrod_Upper_Lid"]
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [-6.9, -37.5, -19.6],
+        "diameter": 3.6,
+        "body_name": "Pushrod_Lower_Lid"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [-11.8, -5.0, -14.5],
+        "diameter": 3.6,
+        "operation": "join",
+        "targets": ["Pushrod_Lower_Lid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [-6.9, -37.5, -19.6],
+        "axis": [-4.9, 32.5, 5.100000000000001],
+        "diameter": 2.0,
+        "height": 33.26063739617748,
+        "operation": "join",
+        "targets": ["Pushrod_Lower_Lid"]
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [4.2, -43.5, 13.6],
+        "diameter": 3.6,
+        "body_name": "Pushrod_Pitch"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [4.0, -12.5, 11.8],
+        "diameter": 3.6,
+        "operation": "join",
+        "targets": ["Pushrod_Pitch"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [4.2, -43.5, 13.6],
+        "axis": [-0.20000000000000018, 31.0, -1.799999999999999],
+        "diameter": 2.0,
+        "height": 31.052858161528384,
+        "operation": "join",
+        "targets": ["Pushrod_Pitch"]
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [16.2, -43.5, 9.1],
+        "diameter": 3.6,
+        "body_name": "Pushrod_Yaw"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [9.8, -12.5, 10.0],
+        "diameter": 3.6,
+        "operation": "join",
+        "targets": ["Pushrod_Yaw"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [16.2, -43.5, 9.1],
+        "axis": [-6.399999999999999, 31.0, 0.9000000000000004],
+        "diameter": 2.0,
+        "height": 31.666543859410993,
+        "operation": "join",
+        "targets": ["Pushrod_Yaw"]
+      }
+    }
+  ]
+}

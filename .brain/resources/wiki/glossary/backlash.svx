@@ -1,0 +1,12 @@
+---
+title: "Backlash"
+research: false
+---
+
+Backlash is the dead-zone play in linkages, bent wire loops, or servo gears where the actuator moves slightly before the output shaft responds.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/napkin-backlash-dark.webp"><img src="/eyeball/napkin-backlash-light.webp" alt="A ball-link pin fills the hole in a servo horn. A thinner bent wire rests against one edge, leaving a hatched gap on the other side." width="1536" height="1024" loading="lazy"></picture><figcaption>Reverse the horn. The snug pin moves right away. The loose wire waits for the other side of the hole to catch up.</figcaption></figure>
+
+## Why it matters on the bench
+
+Every loose pin hole, oversized clevis, and soft gear train adds a sliver of slop that shows up right when a mechanism reverses direction. On a small eyeball rig, half a millimeter of play at a [pushrod](/glossary/pushrod) or [tiller](/glossary/tiller) turns crisp [saccades](/glossary/saccade) into mushy overshoot and prevents the eye from returning to the same center after [zeroing](/glossary/zeroing). Tight ball-links and rigid joints shrink backlash mechanically, whereas [deadband](/glossary/deadband) is an intentional software tolerance. See [Class 2: First powered single eye](/projects/eyeball/class-2-alpha-1).

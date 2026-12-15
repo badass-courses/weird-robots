@@ -1,0 +1,23 @@
+---
+title: "Locomotive sanders and smokestack rework: video breakdown"
+found: "Nov 25, 2026"
+---
+
+[Channel breakdown](/channels/blondihacks/breakdown) · [Watch the video](https://www.youtube.com/watch?v=wWwrWKtFH0g)
+
+This installment makes sanders for the Pennsylvania A3 Switcher and revisits the smokestack base before getting to the new parts.
+
+## Build and payoff
+
+- [00:48](https://www.youtube.com/watch?v=wWwrWKtFH0g&t=48s) The maker recalls not knowing how to file the smokestack base and explains why it needs another pass.
+- [03:44](https://www.youtube.com/watch?v=wWwrWKtFH0g&t=224s) The second attempt starts with filing the base.
+- [09:32](https://www.youtube.com/watch?v=wWwrWKtFH0g&t=572s) The maker mills the outside profile of the sander parts and credits the suggested order in the plans.
+- [17:30](https://www.youtube.com/watch?v=wWwrWKtFH0g&t=1050s) The maker checks how a rounded part fits on the sand dome base.
+
+## Patterns
+
+The smokestack opening is a [second pass](/patterns/second-pass) inside a [numbered series](/patterns/numbered-series). The drawings supply a machining sequence; this is not a viewer-comment callback.
+
+## What to borrow
+
+Open a rework with the original difficulty, then show the changed approach and the new result before moving on.

@@ -1,0 +1,25 @@
+---
+title: "A webcam-controlled gripper with a rotating thumb: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/nikodembartnik/breakdown) · [Watch: I Built the Boston Dynamics Gripper for $100](https://www.youtube.com/watch?v=WqZnCp0vDfU)
+
+Published Sep 18, 2026 · 35,388 views on Nov 27, 2026 · 1,068 seconds.
+
+Nikodem Bartnik builds a multi-finger gripper with a rotating thumb and tries to control it with a webcam.
+
+## Build and payoff
+
+- [01:43](https://www.youtube.com/watch?v=WqZnCp0vDfU&t=103s) Bartnik models the fingers, shortens the first design and adds pads for the contact surfaces.
+- [09:53](https://www.youtube.com/watch?v=WqZnCp0vDfU&t=593s) Bartnik identifies the printed parts as a limit and tries printing a set in resin.
+- [15:06](https://www.youtube.com/watch?v=WqZnCp0vDfU&t=906s) Visible support marks lead to another print. A subsequent failure prompts a change in part orientation.
+- [16:39](https://www.youtube.com/watch?v=WqZnCp0vDfU&t=999s) The gripper lifts an object, but later attempts reveal shaft slip and lost finger positions.
+
+## Patterns
+
+[Model before metal](/patterns/model-before-metal) · [01:43](https://www.youtube.com/watch?v=WqZnCp0vDfU&t=103s): Bartnik models and shortens the fingers to fit the servos before printing the parts.
+
+## What to borrow
+
+Keep the first successful grip and the later slips in the same sequence. The viewer gets both a proof of motion and a reason not to mistake it for reliable control.

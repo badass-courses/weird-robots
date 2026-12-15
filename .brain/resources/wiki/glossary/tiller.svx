@@ -1,0 +1,12 @@
+---
+title: "Tiller"
+research: false
+---
+
+A tiller is the short lever arm attached to the back of an eyeball or pivot shaft where a [pushrod](/glossary/pushrod) pins in.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/napkin-tiller-dark.webp"><img src="/eyeball/napkin-tiller-light.webp" alt="Top views of a boat and a 40 mm eye. Pushing each tiller left turns the bow or the gaze right." width="1536" height="1024" loading="lazy"></picture><figcaption>Push the rear tab left and watch the front of the eye turn right. A shorter tab gives you more swing for the same push.</figcaption></figure>
+
+## Why it matters on the bench
+
+The distance from the pivot center to the tiller pin trades travel against leverage. Moving the pin closer to the axis multiplies angular swing for the same input stroke, but it amplifies [backlash](/glossary/backlash), raises pushrod force, and steepens the [transmission angle](/glossary/transmission-angle) until the linkage binds. Pairing the tiller with a matching input arm creates a clean [parallelogram linkage](/glossary/parallelogram-linkage) with predictable swing. Built and tested in [Class 1: Cardboard and paper mechanics](/projects/eyeball/class-1-cardboard).

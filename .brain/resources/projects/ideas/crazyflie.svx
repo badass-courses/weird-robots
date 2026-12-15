@@ -1,0 +1,68 @@
+---
+title: "Crazyflie"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Open-source nano quadcopter and Python swarm platform — from a 1-DOF thrust seesaw to 6-DOF closed-loop flight."
+---
+
+Status: <span class="project-badge">Tier 1 · Plug-in / swarm</span> · Evaluating · Palm-sized open-source quadcopter · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/crazyflie-dark.svg" width="880" height="360"><img src="/ideas/blueprints/crazyflie.svg" alt="Two-panel schematic of Bitcraze Crazyflie: Panel A top-down X-frame with opposing CW/CCW rotor torque arrows and 92 mm span; Panel B side view showing thrust-vector tilt for sideways motion and modular deck stack." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Bitcraze Crazyflie: Panel A top-down X-frame with opposing CW/CCW rotor torque arrows and 92 mm span; Panel B side view showing thrust-vector tilt for sideways motion and modular deck stack.</figcaption></figure>
+
+<video-player provider="youtube" video-id="I4eW9YYgvlE" title="Bitcraze at ICRA 2026: Crazyflie Swarm Highlights from Vienna"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=I4eW9YYgvlE) · Bitcraze swarm highlights (0:55) · Also see [Presenting the Brushless](https://www.youtube.com/watch?v=YcENct4YAiw) (0:31)
+
+Crazyflie is Bitcraze’s palm-sized open-source flying development platform, weighing roughly **29 g** (`2.1+`) or **32 g** (`2.1 Brushless`) with open firmware, snap-on sensor decks, and a live Python control API (`cflib`). It fills two gaps on the [Idea board](/projects/ideas) at once: it leaves the ground, and packs of them fly together as an indoor swarm.
+
+## Degrees of freedom and the core physics
+
+A quadcopter moves through **6 [DOF](/glossary/dof)** — forward, sideways, up, roll, pitch, and yaw — using only **4 rotor speeds**. That makes every multirotor [underactuated](/glossary/underactuated): you cannot slide left without rolling left first to tilt the thrust vector, and you cannot hover without balancing gravity continuously.
+
+Four design rules hold the whole machine together:
+
+- **Opposing spin cancels yaw.** Two diagonal propellers spin clockwise and the other two spin counter-clockwise. Speeding up one diagonal pair while slowing the other twists the frame in yaw without changing total lift.
+- **Fast feedback beats static stability.** Unlike a fixed-wing glider or a bottom-heavy underwater hull, a quadcopter is inherently unstable. An onboard 6-axis inertial measurement unit (`BMI088`) and barometer (`BMP388`) feed a tight control loop hundreds of times a second to hold attitude level.
+- **Mass is the tyrant.** On a 29 g frame, adding 15 g of camera or battery halves agility and flight time. Every wire, connector, and snap-on deck competes directly against lift.
+- **Indoor positioning replaces GPS.** Indoors you cannot read satellites, so Bitcraze separates flight control from localization via modular decks: downward optical flow (`Flow deck v2`), ultra-wideband beacons (`Loco`), or infrared base stations (`Lighthouse`).
+
+## From cardboard to the full build
+
+Buying a Crazyflie gets you flying Python scripts on day one, but a kit hides why the frame holds steady. This proposed bench ladder builds the mental model from one axis up before trusting a closed-loop airframe:
+
+1. **1-DOF paper and balsa thrust seesaw:** Mount one cardboard or balsa arm on a wooden skewer pivot with a sliding paperclip counterweight. Feel how center-of-gravity shift and arm length trade torque for angular acceleration before adding a motor.
+2. **1-DOF powered teeter-totter:** Mount a single small brushed or brushless prop on one end of the pivoted arm with a bench supply and potentiometer. Measure throttle versus hover angle, then watch how a tiny delay in your hand makes the arm oscillate — the exact human version of a bad PID loop.
+3. **2-DOF tethered gimbal check:** Constrain a lightweight foam or printed X-frame so it can pitch and roll safely on a desk rig without flying away. Verify motor spin direction, propeller pitch orientation, and yaw torque cancellation by feel before free flight.
+4. **Crazyflie single-drone Python loop:** Bring up one Crazyflie over `Crazyradio 2.0` with `cflib` and a `Flow deck v2`. Log live IMU telemetry, tune hover setpoints, and script repeatable box trajectories from Python.
+5. **Multi-drone swarm coordination:** Add positioning (`Lighthouse` or `Loco`) and move to coordinated multi-agent flight paths (`Crazyswarm2` or `cflib` swarm helpers), confronting radio bandwidth, collision margins, and shared charging logistics.
+
+## Foundational disciplines and AI leverage
+
+- **Mechanical:** Prop-disk sizing, frame stiffness vs. mass, vibration damping so motor buzz does not blind the gyroscope.
+- **Electrical and power:** Single-cell LiPo C-ratings, voltage sag under punch-out thrust (the airborne cousin of a servo [brownout](/glossary/brownout)), and brushed MOSFET switching vs. 1S `BLHeli_S` / `Bluejay` brushless ESCs.
+- **Sensing and control:** Complementary/Kalman state estimation, cascaded attitude-rate PID loops, and optical-flow vs. lighthouse localization.
+- **Where AI helps vs. where the bench wins:** LLMs are strong partners for generating `cflib` mission scripts, plotting flight logs, and explaining state-space tuning equations. They cannot feel a bent 55 mm propeller vibrating the IMU or diagnose a weak LiPo cell sagging mid-takeoff — that still takes a scale, a thrust jig, and eyes on the frame.
+
+## Reference design, specs, and sources
+
+Checked Dec 6, 2026 from [bitcraze/crazyflie-firmware](https://github.com/bitcraze/crazyflie-firmware) (1,585 stars, 1,319 forks, last push Dec 2, 2026; GitHub SPDX reports `GPL-3.0`, README states `LGPL-3.0`), [bitcraze/crazyflie-lib-python](https://github.com/bitcraze/crazyflie-lib-python) (352 stars, 937 forks, last push Dec 3, 2026), [Crazyflie 2.1+](https://www.bitcraze.io/products/crazyflie-2-1-plus/), and [Crazyflie 2.1 Brushless](https://www.bitcraze.io/products/crazyflie-2-1-brushless/).
+
+| Spec | Crazyflie 2.1+ (brushed) | Crazyflie 2.1 Brushless |
+| --- | --- | --- |
+| Takeoff weight | ~29 g | ~32 g barebone (34 g legs, 37 g guards) |
+| Size | 92 × 92 × 29 mm | 100 mm motor-to-motor diagonal |
+| Propulsion | 4 × 7 mm DC coreless motors | 4 × `08028-10000KV` brushless + 4 × 1S 5A ESCs (`55 mm` props) |
+| Battery & flight time | 250 mAh LiPo (~7 min) | 350 mAh LiPo (~10 min) |
+| Max recommended payload | ~15 g | ~40 g |
+| MCUs & sensors | `STM32F405` (168 MHz) + `nRF51822` + `BMI088` IMU + `BMP388` barometer | Same core architecture + onboard charging pads |
+| Store price (Bitcraze) | **$240 USD** | **$480 USD** |
+
+- **Tradeoffs:** It is a commercial precision kit rather than a scratch-printed airframe, and indoor autonomous swarms quickly multiply budget once you add `Crazyradio 2.0`, expansion decks, and positioning beacons. Brushed 7 mm coreless motors also wear out faster than brushless motors under heavy flight testing.
+
+## Graph connections
+
+- **DIY sibling:** [ESP-Drone](/projects/ideas/esp-drone) ports Crazyflie’s own flight-control core (`tag_2021_01`) onto Espressif Wi-Fi chips if you want to build the PCB airframe yourself instead of buying Bitcraze hardware.
+- **Swarm siblings:** Compare airborne swarms with tabletop optical swarms in [Zooids](/projects/ideas/zooids) and vibration swarms in [Kilobot](/projects/ideas/kilobot).
+- **Skill tree and power:** Connects directly to [Skill tree](/skills) nodes for bench power, embedded control, and simulation, plus [Steam Deck as a robot controller](/steam-deck) (`USB-C` Crazyradio + live `cflib` telemetry), power-rail trade-offs in [Electronics, power, and custom PCBs](/projects/eyeball/electronics-and-pcb), and [Parametric learning](/parametric-learning).
+- **Maker patterns:** A 1-DOF seesaw to indoor swarm progression fits [smaller machine first](/patterns/smaller-machine-first), [explain the principle](/patterns/explain-the-principle), and [opening result](/patterns/opening-result) — similar to the tight mechanical explainers from [Aaed Musa](/channels/aaedmusa) and [Food For Robots](/channels/foodforrobots).

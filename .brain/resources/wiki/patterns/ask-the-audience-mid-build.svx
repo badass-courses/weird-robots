@@ -1,0 +1,24 @@
+---
+title: "31. ASK THE AUDIENCE MID-BUILD"
+found: "Nov 24, 2026"
+---
+
+<!-- pattern-confidence: ask-the-audience-mid-build -->
+
+**Context.** In a [series arc with stakes](/patterns/series-arc), a decision can stay open between episodes.
+
+❖
+
+**A general request for comments does not tell viewers what problem they can help solve.** A decision that is already closed leaves no choice for viewers to weigh in on.
+
+**Therefore:** While the choice is still open, name the problem, explain the options and ask a specific question. Treat the invitation as evidence of a request, not evidence that a reply changed the build.
+
+❖
+
+## Evidence
+
+In Parts 1 and 2 of the [Sea 2 Shed build](/channels/sea2shed/breakdown), the maker asks about cutting-edge hardening and how to prepare the metal face where the column meets the base. In a [moving PC panel build](/channels/robert-skinner/breakdown/HHRPS41m8eU), Robert Skinner leaves the acrylic finish open after showing a temporary version. This is a second creator asking for input on a specific decision, not another example of viewer input being used.
+
+<!-- pattern-evidence: ask-the-audience-mid-build -->
+
+See also: [Answer the comments on camera](/patterns/answer-the-comments-on-camera) and [Comments to build](/patterns/comments-to-build).

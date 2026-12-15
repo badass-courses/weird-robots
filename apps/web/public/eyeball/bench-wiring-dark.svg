@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" role="img" aria-labelledby="bw-t bw-d">
+<title id="bw-t">Animatronic Eyeball Bench Power and Control Wiring Schematic</title>
+<desc id="bw-d">Monochrome electrical schematic showing Host PC (MicroPython REPL, 2.1 / 2.2) connected over USB to a Pico/RP2040 (GP4 SDA, GP5 SCL, 3V3, GND), driving a PCA9685 breakout (SDA, SCL, VCC, GND, OE onboard pull-down, V+) over bidirectional I2C with onboard 10 kOhm pull-ups to 3.3 V, while a dedicated 5.0 V regulated &gt;= 4 A bench PSU (cooler stall) feeds V+ through a series 5 A fuse, SPST kill switch, and 1000 uF 16 V bulk capacitor at the PCA9685 V+ terminal over a solid common ground to four MG90S servos (Yaw +-35 deg, Pitch +-20 deg, Upper Lid, Lower Lid) on a 3-wire bus (PWM / V+ / GND: ORG / RED / BRN), with a warning not to wire header V+ to Pico 3V3.</desc>
+<style>svg{color-scheme:dark;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#1e1e2e;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#1e1e2e;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#cdd6f4;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#cdd6f4;}text:not([fill]){fill:#cdd6f4;}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="bw-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="bw-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="bw-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="bw-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="0.65" fill="#000"/><circle cx="4.5" cy="4.5" r="0.65" fill="#000"/></pattern>
+<marker id="bw-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="bw-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="bw-slash" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M1,7 L7,1" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect width="880" height="340" fill="#fff"/>
+<rect x="8.0" y="8.0" width="864.0" height="324.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<rect x="16.0" y="16.0" width="848.0" height="308.0" fill="none" stroke="#000" stroke-width="2.1"/>
+<line x1="220.0" y1="8.0" x2="220.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="220.0" y1="324.0" x2="220.0" y2="332.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="8.0" x2="440.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="324.0" x2="440.0" y2="332.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="8.0" x2="660.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="324.0" x2="660.0" y2="332.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="119.0" x2="16.0" y2="119.0" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="119.0" x2="872.0" y2="119.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="231.2" x2="16.0" y2="231.2" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="231.2" x2="872.0" y2="231.2" stroke="#000" stroke-width="0.6"/>
+<line x1="16.0" y1="50.0" x2="864.0" y2="50.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="23.5" width="54.0" height="19.0" fill="#000"/><text x="53.0" y="37.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">FIG 03</text>
+<text x="90.0" y="36.8" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#000" text-anchor="start">BENCH POWER &amp; SIGNAL SCHEMATIC · 4-SERVO SINGLE EYE</text>
+<text x="854.0" y="36.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="end">5.0 V REG · COMMON GND</text>
+<rect x="26.0" y="64.0" width="116.0" height="78.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="26.0" y="64.0" width="116.0" height="20.0" fill="#000"/>
+<text x="84.0" y="78.4" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.0" font-weight="700" fill="#fff" text-anchor="middle">HOST PC</text>
+<text x="84.0" y="102.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="middle">MicroPython REPL</text>
+<text x="84.0" y="120.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">2.1 / 2.2</text>
+<line x1="142.0" y1="103.0" x2="180.0" y2="103.0" stroke="#000" stroke-width="1.25" marker-end="url(#bw-arrow)"/>
+<text x="161.0" y="95.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">USB</text>
+<rect x="182.0" y="58.0" width="152.0" height="100.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="182.0" y="58.0" width="152.0" height="20.0" fill="#000"/>
+<text x="258.0" y="72.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.0" font-weight="700" fill="#fff" text-anchor="middle">PICO / RP2040</text>
+<text x="190.0" y="98.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="start">3.3 V MCU</text>
+<text x="190.0" y="114.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">400 kHz I2C</text>
+<text x="190.0" y="130.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">USB Logic</text>
+<text x="329.0" y="93.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">GP4 SDA</text>
+<text x="329.0" y="110.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">GP5 SCL</text>
+<text x="329.0" y="127.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">3V3</text>
+<text x="329.0" y="146.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">GND</text>
+<line x1="336.0" y1="90.0" x2="476.0" y2="90.0" stroke="#000" stroke-width="1.25" marker-start="url(#bw-arrow)" marker-end="url(#bw-arrow)"/>
+<line x1="336.0" y1="107.0" x2="476.0" y2="107.0" stroke="#000" stroke-width="1.25" marker-start="url(#bw-arrow)" marker-end="url(#bw-arrow)"/>
+<line x1="334.0" y1="124.0" x2="476.0" y2="124.0" stroke="#000" stroke-width="1.25" marker-end="url(#bw-arrow)"/>
+<circle cx="392.0" cy="124.0" r="2.4" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="392.0" cy="107.0" r="2.4" fill="#000" stroke="none" stroke-width="0"/>
+<line x1="392.0" y1="124.0" x2="392.0" y2="107.0" stroke="#000" stroke-width="0.85"/>
+<rect x="389.4" y="111.3" width="5.2" height="8.4" fill="#fff" stroke="#000" stroke-width="0.85"/>
+<circle cx="418.0" cy="124.0" r="2.4" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="418.0" cy="90.0" r="2.4" fill="#000" stroke="none" stroke-width="0"/>
+<line x1="418.0" y1="124.0" x2="418.0" y2="110.5" stroke="#000" stroke-width="0.85"/>
+<path d="M418.0,110.5 A3.5,3.5 0 0 1 418.0,103.5" fill="none" stroke="#000" stroke-width="0.85"/>
+<line x1="418.0" y1="103.5" x2="418.0" y2="90.0" stroke="#000" stroke-width="0.85"/>
+<rect x="415.4" y="94.3" width="5.2" height="8.4" fill="#fff" stroke="#000" stroke-width="0.85"/>
+<text x="406.0" y="68.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">ONBOARD 10 kΩ PULL-UPS</text>
+<text x="406.0" y="80.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">(TO 3V3 RAIL)</text>
+<rect x="26.0" y="200.0" width="166.0" height="106.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="29.0" y="203.0" width="160.0" height="100.0" fill="none" stroke="#000" stroke-width="0.6"/>
+<rect x="26.0" y="200.0" width="166.0" height="20.0" fill="#000"/>
+<text x="109.0" y="214.4" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.0" font-weight="700" fill="#fff" text-anchor="middle">BENCH PSU · 5.0 V REG</text>
+<text x="109.0" y="238.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">5.0 V REG · ≥ 4 A</text>
+<text x="109.0" y="257.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">5.0 V REG · COOLER STALL</text>
+<text x="109.0" y="276.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">NO SERVO PWR OFF USB</text>
+<line x1="192.0" y1="236.0" x2="208.0" y2="236.0" stroke="#000" stroke-width="2.6"/>
+<rect x="208.0" y="230.0" width="28.0" height="12.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<line x1="208.0" y1="236.0" x2="236.0" y2="236.0" stroke="#000" stroke-width="1.25"/>
+<text x="222.0" y="222.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">5 A FUSE</text>
+<line x1="236.0" y1="236.0" x2="258.0" y2="236.0" stroke="#000" stroke-width="2.6"/>
+<circle cx="258.0" cy="236.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="292.0" cy="236.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<line x1="260.5" y1="234.5" x2="289.0" y2="221.0" stroke="#000" stroke-width="2.6"/>
+<text x="275.0" y="214.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">SPST KILL</text>
+<line x1="295.0" y1="236.0" x2="470.0" y2="236.0" stroke="#000" stroke-width="2.6"/>
+<polygon points="478.0,236.0 468.0,231.8 468.0,240.2" fill="#000"/>
+<text x="404.0" y="224.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">V+ (5.0 V REG)</text>
+<line x1="192.0" y1="286.0" x2="478.0" y2="286.0" stroke="#000" stroke-width="1.75"/>
+<line x1="334.0" y1="143.0" x2="478.0" y2="143.0" stroke="#000" stroke-width="1.75"/>
+<circle cx="344.0" cy="143.0" r="3.0" fill="#000" stroke="none" stroke-width="0"/>
+<line x1="344.0" y1="143.0" x2="344.0" y2="176.0" stroke="#000" stroke-width="1.75"/>
+<line x1="344.0" y1="176.0" x2="318.0" y2="176.0" stroke="#000" stroke-width="1.75"/>
+<line x1="318.0" y1="176.0" x2="318.0" y2="230.0" stroke="#000" stroke-width="1.75"/>
+<path d="M318.0,230.0 A6,6 0 0 1 318.0,242.0" fill="none" stroke="#000" stroke-width="1.75"/>
+<line x1="318.0" y1="242.0" x2="318.0" y2="286.0" stroke="#000" stroke-width="1.75"/>
+<circle cx="318.0" cy="286.0" r="3.6" fill="#000" stroke="none" stroke-width="0"/>
+<line x1="318.0" y1="286.0" x2="318.0" y2="294.5" stroke="#000" stroke-width="1.25"/>
+<line x1="308.0" y1="294.5" x2="328.0" y2="294.5" stroke="#000" stroke-width="1.75"/>
+<line x1="311.5" y1="299.0" x2="324.5" y2="299.0" stroke="#000" stroke-width="1.25"/>
+<line x1="315.0" y1="303.5" x2="321.0" y2="303.5" stroke="#000" stroke-width="0.85"/>
+<text x="302.0" y="303.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="end">COMMON GND</text>
+<circle cx="452.0" cy="236.0" r="3.2" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="452.0" cy="286.0" r="3.2" fill="#000" stroke="none" stroke-width="0"/>
+<line x1="452.0" y1="236.0" x2="452.0" y2="254.0" stroke="#000" stroke-width="1.75"/>
+<line x1="441.0" y1="254.0" x2="463.0" y2="254.0" stroke="#000" stroke-width="2.6"/>
+<text x="468.0" y="252.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">+</text>
+<path d="M441.0,266.0 Q452.0,258.5 463.0,266.0" fill="none" stroke="#000" stroke-width="1.75"/>
+<line x1="452.0" y1="262.0" x2="452.0" y2="286.0" stroke="#000" stroke-width="1.75"/>
+<text x="436.0" y="257.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">1000 µF / 16 V</text>
+<text x="436.0" y="270.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="end">AT PCA9685 V+ TERM</text>
+<rect x="478.0" y="58.0" width="158.0" height="246.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="478.0" y="58.0" width="158.0" height="20.0" fill="#000"/>
+<text x="557.0" y="72.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.8" font-weight="700" fill="#fff" text-anchor="middle">PCA9685 BREAKOUT</text>
+<text x="628.0" y="94.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">16-ch 12-bit</text>
+<text x="628.0" y="107.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="end">50 Hz · 0x40</text>
+<text x="483.0" y="93.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">SDA</text>
+<text x="483.0" y="110.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">SCL</text>
+<text x="483.0" y="127.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">VCC</text>
+<text x="483.0" y="146.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">GND</text>
+<line x1="470.0" y1="192.0" x2="478.0" y2="192.0" stroke="#000" stroke-width="0.85" stroke-dasharray="4 3"/>
+<circle cx="478.0" cy="192.0" r="2.4" fill="#fff" stroke="#000" stroke-width="0.85"/>
+<text x="466.0" y="195.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">OE (ONBOARD PULL-DOWN)</text>
+<text x="483.0" y="239.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="start">V+</text>
+<text x="483.0" y="289.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">GND</text>
+<rect x="692.0" y="58.0" width="162.0" height="86.0" fill="#fff" stroke="#000" stroke-width="0.85"/>
+<text x="699.0" y="71.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">LINE KEY</text>
+<line x1="692.0" y1="76.0" x2="854.0" y2="76.0" stroke="#000" stroke-width="0.6"/>
+<line x1="699.0" y1="87.0" x2="725.0" y2="87.0" stroke="#000" stroke-width="2.6"/>
+<text x="731.0" y="90.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">5.0 V POWER RAIL</text>
+<line x1="701.0" y1="103.0" x2="723.0" y2="103.0" stroke="#000" stroke-width="1.25" marker-start="url(#bw-arrow)" marker-end="url(#bw-arrow)"/>
+<text x="731.0" y="106.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">3.3 V I2C (BIDIR)</text>
+<line x1="699.0" y1="118.0" x2="725.0" y2="118.0" stroke="#000" stroke-width="1.75"/>
+<text x="731.0" y="121.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">COMMON GND (SOLID)</text>
+<line x1="699.0" y1="133.0" x2="725.0" y2="133.0" stroke="#000" stroke-width="1.75"/>
+<line x1="706.0" y1="137.0" x2="710.0" y2="129.0" stroke="#000" stroke-width="0.85"/>
+<line x1="710.0" y1="137.0" x2="714.0" y2="129.0" stroke="#000" stroke-width="0.85"/>
+<line x1="714.0" y1="137.0" x2="718.0" y2="129.0" stroke="#000" stroke-width="0.85"/>
+<text x="731.0" y="136.5" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">3-WIRE SERVO BUS</text>
+<text x="664.0" y="155.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">3-WIRE</text>
+<rect x="532.0" y="162.0" width="96.0" height="24.0" fill="#fff" stroke="#000" stroke-width="0.85"/>
+<text x="580.0" y="177.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">CH0 · YAW</text>
+<line x1="636.0" y1="174.0" x2="690.0" y2="174.0" stroke="#000" stroke-width="1.75" marker-end="url(#bw-arrow)"/>
+<line x1="655.0" y1="178.5" x2="661.0" y2="169.5" stroke="#000" stroke-width="0.85"/>
+<line x1="660.0" y1="178.5" x2="666.0" y2="169.5" stroke="#000" stroke-width="0.85"/>
+<line x1="665.0" y1="178.5" x2="671.0" y2="169.5" stroke="#000" stroke-width="0.85"/>
+<rect x="692.0" y="161.0" width="162.0" height="26.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="773.0" y="177.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">MG90S · Yaw (±35°)</text>
+<rect x="532.0" y="197.0" width="96.0" height="24.0" fill="#fff" stroke="#000" stroke-width="0.85"/>
+<text x="580.0" y="212.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">CH1 · PITCH</text>
+<line x1="636.0" y1="209.0" x2="690.0" y2="209.0" stroke="#000" stroke-width="1.75" marker-end="url(#bw-arrow)"/>
+<line x1="655.0" y1="213.5" x2="661.0" y2="204.5" stroke="#000" stroke-width="0.85"/>
+<line x1="660.0" y1="213.5" x2="666.0" y2="204.5" stroke="#000" stroke-width="0.85"/>
+<line x1="665.0" y1="213.5" x2="671.0" y2="204.5" stroke="#000" stroke-width="0.85"/>
+<rect x="692.0" y="196.0" width="162.0" height="26.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="773.0" y="212.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">MG90S · Pitch (±20°)</text>
+<rect x="532.0" y="232.0" width="96.0" height="24.0" fill="#fff" stroke="#000" stroke-width="0.85"/>
+<text x="580.0" y="247.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">CH2 · UP LID</text>
+<line x1="636.0" y1="244.0" x2="690.0" y2="244.0" stroke="#000" stroke-width="1.75" marker-end="url(#bw-arrow)"/>
+<line x1="655.0" y1="248.5" x2="661.0" y2="239.5" stroke="#000" stroke-width="0.85"/>
+<line x1="660.0" y1="248.5" x2="666.0" y2="239.5" stroke="#000" stroke-width="0.85"/>
+<line x1="665.0" y1="248.5" x2="671.0" y2="239.5" stroke="#000" stroke-width="0.85"/>
+<rect x="692.0" y="231.0" width="162.0" height="26.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="773.0" y="247.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">MG90S · Upper Lid</text>
+<rect x="532.0" y="267.0" width="96.0" height="24.0" fill="#fff" stroke="#000" stroke-width="0.85"/>
+<text x="580.0" y="282.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">CH3 · LO LID</text>
+<line x1="636.0" y1="279.0" x2="690.0" y2="279.0" stroke="#000" stroke-width="1.75" marker-end="url(#bw-arrow)"/>
+<line x1="655.0" y1="283.5" x2="661.0" y2="274.5" stroke="#000" stroke-width="0.85"/>
+<line x1="660.0" y1="283.5" x2="666.0" y2="274.5" stroke="#000" stroke-width="0.85"/>
+<line x1="665.0" y1="283.5" x2="671.0" y2="274.5" stroke="#000" stroke-width="0.85"/>
+<rect x="692.0" y="266.0" width="162.0" height="26.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="773.0" y="282.2" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">MG90S · Lower Lid</text>
+<text x="342.0" y="314.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">DO NOT WIRE LOGIC-HEADER V+ TO PICO 3V3</text>
+<text x="854.0" y="314.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">SERVO HEADER: PWM · V+ · GND (ORG / RED / BRN)</text>
+</svg>

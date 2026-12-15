@@ -1,0 +1,26 @@
+---
+title: "Assembling the Arctos mobile robot: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/arctosrobotics/breakdown) · [How to Build a 3D Printed Mobile Robot (Full Assembly Walkthrough)](https://www.youtube.com/watch?v=ExU4M4oZrh0)
+
+Published Aug 26, 2026 · 27,590 views as of Nov 27, 2026 · 5:38 runtime.
+
+Arctos Robotics walks through the mechanical assembly of a mostly printed mobile robot, from its frame to its omnidirectional wheels.
+
+## Build and payoff
+
+- [00:29](https://www.youtube.com/watch?v=ExU4M4oZrh0&t=29s) Arctos presents the build as a set of assemblies, starting with the frame.
+- [01:13](https://www.youtube.com/watch?v=ExU4M4oZrh0&t=73s) The presenter explains why the design pairs stepper motors with reduction gearboxes.
+- [03:07](https://www.youtube.com/watch?v=ExU4M4oZrh0&t=187s) The assembly moves from mechanics to electronics with the controller mount.
+- [03:34](https://www.youtube.com/watch?v=ExU4M4oZrh0&t=214s) The closing panels carry sensors and lights, so they are more than covers.
+- [05:00](https://www.youtube.com/watch?v=ExU4M4oZrh0&t=300s) The walkthrough ends by assembling and fitting the wheels. That completes the mechanical build, not an independent test of navigation or payload.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise) · [05:00](https://www.youtube.com/watch?v=ExU4M4oZrh0&t=300s). The title promises a full assembly walkthrough, which closes at an explicit mechanical endpoint when the wheels go on.
+
+## What to borrow
+
+Give each subsystem an identifiable start and end. If the bodywork also carries sensors, show that before the panels hide the wiring.

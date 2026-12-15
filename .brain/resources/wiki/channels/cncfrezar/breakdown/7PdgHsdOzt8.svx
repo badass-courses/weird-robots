@@ -1,0 +1,26 @@
+---
+title: "Milling a flanged part: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/cncfrezar/breakdown) · [Where the hell is the lathe worker? (CNC Milling)](https://www.youtube.com/watch?v=7PdgHsdOzt8)
+
+CNC Frezar shows the machining sequence for a part with a raised hub and a drilled flange.
+
+Published Sep 11, 2026 · 9:06 · 32,826 views (YouTube, Nov 27, 2026).
+
+## Build and payoff
+
+- [01:30](https://www.youtube.com/watch?v=7PdgHsdOzt8&t=90s) The maker shows a flanged piece beside the on-screen model.
+- [03:00](https://www.youtube.com/watch?v=7PdgHsdOzt8&t=180s) The footage cuts close to the tool as it machines the inner circular feature.
+- [04:30](https://www.youtube.com/watch?v=7PdgHsdOzt8&t=270s) A wider view shows the round workpiece clamped on the table.
+- [06:30](https://www.youtube.com/watch?v=7PdgHsdOzt8&t=390s) The cutter works at the flange with the hub visible in the same shot.
+- [07:30](https://www.youtube.com/watch?v=7PdgHsdOzt8&t=450s) The maker holds up the part to show the raised hub and the holes around it.
+
+## Patterns
+
+[Model before metal](/patterns/model-before-metal). At [01:30](https://www.youtube.com/watch?v=7PdgHsdOzt8&t=90s) an on-screen model establishes the part shape before the following cuts make it in metal.
+
+## What to borrow
+
+Use a wide setup shot and a tight cutting shot on the same feature. The wide view explains the holding setup and the close view makes the operation readable.

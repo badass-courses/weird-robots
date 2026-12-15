@@ -1,0 +1,135 @@
+---
+title: "M3. The whole arm moves"
+---
+
+**What you'll build:** Build the rest of the arm, wrist to base: joints 5 to 1, then the base and electronics. Wire the base, test it, close it, then home the arm, jog every joint and check the alignment holes (witness marks).
+
+> [!NOTE] Build order: wrist to base
+> The official order is wrist to base, because every wire passes down through the robot ([building instructions](https://docs.source-robotics.com/PAROL-docs/1.1/assets/pdf/PAROL6_building_instructions.pdf#page=7), page 7). Joint 6 is already built in [M2](/projects/parol6/m2-one-joint).
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/parol6/napkin-parol6-m3-dark.webp"><img src="/parol6/napkin-parol6-m3-light.webp" alt="Six joints run from the J1 turret through the shoulder, elbow and roll joint to wrist pitch and roll. A dashed line follows the wires inside the arm to the board." width="1536" height="1024" loading="lazy"></picture><figcaption>Start at the wrist and thread the wires down toward the base as you build. After homing all six joints, check the witness marks.</figcaption></figure>
+
+## Parts
+
+Everything else in the [bill of materials](https://docs.source-robotics.com/PAROL-docs/1.1/build/bill-of-materials/):
+
+- The two EG 20:1 planetary gearboxes, for joints 2 and 3.
+- The three 40 mm motors for joints 3, 4 and 5, and the two 60 mm motors for joints 1 and 2 ([Drives, ratios and resolution](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)).
+- The belts, bearings and couplers.
+- Limit switches for joints 2, 3 and 5, and inductive sensors for joints 1 and 4 ([Electronics and wiring](https://docs.source-robotics.com/PAROL-docs/1.1/build/electronics-and-wiring/)).
+- The control board, the GX16 socket, the fan and the E-stop from [M1](/projects/parol6/m1-bench-it).
+
+[Print timelapses](/projects/parol6/timelapses): [Plate 1: J5 forearm part and lids](/projects/parol6/timelapses#timelapse-plate1-forearm-j5), [Plate 3: pulleys](/projects/parol6/timelapses#timelapse-plate3-pulleys), [Plate 4: elbow and upper arm](/projects/parol6/timelapses#timelapse-plate4-elbow-upperarm), [Plate 5: upper-arm and elbow covers](/projects/parol6/timelapses#timelapse-plate5-covers), [Plate 6: shafts, pulley and limiter](/projects/parol6/timelapses#timelapse-plate6-high-infill), [Plate 7: the J1 turret](/projects/parol6/timelapses#timelapse-plate7-turret), [Plate 8: shoulder parts](/projects/parol6/timelapses#timelapse-plate8-shoulder), [Plate 9a: electronics case](/projects/parol6/timelapses#timelapse-plate9a-electronics), [Plate 9b: main base](/projects/parol6/timelapses#timelapse-plate9b-base), [Plate 9c: electronics lid](/projects/parol6/timelapses#timelapse-plate9c-lid).
+
+## Concepts
+
+- **Joint numbering, limits and directions** ([Joint limits](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/joint-limits/)).
+- **Kinematics:** the geometry table mapping joint angles to hand position (the DH model), the 3D zone the arm can reach (workspace), and dead-zone poses where axes line up and lose a direction of motion (singularities) ([Kinematics](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/kinematics/); [Configurations and singularities](https://docs.source-robotics.com/PAROL-docs/1.1/theory/configurations-and-singularities/)).
+- **Homing is the only position reference** ([Homing](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/homing/); [Homing and mastering](https://docs.source-robotics.com/PAROL-docs/1.1/theory/homing-and-mastering/)).
+- **Open loop and lost steps.** An overloaded stepper loses steps silently, and the only cure is to home again ([Drives, ratios and resolution](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/), "Why open loop works here").
+
+> [!NOTE] In plain English: Why a stalled open-loop arm gets amnesia
+> Because PAROL6 has no position encoders on its joints, the software only knows where the arm sits by counting steps from its home switches. If an elbow bumps the table and skips 40 steps, the motor clicks in place while the computer keeps counting — shifting every coordinate permanently until you home again.
+
+- **Full-arm power-on safety.** Once all six joints are assembled, a firmware or power mistake can swing the whole arm into the bench or drop it under its own weight ([Emergency stop](https://docs.source-robotics.com/PAROL-docs/1.1/02-safety/emergency-stop/)).
+
+> [!DANGER] Before first full-arm power-on & homing
+> Check all four essentials before energizing the assembled arm ([Emergency stop](https://docs.source-robotics.com/PAROL-docs/1.1/02-safety/emergency-stop/); [Firmware and first run](https://docs.source-robotics.com/PAROL-docs/1.1/build/firmware-and-first-run/)):
+>
+> 1. **Confirm main firmware is flashed — NOT the shipped test firmware.** Test firmware drives all six motors continuously from boot with no joint limits and will crash the arm into its stops.
+> 2. **Clear the full swing radius around the arm** (tools, cables, hands) before pressing Home.
+> 3. **Remember the E-stop is software-only on main firmware.** The control board only reports the switch to the PC (`parol6-server` / commander); a frozen PC or pulled USB cable leaves it without effect, so keep the switched mains strip in reach.
+> 4. **Cutting mains drops the arm under gravity — support the upper arm before killing power!** Stepper motors have no mechanical brake once 24 V is cut.
+
+## How-to
+
+- The [building instructions PDF](https://docs.source-robotics.com/PAROL-docs/1.1/assets/pdf/PAROL6_building_instructions.pdf) and the [official PAROL6 assembly playlist](https://www.youtube.com/playlist?list=PLSueoDrBt5MMTL9O8qAWZiJrNIf8-29Qz), joint by joint.
+- **Belt tension:** set each tension bearing per [Mechanical assembly](https://docs.source-robotics.com/PAROL-docs/1.1/build/mechanical-assembly/), [Belts](https://docs.source-robotics.com/PAROL-docs/1.1/07-maintenance/belts/), and the [belt tension video](https://www.youtube.com/watch?v=v0PYfEoIr3k) — **maximum hand force for joints 3 and 5, slightly less for joints 1 and 4**. Too loose adds backlash and skipped teeth; forcing past hand tension binds bearings and stalls steppers.
+- The wiring diagram and "Test before you close the base" ([Electronics and wiring](https://docs.source-robotics.com/PAROL-docs/1.1/build/electronics-and-wiring/)).
+- First power-on, direction fixes and homing ([Firmware and first run](https://docs.source-robotics.com/PAROL-docs/1.1/build/firmware-and-first-run/)).
+- Witness marks and mastering ([Mastering](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/mastering/)).
+
+### Assembly and bring-up checklist (`J5 → J4 → J3 → J2 → J1 → base`)
+
+With joint 6 already assembled in [M2](/projects/parol6/m2-one-joint), thread every wire harness downward as you build:
+
+1. **J5 (wrist pitch):** fit the J5 motor, belt (maximum hand tension), tension bearing, and limit switch; route the J6 motor and inductive sensor leads into the forearm.
+2. **J4 (forearm roll):** seat the bearings square, fit the J4 belt (slightly under max hand tension) and inductive sensor, and feed the J5/J6 bundle cleanly down the forearm.
+3. **J3 (elbow):** mount the 20:1 planetary gearbox and 40 mm motor, fit the J3 belt (maximum hand tension) and limit switch, and pull the upper harnesses down through the upper arm.
+4. **J2 (shoulder):** mount the second 20:1 gearbox and 60 mm motor, apply blue threadlocker to all coupler set screws and metal-to-metal fasteners, and confirm the J2 limit switch clicks before the mechanical stop.
+5. **J1 (turret):** seat the tapered roller bearings square, fit the J1 belt (slightly under max hand tension), inductive sensor, and **J1 mechanical blockers** (without the blockers, J1 can spin past a full turn and shear the internal harness).
+6. **Base & bring-up:** label every lead to the *Wire\_markings* sheet, connect the board inside the base, run the open-base test before closing the lid, verify main firmware is flashed, then home, jog every joint in the right direction, and pin-check all witness marks.
+
+> [!TIP] Why this matters: Witness marks and mastering
+> Limit switches never land at exact mathematical zero after 3D printing and hand assembly. Witness marks are alignment holes through neighboring arm links: if a pin slides cleanly through every hole right after homing, the physical arm matches its 3D math model; if a hole is off, "mastering" nudges the firmware offset until the pin drops straight in.
+
+## Practice
+
+- The M2 assembly skills at higher reps: bearings, belts, couplers and threadlocker.
+- Labelling wires to the *Wire\_markings* sheet in the [print table](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm/blob/main/Print%20table/PR_EXCEL.xlsx).
+- Homing and stop-ladder drills: pose joint 6 within one turn of its sensor (so the wrist wires don't twist past one full turn), and practice the **2-step stop ladder**:
+  1. **Hit the E-stop first** while USB and `parol6-server` / commander are alive — it halts motion in software while keeping the steppers energized so the arm holds its pose.
+  2. **Cut the switched mains strip only if the PC or USB hangs** — keep clear of the arm's drop path under gravity, and support the upper arm before cutting power if it is safe to do so.
+
+## Done check
+
+1. Homing finishes and the simulator matches the robot.
+2. The pin passes through every joint's witness marks ([Firmware and first run](https://docs.source-robotics.com/PAROL-docs/1.1/build/firmware-and-first-run/), section 5).
+3. Every joint jogs in its correct direction.
+4. State plainly why a stalled joint forces you to re-home before trusting any coordinate again.
+
+## Terms
+
+- **homing**: driving each joint to its limit switch or sensor, then a known number of steps to the after-homing pose. It is needed after every power-up, collision, stall or move by hand ([Homing](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/homing/)).
+- **witness marks**: holes in neighbouring links that line up in the after-homing pose, so a pin pushed through them proves the pose ([Mastering](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/mastering/)).
+- **mastering**: correcting each joint's homed position in the firmware until a homed robot stands exactly at its witness marks ([Mastering](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/mastering/)).
+- **jogging**: moving one joint, or the tool along one axis, for as long as a button is held or a command repeats ([Jogging](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/jogging/)).
+- **limit switch**: the mechanical switch that homes joints 2, 3 and 5, wired from 24 V to a LIMIT terminal ([Electronics and wiring](https://docs.source-robotics.com/PAROL-docs/1.1/build/electronics-and-wiring/)).
+
+## Video
+
+[The M3 video](/projects/parol6/video-m3) is planned.
+
+## Sources
+
+1. [PAROL6 building instructions](https://docs.source-robotics.com/PAROL-docs/1.1/assets/pdf/PAROL6_building_instructions.pdf)
+   Source Robotics. The wrist-to-base build order on page 7, and each assembly step. Accessed 2026-11-07.
+
+2. [Bill of materials, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/build/bill-of-materials/)
+   Source Robotics. Gearboxes, motors, belts, bearings, couplers and sensors for joints 2 to 6. Accessed 2026-11-07.
+
+3. [Electronics and wiring, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/build/electronics-and-wiring/)
+   Source Robotics. Limit switches on joints 2, 3 and 5, inductive sensors on 1, 4 and 6, and testing before closing the base. Accessed 2026-11-07.
+
+4. [Joint limits, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/joint-limits/)
+   Source Robotics. Joint numbering, limits and directions. Accessed 2026-11-07.
+
+5. [Kinematics, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/kinematics/)
+   Source Robotics. The DH model and the workspace. Accessed 2026-11-07.
+
+6. [Homing, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/homing/)
+   Source Robotics. Why homing is needed after every power-up, and the joint order. Accessed 2026-11-07.
+
+7. [Mastering, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/mastering/)
+   Source Robotics. Witness marks and the procedure for correcting the after-homing pose. Accessed 2026-11-07.
+
+8. [Jogging, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/jogging/)
+   Source Robotics. Joint jog in the commander and its speed slider. Accessed 2026-11-07.
+
+9. [Drives, ratios and resolution, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)
+   Source Robotics. Motors per joint and why open loop loses steps when overloaded. Accessed 2026-11-07.
+
+10. [Emergency stop, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/02-safety/emergency-stop/)
+    Source Robotics. The E-stop is a software stop; cutting mains drops the arm under gravity. Accessed 2026-11-28.
+
+11. [Mechanical assembly, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/build/mechanical-assembly/)
+    Source Robotics. Tapered bearings, belt tension guidance, threadlocker, and joint 1 blockers. Accessed 2026-11-28.
+
+12. [PAROL6 Robot Arm Assembly & Setup Playlist](https://www.youtube.com/playlist?list=PLSueoDrBt5MMTL9O8qAWZiJrNIf8-29Qz)
+    Source Robotics on YouTube. Official joint-by-joint assembly videos. Accessed 2026-11-28.
+
+13. [PAROL6 belt tension video](https://www.youtube.com/watch?v=v0PYfEoIr3k) and [Belts, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/07-maintenance/belts/)
+    Source Robotics. Tension bearing adjustment per joint. Accessed 2026-11-28.
+
+> [!SIDEQUEST] Why can't you back-drive PAROL6 by hand?
+> Wondering why high-ratio open-loop steppers lose steps silently on a stall and drop when mains cut, while brushless QDD arms yield safely to a hand push? Read the skippable [Open-loop steppers vs. closed-loop FOC and QDD](/projects/parol6/steppers-vs-foc) side quest.

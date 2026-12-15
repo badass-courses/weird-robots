@@ -1,0 +1,26 @@
+---
+title: "Building a mobile robot from salvaged parts: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/arctosrobotics/breakdown) · [I build a mobile robot from literal junk.](https://www.youtube.com/watch?v=vQm3ozkqkGo)
+
+Published Jun 24, 2026 · 2,181 views as of Nov 27, 2026 · 4:54 runtime.
+
+Arctos Robotics assembles an omnidirectional base from printed components and points out where salvaged parts fit.
+
+## Build and payoff
+
+- [00:32](https://www.youtube.com/watch?v=vQm3ozkqkGo&t=32s) Threaded rods are part of the frame assembly rather than a late addition.
+- [01:43](https://www.youtube.com/watch?v=vQm3ozkqkGo&t=103s) The ring gear goes around the planetary set before the build moves on to the motor mounts.
+- [02:50](https://www.youtube.com/watch?v=vQm3ozkqkGo&t=170s) A removable phone mount is an option for the camera position.
+- [03:24](https://www.youtube.com/watch?v=vQm3ozkqkGo&t=204s) The panels go on after the electronics fit inside the chassis.
+- [04:31](https://www.youtube.com/watch?v=vQm3ozkqkGo&t=271s) The presenter marks the end of assembly, then identifies stepper motors from old copiers among the salvaged parts.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise) · [04:35](https://www.youtube.com/watch?v=vQm3ozkqkGo&t=275s). The presenter names the old copiers as the source of the stepper motors, making the title’s salvage claim specific.
+
+## What to borrow
+
+Identify the salvaged pieces and what they replace. The viewer needs to know which parts are reused and which still have to be made.

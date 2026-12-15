@@ -1,0 +1,26 @@
+---
+title: "Building a physical virtual pet: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/willcogley/breakdown) · [Watch on YouTube: Turning a Raspberry Pi into a (Physical) Virtual Pet](https://www.youtube.com/watch?v=EGkv6HqoYZk)
+
+Will Cogley builds Coglet, a gear-driven tabletop robot that moves, tracks faces and responds to speech.
+
+Runtime: 14:37.
+
+## Build and payoff
+
+- [01:25](https://www.youtube.com/watch?v=EGkv6HqoYZk&t=85s) Cogley moves from the slender linkages of earlier builds to gears for this build.
+- [02:36](https://www.youtube.com/watch?v=EGkv6HqoYZk&t=156s) Mirrored helical teeth provide opposing sideways forces; Cogley explains why that geometry is useful before discussing the crowded layout.
+- [05:56](https://www.youtube.com/watch?v=EGkv6HqoYZk&t=356s) Cogley puts acceleration, speed and position under a motion controller instead of commanding sudden changes from the small servos.
+- [08:12](https://www.youtube.com/watch?v=EGkv6HqoYZk&t=492s) Cogley tries a camera behind the pupil and finds that the image is blurry. The diagnosis points to the camera focusing on the inside of the eye.
+- [13:30](https://www.youtube.com/watch?v=EGkv6HqoYZk&t=810s) After trying locally generated replies, Cogley opts to explore server-backed responses for later versions rather than retain the local model.
+
+## Patterns
+
+- [Explain the principle before the part](/patterns/explain-the-principle) at [02:36](https://www.youtube.com/watch?v=EGkv6HqoYZk&t=156s): Cogley describes the two mirrored halves of the herringbone gear and the forces they produce before returning to the robot’s layout.
+
+## What to borrow
+
+Tie a design explanation to the next problem the viewer will see. The gear geometry matters here because the head packs moving parts close together.

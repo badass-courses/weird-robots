@@ -1,0 +1,9 @@
+---
+title: "Series arc"
+---
+
+A series arc is the premise, ongoing build, or deadline that links separate episodes into one running story.
+
+## Why it matters in research
+
+A complex shop or robot build rarely fits in a single upload. Giving the whole sequence a visible finish line lets a viewer who lands mid-series understand what today’s episode unlocks and why the next one matters. See [series arc with stakes](/patterns/series-arc) in the [creation-pattern language](/patterns), how it sits alongside repeatable formats in the [YouTube playbook](/playbook), and how channels use it across the [channel roster](/channels).

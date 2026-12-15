@@ -1,0 +1,77 @@
+---
+title: "Parametric learning"
+research: false
+preview:
+  kind: "Curriculum"
+  detail: "Lock what is on your bench, leave 1–2 DOF free, and let the build re-solve around real hardware."
+---
+
+In parametric CAD like SolidCraft, you stop drawing fixed lines by hand. You declare constraints — what stays fixed, what must clear, and which parts sit on your bench — and the solver recalculates valid geometry whenever one parameter changes.
+
+**Parametric learning runs that same solver on a workshop curriculum.** Your desk inventory, room footprint, and proven skills are fixed constraints. Every design decision reshapes the learning path downstream.
+
+## Degrees of freedom as a curriculum rule
+
+In mechanics, [DOF](/glossary/dof) counts how many independent moves a mechanism can make before its pose locks. Treat a learning project the same way: count how many unlearned skills you leave unconstrained at once.
+
+- **`0 DOF` (Over-constrained — the Lego kit).** Numbered bags, fixed screw lengths, and zero design choices. You finish cleanly with zero surprises, and almost nothing transfers the moment a part cracks or goes out of stock.
+- **`6+ DOF` (Under-constrained chaos).** A new microcontroller, a new CAD tool, a new power rail, a new motor family, and 14 backordered parts all at once. Nothing converges, so the build stalls before day one.
+- **`1–2 DOF` (The parametric learning sweet spot).** Lock everything you already have on your desk. Leave **one or two unlearned skills** as free variables, then let the build re-solve around your real constraints so you can start **today** with what is within reach.
+
+> [!TIP] The desk test
+> Before ordering a new box of hardware, count the unknowns. If a session asks you to learn more than two new tools or subsystems at the same time, lock the rest back to parts you already know and keep moving.
+
+## Four solver inputs live on Weird Robots
+
+You do not need a custom platform to run a constraint-based curriculum. Four public primitives on Weird Robots already supply the solver's inputs:
+
+1. **Inventory constraints ([Bench gear](/gear)).** What tools, stock, power supplies, microcontrollers, and servos already sit on your desk. Cereal box and hot glue tonight, an FDM printer and Raspberry Pi Pico tomorrow, a benchtop CNC mill next year — your gear sets the fixed bounds right now.
+2. **Space and prerequisite DAG ([Skill tree](/skills)).** Three room rungs (`desk`, `garage`, `flex`) paired with required Crystal edges (`requires`) and optional **Side Quest** detours (`sideQuests`). Every node spells out its footprint, tools, and physical done-when check.
+3. **Measured state (`bench-log.jsonl` and teardown sheets).** A local log (`~/.joel-build/bench-log.jsonl`) and physical teardown sheets track what you actually built, metered, and broke — not checkboxes clicked after watching a video.
+4. **Parametric CAD and live simulators ([Animatronic eyeball](/projects/eyeball), SolidCraft).** Shared millimeter parameters (`eye_od`, `lid_gap`, `servo_wid`) in [Stage 1 CAD specs](/projects/eyeball/cad-specs) and interactive `<blueprint-sim>` models recalculate clearances, horn slots, and linkage sweeps the instant you change one number.
+
+## Main Quests vs. Side Quests: design decisions as graph forks
+
+One hardware choice rarely stays local. Swap a single parameter — an actuator, a power stage, a material, or a linkage — and the change ripples through power, mechanics, sensing, control, and fabrication.
+
+Take the `Ø30 mm` [Animatronic eyeball](/projects/eyeball) build from [Servo types and design decisions](/projects/eyeball/servo-types). The cheap Main Quest starts with `$4` `MG90S` micro servos on a regulated `5 V` rail, a `$4` `PCA9685` driver board, rear [pushrods](/glossary/pushrod), and standard [PWM pulse width](/glossary/pwm-pulse-width) code. Swap that one actuator parameter and watch the solver fork:
+
+- **Serial-bus servos (`Feetech STS3215` at `$15–$25`):** Drops the `PCA9685` for one half-duplex UART bus, adds 12-bit magnetic position telemetry, and pushes the motors further back behind the skull to preserve adult human [IPD](/glossary/ipd).
+- **Piezo ultrasonic or [stick-slip](/glossary/stick-slip) drives (`$80–$400+`):** Deletes gears and [backlash](/glossary/backlash), then demands `60–150 V` driver electronics, machined ceramic preload flexures, and an external closed-loop sensor.
+- **Spherical voice-coil direct drive:** Bonds neodymium magnets onto the sphere inside three stator coils for silent `>500°/s` [saccades](/glossary/saccade), then requires continuous holding current and a `1 kHz` 3D Hall closed-loop controller just to keep gravity from sagging the eye.
+
+The same ripple rule drives the four sibling Side Quests across Weird Robots:
+
+- [Electronics, power, and custom PCBs](/projects/eyeball/electronics-and-pcb) — rail isolation, [brownout](/glossary/brownout) protection, `INA219` current sensing, and custom `KiCad` layouts.
+- [Materials and manufacturing trade-offs](/projects/eyeball/materials-and-manufacturing) — cardboard, PLA/PETG, resin, machined 6061 aluminum, and injection-molded shells.
+- [Linkages, tendons, and transmission](/projects/eyeball/linkages-and-transmission) — four-bar [crank-rocker](/glossary/crank-rocker) rods, [concentric pivot](/glossary/concentric-pivot) cradles, and remote UHMWPE tendon cables.
+- [Open-loop steppers vs. closed-loop FOC and QDD](/projects/parol6/steppers-vs-foc) — why [PAROL6](/projects/parol6) starts on open-loop steppers before jumping to torque-controlled brushless actuators.
+
+```text
+Fixed bench constraints (gear + space + proven skills)
+  │
+  ├── Main Quest (Crystal path, 1–2 DOF)
+  │     MG90S + 5 V rail + printed frame ──► working rig this weekend
+  │
+  └── Side Quest (optional Gem detour)
+        ├── Serial bus / custom PCB ──► scouts smt-pick-and-place
+        ├── Piezo / 6061 flexures   ──► scouts cnc-aluminum + multi-cam-shop-edit
+        └── Voice-coil / FOC QDD    ──► scouts can-qdd-foc
+```
+
+| Dimension | Main Quest (Crystal path) | Side Quest (optional Gem detour) |
+| --- | --- | --- |
+| **Role on `/skills`** | Required prerequisite edge (`requires`) | Skippable fork (`sideQuests`) — never gates a milestone |
+| **Free variables** | Tight `1–2 DOF` around desk hardware | Opens one subsystem swap to study its full ripple |
+| **Hardware baseline** | `$4` `MG90S`, Pico, `5 V` rail, FDM or cardboard | Serial bus, custom PCBs, piezo stacks, CNC metal, or FOC |
+| **Payoff** | A working, measured physical rig this weekend | Scouts later branches (`smt-pick-and-place`, `cnc-aluminum`, `can-qdd-foc`, `multi-cam-shop-edit`) before buying the machines |
+
+Nothing in the Main Quest breaks when a Side Quest exists. Builders who want a blinking eye on Sunday stay on the Crystal path; builders who want to trace how one motor swap pulls in PCB assembly or aluminum machining take the Gem detour without stalling the core build.
+
+## Where the agent fits: `/mcp` as the runtime solver
+
+A static wiki stores the constraints, teardowns, and dependency edges. An agent connected to [`https://weirdrobots.com/mcp`](https://weirdrobots.com/mcp) turns that graph into a live solver on your bench.
+
+Using the hosted bench-partner skills (`joel-build-mentor` and `eyeball-build`), an agent reads your [Bench gear](/gear) inventory, your completed teardown sheets and `bench-log.jsonl` history, and the live [Skill tree](/skills) DAG. Tell it what is actually sitting in your drawer — different servos, a smaller print bed, cardboard instead of filament — and it formulates a `1–2 DOF` session or redesign on the fly.
+
+The agent re-solves SolidCraft CAD parameters, firmware pinouts, and done-checks around your real hardware. Physical verification stays strictly in human hands: you cut the parts, meter the rail, run the [zeroing](/glossary/zeroing) check, tune [software endstops](/glossary/software-endstop), and log what passed on the bench.

@@ -1,0 +1,9 @@
+---
+title: "Outlier"
+---
+
+An outlier is a video that pulls unusually high views for its channel’s subscriber count. This research flags a [subs-to-views multiple](/glossary/subs-to-views-multiple) of 3× or more as worth a look, and treats 20× or more as a [breakout](/glossary/breakout).
+
+## Why it matters in research
+
+Raw view counts hide small channels behind big ones. Dividing views by subscribers levels the field so a workshop channel with a few thousand subscribers and a standout build shows up right beside an established creator. The [method](/method) uses outlier searches to find rising channels, and the [research fields](/fields) record each channel’s standout upload in the [channel roster](/channels).

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-labelledby="ibed-t ibed-d">
+<title id="ibed-t">ESP-DRONE · PCB-AS-AIRFRAME ESP32-S2 FLIGHT CONTROLLER</title>
+<desc id="ibed-d">Two-panel schematic of Espressif ESP-Drone: Panel A all-in-one PCB-as-frame side profile showing motor buzz coupling into MPU6050 and downward optical flow cone; Panel B low-side MOSFET power stage and LiPo decoupling.</desc>
+<style>svg{color-scheme:light;}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="ibed-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="ibed-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="ibed-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="ibed-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="0.75" fill="#000"/></pattern>
+<pattern id="ibed-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16,0 H0 V16" fill="none" stroke="#000" stroke-width="0.35"/></pattern>
+<marker id="ibed-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="ibed-open-arrow" viewBox="0 0 8 7" refX="7.0" refY="3.5" markerWidth="7.5" markerHeight="6.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M1,1 L7,3.5 L1,6" fill="none" stroke="#000" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/></marker>
+<marker id="ibed-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="ibed-slash" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto"><path d="M1.5,8.5 L8.5,1.5" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect width="880" height="360" fill="#fff"/>
+<rect x="8.0" y="8.0" width="864.0" height="344.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<rect x="16.0" y="16.0" width="848.0" height="328.0" fill="none" stroke="#000" stroke-width="2.1"/>
+<line x1="220.0" y1="8.0" x2="220.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="220.0" y1="344.0" x2="220.0" y2="352.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="8.0" x2="440.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="344.0" x2="440.0" y2="352.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="8.0" x2="660.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="344.0" x2="660.0" y2="352.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="126.0" x2="16.0" y2="126.0" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="126.0" x2="872.0" y2="126.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="244.8" x2="16.0" y2="244.8" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="244.8" x2="872.0" y2="244.8" stroke="#000" stroke-width="0.6"/>
+<line x1="16.0" y1="50.0" x2="864.0" y2="50.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="23.5" width="54.0" height="19.0" fill="#000"/><text x="53.0" y="37.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">IDEA 07</text>
+<text x="90.0" y="36.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#000" text-anchor="start">ESP-DRONE · PCB-AS-AIRFRAME ESP32-S2 FLIGHT CONTROLLER</text>
+<text x="854.0" y="36.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="end">4 PWM MOSFETS · NOT TO PRINT SCALE</text>
+<line x1="16.0" y1="308.0" x2="864.0" y2="308.0" stroke="#000" stroke-width="1.25"/>
+<text x="440.0" y="325.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">ESP32-S2-WROVER + MPU6050 · CRAZYFLIE PORT ON ESP-IDF · WI-FI APP / CFCLIENT / ESP-NOW</text>
+<line x1="446.0" y1="64.0" x2="446.0" y2="310.0" stroke="#000" stroke-width="0.85" stroke-dasharray="6 4"/>
+<rect x="34.0" y="70.0" width="24.0" height="15.0" fill="#000" stroke="#000" stroke-width="0.85"/>
+<text x="46.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="66.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">PCB-AS-AIRFRAME · VIBRATION &amp; FLOW</text>
+<rect x="86.0" y="166.0" width="296.0" height="10.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="94.0" y="152.0" width="18.0" height="36.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="356.0" y="152.0" width="18.0" height="36.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<line x1="74.0" y1="146.0" x2="132.0" y2="146.0" stroke="#000" stroke-width="2.6"/>
+<line x1="336.0" y1="146.0" x2="394.0" y2="146.0" stroke="#000" stroke-width="2.6"/>
+<rect x="182.0" y="134.0" width="104.0" height="32.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="234.0" y="148.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">ESP32-S2</text>
+<text x="234.0" y="161.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">MPU6050 IMU</text>
+<path d="M118.0,158.0 L119.5,160.1 L120.9,161.0 L122.3,160.1 L123.8,158.0 L125.2,155.9 L126.7,155.0 L128.2,155.9 L129.6,158.0 L131.1,160.1 L132.5,161.0 L133.9,160.1 L135.4,158.0 L136.8,155.9 L138.3,155.0 L139.8,155.9 L141.2,158.0 L142.7,160.1 L144.1,161.0 L145.6,160.1 L147.0,158.0 L148.4,155.9 L149.9,155.0 L151.3,155.9 L152.8,158.0 L154.2,160.1 L155.7,161.0 L157.2,160.1 L158.6,158.0 L160.1,155.9 L161.5,155.0 L162.9,155.9 L164.4,158.0 L165.8,160.1 L167.3,161.0 L168.8,160.1 L170.2,158.0 L171.7,155.9 L173.1,155.0 L174.6,155.9 L176.0,158.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<path d="M292.0,158.0 L293.4,160.1 L294.9,161.0 L296.4,160.1 L297.8,158.0 L299.2,155.9 L300.7,155.0 L302.1,155.9 L303.6,158.0 L305.1,160.1 L306.5,161.0 L307.9,160.1 L309.4,158.0 L310.9,155.9 L312.3,155.0 L313.8,155.9 L315.2,158.0 L316.6,160.1 L318.1,161.0 L319.6,160.1 L321.0,158.0 L322.4,155.9 L323.9,155.0 L325.4,155.9 L326.8,158.0 L328.2,160.1 L329.7,161.0 L331.1,160.1 L332.6,158.0 L334.1,155.9 L335.5,155.0 L336.9,155.9 L338.4,158.0 L339.9,160.1 L341.3,161.0 L342.8,160.1 L344.2,158.0 L345.6,155.9 L347.1,155.0 L348.6,155.9 L350.0,158.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<text x="147.0" y="138.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">MOTOR BUZZ</text>
+<rect x="200.0" y="176.0" width="68.0" height="18.0" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<text x="234.0" y="188.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">PMW3901</text>
+<line x1="214.0" y1="194.0" x2="168.0" y2="266.0" stroke="#000" stroke-width="0.85" stroke-dasharray="6 4"/>
+<line x1="254.0" y1="194.0" x2="300.0" y2="266.0" stroke="#000" stroke-width="0.85" stroke-dasharray="6 4"/>
+<line x1="124.0" y1="266.0" x2="344.0" y2="266.0" stroke="#000" stroke-width="1.75"/>
+<rect x="124.0" y="266.0" width="220.0" height="8.0" fill="#fff"/>
+<rect x="124.0" y="266.0" width="220.0" height="8.0" fill="url(#ibed-hatch45)" stroke="#000" stroke-width="0.6"/>
+<text x="234.0" y="254.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">OPTICAL FLOW + TOF HOLD</text>
+<text x="234.0" y="292.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">ALL-IN-ONE FR4 PCB FRAME</text>
+<rect x="468.0" y="70.0" width="24.0" height="15.0" fill="#000" stroke="#000" stroke-width="0.85"/>
+<text x="480.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="500.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">1S LIPO POWER &amp; MOSFET SWITCHING</text>
+<rect x="476.0" y="114.0" width="96.0" height="44.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="524.0" y="134.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">1S LiPo</text>
+<text x="524.0" y="147.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">3.7-4.2 V</text>
+<rect x="616.0" y="114.0" width="102.0" height="44.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="667.0" y="134.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">CORELESS M1-4</text>
+<text x="667.0" y="147.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">+ FLYBACK DIODE</text>
+<rect x="748.0" y="114.0" width="96.0" height="44.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="796.0" y="134.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">N-MOSFET</text>
+<text x="796.0" y="147.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">PWM GATE</text>
+<rect x="476.0" y="206.0" width="116.0" height="44.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="534.0" y="226.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">3.3 V LDO + CAP</text>
+<text x="534.0" y="239.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">BROWNOUT GUARD</text>
+<rect x="636.0" y="206.0" width="208.0" height="44.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="740.0" y="226.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">ESP32-S2 WI-FI + PID LOOP</text>
+<text x="740.0" y="239.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">STABILIZE / ALT / POS HOLD</text>
+<line x1="572.0" y1="136.0" x2="616.0" y2="136.0" stroke="#000" stroke-width="2.6" marker-end="url(#ibed-open-arrow)"/>
+<line x1="718.0" y1="136.0" x2="748.0" y2="136.0" stroke="#000" stroke-width="1.25" marker-end="url(#ibed-open-arrow)"/>
+<line x1="524.0" y1="158.0" x2="524.0" y2="206.0" stroke="#000" stroke-width="1.25" marker-end="url(#ibed-open-arrow)"/>
+<line x1="592.0" y1="228.0" x2="636.0" y2="228.0" stroke="#000" stroke-width="1.25" marker-end="url(#ibed-open-arrow)"/>
+<line x1="796.0" y1="206.0" x2="796.0" y2="158.0" stroke="#000" stroke-width="1.25" marker-end="url(#ibed-open-arrow)"/>
+<text x="786.0" y="184.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">PWM</text>
+<text x="656.0" y="282.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">SEPARATE MOTOR RETURN FROM WI-FI / IMU GND</text>
+</svg>

@@ -1,0 +1,25 @@
+---
+title: "Building a talking robot that runs offline: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/nikodembartnik/breakdown) · [Watch: Local LLMs are finally good enough (single GPU)](https://www.youtube.com/watch?v=Wgk6xYWpq4g)
+
+Published Jul 2, 2026 · 23,593 views on Nov 27, 2026 · 1,023 seconds.
+
+Nikodem Bartnik builds a robot that turns speech into text, produces a reply locally and speaks it back while moving its head and body.
+
+## Build and payoff
+
+- [00:17](https://www.youtube.com/watch?v=Wgk6xYWpq4g&t=17s) Bartnik names the three stages of the conversation: speech recognition, text generation and text-to-speech.
+- [03:54](https://www.youtube.com/watch?v=Wgk6xYWpq4g&t=234s) Bartnik uses belts to drive the body and explains a motor placement that leaves access for tensioning.
+- [11:47](https://www.youtube.com/watch?v=Wgk6xYWpq4g&t=707s) Friction between printed parts prevents the head from turning freely. Bartnik adds a bearing and reports that the motor can now turn the head.
+- [16:33](https://www.youtube.com/watch?v=Wgk6xYWpq4g&t=993s) In a mock hotel conversation, the robot answers where the gym is and then fields a question about breakfast.
+
+## Patterns
+
+[Mid-build rework](/patterns/mid-build-rework) · [11:47](https://www.youtube.com/watch?v=Wgk6xYWpq4g&t=707s): Bartnik identifies friction in the printed head assembly, adds a bearing and checks the head motion again.
+
+## What to borrow
+
+Pair the demo with a short account of the motion that failed. A working conversation doesn't tell a viewer which mechanical change made the head turn.

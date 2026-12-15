@@ -1,0 +1,2721 @@
+{
+  "reviewedOn": "Nov 26, 2026",
+  "patterns": [
+    {
+      "slug": "bench-thread",
+      "name": "A thread between builds",
+      "scale": "channel",
+      "status": "pattern",
+      "context": "A maker publishes separate builds or investigations, not one serial, and keeps returning to one family of technical problems.",
+      "problem": "Each build needs its own point, yet a catalogue of unrelated questions gives a returning viewer nothing to follow; forcing standalone builds into a series misdescribes them.",
+      "solution": "Name the problem your bench keeps returning to, give each build a distinct part of it, and say on camera how this build connects to the earlier one.",
+      "consequences": "Continuity comes from the work rather than upload order. Builds outside the thread need their own introduction.",
+      "up": [],
+      "down": [
+        "files-for-the-builders",
+        "find-the-limit",
+        "hard-limit",
+        "industry-voice",
+        "numbered-series",
+        "product",
+        "repeat-format",
+        "route-first",
+        "second-pass",
+        "series-arc",
+        "smaller-machine-first",
+        "starting-from-zero",
+        "viewers-in-the-workshop",
+        "whole-build-in-one"
+      ]
+    },
+    {
+      "slug": "series-arc",
+      "name": "Build arc",
+      "scale": "series",
+      "status": "pattern",
+      "context": "One unfinished build spans several releases: a shop, a machine, a vehicle.",
+      "problem": "Each release is someone's first, and a late arrival needs the destination, while a returning viewer wants new work. Real work does not break at tidy points and the ending is unknown.",
+      "solution": "Give the project a named end state and what makes it hard. Name the shared build in every installment and give each installment its own job.",
+      "consequences": "Viewers can place this job in the larger build. A stalled build is public, and the maker must keep a planned step distinct from a delivered one.",
+      "up": ["bench-thread"],
+      "down": [
+        "machine-name",
+        "one-milestone-per-episode",
+        "recap-first-minute",
+        "same-hello",
+        "second-pass",
+        "smaller-machine-first",
+        "stakes-up-front",
+        "starting-from-zero",
+        "then-and-now",
+        "whats-next"
+      ]
+    },
+    {
+      "slug": "numbered-series",
+      "name": "Part numbers",
+      "scale": "series",
+      "status": "pattern",
+      "context": "Several uploads belong to one build in a real order.",
+      "problem": "Installments blur in a feed. A bare number locates but does not describe; a bare job hides the larger build.",
+      "solution": "Repeat the project name in every title, number each installment, and keep today's job in the title too.",
+      "consequences": "Order is legible from the title. A high number can deter newcomers unless the episode recaps.",
+      "up": ["bench-thread"],
+      "down": ["numbered-build-mailbag", "one-milestone-per-episode"]
+    },
+    {
+      "slug": "repeat-format",
+      "name": "A format you repeat",
+      "scale": "series",
+      "status": "pattern",
+      "context": "A channel publishes standalone episodes rather than one continuous build.",
+      "problem": "Inventing a format for every upload costs effort and leaves viewers unsure what the channel does; repeating the same build goes stale.",
+      "solution": "Hold one premise, venue or test constant across uploads and change the subject each time. Say the premise in the opening.",
+      "consequences": "Standalone uploads read as a set and depth accumulates. Without a change of subject the formula tires.",
+      "up": ["bench-thread"],
+      "down": [
+        "concrete-promise",
+        "find-the-limit",
+        "industry-voice",
+        "no-narration",
+        "same-hello",
+        "take-it-outside"
+      ]
+    },
+    {
+      "slug": "viewers-in-the-workshop",
+      "name": "Viewers in the workshop",
+      "scale": "series",
+      "status": "hypothesis",
+      "confirms": "For each of two creators, trace a specific input to one identified earlier installment (the comment itself, or spoken attribution that names the installment and the advice), then check a timed enactment in the next installment. A credited change with only an unspecified or multi-episode source window stays a lead.",
+      "context": "A build runs across numbered installments and viewers comment on each one.",
+      "problem": "A maker can credit the audience without locating the source; viewers following the build cannot tell a real handoff from coincidence.",
+      "solution": "Name the installment the input came from and the specific advice, then show in the next installment what changed.",
+      "consequences": "The decision can be followed across releases. The maker must keep enough provenance to make the link checkable.",
+      "up": ["bench-thread"],
+      "down": [
+        "ask-the-audience-mid-build",
+        "comments-to-build",
+        "credit-the-source",
+        "machine-name"
+      ],
+      "councilNote": "Neon would mark the series loop as a pattern rather than a hypothesis."
+    },
+    {
+      "slug": "concrete-promise",
+      "name": "A concrete promise",
+      "scale": "episode",
+      "status": "pattern",
+      "context": "Any episode in a feed, serial or standalone.",
+      "problem": "A generic title hides the job; a precise number or task can hide what was counted or excluded; a title promise the opening does not repeat makes the first seconds feel like a different video.",
+      "solution": "Name the build and one concrete test, task or limit in the title, say the same thing in the first line, and show or account for it in the episode.",
+      "consequences": "Viewers know the terms and can check delivery. The episode owes that exact payoff or an honest limit.",
+      "up": ["repeat-format"],
+      "down": [
+        "cost-ledger",
+        "opening-result",
+        "stakes-up-front",
+        "test-and-verdict"
+      ]
+    },
+    {
+      "slug": "hard-limit",
+      "name": "Hard limit",
+      "scale": "episode",
+      "status": "pattern",
+      "context": "A build that could be done many ways, where a budget, clock or physical envelope can change what is attempted.",
+      "problem": "Unlimited budget, time and parts remove the trade-offs worth watching; a limit can also be a headline with no effect on the work.",
+      "solution": "State the actual limit up front, name a choice it changes, and say at the end whether you met it on those terms.",
+      "consequences": "The episode has a question and a scoreboard. The constrained build is rougher, and the maker must disclose exclusions or admit a miss.",
+      "up": ["bench-thread"],
+      "down": [
+        "cost-ledger",
+        "mid-build-rework",
+        "stakes-up-front",
+        "test-and-verdict"
+      ]
+    },
+    {
+      "slug": "one-milestone-per-episode",
+      "name": "Episode milestone",
+      "scale": "episode",
+      "status": "pattern",
+      "context": "One installment of a continuing build.",
+      "problem": "Bench work wanders and a part number says where the episode fits, not what happens. An episode can have one job without finishing it.",
+      "solution": "Name the primary job early. Label detours. At the payoff, return to the job and say what changed and what remains.",
+      "consequences": "Each installment has a point and an honest state. Side work has to earn its place.",
+      "up": ["series-arc", "numbered-series"],
+      "down": [
+        "ask-the-audience-mid-build",
+        "comments-to-build",
+        "constraint-at-the-cut",
+        "let-the-work-run",
+        "mid-build-rework",
+        "model-before-metal",
+        "recap-first-minute",
+        "side-quest",
+        "whats-next"
+      ]
+    },
+    {
+      "slug": "starting-from-zero",
+      "name": "Starting from zero",
+      "scale": "episode",
+      "status": "pattern",
+      "context": "A maker takes on a build outside their experience, often at the start of a series.",
+      "problem": "Experts dismiss a novice; hiding inexperience makes each mistake look like incompetence; announcing uncertainty without a first task gives the episode nowhere to go.",
+      "solution": "Say plainly what you have and have not done before, name the first task you can attempt, and return to what that attempt got you.",
+      "consequences": "Mistakes read as progress and beginners see themselves. Experts will correct you in public.",
+      "up": ["bench-thread", "series-arc"],
+      "down": [
+        "ask-the-audience-mid-build",
+        "credit-the-source",
+        "explain-the-principle",
+        "files-for-the-builders",
+        "mid-build-rework",
+        "stakes-up-front"
+      ]
+    },
+    {
+      "slug": "smaller-machine-first",
+      "name": "A smaller machine first",
+      "scale": "episode",
+      "status": "pattern",
+      "context": "The real goal needs skills or parts the maker does not have yet.",
+      "problem": "Going straight at the big build risks months with nothing to show; a detour can read as another project unless it teaches something the big build needs.",
+      "solution": "Build a smaller or cheaper version that tests one hard part, say what it taught you, and start the real build from there.",
+      "consequences": "Each video has a payoff and the big build starts from proven parts. The arc gets longer.",
+      "up": ["series-arc", "bench-thread"],
+      "down": ["model-before-metal", "prove-one-part"],
+      "note": "Scale: episode, because one episode carries the decision by pointing back to the small build (Sol's placement rule).",
+      "councilNote": "Sol would hold this record for a separate evidence check."
+    },
+    {
+      "slug": "second-pass",
+      "name": "Redesign episode",
+      "scale": "episode",
+      "status": "pattern",
+      "context": "An earlier build or video worked, failed, or left a limit the maker wants to revisit.",
+      "problem": "A revision can look like a rerun or the next planned step; admitting the first fell short costs face; replaying the whole first version delays the new work.",
+      "solution": "Make the redesign the subject. Name what the earlier version got wrong or left undone, show it briefly, and return at the end to the property you changed.",
+      "consequences": "Returning viewers see progress and newcomers get a before. The changes must be real and checkable.",
+      "up": ["bench-thread", "series-arc"],
+      "down": [
+        "comments-to-build",
+        "mid-build-rework",
+        "opening-result",
+        "recap-first-minute",
+        "test-and-verdict",
+        "then-and-now"
+      ],
+      "councilNote": "Sol preferred the slug redesign-episode for this record."
+    },
+    {
+      "slug": "whole-build-in-one",
+      "name": "The whole build in one video",
+      "scale": "episode",
+      "status": "pattern",
+      "context": "A standalone build that took weeks, months or years.",
+      "problem": "Serialising an uncertain build risks a stalled series; a five-minute reveal erases the struggle that makes the result believable.",
+      "solution": "Film the whole arc, say how long it really took, and cut prototypes, dead ends and the final test into one episode.",
+      "consequences": "A complete arc in one viewing. Long gaps between uploads and a lot of footage to manage.",
+      "up": ["bench-thread"],
+      "down": [
+        "mid-build-rework",
+        "opening-result",
+        "take-it-outside",
+        "then-and-now"
+      ]
+    },
+    {
+      "slug": "find-the-limit",
+      "name": "Find the limit",
+      "scale": "episode",
+      "status": "pattern",
+      "context": "Evaluating a bought machine, a new tool, a model, or a copy of the maker's own product.",
+      "problem": "Spec sheets and unboxings do not say where a tool breaks down; a rant without tests proves nothing.",
+      "solution": "Run the tool through harder jobs, or the same job against a rival, until its limit shows on camera. Say where it passed and where it failed.",
+      "consequences": "A verdict backed by thresholds. It costs shop time and risks breaking the hardware.",
+      "up": ["repeat-format", "bench-thread"],
+      "down": ["evidence-insert", "side-by-side", "test-and-verdict"]
+    },
+    {
+      "slug": "industry-voice",
+      "name": "Shop-floor question",
+      "scale": "episode",
+      "status": "pattern",
+      "context": "The episode draws on firsthand trade work or access to a working shop.",
+      "problem": "Credentials without a question are biography; a broad claim without a shop behind it floats; the insider cannot be checked, which invites assertion.",
+      "solution": "Ask one question the trade can answer, name the years, shop or worker behind the answer early, and label opinion as opinion.",
+      "consequences": "The viewer can weigh the answer. One career or shop is not an industry survey, and the comments answer back.",
+      "up": ["bench-thread", "repeat-format"],
+      "down": [
+        "constraint-at-the-cut",
+        "cost-ledger",
+        "explain-the-principle",
+        "test-and-verdict"
+      ]
+    },
+    {
+      "slug": "product",
+      "name": "Product on the bench",
+      "scale": "episode",
+      "status": "pattern",
+      "context": "The maker's own kit or device is the subject of an introduction, test or comparison.",
+      "problem": "A product name does not show the job, and the maker has a stake in how the result looks.",
+      "solution": "Say it is yours, then give it visible work: one task demonstrated, or one stated comparison with another implementation.",
+      "consequences": "The viewer sees the product do something. The maker's stake stays part of the evidence.",
+      "up": ["bench-thread"],
+      "down": [
+        "files-for-the-builders",
+        "opening-result",
+        "prove-one-part",
+        "side-by-side",
+        "test-and-verdict"
+      ]
+    },
+    {
+      "slug": "route-first",
+      "name": "Lay out the route first",
+      "scale": "episode",
+      "status": "pattern",
+      "context": "A long tutorial or course episode.",
+      "problem": "A long tutorial asks for commitment before the viewer knows whether it covers their case; a full syllabus delays the start; no map leaves them lost later.",
+      "solution": "In the first minute, show the end result, name the parts in order, and say who it is for and what they will be able to do.",
+      "consequences": "Viewers can choose, skip and return. The plan must match the edit.",
+      "up": ["bench-thread"],
+      "down": ["explain-the-principle", "mid-build-rework", "whats-next"]
+    },
+    {
+      "slug": "numbered-build-mailbag",
+      "name": "Numbered mailbag",
+      "scale": "episode",
+      "status": "hypothesis",
+      "confirms": "Two creators each using a numbered Q&A installment inside an active build sequence with at least one other released build episode, with a timed line tying a question to earlier work.",
+      "context": "Questions about earlier installments could take a whole release in the same sequence.",
+      "problem": "Answers can overtake a fabrication episode, while a standalone Q&A may lose its place in the project.",
+      "solution": "Give the questions their own numbered release and tie each question back to the earlier work that prompted it.",
+      "consequences": "Answers become findable from the build index. The physical work pauses for an upload.",
+      "up": ["numbered-series"],
+      "down": ["credit-the-source"]
+    },
+    {
+      "slug": "no-narration",
+      "name": "No voice-over",
+      "scale": "episode",
+      "status": "hypothesis",
+      "confirms": "A frame and sound pass on silent uploads from at least two creators showing what carries the episode (machining passes, timelapse, on-screen text) and that the choice repeats across that creator's uploads. Transcript gaps prove silence, not what fills it.",
+      "context": "An operation that may read through picture and sound alone.",
+      "problem": "Continuous voice-over can bury precise work or fill a long operation with talk; no narration cannot explain tolerances or failures.",
+      "solution": "Drop speech almost entirely and let picture, machine sound, music and on-screen text carry the episode.",
+      "consequences": "No language barrier. Hidden decisions go unexplained.",
+      "up": ["repeat-format"],
+      "down": ["let-the-work-run"]
+    },
+    {
+      "slug": "recap-first-minute",
+      "name": "Recap in the first minute",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "Any installment after the first, or any redesign of an earlier build.",
+      "problem": "New viewers need the story so far; returning viewers resent a rerun; the recap competes with today's job for the opening.",
+      "solution": "In under a minute, say what the last episode finished and left undone, then name today's job. Point to the earlier video for detail.",
+      "consequences": "Any installment works as an entry point. A long recap buries the hook.",
+      "up": ["series-arc", "second-pass", "one-milestone-per-episode"],
+      "down": []
+    },
+    {
+      "slug": "opening-result",
+      "name": "Opening result",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "The opening of an episode whose result can be shown or stated.",
+      "problem": "Chronology starts with the least interesting footage; an unexplained preview can pass for more proof than it is.",
+      "solution": "Open on one identifiable result for a few seconds, name it, then say you are going back to the start.",
+      "consequences": "The viewer watches for how, not whether. The episode still owes the explanation.",
+      "up": [
+        "concrete-promise",
+        "second-pass",
+        "product",
+        "whole-build-in-one"
+      ],
+      "down": []
+    },
+    {
+      "slug": "stakes-up-front",
+      "name": "Name the stakes up front",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "The opening minute of a build that might fail.",
+      "problem": "A build without visible risk is a demo; overstated stakes feel like bait; unstated ones leave the viewer guessing why it matters.",
+      "solution": "In the first minute, name the one thing that could make it fail (a deadline, a missing skill, a part that has never worked) and come back to it at the end.",
+      "consequences": "The viewer has something to watch for. A stake that quietly vanishes reads as fake.",
+      "up": [
+        "series-arc",
+        "concrete-promise",
+        "hard-limit",
+        "starting-from-zero"
+      ],
+      "down": []
+    },
+    {
+      "slug": "model-before-metal",
+      "name": "Model before metal",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "Before a part is cut, welded or wired, when a model or drawing can explain the next work.",
+      "problem": "Loose parts are hard to place in the assembly; an exhaustive design tour delays the job.",
+      "solution": "Show the model, sketch or drawing, say where the relevant parts go and what the layout must accommodate, then make it.",
+      "consequences": "The viewer gets a map of the next job. Mistakes in the model show too, and the model is not a test of the built machine.",
+      "up": ["one-milestone-per-episode", "smaller-machine-first"],
+      "down": []
+    },
+    {
+      "slug": "constraint-at-the-cut",
+      "name": "Constraint at the cut",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "An order of operations that matters but is invisible to the viewer.",
+      "problem": "The next step is obvious to the maker; once the hole is drilled or the housing shut, the reason disappears.",
+      "solution": "At the operation, name the fit, datum or access that decides what comes first, then do it in that order.",
+      "consequences": "The viewer gets the decision, not a recipe. The edit needs a beat before the constraint goes out of sight.",
+      "up": ["one-milestone-per-episode", "industry-voice"],
+      "down": []
+    },
+    {
+      "slug": "prove-one-part",
+      "name": "Prove one part first",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "A mechanism, finish, fit or subsystem the maker cannot fully judge in CAD, before a step that is hard to undo.",
+      "problem": "Committing the real material, full assembly or glue risks waste; a test costs time and may not behave like the real thing.",
+      "solution": "Make a cheap stand-in, a test rig or a dry fit for one part, show it work or fail, and say what you checked before committing.",
+      "consequences": "Mistakes are cheap and visible. A stand-in that works too well can hide problems the real material brings.",
+      "up": ["smaller-machine-first", "product"],
+      "down": []
+    },
+    {
+      "slug": "mid-build-rework",
+      "name": "Mid-build rework",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "Something breaks, misfits or does not work, or an earlier compromise needs revisiting inside a build.",
+      "problem": "Cutting the failure makes the build look easy and misleads anyone who tries it; showing every attempt hides the decision.",
+      "solution": "Keep the failure or compromise that forced the change. Show it, say what you think caused it, and show what is different on the retry.",
+      "consequences": "The change of plan makes sense and the video teaches the hard part. It costs the maker's image and screen time on one part twice.",
+      "up": [
+        "one-milestone-per-episode",
+        "second-pass",
+        "starting-from-zero",
+        "hard-limit",
+        "whole-build-in-one",
+        "route-first"
+      ],
+      "down": ["evidence-insert", "side-by-side"]
+    },
+    {
+      "slug": "side-quest",
+      "name": "Name the side quest",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "Work that is not today's job turns up in the episode.",
+      "problem": "An unlabelled detour makes the episode wander; cutting it loses a good segment or a needed fix.",
+      "solution": "Call the detour a side quest when it starts, say why now, and say when you are back on the main job.",
+      "consequences": "The episode keeps its spine. Too many side quests break the milestone.",
+      "up": ["one-milestone-per-episode"],
+      "down": []
+    },
+    {
+      "slug": "explain-the-principle",
+      "name": "Explain the principle before the part",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "The build depends on a concept the viewer may not know.",
+      "problem": "Skipping it loses non-specialists; a lecture loses everyone else and competes with the build.",
+      "solution": "Right before the part that depends on it, explain the principle in a few sentences with one everyday object, picture or diagram.",
+      "consequences": "Beginners can follow without slowing experts much. Analogies fray at the edges.",
+      "up": ["industry-voice", "route-first", "starting-from-zero"],
+      "down": []
+    },
+    {
+      "slug": "cost-ledger",
+      "name": "Cost ledger",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "A price, saving or setup cost is part of the episode's question.",
+      "problem": "A single total hides reused gear or costs left out; itemising everything swamps the verdict.",
+      "solution": "Give the total on stated terms, group the main expenses, and say what you already had or deliberately excluded.",
+      "consequences": "Viewers can compare like with like. The total may no longer fit the neat headline.",
+      "up": ["concrete-promise", "hard-limit", "industry-voice"],
+      "down": []
+    },
+    {
+      "slug": "take-it-outside",
+      "name": "Take it outside",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "A build meant for a real environment: a yard, a road, a storm.",
+      "problem": "Bench tests flatter; the real environment is uncontrolled and may embarrass the build.",
+      "solution": "Take the finished machine into the conditions it was built for and film what happens, glitches included.",
+      "consequences": "The verdict means something. Failure is public and sometimes unsafe.",
+      "up": ["whole-build-in-one", "repeat-format"],
+      "down": []
+    },
+    {
+      "slug": "ask-the-audience-mid-build",
+      "name": "Open build question",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "A choice in the build is still open when the episode is filmed.",
+      "problem": "A general request for comments gives viewers nothing to weigh; a closed choice invites only hindsight.",
+      "solution": "While it is open, name the choice, show an option (ideally a temporary version), and ask one specific question.",
+      "consequences": "Replies are useful and the next episode has something to report. It proves neither a useful reply nor a change.",
+      "up": [
+        "one-milestone-per-episode",
+        "viewers-in-the-workshop",
+        "starting-from-zero"
+      ],
+      "down": []
+    },
+    {
+      "slug": "credit-the-source",
+      "name": "Credit the source on camera",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "An idea, drawing, method or part came from someone else: a researcher, a channel, a plan set, a viewer.",
+      "problem": "Uncredited ideas look like the maker's own; bare thanks do not say where the idea applies; a credit can sound like adoption when nothing is decided.",
+      "solution": "Put the credit next to the part or decision it touches, say what you took, and say whether you considered, tested or used it. Point to where viewers can find it.",
+      "consequences": "Viewers can trace the method and the maker keeps standing. Credited advice is not itself a change.",
+      "up": [
+        "viewers-in-the-workshop",
+        "starting-from-zero",
+        "numbered-build-mailbag"
+      ],
+      "down": [],
+      "councilNote": "Sol preferred a separate viewer-credit page as the destination for the earlier viewer-response record."
+    },
+    {
+      "slug": "comments-to-build",
+      "name": "Comments to build",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "In a later upload, the maker returns to what viewers said and it changes the build.",
+      "problem": "Viewers can hear a suggestion was made without seeing it carried out; a finished part alone does not show where the idea came from; overclaiming viewer influence misleads as much as hiding it.",
+      "solution": "Credit the viewers and the specific suggestion, say which earlier version or upload it answered if you can, then show the change on screen. If it is not done yet, credit it instead.",
+      "consequences": "Viewers see advice turn into work. If the source or the change cannot be traced, record a credit, not a change.",
+      "up": [
+        "viewers-in-the-workshop",
+        "second-pass",
+        "one-milestone-per-episode"
+      ],
+      "down": [],
+      "councilNote": "Sol would reserve this slug for the stricter hypothesis that requires advice from one identified earlier episode."
+    },
+    {
+      "slug": "test-and-verdict",
+      "name": "Test and verdict",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "The end of an episode, or a run, fit or comparison that can answer the question the build posed.",
+      "problem": "A triumphant ending is expected and a weak result common; spin loses trust; a raw run does not tell viewers what it established.",
+      "solution": "Show the check, give the measured number where there is one, answer the opening question directly (including no), and say what the result does and does not establish.",
+      "consequences": "The promise is kept and the verdict is usable. The answer may be narrower than the opening suggested.",
+      "up": [
+        "concrete-promise",
+        "hard-limit",
+        "find-the-limit",
+        "industry-voice",
+        "product",
+        "second-pass"
+      ],
+      "down": ["evidence-insert", "number-in-frame"]
+    },
+    {
+      "slug": "then-and-now",
+      "name": "Then and now",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "A build that visibly transforms a space or machine over time.",
+      "problem": "Viewers who saw only today's footage cannot feel the size of the change; the full history takes too long.",
+      "solution": "Show the starting state next to the current one, briefly, and say how long it took.",
+      "consequences": "Progress shows in seconds. The maker has to have filmed the before.",
+      "up": ["series-arc", "second-pass", "whole-build-in-one"],
+      "down": ["side-by-side"]
+    },
+    {
+      "slug": "whats-next",
+      "name": "Say what's next",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "The close of an installment, or of a standalone build with follow-ups planned.",
+      "problem": "Ending on today's result leaves the viewer nowhere to go; overpromising creates debts.",
+      "solution": "Close on the specific next job, and what must happen first if it is blocked.",
+      "consequences": "The viewer knows the build continues. It is a public commitment.",
+      "up": ["series-arc", "one-milestone-per-episode", "route-first"],
+      "down": []
+    },
+    {
+      "slug": "machine-name",
+      "name": "The machine has a name",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "A build recurs across videos or carries one long video.",
+      "problem": "'The robot dog' is interchangeable with every other one; narration needs a handle; a cute name can undercut a serious story.",
+      "solution": "Name the machine early, say where the name came from, and use it as the subject of sentences.",
+      "consequences": "The build becomes a character across versions. A name can age badly.",
+      "up": ["series-arc", "viewers-in-the-workshop"],
+      "down": [],
+      "note": "Scale: scene, because naming happens in one introducing moment; the series effect shows through its up links.",
+      "councilNote": "Sol did not consider naming alone enough to warrant a separate pattern."
+    },
+    {
+      "slug": "same-hello",
+      "name": "The same hello and goodbye",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "A channel publishing regularly to returning viewers.",
+      "problem": "Each video must say who is talking without spending time; a long intro wastes the hook; none makes the channel anonymous.",
+      "solution": "Use the same short greeting and sign-off every video: name and channel in one line, one closing phrase.",
+      "consequences": "Returning viewers know where they are. Placed before the hook, it delays the promise.",
+      "up": ["repeat-format", "series-arc"],
+      "down": []
+    },
+    {
+      "slug": "files-for-the-builders",
+      "name": "Files for the builders",
+      "scale": "scene",
+      "status": "pattern",
+      "context": "The video shows the build while some viewers want the plans, code, files or kit to make their own.",
+      "problem": "Reading documentation into the episode costs time; saying only that files exist hides access terms and caveats; half-proven files invite copies built on bad data.",
+      "solution": "Name the artifacts, say where to find them, distinguish what is free, paid or provisional, and hold release until the design works.",
+      "consequences": "Viewers can find the reference without slowing the build. The maker must maintain the handoff and be clear about limits.",
+      "up": ["product", "starting-from-zero", "bench-thread"],
+      "down": []
+    },
+    {
+      "slug": "let-the-work-run",
+      "name": "Let the work run without talk",
+      "scale": "scene",
+      "status": "hypothesis",
+      "confirms": "A frame and sound check at the cited gaps, for two creators, showing the gap is held on the work (machine sound or rhythm-cut montage) rather than filler or music over b-roll.",
+      "context": "Repetitive or rhythmic work between decisions.",
+      "problem": "Narrating every pass is filler; a long silent stretch can stall.",
+      "solution": "Narrate the first pass, drop speech while the work runs, and come back at the next decision.",
+      "consequences": "Breathing room and a sense of real time. Too long and the pace dies.",
+      "up": ["one-milestone-per-episode", "no-narration"],
+      "down": []
+    },
+    {
+      "slug": "evidence-insert",
+      "name": "Evidence insert",
+      "scale": "shot",
+      "status": "pattern",
+      "context": "The deciding detail is too small, fast or ambiguous in the ordinary view.",
+      "problem": "A wide shot keeps orientation but hides the detail; a crop hides context.",
+      "solution": "When you name the detail, punch in, slow the footage, or pause and mark the frame, and say what to look at.",
+      "consequences": "The viewer can inspect what you mean. The insert does not by itself prove your reading of it.",
+      "up": ["test-and-verdict", "mid-build-rework", "find-the-limit"],
+      "down": [],
+      "councilNote": "Sol would keep this a hypothesis until frames from two creators have been reviewed."
+    },
+    {
+      "slug": "side-by-side",
+      "name": "Side by side",
+      "scale": "shot",
+      "status": "pattern",
+      "context": "A difference is the point: a revision, a copy, a before.",
+      "problem": "Showing the two states in separate moments makes the viewer remember; a split view can compress the difference.",
+      "solution": "Put the two things next to each other in one frame and say what differs.",
+      "consequences": "The difference reads at once. Lighting or angle mismatches can mislead.",
+      "up": ["then-and-now", "find-the-limit", "product", "mid-build-rework"],
+      "down": [],
+      "councilNote": "Sol would keep this a hypothesis until frames from two creators have been reviewed."
+    },
+    {
+      "slug": "number-in-frame",
+      "name": "The number in frame",
+      "scale": "shot",
+      "status": "pattern",
+      "context": "A measurement is the payoff.",
+      "problem": "A number said aloud must be trusted; a busy plot can confuse.",
+      "solution": "Put the plot, graph or readout in frame as you say the number, and tell viewers what to watch.",
+      "consequences": "The measurement becomes checkable. Bad framing makes it noise.",
+      "up": ["test-and-verdict"],
+      "down": [],
+      "councilNote": "Sol would keep this a hypothesis until frames from two creators have been reviewed."
+    }
+  ],
+  "examples": [
+    {
+      "id": "mwibtbumd1q-0",
+      "video": "MwIBTbumd1Q",
+      "t": 0,
+      "creator": "aaedmusa",
+      "channel": "aaedmusa",
+      "paraphrase": "Opens on an actuator, a jumping robot and a robot leg, and names rope drive as the mechanism all three share.",
+      "patterns": ["bench-thread"],
+      "surface": "transcript"
+    },
+    {
+      "id": "8s9tjrz01fo-51",
+      "video": "8s9TjRz01fo",
+      "t": 51,
+      "creator": "aaedmusa",
+      "channel": "aaedmusa",
+      "paraphrase": "Starts the robot dog story from the earlier video that tested the rope reducer.",
+      "patterns": ["bench-thread", "smaller-machine-first"],
+      "surface": "transcript",
+      "receipts": {
+        "smaller-machine-first": {
+          "paraphrase": "Starts the dog from the earlier video that tested the rope reducer."
+        }
+      }
+    },
+    {
+      "id": "qkkivazwqto-17",
+      "video": "qKkivaZwqTo",
+      "t": 17,
+      "creator": "foodforrobots",
+      "channel": "foodforrobots",
+      "paraphrase": "Says the actuators from a previous video turned out to be misunderstood and are what holds the walking robot back.",
+      "patterns": ["bench-thread"],
+      "surface": "transcript"
+    },
+    {
+      "id": "rxgrtd71fmc-958",
+      "video": "RXGrTD71FMc",
+      "t": 958,
+      "creator": "foodforrobots",
+      "channel": "foodforrobots",
+      "paraphrase": "Says the plan had been a one-leg hopper to test those actuators, delayed when printed parts broke.",
+      "patterns": ["bench-thread"],
+      "surface": "transcript"
+    },
+    {
+      "id": "4lnihbhzbn8-975",
+      "video": "4lNIHBHzbn8",
+      "t": 975,
+      "creator": "hyperspacepirate",
+      "channel": "hyperspacepirate",
+      "paraphrase": "Closes Part I with the compressor working and names the cold head as the job for Part 2.",
+      "patterns": ["series-arc"],
+      "surface": "transcript",
+      "receipts": {
+        "series-arc": {
+          "sequence": "cryocooler"
+        }
+      }
+    },
+    {
+      "id": "9-bq0il6f8w-16",
+      "video": "9-Bq0iL6F8w",
+      "t": 16,
+      "creator": "hyperspacepirate",
+      "channel": "hyperspacepirate",
+      "paraphrase": "Opens Part 2 by placing the compressor in Part I and naming the cold head and liquid air as this installment's work.",
+      "patterns": ["series-arc"],
+      "surface": "transcript",
+      "receipts": {
+        "series-arc": {
+          "sequence": "cryocooler"
+        }
+      }
+    },
+    {
+      "id": "y-c4muf-wuk-0",
+      "video": "Y-c4muF_wUk",
+      "t": 0,
+      "creator": "builditwithbrett",
+      "channel": "builditwithbrett",
+      "paraphrase": "Names the Dream Shop conversion of an old barn and sets up lifting and levelling it.",
+      "patterns": ["series-arc"],
+      "surface": "transcript",
+      "receipts": {
+        "series-arc": {
+          "sequence": "dream-shop"
+        }
+      }
+    },
+    {
+      "id": "dyqmduulbay-0",
+      "video": "DYQmduuLBaY",
+      "t": 0,
+      "creator": "builditwithbrett",
+      "channel": "builditwithbrett",
+      "paraphrase": "Stands in the same Dream Shop and runs through the stages done so far before the next job.",
+      "patterns": ["series-arc"],
+      "surface": "transcript",
+      "receipts": {
+        "series-arc": {
+          "sequence": "dream-shop"
+        }
+      }
+    },
+    {
+      "id": "zys61kyasnc-22",
+      "video": "ZYS61KYASNc",
+      "t": 22,
+      "creator": "rewildingjude",
+      "channel": "rewildingjude",
+      "paraphrase": "Sets the goal, a proper workshop, against the clock of winter.",
+      "patterns": ["series-arc"],
+      "surface": "transcript",
+      "receipts": {
+        "series-arc": {
+          "sequence": "workshop"
+        }
+      }
+    },
+    {
+      "id": "yd3ed-aipxs-5",
+      "video": "YD3eD-aIpxs",
+      "t": 5,
+      "creator": "rewildingjude",
+      "channel": "rewildingjude",
+      "paraphrase": "Picks up the same workshop with only the roof left to do.",
+      "patterns": ["series-arc", "recap-first-minute"],
+      "surface": "transcript",
+      "receipts": {
+        "series-arc": {
+          "sequence": "workshop"
+        },
+        "recap-first-minute": {
+          "paraphrase": "Recaps weeks of building with no real experience; only the roof remains."
+        }
+      }
+    },
+    {
+      "id": "4lnihbhzbn8-title",
+      "video": "4lNIHBHzbn8",
+      "t": null,
+      "creator": "hyperspacepirate",
+      "channel": "hyperspacepirate",
+      "paraphrase": "Title gives the project, Part I and the job: building the helium compressor.",
+      "patterns": ["numbered-series"],
+      "surface": "title",
+      "receipts": {
+        "numbered-series": {
+          "sequence": "cryocooler"
+        }
+      }
+    },
+    {
+      "id": "9-bq0il6f8w-title",
+      "video": "9-Bq0iL6F8w",
+      "t": null,
+      "creator": "hyperspacepirate",
+      "channel": "hyperspacepirate",
+      "paraphrase": "Title gives the same project, Part 2 and the job: the cold head and liquid air.",
+      "patterns": ["numbered-series"],
+      "surface": "title",
+      "receipts": {
+        "numbered-series": {
+          "sequence": "cryocooler"
+        }
+      }
+    },
+    {
+      "id": "y-c4muf-wuk-title",
+      "video": "Y-c4muF_wUk",
+      "t": null,
+      "creator": "builditwithbrett",
+      "channel": "builditwithbrett",
+      "paraphrase": "Title gives the job (lifting and levelling the barn), the Dream Shop build and Ep. 5.",
+      "patterns": ["numbered-series"],
+      "surface": "title",
+      "receipts": {
+        "numbered-series": {
+          "sequence": "dream-shop"
+        }
+      }
+    },
+    {
+      "id": "7hfkwwi6jao-title",
+      "video": "7HFKwWI6Jao",
+      "t": null,
+      "creator": "builditwithbrett",
+      "channel": "builditwithbrett",
+      "paraphrase": "Title gives the job (siding), the Dream Shop build and Ep. 8.",
+      "patterns": ["numbered-series"],
+      "surface": "title",
+      "receipts": {
+        "numbered-series": {
+          "sequence": "dream-shop"
+        }
+      }
+    },
+    {
+      "id": "dyqmduulbay-title",
+      "video": "DYQmduuLBaY",
+      "t": null,
+      "creator": "builditwithbrett",
+      "channel": "builditwithbrett",
+      "paraphrase": "Title gives the barn-to-Dream-Shop build and Ep. 9.",
+      "patterns": ["numbered-series"],
+      "surface": "title",
+      "receipts": {
+        "numbered-series": {
+          "sequence": "dream-shop"
+        }
+      }
+    },
+    {
+      "id": "woty4dtit20-36",
+      "video": "woTy4dTiT20",
+      "t": 36,
+      "creator": "weareinsideai",
+      "channel": "weareinsideai",
+      "paraphrase": "Tells the AI character it may be the first AI to pick its own robot body.",
+      "patterns": ["repeat-format"],
+      "surface": "transcript",
+      "receipts": {
+        "repeat-format": {
+          "sequence": "physical-ai-experiments"
+        }
+      }
+    },
+    {
+      "id": "qrvz697rex0-12",
+      "video": "QRVz697rEx0",
+      "t": 12,
+      "creator": "weareinsideai",
+      "channel": "weareinsideai",
+      "paraphrase": "Repeats the premise one step further: the first AI to design its own robot body.",
+      "patterns": ["repeat-format"],
+      "surface": "transcript",
+      "receipts": {
+        "repeat-format": {
+          "sequence": "physical-ai-experiments"
+        }
+      }
+    },
+    {
+      "id": "bdypb0vwhgo-0",
+      "video": "bdYPB0vwHgo",
+      "t": 0,
+      "creator": "practicalmachinist",
+      "channel": "practicalmachinist",
+      "paraphrase": "Opens a shop tour at a hex-key maker with a guide from the shop.",
+      "patterns": ["repeat-format"],
+      "surface": "transcript",
+      "receipts": {
+        "repeat-format": {
+          "sequence": "shop-tours"
+        }
+      }
+    },
+    {
+      "id": "w-k4mtd79xi-0",
+      "video": "w_K4MTd79xI",
+      "t": 0,
+      "creator": "practicalmachinist",
+      "channel": "practicalmachinist",
+      "paraphrase": "Opens another tour, of a prototype shop, with its founder.",
+      "patterns": ["repeat-format"],
+      "surface": "transcript",
+      "receipts": {
+        "repeat-format": {
+          "sequence": "shop-tours"
+        }
+      }
+    },
+    {
+      "id": "csym0f-bejq-29",
+      "video": "CSyM0F-BEJQ",
+      "t": 29,
+      "creator": "justcuzrobotics",
+      "channel": "justcuzrobotics",
+      "paraphrase": "Opens an event recap for one combat robot.",
+      "patterns": ["repeat-format"],
+      "surface": "transcript",
+      "receipts": {
+        "repeat-format": {
+          "sequence": "combat-robot-tests"
+        }
+      }
+    },
+    {
+      "id": "ydp-lxaosoi-24",
+      "video": "YDP_lxaOSOI",
+      "t": 24,
+      "creator": "justcuzrobotics",
+      "channel": "justcuzrobotics",
+      "paraphrase": "Opens another event recap, this time of a robot built around hub motors.",
+      "patterns": ["repeat-format"],
+      "surface": "transcript",
+      "receipts": {
+        "repeat-format": {
+          "sequence": "combat-robot-tests"
+        }
+      }
+    },
+    {
+      "id": "uinlkfmojbu-171",
+      "video": "uinLKFMojbU",
+      "t": 171,
+      "creator": "garageavenger",
+      "channel": "garageavenger",
+      "paraphrase": "Names the roll cage as the thing viewers complained about over the last two videos, then starts building it (lead: a two-video window, not one installment).",
+      "patterns": ["viewers-in-the-workshop", "comments-to-build"],
+      "surface": "transcript",
+      "receipts": {
+        "viewers-in-the-workshop": {
+          "lead": true
+        },
+        "comments-to-build": {
+          "paraphrase": "Takes on the roll cage viewers complained about over the last two videos."
+        }
+      }
+    },
+    {
+      "id": "r29g3huiznu-6",
+      "video": "R29G3hUiZnU",
+      "t": 6,
+      "creator": "hyperspacepirate",
+      "channel": "hyperspacepirate",
+      "paraphrase": "First line repeats the titled premise: a mill under $100, from printed brackets and parts already on hand.",
+      "patterns": ["concrete-promise"],
+      "surface": "transcript"
+    },
+    {
+      "id": "mjdwu-ga-ra-0",
+      "video": "Mjdwu-Ga_rA",
+      "t": 0,
+      "creator": "ygk3d",
+      "channel": "ygk3d",
+      "paraphrase": "Opens on a 38-colour print from a printer that holds four filaments, as the title promises.",
+      "patterns": ["concrete-promise"],
+      "surface": "transcript"
+    },
+    {
+      "id": "pq6k0opajxs-34",
+      "video": "pQ6K0opaJxs",
+      "t": 34,
+      "creator": "jakkuh-t",
+      "channel": "jakkuh-t",
+      "paraphrase": "Promises an automatic gate far from the house, powered by a single ethernet cable.",
+      "patterns": ["concrete-promise"],
+      "surface": "transcript"
+    },
+    {
+      "id": "k9pjdukssks-6",
+      "video": "K9pjduKSsKs",
+      "t": 6,
+      "creator": "artisanmakes",
+      "channel": "artisanmakes",
+      "paraphrase": "Opens on the cheap CNC listing viewers have scrolled past and says this is one.",
+      "patterns": ["concrete-promise"],
+      "surface": "transcript"
+    },
+    {
+      "id": "mksrxo2bm0c-0",
+      "video": "mKsrxO2bM0c",
+      "t": 0,
+      "creator": "robert-skinner",
+      "channel": "robert-skinner",
+      "paraphrase": "Sets 24 hours to design and build a lamp, starting early in the morning.",
+      "patterns": ["hard-limit"],
+      "surface": "transcript"
+    },
+    {
+      "id": "mksrxo2bm0c-1140",
+      "video": "mKsrxO2bM0c",
+      "t": 1140,
+      "creator": "robert-skinner",
+      "channel": "robert-skinner",
+      "paraphrase": "Says the day produced a half-finished lamp.",
+      "patterns": ["hard-limit"],
+      "surface": "transcript"
+    },
+    {
+      "id": "r29g3huiznu-21",
+      "video": "R29G3hUiZnU",
+      "t": 21,
+      "creator": "hyperspacepirate",
+      "channel": "hyperspacepirate",
+      "paraphrase": "Rejects even the cheapest commercial mill as too much and turns to parts on hand.",
+      "patterns": ["hard-limit"],
+      "surface": "transcript"
+    },
+    {
+      "id": "fn6pvoe0i6y-1",
+      "video": "FN6PVOe0I6Y",
+      "t": 1,
+      "creator": "kundaniel",
+      "channel": "kundaniel",
+      "paraphrase": "Sets the premise: a working computer inside a walnut shell.",
+      "patterns": ["hard-limit"],
+      "surface": "transcript"
+    },
+    {
+      "id": "qnaq9plx-r4-0",
+      "video": "qnAQ9PLx_r4",
+      "t": 0,
+      "creator": "kundaniel",
+      "channel": "kundaniel",
+      "paraphrase": "Builds an electric dirt bike mostly from scrap on a very low budget.",
+      "patterns": ["hard-limit"],
+      "surface": "transcript"
+    },
+    {
+      "id": "wwwrwktfh0g-5",
+      "video": "wWwrWKtFH0g",
+      "t": 5,
+      "creator": "blondihacks",
+      "channel": "blondihacks",
+      "paraphrase": "Names detail work and the sand pipes that complete the locomotive's sanding system.",
+      "patterns": ["one-milestone-per-episode", "same-hello"],
+      "surface": "transcript",
+      "receipts": {
+        "same-hello": {
+          "paraphrase": "Opens with the same greeting and name as the shaper episode."
+        }
+      }
+    },
+    {
+      "id": "2j86wtmdnds-5",
+      "video": "2j86WTMDnDs",
+      "t": 5,
+      "creator": "blondihacks",
+      "channel": "blondihacks",
+      "paraphrase": "Names today's job: the shaper's cross slide, a complex casting.",
+      "patterns": ["one-milestone-per-episode", "same-hello"],
+      "surface": "transcript",
+      "receipts": {
+        "same-hello": {
+          "paraphrase": "Opens with the same greeting and name as the sanders episode."
+        }
+      }
+    },
+    {
+      "id": "yd3ed-aipxs-39",
+      "video": "YD3eD-aIpxs",
+      "t": 39,
+      "creator": "rewildingjude",
+      "channel": "rewildingjude",
+      "paraphrase": "Sets one goal for the week: all the sarking boards on the roof.",
+      "patterns": ["one-milestone-per-episode"],
+      "surface": "transcript"
+    },
+    {
+      "id": "7gc7fqhatbu-0",
+      "video": "7GC7fQHaTbU",
+      "t": 0,
+      "creator": "clough42",
+      "channel": "clough42",
+      "paraphrase": "Names today's job, wiring the control cabinet for the spindle servo.",
+      "patterns": ["one-milestone-per-episode"],
+      "surface": "transcript"
+    },
+    {
+      "id": "7gc7fqhatbu-2232",
+      "video": "7GC7fQHaTbU",
+      "t": 2232,
+      "creator": "clough42",
+      "channel": "clough42",
+      "paraphrase": "Says programming waits for a later video.",
+      "patterns": ["one-milestone-per-episode"],
+      "surface": "transcript"
+    },
+    {
+      "id": "y-c4muf-wuk-761",
+      "video": "Y-c4muF_wUk",
+      "t": 761,
+      "creator": "builditwithbrett",
+      "channel": "builditwithbrett",
+      "paraphrase": "Reports the section level and the posts removed, and names the supports that remain.",
+      "patterns": ["one-milestone-per-episode"],
+      "surface": "transcript"
+    },
+    {
+      "id": "c6mrcnefboa-0",
+      "video": "c6mrcNEFBoA",
+      "t": 0,
+      "creator": "backtoengineering",
+      "channel": "backtoengineering",
+      "paraphrase": "Asks what can be built with Arduino parts and limited robotics knowledge.",
+      "patterns": ["starting-from-zero"],
+      "surface": "transcript"
+    },
+    {
+      "id": "c6mrcnefboa-473",
+      "video": "c6mrcNEFBoA",
+      "t": 473,
+      "creator": "backtoengineering",
+      "channel": "backtoengineering",
+      "paraphrase": "Calls the finished experiments a first step, short of a robot arm that works well.",
+      "patterns": ["starting-from-zero"],
+      "surface": "transcript"
+    },
+    {
+      "id": "jwfscpf1mx0-0",
+      "video": "JWfScPF1mx0",
+      "t": 0,
+      "creator": "rewildingjude",
+      "channel": "rewildingjude",
+      "paraphrase": "Calls the workshop the most ambitious project yet and something never attempted before.",
+      "patterns": ["starting-from-zero"],
+      "surface": "transcript"
+    },
+    {
+      "id": "zys61kyasnc-55",
+      "video": "ZYS61KYASNc",
+      "t": 55,
+      "creator": "rewildingjude",
+      "channel": "rewildingjude",
+      "paraphrase": "Names the only prior build, a chicken coop that took three months.",
+      "patterns": ["starting-from-zero"],
+      "surface": "transcript"
+    },
+    {
+      "id": "35t9oz1o83g-32",
+      "video": "35T9oz1o83g",
+      "t": 32,
+      "creator": "robert-skinner",
+      "channel": "robert-skinner",
+      "paraphrase": "Says the biggest problem is not knowing how to make a robot, let alone a swimming one.",
+      "patterns": ["starting-from-zero"],
+      "surface": "transcript"
+    },
+    {
+      "id": "uinlkfmojbu-1213",
+      "video": "uinLKFMojbU",
+      "t": 1213,
+      "creator": "garageavenger",
+      "channel": "garageavenger",
+      "paraphrase": "Admits to not being an expert and not knowing what to do next on the car.",
+      "patterns": ["starting-from-zero"],
+      "surface": "transcript"
+    },
+    {
+      "id": "35t9oz1o83g-39",
+      "video": "35T9oz1o83g",
+      "t": 39,
+      "creator": "robert-skinner",
+      "channel": "robert-skinner",
+      "paraphrase": "Learns on one simple walker before attempting the jellyfish.",
+      "patterns": ["smaller-machine-first"],
+      "surface": "transcript"
+    },
+    {
+      "id": "35t9oz1o83g-134",
+      "video": "35T9oz1o83g",
+      "t": 134,
+      "creator": "robert-skinner",
+      "channel": "robert-skinner",
+      "paraphrase": "Says the walker showed what the jellyfish would need.",
+      "patterns": ["smaller-machine-first"],
+      "surface": "transcript"
+    },
+    {
+      "id": "9-bq0il6f8w-59",
+      "video": "9-Bq0iL6F8w",
+      "t": 59,
+      "creator": "hyperspacepirate",
+      "channel": "hyperspacepirate",
+      "paraphrase": "Explains that the plastic demonstrator's magnet drive limited the seal, which the metal cold head fixes.",
+      "patterns": ["smaller-machine-first"],
+      "surface": "transcript"
+    },
+    {
+      "id": "gfla1b1juuo-81",
+      "video": "GFLa1b1juUo",
+      "t": 81,
+      "creator": "aaedmusa",
+      "channel": "aaedmusa",
+      "paraphrase": "Lists what the first robot dog left to improve: design, cost and shareable files.",
+      "patterns": ["second-pass"],
+      "surface": "transcript"
+    },
+    {
+      "id": "v8c2-95vgf8-65",
+      "video": "v8C2_95VGf8",
+      "t": 65,
+      "creator": "cinema-mechanics",
+      "channel": "cinema-mechanics",
+      "paraphrase": "Says version one let the maker down by not accounting for the offset centre of mass, then builds the fix.",
+      "patterns": ["second-pass"],
+      "surface": "transcript"
+    },
+    {
+      "id": "rknconmlly-64",
+      "video": "-rKncoNMLlY",
+      "t": 64,
+      "creator": "cinema-mechanics",
+      "channel": "cinema-mechanics",
+      "paraphrase": "Says the earlier cycloidal video was left unfinished and this one revisits the topic in full.",
+      "patterns": ["second-pass"],
+      "surface": "transcript"
+    },
+    {
+      "id": "8-jlu4yohm0-10",
+      "video": "8-jlu4yoHm0",
+      "t": 10,
+      "creator": "willcogley",
+      "channel": "willcogley",
+      "paraphrase": "Revisits the heart mechanism from two years earlier with two new designs.",
+      "patterns": ["second-pass"],
+      "surface": "transcript"
+    },
+    {
+      "id": "v-e7w72rzpq-0",
+      "video": "v_e7W72rzpQ",
+      "t": 0,
+      "creator": "justcuzrobotics",
+      "channel": "justcuzrobotics",
+      "paraphrase": "Tells one robot's story from version 1.0 six years ago to version 4.5.",
+      "patterns": ["second-pass", "machine-name"],
+      "surface": "transcript",
+      "receipts": {
+        "machine-name": {
+          "paraphrase": "Tells one robot's story by name across versions."
+        }
+      }
+    },
+    {
+      "id": "qnaq9plx-r4-title",
+      "video": "qnAQ9PLx_r4",
+      "t": null,
+      "creator": "kundaniel",
+      "channel": "kundaniel",
+      "paraphrase": "Title gives a six-month build in 40 minutes.",
+      "patterns": ["whole-build-in-one"],
+      "surface": "title"
+    },
+    {
+      "id": "qnaq9plx-r4-2183",
+      "video": "qnAQ9PLx_r4",
+      "t": 2183,
+      "creator": "kundaniel",
+      "channel": "kundaniel",
+      "paraphrase": "Reports a month of riding since the build was finished.",
+      "patterns": ["whole-build-in-one", "take-it-outside"],
+      "surface": "transcript",
+      "receipts": {
+        "take-it-outside": {
+          "paraphrase": "Reports a month of riding, about 15 charge cycles, on roads and through woods."
+        }
+      }
+    },
+    {
+      "id": "8s9tjrz01fo-0",
+      "video": "8s9TjRz01fo",
+      "t": 0,
+      "creator": "aaedmusa",
+      "channel": "aaedmusa",
+      "paraphrase": "Introduces the robot dog as a year of building.",
+      "patterns": ["whole-build-in-one", "opening-result", "machine-name"],
+      "surface": "transcript",
+      "receipts": {
+        "opening-result": {
+          "paraphrase": "Introduces the finished dog by name and what makes it special."
+        },
+        "machine-name": {
+          "paraphrase": "Introduces the dog by name as the fourth robot dog built."
+        }
+      }
+    },
+    {
+      "id": "v-e7w72rzpq-12",
+      "video": "v_e7W72rzpQ",
+      "t": 12,
+      "creator": "justcuzrobotics",
+      "channel": "justcuzrobotics",
+      "paraphrase": "Covers six years and versions 1.0 to 4.5 of one robot.",
+      "patterns": ["whole-build-in-one"],
+      "surface": "transcript"
+    },
+    {
+      "id": "35t9oz1o83g-1",
+      "video": "35T9oz1o83g",
+      "t": 1,
+      "creator": "robert-skinner",
+      "channel": "robert-skinner",
+      "paraphrase": "Starts from an idea three years old and carries it through to the finished jellyfish.",
+      "patterns": ["whole-build-in-one"],
+      "surface": "transcript"
+    },
+    {
+      "id": "k9pjdukssks-844",
+      "video": "K9pjduKSsKs",
+      "t": 844,
+      "creator": "artisanmakes",
+      "channel": "artisanmakes",
+      "paraphrase": "Passes the cheap CNC as a wood engraver, then runs the same program in aluminium, slowed down.",
+      "patterns": ["find-the-limit"],
+      "surface": "transcript"
+    },
+    {
+      "id": "vvbo2bhx2c8-0",
+      "video": "Vvbo2Bhx2c8",
+      "t": 0,
+      "creator": "ygk3d",
+      "channel": "ygk3d",
+      "paraphrase": "States the theory that a UV printer can 3D print, then sets out to test this one.",
+      "patterns": ["find-the-limit"],
+      "surface": "transcript"
+    },
+    {
+      "id": "myue0m1qdha-1014",
+      "video": "MYUE0M1qDHA",
+      "t": 1014,
+      "creator": "clough42",
+      "channel": "clough42",
+      "paraphrase": "Lays the copied board beside the original and points out the differences.",
+      "patterns": ["find-the-limit", "side-by-side"],
+      "surface": "transcript",
+      "receipts": {
+        "side-by-side": {
+          "paraphrase": "Lays the copy beside the original and points out the differences.",
+          "shot": "narration"
+        }
+      }
+    },
+    {
+      "id": "hyv75dvh0sg-36",
+      "video": "HYV75DvH0Sg",
+      "t": 36,
+      "creator": "broganmpratt",
+      "channel": "broganmpratt",
+      "paraphrase": "Sets out to see how well models trained on budget arms handle a two-arm hand-off task.",
+      "patterns": ["find-the-limit"],
+      "surface": "transcript"
+    },
+    {
+      "id": "hyv75dvh0sg-title",
+      "video": "HYV75DvH0Sg",
+      "t": null,
+      "creator": "broganmpratt",
+      "channel": "broganmpratt",
+      "paraphrase": "Title names the two models compared, ACT and SmolVLA, on the same task.",
+      "patterns": ["find-the-limit"],
+      "surface": "title"
+    },
+    {
+      "id": "bcsnyvxhb8s-17",
+      "video": "BcSNYvxhB8s",
+      "t": 17,
+      "creator": "donniehinske",
+      "channel": "donniehinske",
+      "paraphrase": "Promises an honest answer from 20 years in the field, starting in the family shop at age 12.",
+      "patterns": ["industry-voice"],
+      "surface": "transcript"
+    },
+    {
+      "id": "evgxmn-zw8m-0",
+      "video": "eVgXmn-Zw8M",
+      "t": 0,
+      "creator": "billy-built",
+      "channel": "billy-built",
+      "paraphrase": "Opens from the technician's side: years and money spent on tools, and pay that does not track skill.",
+      "patterns": ["industry-voice"],
+      "surface": "transcript"
+    },
+    {
+      "id": "bdypb0vwhgo-53",
+      "video": "bdYPB0vwHgo",
+      "t": 53,
+      "creator": "practicalmachinist",
+      "channel": "practicalmachinist",
+      "paraphrase": "Asks where and how hex keys get made and locates the answer at this shop.",
+      "patterns": ["industry-voice"],
+      "surface": "transcript"
+    },
+    {
+      "id": "qfis0liauve-2",
+      "video": "qfIs0lIauvE",
+      "t": 2,
+      "creator": "broganmpratt",
+      "channel": "broganmpratt",
+      "paraphrase": "Names more than a decade of teaching robotics and mentoring teams before giving first thoughts on the new season.",
+      "patterns": ["industry-voice"],
+      "surface": "transcript"
+    },
+    {
+      "id": "qfis0liauve-28",
+      "video": "qfIs0lIauvE",
+      "t": 28,
+      "creator": "broganmpratt",
+      "channel": "broganmpratt",
+      "paraphrase": "Warns the thoughts come from a cursory read of the game manual.",
+      "patterns": ["industry-voice"],
+      "surface": "transcript"
+    },
+    {
+      "id": "myue0m1qdha-16",
+      "video": "MYUE0M1qDHA",
+      "t": 16,
+      "creator": "clough42",
+      "channel": "clough42",
+      "paraphrase": "Introduces the electronic leadscrew by the job it does in place of change gears.",
+      "patterns": ["product"],
+      "surface": "transcript"
+    },
+    {
+      "id": "myue0m1qdha-297",
+      "video": "MYUE0M1qDHA",
+      "t": 297,
+      "creator": "clough42",
+      "channel": "clough42",
+      "paraphrase": "Compares another board's markings and copper layout with their own design.",
+      "patterns": ["product"],
+      "surface": "transcript"
+    },
+    {
+      "id": "k-1paexlc-a-15",
+      "video": "k_1Paexlc_A",
+      "t": 15,
+      "creator": "willcogley",
+      "channel": "willcogley",
+      "paraphrase": "Lets Coglet describe its own eyes and answer a maths question.",
+      "patterns": ["product"],
+      "surface": "transcript"
+    },
+    {
+      "id": "bu5t8q9ddiy-300",
+      "video": "bU5T8Q9DDiY",
+      "t": 300,
+      "creator": "arctosrobotics",
+      "channel": "arctosrobotics",
+      "paraphrase": "Measures settled joint error with and without the second encoder on their own board.",
+      "patterns": ["product", "test-and-verdict"],
+      "surface": "transcript",
+      "receipts": {
+        "test-and-verdict": {
+          "paraphrase": "Settled joint error drops to about 0.17 degrees with the second encoder."
+        }
+      }
+    },
+    {
+      "id": "p6yikdhpnyo-33",
+      "video": "p6YIkDhPNyo",
+      "t": 33,
+      "creator": "broganmpratt",
+      "channel": "broganmpratt",
+      "paraphrase": "Says the project needs no code or technical background.",
+      "patterns": ["route-first"],
+      "surface": "transcript"
+    },
+    {
+      "id": "p6yikdhpnyo-54",
+      "video": "p6YIkDhPNyo",
+      "t": 54,
+      "creator": "broganmpratt",
+      "channel": "broganmpratt",
+      "paraphrase": "Says the course runs in seven parts and names the first.",
+      "patterns": ["route-first"],
+      "surface": "transcript"
+    },
+    {
+      "id": "hjae5pk8nyw-0",
+      "video": "HJAE5Pk8Nyw",
+      "t": 0,
+      "creator": "kevinwoodrobotics",
+      "channel": "kevinwoodrobotics",
+      "paraphrase": "Lists the course from install to navigation and what viewers will understand by the end.",
+      "patterns": ["route-first"],
+      "surface": "transcript"
+    },
+    {
+      "id": "jwku089kj6a-15",
+      "video": "jWKu089Kj6A",
+      "t": 15,
+      "creator": "backtoengineering",
+      "channel": "backtoengineering",
+      "paraphrase": "Lays out five chapters from unboxing to deploying a trained task.",
+      "patterns": ["route-first"],
+      "surface": "transcript"
+    },
+    {
+      "id": "8smjyasxats-16",
+      "video": "8smjYAsxAts",
+      "t": 16,
+      "creator": "nikodembartnik",
+      "channel": "nikodembartnik",
+      "paraphrase": "Promises a roadmap of six robots, from a line follower to simulation-trained AI.",
+      "patterns": ["route-first"],
+      "surface": "transcript"
+    },
+    {
+      "id": "ciqzebxkrws-8",
+      "video": "CIqzeBxkRws",
+      "t": 8,
+      "creator": "mahdidesigns",
+      "channel": "mahdidesigns",
+      "paraphrase": "Says years of questions about the arm's motors and electronics prompted this walk-through (lead: standalone, not numbered).",
+      "patterns": ["numbered-build-mailbag"],
+      "surface": "transcript",
+      "receipts": {
+        "numbered-build-mailbag": {
+          "lead": true
+        }
+      }
+    },
+    {
+      "id": "3bltnmno0fo-0",
+      "video": "3BLTnMnO0fo",
+      "t": 0,
+      "creator": "cncfrezar",
+      "channel": "cncfrezar",
+      "paraphrase": "No narration across a 9-minute upload; the title describes machining a mold part start to finish (lead: speech absence only).",
+      "patterns": ["no-narration"],
+      "surface": "transcript",
+      "receipts": {
+        "no-narration": {
+          "lead": true
+        }
+      }
+    },
+    {
+      "id": "8w3t9kdi-40-0",
+      "video": "8w3t9kdI_40",
+      "t": 0,
+      "creator": "cncfrezar",
+      "channel": "cncfrezar",
+      "paraphrase": "No narration across an 11-minute upload about a large mold component (lead: speech absence only).",
+      "patterns": ["no-narration"],
+      "surface": "transcript",
+      "receipts": {
+        "no-narration": {
+          "lead": true
+        }
+      }
+    },
+    {
+      "id": "o4aukgdscni-0",
+      "video": "o4AUKGdScNI",
+      "t": 0,
+      "creator": "kundaniel",
+      "channel": "kundaniel",
+      "paraphrase": "One spoken word in about three and a half minutes (lead: speech absence only).",
+      "patterns": ["no-narration"],
+      "surface": "transcript",
+      "receipts": {
+        "no-narration": {
+          "lead": true
+        }
+      }
+    },
+    {
+      "id": "2j86wtmdnds-27",
+      "video": "2j86WTMDnDs",
+      "t": 27,
+      "creator": "blondihacks",
+      "channel": "blondihacks",
+      "paraphrase": "Recalls the base casting finished last time, then turns to the cross slide.",
+      "patterns": ["recap-first-minute"],
+      "surface": "transcript"
+    },
+    {
+      "id": "uinlkfmojbu-17",
+      "video": "uinLKFMojbU",
+      "t": 17,
+      "creator": "garageavenger",
+      "channel": "garageavenger",
+      "paraphrase": "Recaps since the last video: body glued, fitted to the chassis and sanded.",
+      "patterns": ["recap-first-minute"],
+      "surface": "transcript"
+    },
+    {
+      "id": "v8c2-95vgf8-1",
+      "video": "v8C2_95VGf8",
+      "t": 1,
+      "creator": "cinema-mechanics",
+      "channel": "cinema-mechanics",
+      "paraphrase": "Opens with a mock 'previously on' recap of version one.",
+      "patterns": ["recap-first-minute"],
+      "surface": "transcript"
+    },
+    {
+      "id": "02vmeu2-5d4-0",
+      "video": "02vmEU2-5d4",
+      "t": 0,
+      "creator": "foodforrobots",
+      "channel": "foodforrobots",
+      "paraphrase": "Claims a useful printed actuator, then says to rewind and explain.",
+      "patterns": ["opening-result"],
+      "surface": "transcript"
+    },
+    {
+      "id": "8s9tjrz01fo-42",
+      "video": "8s9TjRz01fo",
+      "t": 42,
+      "creator": "aaedmusa",
+      "channel": "aaedmusa",
+      "paraphrase": "Then asks to start from the beginning and jumps back to the earlier drive work.",
+      "patterns": ["opening-result"],
+      "surface": "transcript"
+    },
+    {
+      "id": "qnaq9plx-r4-27",
+      "video": "qnAQ9PLx_r4",
+      "t": 27,
+      "creator": "kundaniel",
+      "channel": "kundaniel",
+      "paraphrase": "Says the bike has been reliable after a month of hard use despite exploding twice and catching fire once, then starts the build.",
+      "patterns": ["opening-result"],
+      "surface": "transcript"
+    },
+    {
+      "id": "pq6k0opajxs-65",
+      "video": "pQ6K0opaJxs",
+      "t": 65,
+      "creator": "jakkuh-t",
+      "channel": "jakkuh-t",
+      "paraphrase": "After listing the finished gate's features, hands back to a past self who still has to lay the cable.",
+      "patterns": ["opening-result"],
+      "surface": "transcript"
+    },
+    {
+      "id": "jwfscpf1mx0-19",
+      "video": "JWfScPF1mx0",
+      "t": 19,
+      "creator": "rewildingjude",
+      "channel": "rewildingjude",
+      "paraphrase": "Says first snow has come in the third week of November two years running, five weeks away.",
+      "patterns": ["stakes-up-front"],
+      "surface": "transcript"
+    },
+    {
+      "id": "35t9oz1o83g-17",
+      "video": "35T9oz1o83g",
+      "t": 17,
+      "creator": "robert-skinner",
+      "channel": "robert-skinner",
+      "paraphrase": "Lists the problems: electronics in water, no space for a tank, no robot experience.",
+      "patterns": ["stakes-up-front"],
+      "surface": "transcript"
+    },
+    {
+      "id": "rknconmlly-5",
+      "video": "-rKncoNMLlY",
+      "t": 5,
+      "creator": "cinema-mechanics",
+      "channel": "cinema-mechanics",
+      "paraphrase": "Opens on the finished reducer, admits it does not work well, and warns the video is full of failures.",
+      "patterns": ["stakes-up-front", "side-quest"],
+      "surface": "transcript",
+      "receipts": {
+        "side-quest": {
+          "paraphrase": "Says the reducer began as a simple side quest while waiting on parts for another robot."
+        }
+      }
+    },
+    {
+      "id": "bu5t8q9ddiy-32",
+      "video": "bU5T8Q9DDiY",
+      "t": 32,
+      "creator": "arctosrobotics",
+      "channel": "arctosrobotics",
+      "paraphrase": "States the problem: precise motor control still does not put the printed joint where it is told.",
+      "patterns": ["stakes-up-front"],
+      "surface": "transcript"
+    },
+    {
+      "id": "gnacxllfb3u-31",
+      "video": "gNaCxllfb3U",
+      "t": 31,
+      "creator": "clough42",
+      "channel": "clough42",
+      "paraphrase": "Explains modelling the whole cabinet first so the box fits and noisy wiring stays away from control lines.",
+      "patterns": ["model-before-metal"],
+      "surface": "transcript"
+    },
+    {
+      "id": "1vym-gboatw-0",
+      "video": "1VyM_gBoatw",
+      "t": 0,
+      "creator": "sea2shed",
+      "channel": "sea2shed",
+      "paraphrase": "Walks through the gantry crane in CAD before building it.",
+      "patterns": ["model-before-metal"],
+      "surface": "transcript"
+    },
+    {
+      "id": "7gc7fqhatbu-384",
+      "video": "7GC7fQHaTbU",
+      "t": 384,
+      "creator": "clough42",
+      "channel": "clough42",
+      "paraphrase": "Drills the back panel from a drawing made from the 3D model.",
+      "patterns": ["model-before-metal"],
+      "surface": "transcript"
+    },
+    {
+      "id": "r29g3huiznu-51",
+      "video": "R29G3hUiZnU",
+      "t": 51,
+      "creator": "hyperspacepirate",
+      "channel": "hyperspacepirate",
+      "paraphrase": "Shows the machine design with the printed parts marked before printing.",
+      "patterns": ["model-before-metal"],
+      "surface": "transcript"
+    },
+    {
+      "id": "93khcza6efy-1059",
+      "video": "93kHCza6eFY",
+      "t": 1059,
+      "creator": "artisanmakes",
+      "channel": "artisanmakes",
+      "paraphrase": "Aligns the bars first and drills in place, because hot-rolled stock is never exactly on size.",
+      "patterns": ["constraint-at-the-cut"],
+      "surface": "transcript"
+    },
+    {
+      "id": "mksrxo2bm0c-829",
+      "video": "mKsrxO2bM0c",
+      "t": 829,
+      "creator": "robert-skinner",
+      "channel": "robert-skinner",
+      "paraphrase": "Solders before the lights go into the housing, because there is less room later.",
+      "patterns": ["constraint-at-the-cut"],
+      "surface": "transcript"
+    },
+    {
+      "id": "2j86wtmdnds-264",
+      "video": "2j86WTMDnDs",
+      "t": 264,
+      "creator": "blondihacks",
+      "channel": "blondihacks",
+      "paraphrase": "Takes the lightest cut on the top face first, because the drawings reference the dovetail depth from it.",
+      "patterns": ["constraint-at-the-cut"],
+      "surface": "transcript"
+    },
+    {
+      "id": "7gc7fqhatbu-1496",
+      "video": "7GC7fQHaTbU",
+      "t": 1496,
+      "creator": "clough42",
+      "channel": "clough42",
+      "paraphrase": "Waits until each wire is installed before shrinking its label into place.",
+      "patterns": ["constraint-at-the-cut"],
+      "surface": "transcript"
+    },
+    {
+      "id": "mksrxo2bm0c-47",
+      "video": "mKsrxO2bM0c",
+      "t": 47,
+      "creator": "robert-skinner",
+      "channel": "robert-skinner",
+      "paraphrase": "Builds a cardboard mock-up of the scissor lamp to check the linkages.",
+      "patterns": ["prove-one-part"],
+      "surface": "transcript"
+    },
+    {
+      "id": "hhrps41m8eu-943",
+      "video": "HHRPS41m8eU",
+      "t": 943,
+      "creator": "robert-skinner",
+      "channel": "robert-skinner",
+      "paraphrase": "Tapes tracing paper behind the acrylic to preview a frosted finish.",
+      "patterns": ["prove-one-part"],
+      "surface": "transcript"
+    },
+    {
+      "id": "qnaq9plx-r4-161",
+      "video": "qnAQ9PLx_r4",
+      "t": 161,
+      "creator": "kundaniel",
+      "channel": "kundaniel",
+      "paraphrase": "Wires a quick test bench of battery, controller and throttle to check the salvaged motor.",
+      "patterns": ["prove-one-part"],
+      "surface": "transcript"
+    },
+    {
+      "id": "myue0m1qdha-1115",
+      "video": "MYUE0M1qDHA",
+      "t": 1115,
+      "creator": "clough42",
+      "channel": "clough42",
+      "paraphrase": "Puts the copied board on the production test rig.",
+      "patterns": ["prove-one-part"],
+      "surface": "transcript"
+    },
+    {
+      "id": "wwwrwktfh0g-1050",
+      "video": "wWwrWKtFH0g",
+      "t": 1050,
+      "creator": "blondihacks",
+      "channel": "blondihacks",
+      "paraphrase": "Does one final test fit of the sander on the dome base before fixing it.",
+      "patterns": ["prove-one-part"],
+      "surface": "transcript"
+    },
+    {
+      "id": "qkkivazwqto-677",
+      "video": "qKkivaZwqTo",
+      "t": 677,
+      "creator": "foodforrobots",
+      "channel": "foodforrobots",
+      "paraphrase": "Test-assembles the rotor without magnets before gluing them in.",
+      "patterns": ["prove-one-part"],
+      "surface": "transcript"
+    },
+    {
+      "id": "8s9tjrz01fo-905",
+      "video": "8s9TjRz01fo",
+      "t": 905,
+      "creator": "aaedmusa",
+      "channel": "aaedmusa",
+      "paraphrase": "A back-leg link snaps in testing; reviews the footage and lists three fixes.",
+      "patterns": ["mid-build-rework"],
+      "surface": "transcript"
+    },
+    {
+      "id": "rknconmlly-721",
+      "video": "-rKncoNMLlY",
+      "t": 721,
+      "creator": "cinema-mechanics",
+      "channel": "cinema-mechanics",
+      "paraphrase": "Abandons the misaligned part, changes the order of operations on the retry, and gets through the setup.",
+      "patterns": ["mid-build-rework"],
+      "surface": "transcript"
+    },
+    {
+      "id": "wwwrwktfh0g-48",
+      "video": "wWwrWKtFH0g",
+      "t": 48,
+      "creator": "blondihacks",
+      "channel": "blondihacks",
+      "paraphrase": "Recalls why the smokestack base was a compromise and says it can now be filed as intended.",
+      "patterns": ["mid-build-rework"],
+      "surface": "transcript"
+    },
+    {
+      "id": "jwfscpf1mx0-399",
+      "video": "JWfScPF1mx0",
+      "t": 399,
+      "creator": "rewildingjude",
+      "channel": "rewildingjude",
+      "paraphrase": "Door and window sections come out 45 mm short; chooses spacers over taking the wall apart.",
+      "patterns": ["mid-build-rework"],
+      "surface": "transcript"
+    },
+    {
+      "id": "vgg9lff3mju-1328",
+      "video": "vGg9lFf3mJU",
+      "t": 1328,
+      "creator": "jakkuh-t",
+      "channel": "jakkuh-t",
+      "paraphrase": "After the mower misses spots, names the unprogrammed GPS antenna offset as the first cause.",
+      "patterns": ["mid-build-rework"],
+      "surface": "transcript"
+    },
+    {
+      "id": "hhrps41m8eu-1354",
+      "video": "HHRPS41m8eU",
+      "t": 1354,
+      "creator": "robert-skinner",
+      "channel": "robert-skinner",
+      "paraphrase": "The veneer's thickness was not allowed for, so a sleeve no longer fits.",
+      "patterns": ["mid-build-rework"],
+      "surface": "transcript"
+    },
+    {
+      "id": "wwwrwktfh0g-57",
+      "video": "wWwrWKtFH0g",
+      "t": 57,
+      "creator": "blondihacks",
+      "channel": "blondihacks",
+      "paraphrase": "Calls the smokestack-base fix a side quest before the sand pipes.",
+      "patterns": ["side-quest"],
+      "surface": "transcript"
+    },
+    {
+      "id": "qnaq9plx-r4-960",
+      "video": "qnAQ9PLx_r4",
+      "t": 960,
+      "creator": "kundaniel",
+      "channel": "kundaniel",
+      "paraphrase": "After a failed battery experiment, says it is back to the main project.",
+      "patterns": ["side-quest"],
+      "surface": "transcript"
+    },
+    {
+      "id": "35t9oz1o83g-204",
+      "video": "35T9oz1o83g",
+      "t": 204,
+      "creator": "robert-skinner",
+      "channel": "robert-skinner",
+      "paraphrase": "Explains the solar circuit as a cup filling with water and emptying once full.",
+      "patterns": ["explain-the-principle"],
+      "surface": "transcript"
+    },
+    {
+      "id": "dqmjxcfm4ek-64",
+      "video": "DqMjxcfm4Ek",
+      "t": 64,
+      "creator": "foodforrobots",
+      "channel": "foodforrobots",
+      "paraphrase": "Explains the research by sliding a phone around in a hand without looking.",
+      "patterns": ["explain-the-principle"],
+      "surface": "transcript"
+    },
+    {
+      "id": "mwibtbumd1q-36",
+      "video": "MwIBTbumd1Q",
+      "t": 36,
+      "creator": "aaedmusa",
+      "channel": "aaedmusa",
+      "paraphrase": "Defines backlash as the gap between gear teeth before introducing the rope reducer.",
+      "patterns": ["explain-the-principle"],
+      "surface": "transcript"
+    },
+    {
+      "id": "bu5t8q9ddiy-63",
+      "video": "bU5T8Q9DDiY",
+      "t": 63,
+      "creator": "arctosrobotics",
+      "channel": "arctosrobotics",
+      "paraphrase": "Explains why a motor-side encoder can read on target while the joint is still off.",
+      "patterns": ["explain-the-principle"],
+      "surface": "transcript"
+    },
+    {
+      "id": "r29g3huiznu-1062",
+      "video": "R29G3hUiZnU",
+      "t": 1062,
+      "creator": "hyperspacepirate",
+      "channel": "hyperspacepirate",
+      "paraphrase": "Totals the money actually spent and lists the only items bought.",
+      "patterns": ["cost-ledger"],
+      "surface": "transcript"
+    },
+    {
+      "id": "jmakznmfjhw-2655",
+      "video": "jMAkZnMfjHw",
+      "t": 2655,
+      "creator": "practicalmachinist",
+      "channel": "practicalmachinist",
+      "paraphrase": "Totals the cost of getting the machine into the garage, excluding the machine itself.",
+      "patterns": ["cost-ledger"],
+      "surface": "transcript"
+    },
+    {
+      "id": "93khcza6efy-203",
+      "video": "93kHCza6eFY",
+      "t": 203,
+      "creator": "artisanmakes",
+      "channel": "artisanmakes",
+      "paraphrase": "Prices the frame steel at just under $100.",
+      "patterns": ["cost-ledger"],
+      "surface": "transcript"
+    },
+    {
+      "id": "93khcza6efy-513",
+      "video": "93kHCza6eFY",
+      "t": 513,
+      "creator": "artisanmakes",
+      "channel": "artisanmakes",
+      "paraphrase": "Notes one tool alone cost about $80 and was already owned.",
+      "patterns": ["cost-ledger"],
+      "surface": "transcript"
+    },
+    {
+      "id": "xair2qkxufq-1449",
+      "video": "XAiR2qKxufQ",
+      "t": 1449,
+      "creator": "jakkuh-t",
+      "channel": "jakkuh-t",
+      "paraphrase": "After real rain, the regraded yard drains and the former lake is gone.",
+      "patterns": ["take-it-outside"],
+      "surface": "transcript"
+    },
+    {
+      "id": "vgg9lff3mju-1309",
+      "video": "vGg9lFf3mJU",
+      "t": 1309,
+      "creator": "jakkuh-t",
+      "channel": "jakkuh-t",
+      "paraphrase": "The autonomous mower runs on the real lawn and misses spots.",
+      "patterns": ["take-it-outside"],
+      "surface": "transcript"
+    },
+    {
+      "id": "vvtop-grps4-1",
+      "video": "vVTop-gRPs4",
+      "t": 1,
+      "creator": "garageavenger",
+      "channel": "garageavenger",
+      "paraphrase": "The mini rally car leaves the garage, picked up for the Monte Carlo rally.",
+      "patterns": ["take-it-outside"],
+      "surface": "transcript"
+    },
+    {
+      "id": "hhrps41m8eu-952",
+      "video": "HHRPS41m8eU",
+      "t": 952,
+      "creator": "robert-skinner",
+      "channel": "robert-skinner",
+      "paraphrase": "Holds off making the frosted finish permanent in case a viewer has a better idea.",
+      "patterns": ["ask-the-audience-mid-build"],
+      "surface": "transcript"
+    },
+    {
+      "id": "hyv75dvh0sg-1025",
+      "video": "HYV75DvH0Sg",
+      "t": 1025,
+      "creator": "broganmpratt",
+      "channel": "broganmpratt",
+      "paraphrase": "Asks whether to rerun the comparison with more training data.",
+      "patterns": ["ask-the-audience-mid-build"],
+      "surface": "transcript"
+    },
+    {
+      "id": "mjdwu-ga-ra-62",
+      "video": "Mjdwu-Ga_rA",
+      "t": 62,
+      "creator": "ygk3d",
+      "channel": "ygk3d",
+      "paraphrase": "Traces the technique to a Reddit proof of concept and the user who added it to the slicer.",
+      "patterns": ["credit-the-source"],
+      "surface": "transcript"
+    },
+    {
+      "id": "pq6k0opajxs-1889",
+      "video": "pQ6K0opaJxs",
+      "t": 1889,
+      "creator": "jakkuh-t",
+      "channel": "jakkuh-t",
+      "paraphrase": "Shouts out another channel's PoE gate and explains how this one differs.",
+      "patterns": ["credit-the-source"],
+      "surface": "transcript"
+    },
+    {
+      "id": "wwwrwktfh0g-572",
+      "video": "wWwrWKtFH0g",
+      "t": 572,
+      "creator": "blondihacks",
+      "channel": "blondihacks",
+      "paraphrase": "Credits Kozo's drawings for the order of operations.",
+      "patterns": ["credit-the-source"],
+      "surface": "transcript"
+    },
+    {
+      "id": "rxgrtd71fmc-37",
+      "video": "RXGrTD71FMc",
+      "t": 37,
+      "creator": "foodforrobots",
+      "channel": "foodforrobots",
+      "paraphrase": "Starts the walking story from Marc Raibert's early hopper work.",
+      "patterns": ["credit-the-source"],
+      "surface": "transcript"
+    },
+    {
+      "id": "yd3ed-aipxs-489",
+      "video": "YD3eD-aIpxs",
+      "t": 489,
+      "creator": "rewildingjude",
+      "channel": "rewildingjude",
+      "paraphrase": "Thanks a viewer for recommending the architect, used off camera for a planning application.",
+      "patterns": ["credit-the-source"],
+      "surface": "transcript"
+    },
+    {
+      "id": "uinlkfmojbu-186",
+      "video": "uinLKFMojbU",
+      "t": 186,
+      "creator": "garageavenger",
+      "channel": "garageavenger",
+      "paraphrase": "Starts bending tube for the cage with a friend's bender.",
+      "patterns": ["comments-to-build"],
+      "surface": "transcript"
+    },
+    {
+      "id": "gfla1b1juuo-663",
+      "video": "GFLa1b1juUo",
+      "t": 663,
+      "creator": "aaedmusa",
+      "channel": "aaedmusa",
+      "paraphrase": "Says viewers thought the first dog looked like a cow.",
+      "patterns": ["comments-to-build"],
+      "surface": "transcript"
+    },
+    {
+      "id": "gfla1b1juuo-688",
+      "video": "GFLa1b1juUo",
+      "t": 688,
+      "creator": "aaedmusa",
+      "channel": "aaedmusa",
+      "paraphrase": "Shows the slimmer printed frame that follows.",
+      "patterns": ["comments-to-build"],
+      "surface": "transcript"
+    },
+    {
+      "id": "v8c2-95vgf8-532",
+      "video": "v8C2_95VGf8",
+      "t": 532,
+      "creator": "cinema-mechanics",
+      "channel": "cinema-mechanics",
+      "paraphrase": "Does what many viewers had suggested in the first place: fix it in software.",
+      "patterns": ["comments-to-build"],
+      "surface": "transcript"
+    },
+    {
+      "id": "v8c2-95vgf8-584",
+      "video": "v8C2_95VGf8",
+      "t": 584,
+      "creator": "cinema-mechanics",
+      "channel": "cinema-mechanics",
+      "paraphrase": "Reworks the drive with a second motor for the software fix.",
+      "patterns": ["comments-to-build"],
+      "surface": "transcript"
+    },
+    {
+      "id": "9-bq0il6f8w-437",
+      "video": "9-Bq0iL6F8w",
+      "t": 437,
+      "creator": "hyperspacepirate",
+      "channel": "hyperspacepirate",
+      "paraphrase": "Credits a viewer for the regenerator material.",
+      "patterns": ["comments-to-build"],
+      "surface": "transcript"
+    },
+    {
+      "id": "9-bq0il6f8w-480",
+      "video": "9-Bq0iL6F8w",
+      "t": 480,
+      "creator": "hyperspacepirate",
+      "channel": "hyperspacepirate",
+      "paraphrase": "Points out the suggested material in the piston before the cap goes on.",
+      "patterns": ["comments-to-build"],
+      "surface": "transcript"
+    },
+    {
+      "id": "8s9tjrz01fo-133",
+      "video": "8s9TjRz01fo",
+      "t": 133,
+      "creator": "aaedmusa",
+      "channel": "aaedmusa",
+      "paraphrase": "Credits commenters for catching the gear-ratio error.",
+      "patterns": ["comments-to-build"],
+      "surface": "transcript"
+    },
+    {
+      "id": "8s9tjrz01fo-153",
+      "video": "8s9TjRz01fo",
+      "t": 153,
+      "creator": "aaedmusa",
+      "channel": "aaedmusa",
+      "paraphrase": "Reports building a third drive closer to the target ratio.",
+      "patterns": ["comments-to-build"],
+      "surface": "transcript"
+    },
+    {
+      "id": "r29g3huiznu-913",
+      "video": "R29G3hUiZnU",
+      "t": 913,
+      "creator": "hyperspacepirate",
+      "channel": "hyperspacepirate",
+      "paraphrase": "Reports the mill can cut aluminium and blames the rough finish on play and spindle vibration.",
+      "patterns": ["test-and-verdict"],
+      "surface": "transcript"
+    },
+    {
+      "id": "hyv75dvh0sg-997",
+      "video": "HYV75DvH0Sg",
+      "t": 997,
+      "creator": "broganmpratt",
+      "channel": "broganmpratt",
+      "paraphrase": "Calls the model comparison non-definitive, then says which model held up with little data.",
+      "patterns": ["test-and-verdict"],
+      "surface": "transcript"
+    },
+    {
+      "id": "rknconmlly-1820",
+      "video": "-rKncoNMLlY",
+      "t": 1820,
+      "creator": "cinema-mechanics",
+      "channel": "cinema-mechanics",
+      "paraphrase": "Concludes the design is beyond the maker's manufacturing and recommends commercial reducers for projects that matter.",
+      "patterns": ["test-and-verdict"],
+      "surface": "transcript"
+    },
+    {
+      "id": "k9pjdukssks-1098",
+      "video": "K9pjduKSsKs",
+      "t": 1098,
+      "creator": "artisanmakes",
+      "channel": "artisanmakes",
+      "paraphrase": "For the price, impressed despite problems; recommends it for plastic and wood.",
+      "patterns": ["test-and-verdict"],
+      "surface": "transcript"
+    },
+    {
+      "id": "qkkivazwqto-1104",
+      "video": "qKkivaZwqTo",
+      "t": 1104,
+      "creator": "foodforrobots",
+      "channel": "foodforrobots",
+      "paraphrase": "Asks whether making the actuators saved money and answers no.",
+      "patterns": ["test-and-verdict"],
+      "surface": "transcript"
+    },
+    {
+      "id": "02vmeu2-5d4-835",
+      "video": "02vmEU2-5d4",
+      "t": 835,
+      "creator": "foodforrobots",
+      "channel": "foodforrobots",
+      "paraphrase": "Reports about five newtons at one amp but only nine at five amps, short of what was expected.",
+      "patterns": ["test-and-verdict"],
+      "surface": "transcript"
+    },
+    {
+      "id": "02vmeu2-5d4-851",
+      "video": "02vmEU2-5d4",
+      "t": 851,
+      "creator": "foodforrobots",
+      "channel": "foodforrobots",
+      "paraphrase": "Traces the shortfall to pulley wheels splitting under load.",
+      "patterns": ["test-and-verdict"],
+      "surface": "transcript"
+    },
+    {
+      "id": "uzpg8eiffli-2188",
+      "video": "UZpG8EIfFLI",
+      "t": 2188,
+      "creator": "built-by-andrew",
+      "channel": "built-by-andrew",
+      "paraphrase": "Reminds viewers how the garage started, then shows the finished workshop.",
+      "patterns": ["then-and-now"],
+      "surface": "transcript"
+    },
+    {
+      "id": "7hfkwwi6jao-34",
+      "video": "7HFKwWI6Jao",
+      "t": 34,
+      "creator": "builditwithbrett",
+      "channel": "builditwithbrett",
+      "paraphrase": "Steps back to show how dark the barn was before.",
+      "patterns": ["then-and-now"],
+      "surface": "transcript"
+    },
+    {
+      "id": "gfla1b1juuo-15",
+      "video": "GFLa1b1juUo",
+      "t": 15,
+      "creator": "aaedmusa",
+      "channel": "aaedmusa",
+      "paraphrase": "Runs through each earlier robot dog up to the current one.",
+      "patterns": ["then-and-now"],
+      "surface": "transcript"
+    },
+    {
+      "id": "yd3ed-aipxs-1767",
+      "video": "YD3eD-aIpxs",
+      "t": 1767,
+      "creator": "rewildingjude",
+      "channel": "rewildingjude",
+      "paraphrase": "Notes how far the build has come in about five and a half weeks.",
+      "patterns": ["then-and-now"],
+      "surface": "transcript"
+    },
+    {
+      "id": "4lnihbhzbn8-982",
+      "video": "4lNIHBHzbn8",
+      "t": 982,
+      "creator": "hyperspacepirate",
+      "channel": "hyperspacepirate",
+      "paraphrase": "Says Part 2 will build the cold head and tune the valve timing.",
+      "patterns": ["whats-next"],
+      "surface": "transcript"
+    },
+    {
+      "id": "7hfkwwi6jao-816",
+      "video": "7HFKwWI6Jao",
+      "t": 816,
+      "creator": "builditwithbrett",
+      "channel": "builditwithbrett",
+      "paraphrase": "Says the next episode is paint to match the house.",
+      "patterns": ["whats-next"],
+      "surface": "transcript"
+    },
+    {
+      "id": "8-jlu4yohm0-970",
+      "video": "8-jlu4yoHm0",
+      "t": 970,
+      "creator": "willcogley",
+      "channel": "willcogley",
+      "paraphrase": "Says the next video covers the battery-powered heart and its fabric cover.",
+      "patterns": ["whats-next"],
+      "surface": "transcript"
+    },
+    {
+      "id": "r29g3huiznu-1072",
+      "video": "R29G3hUiZnU",
+      "t": 1072,
+      "creator": "hyperspacepirate",
+      "channel": "hyperspacepirate",
+      "paraphrase": "Plans upgrades and a part two for a standalone build.",
+      "patterns": ["whats-next"],
+      "surface": "transcript"
+    },
+    {
+      "id": "k9pjdukssks-1132",
+      "video": "K9pjduKSsKs",
+      "t": 1132,
+      "creator": "artisanmakes",
+      "channel": "artisanmakes",
+      "paraphrase": "Closes the review on the upgrades planned for the machine.",
+      "patterns": ["whats-next"],
+      "surface": "transcript"
+    },
+    {
+      "id": "9athswxtkte-39",
+      "video": "9atHsWxTKTE",
+      "t": 39,
+      "creator": "cinema-mechanics",
+      "channel": "cinema-mechanics",
+      "paraphrase": "Introduces the camera robot by name, with a joke for the name.",
+      "patterns": ["machine-name"],
+      "surface": "transcript"
+    },
+    {
+      "id": "35t9oz1o83g-108",
+      "video": "35T9oz1o83g",
+      "t": 108,
+      "creator": "robert-skinner",
+      "channel": "robert-skinner",
+      "paraphrase": "Gives the solar walker the name viewers voted for, and it returns at the end.",
+      "patterns": ["machine-name"],
+      "surface": "transcript"
+    },
+    {
+      "id": "gixq03dipuw-16",
+      "video": "gIxq03dipUw",
+      "t": 16,
+      "creator": "weareinsideai",
+      "channel": "weareinsideai",
+      "paraphrase": "Questions the AI character by name.",
+      "patterns": ["machine-name"],
+      "surface": "transcript"
+    },
+    {
+      "id": "7gc7fqhatbu-21",
+      "video": "7GC7fQHaTbU",
+      "t": 21,
+      "creator": "clough42",
+      "channel": "clough42",
+      "paraphrase": "Opens with welcome back and the creator's name.",
+      "patterns": ["same-hello"],
+      "surface": "transcript"
+    },
+    {
+      "id": "myue0m1qdha-0",
+      "video": "MYUE0M1qDHA",
+      "t": 0,
+      "creator": "clough42",
+      "channel": "clough42",
+      "paraphrase": "Opens with the same welcome and name.",
+      "patterns": ["same-hello"],
+      "surface": "transcript"
+    },
+    {
+      "id": "jwfscpf1mx0-1817",
+      "video": "JWfScPF1mx0",
+      "t": 1817,
+      "creator": "rewildingjude",
+      "channel": "rewildingjude",
+      "paraphrase": "Signs off with see you next weekend.",
+      "patterns": ["same-hello"],
+      "surface": "transcript"
+    },
+    {
+      "id": "yd3ed-aipxs-1797",
+      "video": "YD3eD-aIpxs",
+      "t": 1797,
+      "creator": "rewildingjude",
+      "channel": "rewildingjude",
+      "paraphrase": "Signs off with the same see you next weekend.",
+      "patterns": ["same-hello"],
+      "surface": "transcript"
+    },
+    {
+      "id": "gfla1b1juuo-1232",
+      "video": "GFLa1b1juUo",
+      "t": 1232,
+      "creator": "aaedmusa",
+      "channel": "aaedmusa",
+      "paraphrase": "Points builders to the build guide, CAD and code through a paid supporter tier.",
+      "patterns": ["files-for-the-builders"],
+      "surface": "transcript"
+    },
+    {
+      "id": "ciqzebxkrws-1426",
+      "video": "CIqzeBxkRws",
+      "t": 1426,
+      "creator": "mahdidesigns",
+      "channel": "mahdidesigns",
+      "paraphrase": "Says the print files are public and warns that not all parts lined up as printed.",
+      "patterns": ["files-for-the-builders"],
+      "surface": "transcript"
+    },
+    {
+      "id": "7gc7fqhatbu-2252",
+      "video": "7GC7fQHaTbU",
+      "t": 2252,
+      "creator": "clough42",
+      "channel": "clough42",
+      "paraphrase": "Says cabinet models, diagrams and boards go to patrons once the motor actually spins.",
+      "patterns": ["files-for-the-builders"],
+      "surface": "transcript"
+    },
+    {
+      "id": "k-1paexlc-a-57",
+      "video": "k_1Paexlc_A",
+      "t": 57,
+      "creator": "willcogley",
+      "channel": "willcogley",
+      "paraphrase": "Offers Coglet prebuilt, as a kit, or as board and motors with free printable files.",
+      "patterns": ["files-for-the-builders"],
+      "surface": "transcript"
+    },
+    {
+      "id": "c6mrcnefboa-457",
+      "video": "c6mrcNEFBoA",
+      "t": 457,
+      "creator": "backtoengineering",
+      "channel": "backtoengineering",
+      "paraphrase": "Points to a repository with the code from the episode's experiments.",
+      "patterns": ["files-for-the-builders"],
+      "surface": "transcript"
+    },
+    {
+      "id": "bu5t8q9ddiy-491",
+      "video": "bU5T8Q9DDiY",
+      "t": 491,
+      "creator": "arctosrobotics",
+      "channel": "arctosrobotics",
+      "paraphrase": "Points builders to the project files and documentation in the description.",
+      "patterns": ["files-for-the-builders"],
+      "surface": "transcript"
+    },
+    {
+      "id": "7hfkwwi6jao-269",
+      "video": "7HFKwWI6Jao",
+      "t": 269,
+      "creator": "builditwithbrett",
+      "channel": "builditwithbrett",
+      "paraphrase": "Speech stops for almost four minutes during the siding work (lead: transcript timing only).",
+      "patterns": ["let-the-work-run"],
+      "surface": "transcript",
+      "receipts": {
+        "let-the-work-run": {
+          "lead": true
+        }
+      }
+    },
+    {
+      "id": "zys61kyasnc-720",
+      "video": "ZYS61KYASNc",
+      "t": 720,
+      "creator": "rewildingjude",
+      "channel": "rewildingjude",
+      "paraphrase": "Speech stops for about two and a half minutes during the build (lead: transcript timing only).",
+      "patterns": ["let-the-work-run"],
+      "surface": "transcript",
+      "receipts": {
+        "let-the-work-run": {
+          "lead": true
+        }
+      }
+    },
+    {
+      "id": "9-bq0il6f8w-805",
+      "video": "9-Bq0iL6F8w",
+      "t": 805,
+      "creator": "hyperspacepirate",
+      "channel": "hyperspacepirate",
+      "paraphrase": "Says that slowing and zooming the footage shows a few drops of liquid air.",
+      "patterns": ["evidence-insert"],
+      "surface": "transcript",
+      "receipts": {
+        "evidence-insert": {
+          "shot": "narration"
+        }
+      }
+    },
+    {
+      "id": "y-c4muf-wuk-26",
+      "video": "Y-c4muF_wUk",
+      "t": 26,
+      "creator": "builditwithbrett",
+      "channel": "builditwithbrett",
+      "paraphrase": "Pauses the video and draws a straight line to show how far the barn has settled.",
+      "patterns": ["evidence-insert"],
+      "surface": "transcript",
+      "receipts": {
+        "evidence-insert": {
+          "shot": "narration"
+        }
+      }
+    },
+    {
+      "id": "7gc7fqhatbu-1713",
+      "video": "7GC7fQHaTbU",
+      "t": 1713,
+      "creator": "clough42",
+      "channel": "clough42",
+      "paraphrase": "Zooms in to show the drive terminals carry no labels.",
+      "patterns": ["evidence-insert"],
+      "surface": "transcript",
+      "receipts": {
+        "evidence-insert": {
+          "shot": "narration"
+        }
+      }
+    },
+    {
+      "id": "mksrxo2bm0c-580",
+      "video": "mKsrxO2bM0c",
+      "t": 580,
+      "creator": "robert-skinner",
+      "channel": "robert-skinner",
+      "paraphrase": "Puts the two acrylic parts next to each other to show the improved mold's result.",
+      "patterns": ["side-by-side"],
+      "surface": "transcript",
+      "receipts": {
+        "side-by-side": {
+          "shot": "narration"
+        }
+      }
+    },
+    {
+      "id": "bu5t8q9ddiy-323",
+      "video": "bU5T8Q9DDiY",
+      "t": 323,
+      "creator": "arctosrobotics",
+      "channel": "arctosrobotics",
+      "paraphrase": "Tells viewers to watch the error plot as the joint settles.",
+      "patterns": ["number-in-frame"],
+      "surface": "transcript",
+      "receipts": {
+        "number-in-frame": {
+          "shot": "narration"
+        }
+      }
+    },
+    {
+      "id": "9-bq0il6f8w-650",
+      "video": "9-Bq0iL6F8w",
+      "t": 650,
+      "creator": "hyperspacepirate",
+      "channel": "hyperspacepirate",
+      "paraphrase": "Points to the temperature graph, zooms in and draws a tangent line between two time marks.",
+      "patterns": ["number-in-frame"],
+      "surface": "transcript",
+      "receipts": {
+        "number-in-frame": {
+          "shot": "narration"
+        }
+      }
+    }
+  ],
+  "earlierResearch": [],
+  "corpus": [
+    "-rKncoNMLlY",
+    "02vmEU2-5d4",
+    "0xWFDAxSCVM",
+    "1VyM_gBoatw",
+    "2j86WTMDnDs",
+    "35T9oz1o83g",
+    "3BLTnMnO0fo",
+    "4lNIHBHzbn8",
+    "5692fs_hdUg",
+    "59JTCvpG_Ec",
+    "6p3Xg-3LrWE",
+    "7GC7fQHaTbU",
+    "7HFKwWI6Jao",
+    "8-jlu4yoHm0",
+    "8s9TjRz01fo",
+    "8smjYAsxAts",
+    "8w3t9kdI_40",
+    "9-Bq0iL6F8w",
+    "93kHCza6eFY",
+    "9atHsWxTKTE",
+    "BcSNYvxhB8s",
+    "CIqzeBxkRws",
+    "CSyM0F-BEJQ",
+    "CX4Ng5LuyzE",
+    "DYQmduuLBaY",
+    "DqMjxcfm4Ek",
+    "EEfPI898X4I",
+    "FMaKahsPS-Y",
+    "FN6PVOe0I6Y",
+    "GFLa1b1juUo",
+    "HDdblBkwnIE",
+    "HHRPS41m8eU",
+    "HJAE5Pk8Nyw",
+    "HYV75DvH0Sg",
+    "JWfScPF1mx0",
+    "K9pjduKSsKs",
+    "MYUE0M1qDHA",
+    "Mjdwu-Ga_rA",
+    "MwIBTbumd1Q",
+    "MxcYHmHKW40",
+    "Q4p03s60MQQ",
+    "QRVz697rEx0",
+    "R29G3hUiZnU",
+    "RXGrTD71FMc",
+    "U3sSp1PQtVQ",
+    "UZpG8EIfFLI",
+    "Va-8-qApyog",
+    "Vvbo2Bhx2c8",
+    "XAiR2qKxufQ",
+    "Y-c4muF_wUk",
+    "YD3eD-aIpxs",
+    "YDP_lxaOSOI",
+    "ZYS61KYASNc",
+    "bU5T8Q9DDiY",
+    "bdYPB0vwHgo",
+    "c6mrcNEFBoA",
+    "dHlmdzPvn5w",
+    "eVgXmn-Zw8M",
+    "gIxq03dipUw",
+    "gNaCxllfb3U",
+    "jMAkZnMfjHw",
+    "jWKu089Kj6A",
+    "k_1Paexlc_A",
+    "m5APAbXFgGg",
+    "mKsrxO2bM0c",
+    "o4AUKGdScNI",
+    "p6YIkDhPNyo",
+    "pQ6K0opaJxs",
+    "qKkivaZwqTo",
+    "qfIs0lIauvE",
+    "qnAQ9PLx_r4",
+    "svWTdxQeD6U",
+    "uinLKFMojbU",
+    "v8C2_95VGf8",
+    "vGg9lFf3mJU",
+    "vVTop-gRPs4",
+    "v_e7W72rzpQ",
+    "wWwrWKtFH0g",
+    "w_K4MTd79xI",
+    "woTy4dTiT20",
+    "xsHUk_aSL54"
+  ],
+  "redirects": [
+    {
+      "slug": "ai-and-hardware",
+      "target": "/glossary/physical-ai"
+    },
+    {
+      "slug": "answer-the-comments-on-camera",
+      "target": "/patterns/credit-the-source"
+    },
+    {
+      "slug": "few-videos",
+      "target": "/channels"
+    },
+    {
+      "slug": "learning-in-public",
+      "target": "/patterns/starting-from-zero"
+    },
+    {
+      "slug": "shorts",
+      "target": "/playbook#other-platforms"
+    }
+  ]
+}

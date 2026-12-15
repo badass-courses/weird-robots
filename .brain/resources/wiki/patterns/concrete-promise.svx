@@ -1,0 +1,25 @@
+---
+title: "40. A CONCRETE PROMISE IN THE TITLE"
+---
+
+<!-- pattern-confidence: concrete-promise -->
+
+**Context.** A [series installment](/patterns/one-milestone-per-episode) or a [standalone redesign](/patterns/second-pass) needs a title that says what the video contains.
+
+❖ ❖ ❖
+
+**A generic build title leaves the viewer to guess what is different about the project.**
+
+The example titles make the subject specific with a motor count, a price, a named task or a before-and-after transformation. The counts show why these videos were selected, not what caused anyone to click.
+
+## Evidence
+
+<!-- pattern-evidence: concrete-promise -->
+
+**Therefore:** Name the build and the concrete thing the video will show. Use a price, a part count, a task or a visible before-and-after when it is the point of the video.
+
+❖ ❖ ❖
+
+**Smaller patterns.** No smaller pattern was verified in this pass. See [Titles](/playbook#titles) for production context.
+
+In the Nov 23 pass, Mahdi Designs had 10.6K subscribers and the robot-hand video had 358K views. The “ESP32 + Claude AI Lockpicking Robot” video had 2M views. The garage transformation had 303K views on a 2-video channel.

@@ -1,0 +1,12 @@
+---
+title: "Deadband"
+research: false
+---
+
+Deadband is a small tolerance window around a servo target angle where the controller stops nudging the motor so it holds still without jitter or buzz at rest.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/napkin-deadband-dark.webp"><img src="/eyeball/napkin-deadband-light.webp" alt="One servo horn hunts either side of the target. The other rests inside a shaded band extending 2 µs each way from the target." width="1536" height="1024" loading="lazy"></picture><figcaption>In this example, a tiny error inside the band can go uncorrected. Listen for the difference when the motor settles.</figcaption></figure>
+
+## Why it matters on the bench
+
+Without a deadband, sensor noise or tiny friction loads make the control loop hunt back and forth around the commanded [PWM pulse width](/glossary/pwm-pulse-width), warming the motor and adding audible hum. Too wide a deadband feels sluggish and hides small moves like mechanical [backlash](/glossary/backlash), so tuning it alongside clean [zeroing](/glossary/zeroing) and safe [software endstops](/glossary/software-endstop) keeps a quiet desk rig responsive. See [Animatronic eyeball](/projects/eyeball).

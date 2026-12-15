@@ -1,0 +1,24 @@
+---
+title: "A gripper that lets objects slide: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/foodforrobots/breakdown) · [Watch the video](https://www.youtube.com/watch?v=DqMjxcfm4Ek)
+
+Food for Robots builds a gripper that lets objects move in its grasp on purpose rather than squeezing to prevent slip.
+
+## Build and payoff
+
+- [00:18](https://www.youtube.com/watch?v=DqMjxcfm4Ek&t=18s) The opening establishes that the visible slip is intentional.
+- [05:46](https://www.youtube.com/watch?v=DqMjxcfm4Ek&t=346s) The maker explains why the first sensors did not provide enough information about sliding.
+- [07:02](https://www.youtube.com/watch?v=DqMjxcfm4Ek&t=422s) The maker packages multiple optical sensors into a custom unit.
+- [12:48](https://www.youtube.com/watch?v=DqMjxcfm4Ek&t=768s) A later design uses a softer tactile surface.
+- [15:33](https://www.youtube.com/watch?v=DqMjxcfm4Ek&t=933s) The demonstration uses grip force to control how quickly an object rotates.
+
+## Patterns
+
+[Learning in public](/patterns/learning-in-public): [05:46](https://www.youtube.com/watch?v=DqMjxcfm4Ek&t=346s) The maker names what the first sensors could not measure before showing a different sensor design.
+
+## What to borrow
+
+Show the motion before explaining the sensor. Then explain what the original sensor missed and what the replacement lets you observe.

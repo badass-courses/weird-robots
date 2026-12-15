@@ -1,0 +1,24 @@
+---
+title: "A helium compressor before the cold head: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/hyperspacepirate/breakdown) · [Watch the video](https://www.youtube.com/watch?v=4lNIHBHzbn8)
+
+Hyperspace Pirate assembles and tests a helium compressor for a Gifford–McMahon cryocooler. The cold head is not built in this installment.
+
+## Build and payoff
+
+- [00:00](https://www.youtube.com/watch?v=4lNIHBHzbn8&t=0s) The maker connects the project to an earlier demonstration of the cycle.
+- [01:43](https://www.youtube.com/watch?v=4lNIHBHzbn8&t=103s) The maker explains the compressor's role as the pressure source.
+- [11:05](https://www.youtube.com/watch?v=4lNIHBHzbn8&t=665s) The maker describes replacing fittings and checking whether the assembly held pressure.
+- [13:48](https://www.youtube.com/watch?v=4lNIHBHzbn8&t=828s) A stand-in load lets the maker test the compressor without a cold head.
+- [16:23](https://www.youtube.com/watch?v=4lNIHBHzbn8&t=983s) The maker leaves the actual cold head and valve-timing experiments for the next part.
+
+## Patterns
+
+[One milestone per episode](/patterns/one-milestone-per-episode): [13:48](https://www.youtube.com/watch?v=4lNIHBHzbn8&t=828s) The episode gives the compressor its own load test without claiming a completed cryocooler.
+
+## What to borrow
+
+Find a way to test the subsystem before the rest is ready. Say what the test represents and which question still needs the complete build.

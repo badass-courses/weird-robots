@@ -1,0 +1,49 @@
+{
+  "$schema": "https://turborepo.com/schema.json",
+  "globalDependencies": ["tsconfig.base.json"],
+  "tasks": {
+    "build": { "dependsOn": ["^build"], "outputs": ["dist/**"] },
+    "check": { "dependsOn": ["^build"], "outputs": [] },
+    "test": { "dependsOn": ["build", "^build"], "outputs": [] },
+    "//#check": { "dependsOn": ["@rat-stack/web#build"], "cache": false },
+    "@rat-stack/site#generate": {
+      "dependsOn": ["^build"],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "$TURBO_ROOT$/.brain/resources/wiki/**",
+        "$TURBO_ROOT$/.brain/resources/projects/**",
+        "$TURBO_ROOT$/.brain/data/**",
+        "$TURBO_ROOT$/skills/**",
+        "$TURBO_ROOT$/apps/site/src/reader-node.ts",
+        "$TURBO_ROOT$/apps/web/public/**/*.svg",
+        "$TURBO_ROOT$/apps/web/public/**/*.webp"
+      ],
+      "outputs": ["dist/**"]
+    },
+    "@rat-stack/site#check": { "dependsOn": ["generate"], "outputs": [] },
+    "@rat-stack/site#test": {
+      "dependsOn": ["generate", "@rat-stack/web#build"],
+      "passThroughEnv": ["JOEL_BUILD_PRIVATE_NAMES"],
+      "cache": false,
+      "outputs": []
+    },
+    "@rat-stack/web#test": {
+      "dependsOn": ["build", "^build"],
+      "env": ["VITE_SUGGEST_VIDEO"],
+      "outputs": []
+    },
+    "@rat-stack/web#build": {
+      "dependsOn": ["@rat-stack/site#generate"],
+      "env": ["VITE_SUGGEST_VIDEO"],
+      "outputs": ["dist/**"]
+    },
+    "@rat-stack/web#check": {
+      "dependsOn": ["@rat-stack/site#generate"],
+      "outputs": []
+    },
+    "@rat-stack/infra#check": {
+      "dependsOn": ["@rat-stack/web#build"],
+      "outputs": []
+    }
+  }
+}

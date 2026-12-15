@@ -1,0 +1,56 @@
+---
+title: "M7. Play it"
+---
+
+**What you'll build:** A script that patches cables, moves knobs and changes them on a schedule to perform a short piece.
+
+> [!NOTE] Our design
+> The PAROL6 manual stops at pick-and-place, so this milestone is ours.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/parol6/napkin-parol6-m7-dark.webp"><img src="/parol6/napkin-parol6-m7-light.webp" alt="The synth keeps playing. The arm patches the LFO to the filter at bar 1, turns the cutoff 40° at bar 8 and pulls the cable at bar 16." width="1536" height="1024" loading="lazy"></picture><figcaption>Give the arm several bars for each move. If it stalls, stop, unplug and clear the patch cables by hand, then re-home.</figcaption></figure>
+
+## Parts
+
+- The [M5](/projects/parol6/m5-touch-the-skiff) and [M6](/projects/parol6/m6-patch-a-cable) rig.
+- A shared musical clock source (keeps synth tempo and robot cues locked in step), chosen with [the skiff](/projects/parol6/skiff-target).
+- A sequencer script on the PC (**Planned: starter script not written yet**).
+
+## Concepts
+
+- **Sequencing**, and timing the robot's motion against a musical clock. The arm is slow, so the score is a patch-change score.
+- **MIDI and CV control:** the two languages of a synth rig — `MIDI` carries digital note and tempo messages over a cable, while `CV` (Control Voltage) sends raw analog voltage directly into patch jacks to sweep pitch, filters, or volume.
+
+> [!NOTE] In plain English: Why a "patch-change score" instead of playing notes
+> A desktop stepper arm takes several seconds to grab a cable and land it in a jack, so it will never hammer out fast melodies on a keyboard. Instead, the synth plays continuously on its own musical clock while the robot acts like a studio engineer — repatching cables and sweeping filter knobs on bar cues.
+
+- **Handling failure mid-performance.** A stall breaks open-loop step tracking, so the arm must re-home before trusting any coordinate again ([Homing](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/homing/)). Always recover in this exact order: **stop → unplug/clear cables by hand → re-home** — **never home the arm while patch cables are still plugged in**, because the homing sweep will snag cords and tear jacks or bend shafts.
+
+## How-to
+
+- **Planned: starter script not written yet.** Our performance and sequencer starter scripts are planned and have not been built or tested on hardware yet.
+- The [Python API](https://docs.source-robotics.com/PAROL-docs/1.1/programming/02-python-api/) program runner.
+
+## Practice
+
+- Rehearsal runs.
+- Recovery drills: **stop → unplug/clear cables by hand → re-home** and resume (never home while patch cables remain plugged into the skiff).
+
+## Done check
+
+A 3-minute performance of a written score of patch moves and knob moves on cues, run cleanly in one pass from a cold start while explaining what each move does to the sound.
+
+## Terms
+
+- **patch-change score**: a score written as cable and knob moves on cues, slow enough for the arm, instead of a score of notes. Our design.
+
+## Video
+
+[The M7 video](/projects/parol6/video-m7) is planned. It is the capstone release: the performance first, then the breakdown.
+
+## Sources
+
+1. [Python API, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/programming/02-python-api/)
+   Source Robotics. The program runner for the performance scripts. Accessed 2026-11-07.
+
+2. [Homing, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/homing/)
+   Source Robotics. Re-homing after a stall, for recovery mid-performance. Accessed 2026-11-07.

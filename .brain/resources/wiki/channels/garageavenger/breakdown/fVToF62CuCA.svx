@@ -1,0 +1,26 @@
+---
+title: "Making room for the mini truck’s engine: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/garageavenger/breakdown) · [I Put a Supercharged H2 Engine in this Tiny Truck!](https://www.youtube.com/watch?v=fVToF62CuCA)
+
+Published Oct 9, 2026 · 188,770 views as of Nov 27, 2026 · 28:10 runtime.
+
+Garage Avenger modifies the chassis of a miniature Subaru-inspired truck to house a motorcycle engine and keep it accessible. The episode does not establish a finished, driving vehicle.
+
+## Build and payoff
+
+- [00:54](https://www.youtube.com/watch?v=fVToF62CuCA&t=54s) The presenter recalls the agreement: get the car to the venue and Travis Pastrana will drive it.
+- [04:29](https://www.youtube.com/watch?v=fVToF62CuCA&t=269s) Garage Avenger and Frederick begin cutting the donor chassis.
+- [20:01](https://www.youtube.com/watch?v=fVToF62CuCA&t=1201s) The presenter realizes the proposed crossbars would block engine removal.
+- [22:14](https://www.youtube.com/watch?v=fVToF62CuCA&t=1334s) The first attempt at a removable joint faces the wrong way for the part to come out.
+- [22:45](https://www.youtube.com/watch?v=fVToF62CuCA&t=1365s) The revised piece comes away. The following refit still exposes a small mismatch.
+
+## Patterns
+
+[Series arc with stakes](/patterns/series-arc) · [00:54](https://www.youtube.com/watch?v=fVToF62CuCA&t=54s). The presenter ties the work on the chassis to a specific later test: deliver the car for Travis Pastrana to drive.
+
+## What to borrow
+
+Film removal as well as installation. A part that fits in the reveal still needs a way out when it has to be serviced.

@@ -1,0 +1,26 @@
+---
+title: "Building a new desk and tool wall: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/robert-skinner/breakdown) · [Watch on YouTube: I Built My Dream Desk Setup (Gaming Desk / Workspace)](https://www.youtube.com/watch?v=jfNK7mr5kHE)
+
+Robert Skinner replaces a worn, wobbly desk with a new frame, top, drawers and tool wall.
+
+Runtime: 14:41.
+
+## Build and payoff
+
+- [00:02](https://www.youtube.com/watch?v=jfNK7mr5kHE&t=2s) The damaged old desk and its wobble define what the new build needs to improve.
+- [01:03](https://www.youtube.com/watch?v=jfNK7mr5kHE&t=63s) Skinner uses the plywood to guide preparation of the aluminium parts.
+- [06:07](https://www.youtube.com/watch?v=jfNK7mr5kHE&t=367s) Fasteners near the edge threaten to break through the plywood, so Skinner moves the attachment inboard using angle brackets.
+- [13:09](https://www.youtube.com/watch?v=jfNK7mr5kHE&t=789s) The back wall gets a custom-sized pegboard.
+- [14:14](https://www.youtube.com/watch?v=jfNK7mr5kHE&t=854s) The desk is complete for this episode, with more modifications left for later uploads.
+
+## Patterns
+
+- [Mid-build rework](/patterns/mid-build-rework) at [06:12](https://www.youtube.com/watch?v=jfNK7mr5kHE&t=372s): Skinner explains how an edge-fastening problem changes the attachment to internal brackets.
+
+## What to borrow
+
+When you change a join, show where the screw would have emerged. That makes the second design easier to understand than a list of new brackets.

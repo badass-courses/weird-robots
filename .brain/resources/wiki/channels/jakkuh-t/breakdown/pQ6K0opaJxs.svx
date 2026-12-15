@@ -1,0 +1,24 @@
+---
+title: "Installing a gate powered over Ethernet"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/jakkuh-t/breakdown) · [Watch the video](https://www.youtube.com/watch?v=pQ6K0opaJxs)
+
+jakkuh automates a driveway gate and runs a single Ethernet cable from the house to supply power. The episode goes from trenching to the first powered motion.
+
+## Build and payoff
+
+- [00:34](https://www.youtube.com/watch?v=pQ6K0opaJxs&t=34s) The maker sets out the goal: make the gate open and close automatically over a single Ethernet run.
+- [06:40](https://www.youtube.com/watch?v=pQ6K0opaJxs&t=400s) The maker checks the trench before laying the run.
+- [09:53](https://www.youtube.com/watch?v=pQ6K0opaJxs&t=593s) After a struggle with the pull string, the maker reports getting it through both pipes.
+- [17:35](https://www.youtube.com/watch?v=pQ6K0opaJxs&t=1055s) The maker shows the planned mount for the gate motor.
+- [29:05](https://www.youtube.com/watch?v=pQ6K0opaJxs&t=1745s) The maker explains that the open-direction setting was backward, then shows the gate moving.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise) ([00:44](https://www.youtube.com/watch?v=pQ6K0opaJxs&t=44s)). The opening narrows the job to automating the gate with one Ethernet cable from the house. The closing test shows powered motion; it does not establish the title's claim of uniqueness.
+
+## What to borrow
+
+Keep the unglamorous prerequisite in the story. The pull string through the conduit is a visible milestone before the gate ever moves.

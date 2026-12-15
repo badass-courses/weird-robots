@@ -1,0 +1,25 @@
+---
+title: "Can the bigger robot arm fold a towel?: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/nikodembartnik/breakdown) · [Watch: The $2,200 Open-Source Robot Arm](https://www.youtube.com/watch?v=5r9cEZqyCss)
+
+Published Nov 24, 2026 · 52,780 views on Nov 27, 2026 · 1,406 seconds.
+
+Nikodem Bartnik tests a larger robot arm on towel folding and tries related tasks in simulation.
+
+## Build and payoff
+
+- [00:06](https://www.youtube.com/watch?v=5r9cEZqyCss&t=6s) Bartnik sets the towel-folding test and introduces the new arm as the larger alternative.
+- [12:17](https://www.youtube.com/watch?v=5r9cEZqyCss&t=737s) Bartnik records more demonstrations after the model falls short, keeping the order of the folds consistent between runs.
+- [20:33](https://www.youtube.com/watch?v=5r9cEZqyCss&t=1233s) Bartnik tries to replicate the towel exercise in simulation and reports that the virtual towel behaves more stiffly.
+- [22:34](https://www.youtube.com/watch?v=5r9cEZqyCss&t=1354s) The simulated policy still produces erratic motion on some runs. At the close, Bartnik calls the real arm capable of the folding task but cautions that it needs care.
+
+## Patterns
+
+[Test and verdict](/patterns/test-and-verdict) · [23:03](https://www.youtube.com/watch?v=5r9cEZqyCss&t=1383s): Bartnik calls the larger arm capable of towel folding but cautions that it needs care; the preceding simulated runs include erratic motion.
+
+## What to borrow
+
+Keep the object and task fixed when comparing runs. Show a failed run as well as a successful one so the demonstration doesn't imply repeatability it hasn't established.

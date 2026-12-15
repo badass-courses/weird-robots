@@ -1,0 +1,25 @@
+---
+title: "Posing an adjustable CAD figure: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/mahdidesigns/breakdown) · [Tutorial - Adjusting the Male Figure](https://www.youtube.com/watch?v=1MTHRQhQ5no)
+
+Mahdi Designs demonstrates how to pose a reusable human figure in SolidWorks and use it as a stand-in in another assembly.
+
+Published Feb 14, 2025 · 13:13 · 88 views (YouTube, Nov 27, 2026).
+
+## Build and payoff
+
+- [01:50](https://www.youtube.com/watch?v=1MTHRQhQ5no&t=110s) The maker opens the Mate Controller instead of dragging the figure into position by hand.
+- [04:17](https://www.youtube.com/watch?v=1MTHRQhQ5no&t=257s) Changing one inserted instance changes the others. The maker saves a separate copy to give one figure its own pose.
+- [08:06](https://www.youtube.com/watch?v=1MTHRQhQ5no&t=486s) A saved multibody part no longer offers the assembly mates for reposing the figure.
+- [09:47](https://www.youtube.com/watch?v=1MTHRQhQ5no&t=587s) The maker brings up a previously built sea scooter and adjusts the figure’s arm reach to suit it.
+
+## Patterns
+
+[Explain the principle before the part](/patterns/explain-the-principle). At [04:17](https://www.youtube.com/watch?v=1MTHRQhQ5no&t=257s) the matching poses make it clear that the copies share one source before the maker saves an independent figure.
+
+## What to borrow
+
+Show the same asset in two contexts: one that needs editable joints and one that only needs the finished shape.

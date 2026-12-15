@@ -1,0 +1,30 @@
+---
+title: "31. NUMBERED BUILD MAILBAG"
+found: "Nov 24, 2026"
+---
+
+<!-- pattern-confidence: numbered-build-mailbag -->
+
+**Context.** In a [long numbered series](/patterns/numbered-series), a creator can give audience questions an installment of their own. This differs from [Comments to build](/patterns/comments-to-build), where a comment changes what happens in the next regular episode.
+
+❖ ❖ ❖
+
+**Viewer questions can be the subject of their own build installment rather than a segment inside a regular episode.**
+
+## Partial leads
+
+[Neo7CNC’s FAQ #1](https://www.youtube.com/watch?v=V9-F38n2yYs) says in its description:
+
+<blockquote><p>Here's the first installment of frequently asked questions for the Larger CNC 3.0 series.</p></blockquote>
+
+The same series has [FAQ #2](https://www.youtube.com/watch?v=d30J6ObFjEE). [Badger Workshop’s Part 9](https://www.youtube.com/watch?v=KLxm0Bwek8Y) is labelled a Q&A. Its description says:
+
+<blockquote><p>You asked a lot of questions and now I will try and answer them all.</p></blockquote>
+
+Both leads are outside the roster. Their descriptions and titles do not establish which earlier episodes supplied the questions.
+
+**Therefore:** Treat the numbered Q&A as a hypothesis. To confirm it, find repeatable examples and a description, comment or timestamped line that connects the questions to viewers of earlier installments.
+
+❖ ❖ ❖
+
+No smaller pattern was verified in this pass.

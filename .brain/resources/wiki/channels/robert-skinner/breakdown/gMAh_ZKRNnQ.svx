@@ -1,0 +1,26 @@
+---
+title: "Printing upgrades for an existing desk: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/robert-skinner/breakdown) · [Watch on YouTube: Upgrading My Desk With 3D Printing](https://www.youtube.com/watch?v=gMAh_ZKRNnQ)
+
+Robert Skinner adds drawer organizers and printed workspace fixtures to an earlier desk, ending with a working mechanical iris for a lamp.
+
+Runtime: 17:30.
+
+## Build and payoff
+
+- [00:09](https://www.youtube.com/watch?v=gMAh_ZKRNnQ&t=9s) The maker sets out to organize drawers and give the pegboard purpose-made tool holders.
+- [03:28](https://www.youtube.com/watch?v=gMAh_ZKRNnQ&t=208s) Skinner prints the drawer components that are ready rather than wait for the remaining piece to be finished.
+- [10:52](https://www.youtube.com/watch?v=gMAh_ZKRNnQ&t=652s) A revision leaves an adjustable part barely able to move. Skinner removes material on the next try to recover movement without giving up all the stiffness.
+- [16:08](https://www.youtube.com/watch?v=gMAh_ZKRNnQ&t=968s) An iris prototype exposes a mistaken assumption about how its guide pins move. Skinner then separates the lamp housing into printable pieces.
+- [16:59](https://www.youtube.com/watch?v=gMAh_ZKRNnQ&t=1019s) The final iris moves as intended when the printed parts are put together.
+
+## Patterns
+
+- [Mid-build rework](/patterns/mid-build-rework) at [10:52](https://www.youtube.com/watch?v=gMAh_ZKRNnQ&t=652s): Skinner keeps the iteration that lost its range of motion and explains the material removal that lets the next one move again.
+
+## What to borrow
+
+When a printed part must bend, demonstrate the travel lost in the stiff version before showing how the revision restores it.

@@ -1,0 +1,96 @@
+---
+title: "1.2 Hand-driven eye"
+preview:
+  kind: "Weird Robots"
+  detail: "How far will a straw turn a ping-pong ball?"
+  art: "/art/eye-rig.webp"
+---
+
+- **Yield:** A ping-pong eye you steer from behind with a straw. Start with matching arms, then try the second hole on the rear tab.
+
+**[Sheet 1 · US Letter](https://weirdrobots.com/eyeball/cardboard-hand-eye.svg)** · [A4](https://weirdrobots.com/eyeball/cardboard-hand-eye-a4.svg)
+
+In [1.1](/projects/eyeball/four-bar-linkage) one strip turned another. Here the strip on the eye is a little tab called a [tiller](/glossary/tiller). A straw pushes it from behind. That's the [pushrod](/glossary/pushrod).
+
+First get the ball turning. Come back for the straw when the glue is dry.
+
+## Sketch it out
+
+Grab the [teardown worksheet](https://weirdrobots.com/eyeball/teardown-template.svg) or any scrap of paper. Draw the rear tiller with its straw hole moved **closer** to the skewer. Write down two guesses before you touch the simulator or the card.
+
+1. For the same turn of the hand lever, will the eye swing **more** or **less**?
+2. Near the ends of the turn, will the straw feel **lighter** or **heavier** to push?
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/sketch-hand-eye-dark.webp"><img src="/eyeball/sketch-hand-eye-light.webp" alt="Top view of the 40 mm eye. A 54 mm straw links two 30 mm arms. In the second sketch the straw pin sits closer to the eye’s pivot." width="1536" height="1024" loading="lazy"></picture><figcaption>Give the hand lever the same 35° push both times. How far will the eye turn, and how hard will the straw be to push?</figcaption></figure>
+
+## Set up your bench
+
+- **For the frame** use cereal-box card with room for a second shelf, a shipping-box base, a 40 mm ping-pong ball and a 3 mm bamboo skewer.
+- **For steering** add a straight 6 mm straw and three brass paper fasteners.
+- **For marking and cutting** get a paper strip about 15 × 150 mm, pencil, marker, [metric ruler](/gear/mitutoyo-150mm-rule), protractor, scissors, blunt butter knife, pushpin and thick scrap pad.
+- **For sticking** use a glue stick for the paper, a roll of masking tape and [low-temperature hot glue](/gear/surebonder-l-270). See the [bench kit](/projects/eyeball/bench-kit) for alternatives.
+
+> [!TIP] Check the print first
+> Print landscape at actual size. The 100 mm bar should measure 99.5–100.5 mm. Glue the print to card. Keep your hands out of the piercing path. Keep the hot nozzle off the ball.
+
+## Build it on the bench
+
+There are two stops along the way. At each one, put the tools down and move the eye by hand before you go on.
+
+1. **Cut the parts.** Cut out `A`, `D`, `E`, `F` and the one printed shelf. The sheet prints the shelf once and marks it `CUT 2×`. Cut the round `Ø34 mm` window in `A`. Leave the holes for later.
+2. **Trace the second shelf before folding anything.** Lay the cut shelf on bare card and trace around it. Push the pushpin through the skewer-hole mark and both ends of the fold line so they show on the copy. Cut the copy out and label one shelf `B` and the other `C`. Stack them with the edges lined up and pierce the skewer hole through both at once. Widen it until the skewer turns freely without wobble. Score both fold lines with the butter knife along the ruler.
+3. **Make the other holes.** Pierce the solid `4 mm` marks on `D`, `E` and `F`. Widen them with the pencil tip or the punch until a brad turns freely. Leave the dashed mark on `D` for step 8.
+4. **Fold and glue the frame.** Push a pin through both ends of each `42 mm` shelf line on `A` so the lines show on the back. Fold `B`'s glue flap **UP 90°** and `C`'s flap **DOWN 90°**, so both flaps point away from the ball and never into the `42 mm` gap. Glue `B` square to the back of `A` on the top line and `C` on the bottom line. Fold `A`'s `10 mm` bottom flap `90°` and glue `A` upright on the base board.
+5. **Mark the ball.** Find the seam or the widest part of the ball. Wrap the strip level around that circle and cut it where it meets its own end. Fold the strip in half, then in half again. Wrap it around the same circle again and make three dots at the start, the first quarter crease and the half crease. The start and half dots sit exactly opposite each other, so the skewer goes through those two. The quarter dot is the front, so draw a bold dark iris there.
+6. **Pierce the ball.** Sit the ball in the masking-tape roll on the scrap pad so it can't roll. Hold it by the sides with your fingers clear of the point. Press the pushpin or awl into one skewer dot with a slow twist, not a stab. Turn the ball and pierce the other dot from the outside the same way. Widen both holes with the skewer tip. Slide the skewer in one hole and out the other. If it comes out beside the dot, re-check the marks with the strip. Remove the skewer. Leave the ball unglued.
+7. **Thread the eye and set the collar.** Hold the ball in the `42 mm` gap between the shelves. Push the skewer straight down through **shelf `B` → ball → masking-tape collar → shelf `C`**. Wrap the collar tightly on the skewer just under the ball before the tip goes into `C`, so the ball rides about `1 mm` above `C`. Turn the ball by hand. If it clears the window, tack it to the skewer at both holes. Keep glue away from the shelves. Let it set.
+
+<figure class="idea-photo bench-view"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/eye-stack-dark.svg" width="420" height="380"><img src="/eyeball/eye-stack.svg" alt="The skewer runs down through B, the ball, a narrow collar of tape and C. The tape sits below the ball." width="420" height="380" loading="lazy"></picture><figcaption>Side view with the window removed. Leave the shelves free. The tape rides on the lower shelf.</figcaption></figure>
+
+**First stop.** Twist the skewer gently each way. Fix any rub against the face plate before you add the straw. A rub now only gets worse once the straw is pushing.
+
+8. **Prepare the rear tab `D`.** Before gluing, punch the dashed `4 mm` hole `5 mm` closer to the curved edge than the first hole. Leave a thin bridge of card between the holes. If it tears, trace a fresh D and remake both holes before gluing. Seat the curved edge against the back of the ball at its widest point. Use the printed `30.0 mm` check gauge to confirm the first hole is `30 mm` behind the skewer and the new hole is `25 mm` behind it. Glue `D` level and re-check before the glue sets.
+9. **Fold and glue the post `F`.** Fold `F` into a `90°` L-column `35 mm` tall, the height of the ball's middle. Fold its flat top deck `90°` so it sits level, with the `O2` hole in it, as in the folded `F` view on Sheet 1. Glue the short support tab under the deck. Glue `F`'s base flap to the base board with `O2` **`54 mm` to the side of the skewer and level with it (`X = +54`)**, just past the edge of `A`. Measure from skewer to `O2` with the ruler.
+10. **Make the straw pushrod.** Pinch both ends of the `Ø6 mm` straw flat. Pierce two `4 mm` holes `54 mm` apart, center to center.
+11. **Pin the [parallelogram linkage](/glossary/parallelogram-linkage).** Brad hand lever `E` to post `F` at `O2`. Link `E` at `P2` to the first hole on `D` at `P1` with the straw. Both arms are `30 mm` and the straw matches the `54 mm` pivot spacing, so the four pins make a parallelogram.
+
+**Second stop.** Look straight down. Hold the protractor centered over the fixed pin on post F. Align zero with the lever when the eye looks straight ahead. Sweep lever `E` slowly from `-35°` to `+35°`. The eye should follow at the same angle as your lever with no catch. If something catches, stop and find the contact.
+
+12. **Test your prediction.** Lay a sheet of paper in front of the eye and mark where the iris points at each end of the turn. Move the straw brad from the `30 mm` hole to the `25 mm` hole. Make the same slow turn. Stop at the first rub or buckle. Which part limits the turn? Move back to the `30 mm` hole and see if the symptom goes away.
+
+## Done check
+
+- **Bench test.** Starting at rest with the straw in the `30 mm` hole, steer `35°` each way without rubbing the window or bending the straw. Compare with the `25 mm` hole and say where the motion changes. Put the straw back in the `30 mm` hole.
+- **Note.** Jot one line on paper or in the bench notebook with your guess, how far the eye turned on each hole, and what stopped it on the `25 mm` hole.
+- **Worksheet (optional).** For a longer record, fill in **`[2] DOF`** on the [teardown worksheet](https://weirdrobots.com/eyeball/teardown-template.svg) (`M = 1`, one left-right turn, [DOF](/glossary/dof)) and **`[3] PART LEDGER`** (what the shelves, skewer, tiller and straw each allow, block and carry).
+
+> [!CHECK] Debrief your guess
+> Moving the rear [tiller](/glossary/tiller) hole closer to the skewer gives **more angular swing** for the same hand-lever travel. The ideal geometry gives about `1.2:1` near center. Actual travel ends at the first contact. The cost is a **stiffer push** on the straw and a narrower [transmission angle](/glossary/transmission-angle). The model predicts straw contact at the 25 mm setting. Where did yours touch first?
+>
+> Moving the hole closer to the pivot is like shifting a bike into a harder gear. The eye swings farther and faster for the same small hand move. Your fingers, and later a micro servo, have to push much harder while the straw sweeps close to the ball.
+
+## Compare with the model (optional)
+
+<blueprint-sim kind="hand-eye" fallback="/eyeball/cardboard-hand-eye.svg" title="Interactive top-down 4-bar yaw linkage simulator for the 40 mm ping-pong eye showing 30-54-30 parallelogram and adjustable rear tiller" caption="Sheet 1 interactive top-down yaw (left-right rotation) linkage (Ø40 mm ball, 30–54–30 baseline, 1:1 yaw across ±35°, μ ≥ 55°). After jotting your guess above, drag the hand lever and shorten the rear tiller toward 24 mm to compare gaze swing, push force, and ball clearance."></blueprint-sim>
+
+## If it goes sideways
+
+- **Ball rubs the face plate window** → Confirm both shelves sit at the full `16 mm` setback from `A` and their glue flaps fold outward (`B` up, `C` down), never inward into the `42 mm` gap.
+- **Skewer leans or binds when you twirl it** → The holes in `B` and `C` don't line up. Trace a fresh pair from the pattern, stack them and pierce both at once.
+- **Pushrod binds near the far left or right** → Re-check `O2` at `X = +54 mm` and that both arms measure `30 mm` hole to hole. Unequal arms break the parallelogram and lower the transmission angle `μ`.
+- **Ping-pong ball dents or melts** → Switch to low-temp hot glue (`Surebonder L-270`) or tack with PVA and masking tape instead of touching a hot nozzle to the ball.
+
+## When does a glance turn into a stare? (optional)
+
+With the straw back in the `30 mm` hole, pick one spot to the side. Glance at it and come straight back. Look at the same spot again and hold for a count of two. Keep the turns just as quick. Which version would you keep?
+
+If you want one shot, film the version you keep from the front.
+
+> [!SIDEQUEST] Linkages, tendons, and transmission
+> Curious how rear pushrods compare against remote Bowden tendons, Cardan gimbals, and gear trains once you pack two eyes at `63 mm` IPD? Read [Linkages, tendons, and transmission](/projects/eyeball/linkages-and-transmission).
+
+Keep this eye whole and the straw in the `30 mm` hole. 1.3 builds a lid on a second ball and its own stand, so nothing here gets taken apart.
+
+---
+
+[← Previous · 1.1 Four-bar linkage](/projects/eyeball/four-bar-linkage) · [Next · 1.3 Blinking lid →](/projects/eyeball/blinking-lid)

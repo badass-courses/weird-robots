@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-labelledby="iboa-t iboa-d">
+<title id="iboa-t">OPENARM · FULL-METAL 7-DOF BIMANUAL HUMANOID ARM</title>
+<desc id="iboa-d">Two-panel schematic of Enactic OpenArm: Panel A standardized OpenArm Cell with dual 7-DOF full-metal QDD arms; Panel B 7-DOF kinematic redundancy letting the elbow swivel around obstacles while the hand stays locked.</desc>
+<style>svg{color-scheme:light;}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="iboa-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="iboa-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="iboa-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="iboa-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="0.75" fill="#000"/></pattern>
+<pattern id="iboa-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16,0 H0 V16" fill="none" stroke="#000" stroke-width="0.35"/></pattern>
+<marker id="iboa-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="iboa-open-arrow" viewBox="0 0 8 7" refX="7.0" refY="3.5" markerWidth="7.5" markerHeight="6.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M1,1 L7,3.5 L1,6" fill="none" stroke="#000" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/></marker>
+<marker id="iboa-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="iboa-slash" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto"><path d="M1.5,8.5 L8.5,1.5" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect width="880" height="360" fill="#fff"/>
+<rect x="8.0" y="8.0" width="864.0" height="344.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<rect x="16.0" y="16.0" width="848.0" height="328.0" fill="none" stroke="#000" stroke-width="2.1"/>
+<line x1="220.0" y1="8.0" x2="220.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="220.0" y1="344.0" x2="220.0" y2="352.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="8.0" x2="440.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="344.0" x2="440.0" y2="352.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="8.0" x2="660.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="344.0" x2="660.0" y2="352.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="126.0" x2="16.0" y2="126.0" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="126.0" x2="872.0" y2="126.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="244.8" x2="16.0" y2="244.8" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="244.8" x2="872.0" y2="244.8" stroke="#000" stroke-width="0.6"/>
+<line x1="16.0" y1="50.0" x2="864.0" y2="50.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="23.5" width="54.0" height="19.0" fill="#000"/><text x="53.0" y="37.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">IDEA 31</text>
+<text x="90.0" y="36.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#000" text-anchor="start">OPENARM · FULL-METAL 7-DOF BIMANUAL HUMANOID ARM</text>
+<text x="854.0" y="36.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="end">14 DOF BIMANUAL · $6,500 · APACHE-2.0</text>
+<line x1="16.0" y1="308.0" x2="864.0" y2="308.0" stroke="#000" stroke-width="1.25"/>
+<text x="440.0" y="325.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">ALUMINUM + STAINLESS STEEL · COMPLIANT QDD BLDC · CONTACT-RICH PHYSICAL AI EVALUATION CELL</text>
+<line x1="464.0" y1="64.0" x2="464.0" y2="310.0" stroke="#000" stroke-width="0.85" stroke-dasharray="6 4"/>
+<rect x="34.0" y="70.0" width="24.0" height="15.0" fill="#000" stroke="#000" stroke-width="0.85"/>
+<text x="46.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="66.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">STANDARDIZED OPENARM CELL</text>
+<rect x="68.0" y="108.0" width="356.0" height="160.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="198.0" y="108.0" width="96.0" height="18.0" fill="#000" stroke="#000" stroke-width="1.25"/>
+<text x="246.0" y="120.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">CELL CAM + LIGHT</text>
+<path d="M108.7,174.0 L158.7,218.0 L169.3,206.0 L119.3,162.0 Z" fill="#fff" stroke="#000" stroke-width="1.75"/><circle cx="114.0" cy="168.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="114.0" cy="168.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/><circle cx="164.0" cy="212.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="164.0" cy="212.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M162.5,218.3 L222.5,232.3 L225.5,219.7 L165.5,205.7 Z" fill="#fff" stroke="#000" stroke-width="1.75"/><circle cx="164.0" cy="212.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="164.0" cy="212.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/><circle cx="224.0" cy="226.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="224.0" cy="226.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M372.7,162.0 L322.7,206.0 L333.3,218.0 L383.3,174.0 Z" fill="#fff" stroke="#000" stroke-width="1.75"/><circle cx="378.0" cy="168.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="378.0" cy="168.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/><circle cx="328.0" cy="212.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="328.0" cy="212.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M326.5,205.7 L266.5,219.7 L269.5,232.3 L329.5,218.3 Z" fill="#fff" stroke="#000" stroke-width="1.75"/><circle cx="328.0" cy="212.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="328.0" cy="212.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/><circle cx="268.0" cy="226.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="268.0" cy="226.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/>
+<rect x="164.0" y="240.0" width="164.0" height="28.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="246.0" y="258.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">CONTACT TASK BENCH</text>
+<text x="246.0" y="294.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">FULL METAL SURVIVES REAL CONTACT &amp; TELEOP</text>
+<rect x="484.0" y="70.0" width="24.0" height="15.0" fill="#000" stroke="#000" stroke-width="0.85"/>
+<text x="496.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="516.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">7-DOF REDUNDANCY · ELBOW SWIVEL</text>
+<path d="M535.0,158.9 L655.0,140.9 L653.0,127.1 L533.0,145.1 Z" fill="#fff" stroke="#000" stroke-width="1.75"/><circle cx="534.0" cy="152.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="534.0" cy="152.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/><circle cx="654.0" cy="134.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="654.0" cy="134.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M651.5,139.5 L793.5,203.5 L798.5,192.5 L656.5,128.5 Z" fill="#fff" stroke="#000" stroke-width="1.75"/><circle cx="654.0" cy="134.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="654.0" cy="134.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/><circle cx="796.0" cy="198.0" r="3.0" fill="#fff" stroke="#000" stroke-width="1.25"/><circle cx="796.0" cy="198.0" r="1.3" fill="#000" stroke="none" stroke-width="0"/>
+<line x1="534.0" y1="152.0" x2="646.0" y2="234.0" stroke="#000" stroke-width="1.25" stroke-dasharray="6 4"/>
+<line x1="646.0" y1="234.0" x2="796.0" y2="198.0" stroke="#000" stroke-width="1.25" stroke-dasharray="6 4"/>
+<circle cx="646.0" cy="234.0" r="5.0" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<line x1="650.0" y1="152.0" x2="648.0" y2="220.0" stroke="#000" stroke-width="1.25" marker-end="url(#iboa-open-arrow)"/>
+<text x="668.0" y="188.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">NULL-SPACE</text>
+<text x="668.0" y="202.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">ELBOW SWIVEL</text>
+<text x="796.0" y="218.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">HAND LOCKED</text>
+<text x="668.0" y="286.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">STEP UP FROM REBOT-DEVARM (IDEA 20)</text>
+</svg>

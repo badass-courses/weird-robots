@@ -1,0 +1,12 @@
+---
+title: "Differential mechanism"
+research: false
+---
+
+A differential mechanism couples two motors through bevel gears, belts, or linkages so both motors share the load across two output axes: spinning together drives one axis (such as pitch) and spinning in opposite directions drives the second (such as roll).
+
+## Why it matters on the bench
+
+Stacking one motor directly on top of another at the tip of a robot arm forces the shoulder and elbow to carry dead motor mass all the way out at the wrist. A differential moves both motors back onto the forearm and lets them team up on heavy lifts — cutting wrist inertia while doubling peak torque on single-axis moves.
+
+See a printable bevel-and-belt implementation in [Source Robotics Differential Robot Wrist](/projects/ideas/differential-wrist), compare cable-free parallel finger coupling in [Amazing Hand](/projects/ideas/amazing-hand), and trace forearm packaging trade-offs in [Linkages, tendons, and transmission](/projects/eyeball/linkages-and-transmission).

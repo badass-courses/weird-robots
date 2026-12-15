@@ -1,0 +1,25 @@
+---
+title: "Comparing waste on two multicolour printers: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/ygk3d/breakdown) · [Watch on YouTube: Just The Tip: Creality’s War on Waste - SparkX i8](https://www.youtube.com/watch?v=kENBPSV5o1E)
+
+YGK3D compares the Creality SparkX i8 with the Anycubic Kobra X using multicolour prints, then examines purge waste and visible colour bleed.
+
+Runtime: 11:48.
+
+## Build and payoff
+
+- [04:23](https://www.youtube.com/watch?v=kENBPSV5o1E&t=263s) The maker describes an infill scheme with separately adjustable densities for the skin and skeleton.
+- [07:51](https://www.youtube.com/watch?v=kENBPSV5o1E&t=471s) The printer comparison moves to the filament path: one design converges earlier, while the i8 carries separate paths to the nozzle tip.
+- [09:12](https://www.youtube.com/watch?v=kENBPSV5o1E&t=552s) A teddy-bear print gives the printers the same job. The reported Kobra X waste is 73 grams; the i8 prime tower weighs 24 grams.
+- [09:25](https://www.youtube.com/watch?v=kENBPSV5o1E&t=565s) The maker notes that the prints look similar side by side and then points out colour bleed in the Kobra X example on closer inspection.
+
+## Patterns
+
+- [Find the limit](/patterns/find-the-limit) at [09:12](https://www.youtube.com/watch?v=kENBPSV5o1E&t=552s): YGK3D uses the same teddy-bear model on both printers and checks waste and transition quality rather than comparing only specifications.
+
+## What to borrow
+
+Give each machine the same job and show the discarded material as well as the finished piece. Separate the waste result from what changes on the print.

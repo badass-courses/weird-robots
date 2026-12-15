@@ -1,0 +1,22 @@
+---
+title: "32. ANSWER THE COMMENTS ON CAMERA"
+found: "Nov 24, 2026"
+---
+
+<!-- pattern-confidence: answer-the-comments-on-camera -->
+
+**Context.** After [asking the audience mid-build](/patterns/ask-the-audience-mid-build), a maker can bring a suggestion into a later episode.
+
+❖
+
+**A viewer can hear that someone made a suggestion without seeing why it matters to the build.** Explaining an idea is also not the same as carrying it out.
+
+**Therefore:** Credit the comment, show where the suggestion applies, and explain what remains undecided. Only call it [Comments to build](/patterns/comments-to-build) if the suggestion also leads to a change the episode shows.
+
+❖
+
+## Evidence
+
+In Part 2 of the [Sea 2 Shed build](/channels/sea2shed/breakdown), the maker credits earlier comments and considers a threaded rod to resist column twist. The rod is not shown installed in the reviewed episodes.
+
+<!-- pattern-evidence: answer-the-comments-on-camera -->

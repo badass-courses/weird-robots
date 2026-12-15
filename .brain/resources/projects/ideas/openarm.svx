@@ -1,0 +1,33 @@
+---
+title: "OpenArm"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Enactic 7-DOF full-metal backdrivable humanoid bimanual arm ($6,500 bimanual) built for contact-rich physical AI."
+---
+
+Status: <span class="project-badge">Tier 4 · Flagship metal</span> · Shortlisted · Full metal (aluminum + stainless steel) · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/openarm-dark.svg" width="880" height="360"><img src="/ideas/blueprints/openarm.svg" alt="Two-panel schematic of Enactic OpenArm: Panel A standardized OpenArm Cell with dual 7-DOF full-metal QDD arms; Panel B 7-DOF kinematic redundancy letting the elbow swivel around obstacles while the hand stays locked." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Enactic OpenArm: Panel A standardized OpenArm Cell with dual 7-DOF full-metal QDD arms; Panel B 7-DOF kinematic redundancy letting the elbow swivel around obstacles while the hand stays locked.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/openarm.jpg" alt="Enactic OpenArm 7-DOF full-metal bimanual humanoid arm in OpenArm Cell" width="960" height="488" loading="lazy"><figcaption>OpenArm and standardized OpenArm Cell (photo: enactic/openarm)</figcaption></figure>
+
+<video-player provider="youtube" video-id="6ZLM6f8kF4Q" title="OpenArm 01 | Open-source humanoid arm for physical AI"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=6ZLM6f8kF4Q) · Enactic official launch video (1:22)
+
+A human-scale, backdrivable 7-DOF humanoid arm built from aluminum and stainless steel for contact-rich physical AI research, teleoperation, and repeatable data collection.
+
+- **Sources:** [enactic/openarm](https://github.com/enactic/openarm) (Apache-2.0, 3,727 stars, 405 forks, pushed Nov 25, 2026), [openarm.dev](https://openarm.dev), and [docs.openarm.dev](https://docs.openarm.dev).
+- **Cost & stack:** **$6,500 USD** for a complete bimanual system (available DIY or via certified manufacturers), pairing machined aluminum/stainless structure with compliant QDD brushless actuators and a standardized lighting/camera evaluation cell.
+- **Why it stands out:** True metal industrial-feel alternative to plastic LeRobot arms — built to survive real contact tasks without flex or stripped gears, with active backing and clean docs. Strong fit for [AI and hardware](/patterns/ai-and-hardware) and [a series arc with stakes](/patterns/series-arc).
+- **Tradeoffs:** Serious budget jump ($6.5K bimanual) and heavier mounting/safety discipline than desktop hobby arms.
+
+## Degrees of freedom and bench progression
+
+Seven revolute joints per arm (`14 DOF` bimanual) give kinematic redundancy — the elbow can swivel around obstacles while the hand stays locked on a contact task — and low-reduction QDD actuators let the arm feel contact forces directly without brittle gearboxes. Earn the metal jump by running bimanual contact tasks in sim first and proving single-arm QDD CAN control on [reBot-DevArm B601](/projects/ideas/rebot-devarm) before scaling to a full two-arm cell.
+
+## Graph connections
+
+- **Arm lineage:** The flagship all-metal destination beyond [PAROL6](/projects/parol6), [reBot-DevArm B601](/projects/ideas/rebot-devarm), and [Annin Robotics AR4](/projects/ideas/annin-ar4).
+- **Skill tree & actuators:** Connects to `can-qdd-foc` and `contact-manipulation` on [Skill tree](/skills) plus [Steppers vs. brushless FOC](/projects/parol6/steppers-vs-foc).

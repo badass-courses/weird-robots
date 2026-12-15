@@ -1,0 +1,26 @@
+---
+title: "Why a counterbalanced camera slider tipped: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/cinema-mechanics/breakdown) · [Watch on YouTube: My New Camera Slider is a Big Fail. But I’m Gonna Fix It!](https://www.youtube.com/watch?v=_MUWI4MPcqg)
+
+Cinema Mechanics builds a motorized camera slider and tilting base. The base does not balance as intended when tilted.
+
+Runtime: 22:13.
+
+## Build and payoff
+
+- [01:31](https://www.youtube.com/watch?v=_MUWI4MPcqg&t=91s) The maker explains why a camera at the end of a long rail calls for a counterweight.
+- [04:48](https://www.youtube.com/watch?v=_MUWI4MPcqg&t=288s) The carriage comes together around a brake box and bearing wheels.
+- [08:25](https://www.youtube.com/watch?v=_MUWI4MPcqg&t=505s) With the slider portion in place, Cinema Mechanics moves to the jib base.
+- [17:22](https://www.youtube.com/watch?v=_MUWI4MPcqg&t=1042s) The built mechanism tips once it moves away from level.
+- [20:26](https://www.youtube.com/watch?v=_MUWI4MPcqg&t=1226s) The maker compares the pivot with a traditional jib and proposes moving the counterweight vertically. The episode does not show that fix tested.
+
+## Patterns
+
+- [Test and verdict](/patterns/test-and-verdict) at [17:22](https://www.youtube.com/watch?v=_MUWI4MPcqg&t=1042s): The tilt trial answers the balance question in the negative. The maker leaves the correction as a proposal rather than claiming a successful retry.
+
+## What to borrow
+
+Separate the trial, the diagnosis and the untested fix. A negative result stays useful when the viewer can tell which part is still a proposal.

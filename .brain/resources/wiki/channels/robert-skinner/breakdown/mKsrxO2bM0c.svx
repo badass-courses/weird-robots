@@ -1,0 +1,24 @@
+---
+title: "Kinetic lamp: video breakdown"
+found: "Nov 25, 2026"
+---
+
+[Channel breakdown](/channels/robert-skinner/breakdown) · [Watch the video](https://www.youtube.com/watch?v=mKsrxO2bM0c)
+
+The builder makes a moving lamp with linked illuminated segments and a base that moves one of the mount points.
+
+## Build and payoff
+
+- [01:55](https://www.youtube.com/watch?v=mKsrxO2bM0c&t=115s) Skinner sketches out plywood linkages and then considers acrylic for more illuminated surfaces. The early plywood idea is not the final enclosure.
+- [09:32](https://www.youtube.com/watch?v=mKsrxO2bM0c&t=572s) The maker adds a second half to the heat-bending mold and compares the result with the first version.
+- [10:26](https://www.youtube.com/watch?v=mKsrxO2bM0c&t=626s) With the curved housing done, Skinner describes how the light will fit inside.
+- [13:49](https://www.youtube.com/watch?v=mKsrxO2bM0c&t=829s) The maker tries to solder much of the lighting before closing it inside the housing because access is limited.
+- [15:41](https://www.youtube.com/watch?v=mKsrxO2bM0c&t=941s) Skinner cuts a bottom panel for the base, where one mount slides and the other stays fixed.
+
+## Patterns
+
+The acrylic comparison is a [second pass](/patterns/second-pass): the builder changes the mold and shows what the change does to the result.
+
+## What to borrow
+
+Show the earlier part beside the new one. The visible comparison gives the second attempt a reason to be in the edit.

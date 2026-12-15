@@ -1,0 +1,24 @@
+---
+title: "Putting a robot-loaded machining cell in a showroom"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/donniehinske/breakdown) · [Watch the video](https://www.youtube.com/watch?v=xsHUk_aSL54)
+
+Donnie Hinske walks through a showroom machining setup that uses a robot to load parts. The video follows the machine and loader rather than the room conversion itself.
+
+## Build and payoff
+
+- [00:52](https://www.youtube.com/watch?v=xsHUk_aSL54&t=52s) Hinske explains why the team wrote its own probing cycle.
+- [01:18](https://www.youtube.com/watch?v=xsHUk_aSL54&t=78s) Hinske shows the probe touching opposite sides and explains how the cycle uses those readings to work out the part angle.
+- [04:04](https://www.youtube.com/watch?v=xsHUk_aSL54&t=244s) Hinske introduces the separate robot-loading unit beside the machine.
+- [05:03](https://www.youtube.com/watch?v=xsHUk_aSL54&t=303s) Hinske shows how the loader fixture adjusts for parts of different diameters.
+- [06:27](https://www.youtube.com/watch?v=xsHUk_aSL54&t=387s) Hinske describes the machine signal that tells the robot to load.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise) ([04:04](https://www.youtube.com/watch?v=xsHUk_aSL54&t=244s)). The title frames the showroom conversion as a specific job. The walkthrough shows the compact robot-loading unit the shop uses to run parts there.
+
+## What to borrow
+
+Follow one part across the boundary between the loader and the machine. Show the adjustment a person makes and the signal that takes over from there.

@@ -1,0 +1,24 @@
+---
+title: "Converting a remote-control mower to follow waypoints"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/jakkuh-t/breakdown) · [Watch the video](https://www.youtube.com/watch?v=vGg9lFf3mJU)
+
+jakkuh takes a remote-control mower bought at auction and tries to make it follow a route from a laptop. The title credits Claude; the video shows the mower, control software and field tests.
+
+## Build and payoff
+
+- [01:30](https://www.youtube.com/watch?v=vGg9lFf3mJU&t=90s) The camera shows the mower that will be converted.
+- [07:11](https://www.youtube.com/watch?v=vGg9lFf3mJU&t=431s) The maker starts the control-system tour at the mower's ignition.
+- [20:22](https://www.youtube.com/watch?v=vGg9lFf3mJU&t=1222s) During a test, the maker points out that steering input stays in a dead zone.
+- [22:47](https://www.youtube.com/watch?v=vGg9lFf3mJU&t=1367s) The maker introduces a replacement for the earlier control interface, then starts another test.
+- [25:10](https://www.youtube.com/watch?v=vGg9lFf3mJU&t=1510s) The edit shows the planned route alongside the mower's field run and the on-board view.
+
+## Patterns
+
+[Learning in public](/patterns/learning-in-public) ([20:22](https://www.youtube.com/watch?v=vGg9lFf3mJU&t=1222s)). The maker keeps the turning problem in the test sequence and explains the steering dead zone before the later field run.
+
+## What to borrow
+
+Cut between the plan on the screen and what the machine does on the ground. Show the mismatch as well as the run that follows the route.

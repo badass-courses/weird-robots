@@ -1,0 +1,145 @@
+---
+title: "M2. One joint end to end: the wrist and joint 6"
+---
+
+**What you'll build:** Print, assemble and wire the wrist, joint 6. Prove its homing sensor triggers, then jog joint 6 to a commanded angle and measure it.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/parol6/napkin-parol6-m2-dark.webp"><img src="/parol6/napkin-parol6-m2-light.webp" alt="Exploded wrist with a 20 mm NEMA 17 motor, 10:1 planetary gearbox, AXK3552 thrust bearing and shaft coupler. An M3×14 screw projects from the coupler beside the sensor." width="1536" height="1024" loading="lazy"></picture><figcaption>Watch the screw pass the sensor once per wrist turn. At the selected microstep setting, that takes 64,000 microsteps.</figcaption></figure>
+
+## Why the wrist first
+
+The official building instructions say the robot "needs to be built from wrist to the base. … Any other order will not work", because every wire passes down through the robot ([building instructions](https://docs.source-robotics.com/PAROL-docs/1.1/assets/pdf/PAROL6_building_instructions.pdf#page=7), page 7). The wrist is the first official assembly (pages 20 to 23). So M2 is also the real first step of [M3](/projects/parol6/m3-whole-arm), and nothing gets torn down afterwards.
+
+> [!NOTE] Single-joint homing limit
+> Stock firmware homes all six joints in one sequence ([Homing](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/homing/)), so a single joint cannot finish homing. M2 proves a sensor trigger plus a jogged move, and homing stays in M3.
+
+## Parts
+
+From the [building instructions](https://docs.source-robotics.com/PAROL-docs/1.1/assets/pdf/PAROL6_building_instructions.pdf), pages 21 to 23 and 97 to 98:
+
+- The printed wrist part.
+- The EG 10:1 planetary gearbox (compact 10-to-1 speed reducer), Stepper 1 (the 20 mm, 16 N·cm motor; [Drives, ratios and resolution](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)), and Sensor 1, the joint 6 inductive sensor (non-contact metal sensor).
+- Bearing 1, the AXK3552 thrust bearing (a flat roller washer that carries pushing loads along the shaft; page 22).
+- Screws: 3 × M4 10 mm, 4 × M3 8 mm, and two separate **M3 × 14 mm** screws with different jobs — keep them distinct:
+  - the **sensor-clamp screw** (`M3×14` plus an M3 nut) clamps the inductive sensor body in the wrist housing if it sits loose (page 22);
+  - the **homing screw** (`M3×14`) threads into the shaft coupler on the gripper holder and sweeps past the inductive sensor face once per turn to trigger homing (pages 97 and 98).
+- The gearbox's coupler uses its own set screws (page 21), and the shaft coupler sits on the gripper holder (pages 97 and 98).
+- An ST-Link USB programmer dongle (flashes firmware onto the board's STM32 chip) and the PAROL6 programming adapter ([Firmware](https://docs.source-robotics.com/PAROL-docs/1.1/board/08-firmware/)).
+
+[Print timelapses](/projects/parol6/timelapses): [Plate 0: wrist and E-stop box](/projects/parol6/timelapses#timelapse-plate0-wrist-estop).
+
+## Concepts
+
+- **Planetary gearbox ratio and step math.** At 32 microsteps per full step through the 10:1 gearbox, joint 6 has 64,000 microsteps per joint turn, so one microstep is 0.00563° ([Drives, ratios and resolution](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)).
+- **Backlash.** The EG series has 15 to 20 arc-minutes (about a quarter to a third of a degree of free play); the cheaper MG series has more ([Drives, ratios and resolution](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)).
+
+> [!NOTE] In plain English: Why bolt a 10:1 planetary gearbox onto the motor?
+> A bare NEMA 17 motor is too weak to swing a loaded wrist and too coarse to hold fine angles. A 10:1 planetary gearbox makes the motor spin ten full turns for one turn of the wrist — multiplying torque roughly tenfold and shrinking each microstep down to `0.0056°` (64,000 microsteps per revolution), at the cost of a hair of gear play (backlash, `~0.3°`).
+
+- **How an inductive sensor sees a steel screw head.** Joints 1, 4 and 6 home with inductive sensors triggered by small screws ([building instructions](https://docs.source-robotics.com/PAROL-docs/1.1/assets/pdf/PAROL6_building_instructions.pdf#page=23), page 23).
+
+> [!TIP] Why this matters: Contactless inductive homing
+> Instead of a clicky mechanical switch that wears out or snags a spinning wrist, joint 6 uses an inductive sensor — a tiny magnetic coil that triggers whenever a steel M3 screw head sweeps a few millimeters past it. One blip per turn gives the open-loop stepper a repeatable zero mark without anything physically colliding.
+- **Couplers, set screws and blue threadlocker** ([Couplers and threadlocker](https://docs.source-robotics.com/PAROL-docs/1.1/07-maintenance/couplers/)).
+- **Why PETG.** The parts around the motors reach 60 to 70 °C in long use, which PLA does not survive ([Printing](https://docs.source-robotics.com/PAROL-docs/1.1/build/printing/)).
+
+## How-to
+
+- [Building instructions](https://docs.source-robotics.com/PAROL-docs/1.1/assets/pdf/PAROL6_building_instructions.pdf#page=20), pages 20 to 23 and 97 to 98.
+- The official [wrist and forearm assembly video](https://youtu.be/eCXA4BP3y8M), 0:00 to 1:59. Its on-screen note at about 0:20 says to attach the stepper shaft to the gearbox coupler on both sides.
+
+> [!DANGER] Test firmware spins continuously with no limits and no E-stop stop
+> Before running the motor inside the assembled wrist on the shipped **test firmware**, remember [M1](/projects/parol6/m1-bench-it): the test firmware spins every connected motor at 1,000 steps/s on boot with **no joint limits**, and it **only reports the E-stop** without stopping motion. Keep fingers and leads clear of the coupler, and keep your hand on the switched **mains strip** as your real stop ([The test firmware](https://docs.source-robotics.com/PAROL-docs/1.1/board/09-test-firmware/)).
+
+Follow the sensor-test and firmware-flash sequence in this exact order:
+
+1. **Test the homing sensor on the shipped test firmware first.** Confirm `#LIMIT` reports the joint 6 inductive sensor as the `M3×14` homing screw passes it, then cut power at the switched mains strip.
+2. **Disconnect `24 V` power** completely before touching the programmer (mains strip off and `GX16`/`XT30` unplugged).
+3. **Flash the main firmware** with the ST-Link and PAROL6 programming adapter ([Firmware](https://docs.source-robotics.com/PAROL-docs/1.1/board/08-firmware/); [setup and calibration video, from 0:31](https://youtu.be/rv8zt6-3rvo?t=31)).
+4. **Disconnect the ST-Link, then reconnect `24 V` and USB** (mate `GX16`/`XT30` with the mains strip still off, plug USB into the PC, and turn the switched mains strip back on) before starting the commander or Python API to jog joint 6.
+
+After flashing the main firmware:
+
+- **Direction check and fix:** jog joint 6 and compare against the official figure ([Firmware and first run](https://docs.source-robotics.com/PAROL-docs/1.1/build/firmware-and-first-run/), section 4; [setup and calibration video, from 3:21](https://youtu.be/rv8zt6-3rvo?t=201)). If it turns the wrong way, do not rewire the motor — open `PAROL6 control board main software/src/motor_init.cpp`, find `Init_Joint_6` (or `Init_Joint_N` for any joint), flip `Joint__->direction_reversed` between `0` and `1`, and re-flash the main firmware ([Firmware parameters](https://docs.source-robotics.com/PAROL-docs/1.1/reference/firmware-parameters/)).
+- [Jogging](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/jogging/).
+
+## Practice
+
+- The print fit check: test the bearing seat, and ream it if tight ([Printing](https://docs.source-robotics.com/PAROL-docs/1.1/build/printing/)).
+- Set screws and threadlocker.
+- Adjusting the sensor gap against the homing screw.
+- Extending the motor and sensor leads with heat shrink.
+
+## Done check
+
+1. Joint 6 turns smoothly by hand through the gearbox, with no clicks.
+2. The test firmware's `#LIMIT` reports the joint 6 sensor as the homing screw passes it. The motor turns freely on the test firmware, so keep fingers clear ([The test firmware](https://docs.source-robotics.com/PAROL-docs/1.1/board/09-test-firmware/)).
+3. On the main firmware, a jog (manual live nudge) of +30° from the PAROL6 Commander desktop app or Python API measures 30° on a printed protractor. The API refuses planned moves while the robot is not homed, so this must be a jog.
+4. The direction matches the official figure, or gets fixed by flipping `Joint__->direction_reversed` (`0` ↔ `1`) inside `Init_Joint_6` in `PAROL6 control board main software/src/motor_init.cpp` and re-flashing.
+
+## Risks to settle before the bench check
+
+- The main firmware may not compile on the current PlatformIO STM32 toolchain. See [pull request 19](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm/pull/19).
+- **needs\_source:** whether the commander finds a serial port on macOS. Our untested reading of its sender is that it builds port names for Windows and Linux only. The fallback is the [Python API](https://docs.source-robotics.com/PAROL-docs/1.1/programming/02-python-api/).
+
+## Terms
+
+- **ST-Link**: the STMicroelectronics programmer that uploads firmware to the board, through the PAROL6 programming adapter or the four named header pins only ([Firmware](https://docs.source-robotics.com/PAROL-docs/1.1/board/08-firmware/)).
+- **planetary gearbox**: a compact gearbox on the motor. PAROL6 uses the EG precision series, 20 to 1 on joints 2 and 3 and 10 to 1 on joint 6 ([Drives, ratios and resolution](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)).
+- **transmission ratio**: motor turns per joint turn. Joint 6's gearbox is 10 to 1, so one motor turn of 6,400 microsteps moves the joint 36° ([Drives, ratios and resolution](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)).
+- **backlash**: the play in a drive before the output moves. The EG gearboxes have 15 to 20 arc-minutes of it ([Drives, ratios and resolution](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)).
+- **PETG**: the print material for the parts. It softens around 80 °C, where PLA fails near the warm motors ([Printing](https://docs.source-robotics.com/PAROL-docs/1.1/build/printing/)).
+- **threadlocker**: an adhesive for screw threads. Blue goes on every metal-to-metal screw and on all set screws ([Mechanical assembly](https://docs.source-robotics.com/PAROL-docs/1.1/build/mechanical-assembly/)).
+- **inductive sensor**: the contactless sensor that homes joints 1, 4 and 6, wired brown to 24 V, blue to GND and black to a LIMIT terminal ([Electronics and wiring](https://docs.source-robotics.com/PAROL-docs/1.1/build/electronics-and-wiring/)).
+- **set screw**: a headless screw that clamps a coupler to a shaft. The gearbox's coupler takes two ([building instructions](https://docs.source-robotics.com/PAROL-docs/1.1/assets/pdf/PAROL6_building_instructions.pdf#page=21), page 21).
+
+## Video
+
+[The M2 video](/projects/parol6/video-m2) is planned.
+
+## Sources
+
+1. [PAROL6 building instructions](https://docs.source-robotics.com/PAROL-docs/1.1/assets/pdf/PAROL6_building_instructions.pdf)
+   Source Robotics. The wrist-to-base build order on page 7, the wrist on pages 20 to 23, and the J6 homing screw on pages 97 and 98. Accessed 2026-11-07.
+
+2. [Drives, ratios and resolution, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)
+   Source Robotics. The joint 6 motor and gearbox, 64,000 steps per joint turn, and EG gearbox backlash. Accessed 2026-11-07.
+
+3. [Printing, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/build/printing/)
+   Source Robotics. Why PETG, and fitting bearing seats. Accessed 2026-11-07.
+
+4. [Firmware, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/board/08-firmware/)
+   Source Robotics. Uploading the main firmware with an ST-Link and the programming adapter, 24 V disconnected. Accessed 2026-11-07.
+
+5. [Firmware and first run, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/build/firmware-and-first-run/)
+   Source Robotics. Jogging and fixing a joint that turns the wrong way. Accessed 2026-11-07.
+
+6. [Electronics and wiring, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/build/electronics-and-wiring/)
+   Source Robotics. Inductive sensors on joints 1, 4 and 6 and their wiring. Accessed 2026-11-07.
+
+7. [Jogging, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/jogging/)
+   Source Robotics. Joint jog in the commander. Accessed 2026-11-07.
+
+8. [Couplers and threadlocker, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/07-maintenance/couplers/)
+   Source Robotics. Set screws, and blue threadlocker on every metal-to-metal screw. Accessed 2026-11-07.
+
+9. [Mechanical assembly, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/build/mechanical-assembly/)
+   Source Robotics. Threadlocker on metal-to-metal screws and all set screws. Accessed 2026-11-07.
+
+10. [Homing, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/homing/)
+    Source Robotics. Homing is one sequence over all six joints. Accessed 2026-11-07.
+
+11. [The test firmware, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/board/09-test-firmware/)
+    Source Robotics. The motors turn as soon as the test firmware starts. Accessed 2026-11-07.
+
+12. [PAROL6 Robot arm Wrist and Forearm assembly](https://youtu.be/eCXA4BP3y8M)
+    Source Robotics on YouTube. The wrist assembly, from 0:00 to 1:59. Accessed 2026-11-07.
+
+13. [PAROL6 setup and calibration](https://youtu.be/rv8zt6-3rvo)
+    Source Robotics on YouTube. Firmware upload at 0:31 and the direction check at 3:21. Accessed 2026-11-07.
+
+14. [PAROL6-Desktop-robot-arm pull request 19](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm/pull/19)
+    Source Robotics on GitHub. The main firmware and the current PlatformIO STM32 toolchain. Accessed 2026-11-07.
+
+15. [Firmware parameters, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/reference/firmware-parameters/)
+    Source Robotics. Per-joint firmware parameters in `motor_init.cpp` (`Init_Joint_N` and `direction_reversed`). Accessed 2026-11-28.

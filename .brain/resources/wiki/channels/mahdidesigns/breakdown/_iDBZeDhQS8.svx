@@ -1,0 +1,26 @@
+---
+title: "Surfacing a Model Y in SolidWorks: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/mahdidesigns/breakdown) · [Tesla Model Y Refresh - SolidWorks Advanced CAD](https://www.youtube.com/watch?v=_iDBZeDhQS8)
+
+Mahdi Designs models the exterior of the refreshed Tesla Model Y in SolidWorks and reviews the continuity of the resulting surfaces.
+
+Published Aug 12, 2025 · 1:00:53 · 2,383 views (YouTube, Nov 27, 2026).
+
+## Build and payoff
+
+- [02:05](https://www.youtube.com/watch?v=_iDBZeDhQS8&t=125s) The maker explains how to read zebra stripes across a join between surfaces.
+- [07:56](https://www.youtube.com/watch?v=_iDBZeDhQS8&t=476s) The maker works on one half of the car so the main shape can be mirrored for symmetry.
+- [12:46](https://www.youtube.com/watch?v=_iDBZeDhQS8&t=766s) The maker shows a reference image used to judge the modeled shape.
+- [27:36](https://www.youtube.com/watch?v=_iDBZeDhQS8&t=1656s) A wobble in the stripes motivates a closer look at the surface rather than accepting the shape at first glance.
+- [38:58](https://www.youtube.com/watch?v=_iDBZeDhQS8&t=2338s) The maker knits the main surfaces together and checks the assembled shape with zebra stripes.
+
+## Patterns
+
+[Explain the principle before the part](/patterns/explain-the-principle). At [02:05](https://www.youtube.com/watch?v=_iDBZeDhQS8&t=125s) the stripes introduce a rule for reading a join. The later check at [27:36](https://www.youtube.com/watch?v=_iDBZeDhQS8&t=1656s) gives that rule a visible problem to diagnose.
+
+## What to borrow
+
+Leave the surface diagnostic on during a correction so the viewer can compare the defect with the surrounding geometry.

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Prototype Cardboard & CAD"
+  short_description: "Generate and validate 1:1 monochrome US Letter (8.5×11) / A4 cardboard sheets and SolidCraft parametric CAD with honest bench reporting."
+policy:
+  allow_implicit_invocation: false

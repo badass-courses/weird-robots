@@ -1,0 +1,82 @@
+---
+title: "Side quest: Linkages, tendons, and transmission"
+---
+
+Status: <span class="project-badge">Optional side quest</span> · Skippable · Nothing in Class 1 or Class 2 depends on this
+
+Back to the bench: [Animatronic eyeball](/projects/eyeball) · [1.1 Four-bar linkage](/projects/eyeball/four-bar-linkage)
+
+## How you carry motion to the ball sets the whole head
+
+Picking a motor is only half the problem. How you transmit torque from that motor shaft to a `Ø30 mm` eyeball sets the front width of the eye, how much dead play shows up on reversals, and whether two eyes even fit inside a realistic face.
+
+Judge every transmission against the exact same eyeball contract:
+
+- Steer `±35°` yaw and `±20°` pitch with crisp `300–500°/s` [saccades](/glossary/saccade).
+- Keep the front clear for curved eyelids riding around a [concentric pivot](/glossary/concentric-pivot).
+- Pack two eyes side-by-side at `63 mm` adult human [IPD](/glossary/ipd).
+- Minimize joint [backlash](/glossary/backlash) so the gaze locks dead still between jumps.
+
+## The ripple matrix
+
+| Transmission | Front width (per eye) | Typical backlash | Efficiency | Packaging win | Biggest failure mode | Skill-tree unlocks |
+| --- | --- | --- | --- | --- | --- | --- |
+| **1. 4-bar rear pushrods (Main Quest)** | `~34–38 mm` | `1–3°` (bent wire) / `<0.5°` (ball-links) | `~90–95%` | Front stays clear for lids & `63 mm` IPD | Shallow transmission angle or toggle lockup | `gearboxes-mechanisms`, `kinematics-frames` |
+| **2. Nested Cardan gimbals** | `~44–52 mm` | Low (bearing shafts) | `~92–97%` | Clean decoupled yaw/pitch math | Side rings swallow lid space and exceed `63 mm` IPD | `kinematics-frames` |
+| **3. Remote Bowden / cable tendons** | `~32–36 mm` (motors in torso) | Very low (when tensioned) | `50–80%` (bend loss) | Featherweight, cool skull; zero head motors | Cable stretch, capstan bend drag, slack loss | `gearboxes-mechanisms` |
+| **4. Timing belts (`GT2`)** | `~36–44 mm` | Very low (`<0.2°`) | `~95%` | Quiet, clean `2:1–4:1` reduction | Belt width & idler tensioning in tight skulls | `gearboxes-mechanisms` |
+| **5. Spur & planetary gears** | `~38–50 mm` | `0.5–3°` (printed) / `<0.3°` (metal) | `80–95%` | Compact in-line torque boost (`3:1–10:1`) | Gear whine and tooth-clearance reversal clunk | `gearboxes-mechanisms`, `cnc-aluminum` |
+| **6. Cycloidal reducers** | `~45–65 mm` (too large here) | Near-zero (`<0.1°`) | `75–88%` | Huge ratio (`11:1–50:1`) + impact survival | Heavy/bulky for `12 g` eyes; built for arms/legs | `gearboxes-mechanisms`, `cnc-aluminum` |
+
+## Six ways to drive an eyeball (and larger robot joints)
+
+### 1. Four-bar rear pushrods (Main Quest pick)
+
+Mounting servos behind the skull and steering the eyeball with a thin rear [pushrod](/glossary/pushrod) is why Class 1 starts with four flat cardboard strips and a straw.
+
+**Where it wins:** Keeps the front envelope narrow (`~34–38 mm`), leaves uninterrupted room for concentric eyelids, and lets two eyes sit cleanly at `63 mm` IPD. Swapping bent paperclip ends for `M2` ball-links drops linkage play below `0.5°`.
+
+**Where it breaks:** Shortening the rear [tiller](/glossary/tiller) for extra speed drives up rod force and shrinks the [transmission angle](/glossary/transmission-angle). Push past the geometry limit and the rod collides with the ball or locks solid.
+
+### 2. Nested Cardan gimbals
+
+Two concentric rings — an outer yaw fork holding an inner pitch ring — give pure orthogonal rotation with stiff bearing axes.
+
+**Where it wins:** Clean decoupled kinematics (yaw never couples into pitch) and rock-solid stiffness for open camera gimbals or single-eye test rigs without eyelids.
+
+**Where it breaks:** Two nested rings plus `1.0 mm` radial gaps add `12–20 mm` to the eyeball's diameter right around the sides. That eats the exact shell space curved eyelids need and blows past `63 mm` dual-eye spacing.
+
+### 3. Remote Bowden and cable tendons (motors out of the head)
+
+Route `0.4–0.6 mm` braided UHMWPE (Dyneema) fishing line through `1.0 mm` ID PTFE Bowden liners from servos sitting down in the torso up through the neck to pulleys on the eyeball.
+
+**Where it wins:** Removes actuator bulk, weight, and heat from the skull completely. Essential for life-size `24 mm` puppets, tight animatronic faces, and dexterous robot fingers (like Aero Hand Open).
+
+**Where it breaks:** Friction climbs exponentially with every curve in the neck, slack kills bidirectional accuracy, and every tendon pair needs a clean tensioning screw so lines stay taut after break-in.
+
+### 4. Timing belts, spur, planetary, and cycloidal gears
+
+Rotary transmissions shine once you need torque multiplication or continuous `360°` travel beyond an eyeball's `±35°` arc:
+
+- **Timing belts (`GT2`):** Quiet, `~95%` efficient, and `<0.2°` backlash when tensioned. Great for shifting a heavy motor back from a robot wrist or elbow, though `6 mm` belt widths and pulley flanges crowd a `63 mm` dual-eye nose bridge.
+- **Spur and planetary gears:** Pack `3:1–10:1` torque into a compact coaxial cylinder (already stacked inside every `MG90S`). Printed gears add `0.5–3°` of reversal play and audible whine.
+- **Cycloidal reducers:** Replace meshing teeth with rolling eccentric lobes for `<0.1°` backlash and `11:1–50:1` ratios that shrug off impacts. Complete overkill for a `12 g` eyeball, yet a go-to transmission when you build robot arms and quadruped legs.
+
+## Five mechanical limits you feel on the bench
+
+1. **Backlash stacks linearly:** Every loose pin bore, bent wire loop, and gear mesh adds dead travel whenever direction reverses. Just `0.2 mm` of play on a `15 mm` tiller equals `~0.8°` of eye wobble per joint — which is why upgrading one bent-wire pushrod to `M2` ball-links in [2.3 Fix one real flaw](/projects/eyeball/fix-one-flaw) transforms how crisp the eye feels.
+2. **Transmission angle (`μ`):** The angle between your pushrod and the driven arm. At `90°`, 100% of rod force rotates the ball. Once `μ` drops below `40–45°`, most of your servo torque slams sideways into the pivot bearing instead of turning the eye. The `30–54–30` [parallelogram linkage](/glossary/parallelogram-linkage) in [1.2 Hand-driven eye](/projects/eyeball/hand-driven-eye) keeps `μ ≥ 55°` across `±35°`.
+3. **[Dead point](/glossary/dead-point) lockup:** When crank and coupler pull dead straight (`μ = 0°` or `180°`), force passes straight through the pivot and the joint locks. That is the exact hard stop you felt swapping in the `65 mm` crank in [1.1 Four-bar linkage](/projects/eyeball/four-bar-linkage) to break the [Grashof condition](/glossary/grashof-condition). Always keep servo limits clear of toggle angles.
+4. **Tendon stretch and capstan friction:** Braided UHMWPE stretches `<1%` under load (skip stretchy `15–20%` nylon monofilament), yet sheath friction follows the capstan law (`T_out = T_in · e^(−μ_f · θ)`). A `180°` bend at `μ_f = 0.15` eats `~38%` of your input force before the eye moves. Keep liner bends wide (`R ≥ 25 mm`), use PTFE liners, and build in turnbuckle or screw tensioners.
+5. **`63 mm` IPD packaging:** Two `Ø30 mm` eyeballs wrapped in `1.6 mm` eyelids across a `0.8 mm` gap span `~35 mm` each. At `63 mm` center-to-center spacing, only `~28 mm` sits clear between the two outer eyelid shells — leaving zero room for nested gimbal rings or side-mounted servos. Push actuators behind the skull (`-Y`) or remote-drive them down the neck.
+
+## How this connects to the skill tree
+
+Rear four-bar pushrods carry you cleanly through every single-eye and dual-eye class on this site. When you move from eyeballs to multi-joint arms, grippers, and tendon hands, these exact trade-offs feed two core nodes on the [skill tree](/skills):
+
+- `gearboxes-mechanisms` — measuring backlash, re-tensioning tendons and belts, and sizing planetary or cycloidal reducers.
+- `kinematics-frames` — mapping linkage angles, joint limits, and forward/inverse kinematics across multi-axis mechanisms.
+
+---
+
+**Back to Main Quest →** [Animatronic eyeball](/projects/eyeball) · [1.1 Four-bar linkage](/projects/eyeball/four-bar-linkage)

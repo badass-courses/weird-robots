@@ -1,0 +1,26 @@
+---
+title: "Machining a robot elbow: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/cinema-mechanics/breakdown) · [Watch on YouTube: Making a Robot Elbow in my Sleep](https://www.youtube.com/watch?v=YKL37H-aANM)
+
+Cinema Mechanics makes the parts for a robot arm’s elbow and ends on the fit of the assembly, not a demonstration of powered joints.
+
+Runtime: 30:30.
+
+## Build and payoff
+
+- [00:33](https://www.youtube.com/watch?v=YKL37H-aANM&t=33s) The maker identifies the elbow assembly and the joints it contains.
+- [02:03](https://www.youtube.com/watch?v=YKL37H-aANM&t=123s) A center between the punch mark and the tailstock helps dial the workpiece in.
+- [04:12](https://www.youtube.com/watch?v=YKL37H-aANM&t=252s) The machine uses the tool setter to measure offsets so the Z origin can stay the same through tool changes.
+- [21:02](https://www.youtube.com/watch?v=YKL37H-aANM&t=1262s) Cinema Mechanics machines the outside first to leave a flat surface to hold the part for the second setup.
+- [29:53](https://www.youtube.com/watch?v=YKL37H-aANM&t=1793s) Cinema Mechanics assembles the parts and reports that they fit together.
+
+## Patterns
+
+- [Constraint at the cut](/patterns/constraint-at-the-cut) at [21:02](https://www.youtube.com/watch?v=YKL37H-aANM&t=1262s): The maker machines the outside face first because cutting the pockets first would remove surface area needed for workholding.
+
+## What to borrow
+
+Give the viewer a specific fit to watch for at assembly. That makes a quiet mechanical payoff as clear as a powered test.

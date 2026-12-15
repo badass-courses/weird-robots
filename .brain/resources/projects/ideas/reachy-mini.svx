@@ -1,0 +1,32 @@
+---
+title: "Reachy Mini"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Pollen Robotics expressive desktop AI robot — zero-hardware MuJoCo simulation plus CM4 Wireless and USB Lite kits."
+---
+
+Status: <span class="project-badge">Tier 1 · Plug-in / sim</span> · Evaluating · Kit / sim · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/reachy-mini-dark.svg" width="880" height="360"><img src="/ideas/blueprints/reachy-mini.svg" alt="Two-panel schematic of Pollen Robotics Reachy Mini: Panel A expressive head, twin antennas, camera eyes, and Stewart-style posture neck; Panel B zero-hardware MuJoCo simulation sharing one Python SDK with CM4 hardware." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Pollen Robotics Reachy Mini: Panel A expressive head, twin antennas, camera eyes, and Stewart-style posture neck; Panel B zero-hardware MuJoCo simulation sharing one Python SDK with CM4 hardware.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/reachy-mini.jpg" alt="Pollen Robotics Reachy Mini desktop robot" width="960" height="540" loading="lazy"><figcaption>Reachy Mini (photo: Pollen Robotics)</figcaption></figure>
+
+<video-player provider="youtube" video-id="cMcVAcLF9BM" title="Reachy Mini is working with you now."></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=cMcVAcLF9BM) · Pollen Robotics demo (2:39)
+
+An open-source, expressive desktop robot by Pollen Robotics built for AI builders, shipping in Wireless (Raspberry Pi CM4 + battery + Wi-Fi), USB Lite, and zero-hardware MuJoCo simulation modes.
+
+- **Sources:** [pollen-robotics/reachy_mini](https://github.com/pollen-robotics/reachy_mini) (Apache-2.0, 1,691 stars, 357 forks, active Nov 26, 2026) and [Reachy Mini docs](https://huggingface.co/docs/reachy_mini/).
+- **Why it ranks #1 on achievability:** Lowest hardware friction on the board — you can install the SDK and test interactive agent apps in MuJoCo on day one without printing a single part, then drop onto physical hardware when ready. Compare the character-robot appeal of [Will Cogley](/channels/willcogley).
+- **Tradeoffs:** More of a software/agent-app platform than a raw scratch fabrication build (less workshop machining/printing story than [PAROL6](/projects/parol6), Mochi, or Open Duck Mini).
+
+## Degrees of freedom and bench progression
+
+Before buying hardware, start in the zero-hardware MuJoCo simulation to test expressive head, antenna, and audio-vision agent loops. Map how expressive character motion relies on snappy timing rather than heavy torque — the same lesson behind [saccades](/glossary/saccade) in [Animatronic eyeball](/projects/eyeball) — then drop the exact same Python SDK onto physical hardware.
+
+## Graph connections
+
+- **Character-bot siblings:** Pair with [Open Duck Mini v2](/projects/ideas/open-duck-mini) for sim-to-real bipedal character motion, or build a desktop mechanism from scratch in [Animatronic eyeball](/projects/eyeball).
+- **Skill tree & makers:** Connects to [Skill tree](/skills) (`sim-agent-loops`) and character-robotics craft from [Will Cogley](/channels/willcogley).

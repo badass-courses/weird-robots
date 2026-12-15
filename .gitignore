@@ -1,0 +1,48 @@
+node_modules/
+.pnpm-store/
+dist/
+.turbo/
+coverage/
+.rat/
+**/.alchemy/
+.pi/notes-bridge/
+# pi-notes regenerates this default on startup; canonical Brain procedures
+# live in .pi/APPEND_SYSTEM.md
+BRAIN.md
+
+# Local source mirrors
+.agent_sources/github.com/
+.agent-sources/
+
+.pi-subagents/
+*.log
+.DS_Store
+
+# Local credentials
+.env
+.env.local
+.env.*.local
+
+# Muster packet reports and notes in worker clones
+.pi/muster/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Local CAD & diagram scratch exports (publish verified artifacts explicitly into apps/web/public/)
+cad/**/out/
+tools/glossary-diagrams/out/
+
+# Public source only. Personal project notes stay in a separate, private workspace.
+.brain/*
+!.brain/data/
+!.brain/resources/
+.brain/resources/*
+!.brain/resources/wiki/
+!.brain/resources/projects/
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.wrangler/

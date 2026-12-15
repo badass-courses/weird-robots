@@ -1,0 +1,378 @@
+{
+  "commands": [
+    {
+      "command": "parameters.change",
+      "params": { "name": "eye_od", "expression": "30 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "eye_wall", "expression": "2.0 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "lid_gap", "expression": "0.8 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "lid_thick", "expression": "1.6 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "lid_inter_gap", "expression": "0.4 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "iris_d", "expression": "14 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "pivot_d", "expression": "2.4 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "ear_d", "expression": "7.0 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "ring_gap", "expression": "0.8 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "ring_thick", "expression": "2.5 mm" }
+    },
+
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od",
+        "body_name": "Eyeball_Sclera"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od - 2 * eye_wall",
+        "body_name": "Inner_Void"
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, 18.6, 0],
+        "length": 30,
+        "width": 16,
+        "height": 30,
+        "operation": "cut",
+        "targets": ["Inner_Void"]
+      }
+    },
+    {
+      "command": "solid.combine",
+      "params": {
+        "target": "Eyeball_Sclera",
+        "tools": ["Inner_Void"],
+        "operation": "cut"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0, 12.2, 0],
+        "axis": "Y",
+        "diameter": "iris_d",
+        "height": "6 mm",
+        "operation": "cut",
+        "targets": ["Eyeball_Sclera"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0, "-eye_od / 2 - 2 mm", 0],
+        "axis": "Y",
+        "diameter": "12 mm",
+        "height": "8 mm",
+        "operation": "cut",
+        "targets": ["Eyeball_Sclera"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": ["-eye_od / 2 - 2 mm", 0, 0],
+        "axis": "X",
+        "diameter": "pivot_d",
+        "height": "eye_od + 4 mm",
+        "operation": "cut",
+        "targets": ["Eyeball_Sclera"]
+      }
+    },
+
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0, 12.25, 0],
+        "axis": "Y",
+        "diameter": "iris_d - 0.4 mm",
+        "height": "0.6 mm",
+        "body_name": "Iris_Insert"
+      }
+    },
+
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od",
+        "body_name": "Cornea_Cap"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0, 12.9, 0],
+        "axis": "Y",
+        "diameter": "iris_d - 0.4 mm",
+        "height": "5.0 mm",
+        "operation": "intersect",
+        "targets": ["Cornea_Cap"]
+      }
+    },
+
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od + 2 * lid_gap + 2 * lid_thick",
+        "body_name": "Upper_Eyelid"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od + 2 * lid_gap",
+        "operation": "cut",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, 0, -24.5],
+        "length": 80,
+        "width": 80,
+        "height": 50,
+        "operation": "cut",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, -24, 0],
+        "length": 80,
+        "width": 44,
+        "height": 80,
+        "operation": "cut",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": ["eye_od / 2 + lid_gap - 0.6 mm", 0, 0],
+        "axis": "X",
+        "diameter": "ear_d",
+        "height": "lid_thick + 0.6 mm",
+        "operation": "join",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": ["-eye_od / 2 - lid_gap - lid_thick", 0, 0],
+        "axis": "X",
+        "diameter": "ear_d",
+        "height": "lid_thick + 0.6 mm",
+        "operation": "join",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od + 2 * lid_gap",
+        "operation": "cut",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": ["-eye_od / 2 - lid_gap - lid_thick - 2 mm", 0, 0],
+        "axis": "X",
+        "diameter": "pivot_d",
+        "height": "eye_od + 2 * lid_gap + 2 * lid_thick + 4 mm",
+        "operation": "cut",
+        "targets": ["Upper_Eyelid"]
+      }
+    },
+
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od + 2 * lid_gap + 2 * lid_thick + 2 * lid_inter_gap + 2 * lid_thick",
+        "body_name": "Lower_Eyelid"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od + 2 * lid_gap + 2 * lid_thick + 2 * lid_inter_gap",
+        "operation": "cut",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, 0, 24],
+        "length": 80,
+        "width": 80,
+        "height": 50,
+        "operation": "cut",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, -24, 0],
+        "length": 80,
+        "width": 44,
+        "height": 80,
+        "operation": "cut",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          "eye_od / 2 + lid_gap + lid_thick + lid_inter_gap - 0.6 mm",
+          0,
+          0
+        ],
+        "axis": "X",
+        "diameter": "ear_d",
+        "height": "lid_thick + 0.6 mm",
+        "operation": "join",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": ["-eye_od / 2 - lid_gap - 2 * lid_thick - lid_inter_gap", 0, 0],
+        "axis": "X",
+        "diameter": "ear_d",
+        "height": "lid_thick + 0.6 mm",
+        "operation": "join",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od + 2 * lid_gap + 2 * lid_thick + 2 * lid_inter_gap",
+        "operation": "cut",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [
+          "-eye_od / 2 - lid_gap - 2 * lid_thick - lid_inter_gap - 2 mm",
+          0,
+          0
+        ],
+        "axis": "X",
+        "diameter": "pivot_d",
+        "height": "eye_od + 2 * lid_gap + 4 * lid_thick + 2 * lid_inter_gap + 4 mm",
+        "operation": "cut",
+        "targets": ["Lower_Eyelid"]
+      }
+    },
+
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od + 2 * lid_gap + 4 * lid_thick + 2 * lid_inter_gap + 2 * ring_gap + 2 * ring_thick",
+        "body_name": "Rear_Gimbal_Cradle"
+      }
+    },
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od + 2 * lid_gap + 4 * lid_thick + 2 * lid_inter_gap + 2 * ring_gap",
+        "operation": "cut",
+        "targets": ["Rear_Gimbal_Cradle"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, 28.5, 0],
+        "length": 80,
+        "width": 50,
+        "height": 80,
+        "operation": "cut",
+        "targets": ["Rear_Gimbal_Cradle"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, -35, 0],
+        "length": 80,
+        "width": 48,
+        "height": 80,
+        "operation": "cut",
+        "targets": ["Rear_Gimbal_Cradle"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": ["-eye_od", 0, 0],
+        "axis": "X",
+        "diameter": "pivot_d",
+        "height": "2 * eye_od",
+        "operation": "cut",
+        "targets": ["Rear_Gimbal_Cradle"]
+      }
+    },
+
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, -36, -6],
+        "length": 22.8,
+        "width": 12.2,
+        "height": 22.5,
+        "body_name": "MG90S_Servo_Ref"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+---
+title: "Testing the limits of a UV printer: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/ygk3d/breakdown) · [Watch the video](https://www.youtube.com/watch?v=Vvbo2Bhx2c8)
+
+YGK3D tests a prototype Morpho UV printer on ordinary jobs before trying to build taller objects from layers of ink.
+
+## Build and payoff
+
+- [06:55](https://www.youtube.com/watch?v=Vvbo2Bhx2c8&t=415s) The maker notices magenta is absent from the early color test.
+- [08:06](https://www.youtube.com/watch?v=Vvbo2Bhx2c8&t=486s) A phone case demonstrates raised varnish with color on top.
+- [12:12](https://www.youtube.com/watch?v=Vvbo2Bhx2c8&t=732s) The maker introduces a simple tower as the first taller test.
+- [12:37](https://www.youtube.com/watch?v=Vvbo2Bhx2c8&t=757s) A test with successive gaps checks whether printed material can span unsupported spaces.
+- [13:08](https://www.youtube.com/watch?v=Vvbo2Bhx2c8&t=788s) The maker shows walls that failed where they met voids in the infill.
+
+## Patterns
+
+[Learning in public](/patterns/learning-in-public): [13:08](https://www.youtube.com/watch?v=Vvbo2Bhx2c8&t=788s) The print with voids exposes a limit instead of being cut from the demonstration.
+
+## What to borrow
+
+Establish a baseline with an ordinary job, then vary one feature in a test piece so the viewer can see where the process stops working.

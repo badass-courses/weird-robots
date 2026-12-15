@@ -1,0 +1,27 @@
+---
+title: "Fabricating a welding fixture table: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/sea2shed/breakdown) · [Watch on YouTube: DIY welding fixture table](https://www.youtube.com/watch?v=zlIr3reVCDM)
+
+Sea 2 Shed fabricates a steel fixture table and explains why its hole grid drifted while drilling.
+
+Runtime: 09:22.
+
+## Build and payoff
+
+- [00:31](https://www.youtube.com/watch?v=zlIr3reVCDM&t=31s) The maker sizes the tabletop to fit on one sheet of steel before having it cut.
+- [01:41](https://www.youtube.com/watch?v=zlIr3reVCDM&t=101s) The first drilled holes receive pins that locate the jig for subsequent holes.
+- [05:38](https://www.youtube.com/watch?v=zlIr3reVCDM&t=338s) Sea 2 Shed returns to the locating method to explain where the error may have started.
+- [06:14](https://www.youtube.com/watch?v=zlIr3reVCDM&t=374s) By the time the maker reaches the far end, the accumulated misalignment is apparent. The episode does not claim it has been fixed.
+- [07:17](https://www.youtube.com/watch?v=zlIr3reVCDM&t=437s) The table’s base gets leveling casters.
+
+## Patterns
+
+- [Model before metal](/patterns/model-before-metal) at [00:31](https://www.youtube.com/watch?v=zlIr3reVCDM&t=31s): The table drawing resolves the available sheet size before the design goes to the laser cutter.
+- [A concrete promise](/patterns/concrete-promise) at [00:00](https://www.youtube.com/watch?v=zlIr3reVCDM&t=0s): The title and opening promise a fixture table. The finished base and tabletop are shown, and Sea 2 Shed accounts for the grid error instead of hiding it.
+
+## What to borrow
+
+When a small placement error compounds across a repeat operation, show the reference at the first hole and the mismatch at the far end.

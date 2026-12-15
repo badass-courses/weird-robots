@@ -1,0 +1,135 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "include": ["src/**/*.ts", "test/**/*.ts", "*.config.ts", "stylex.ts"],
+  "compilerOptions": {
+    "plugins": [
+      {
+        "name": "@effect/language-service",
+        "overrides": [
+          {
+            "include": [
+              "test/blueprint-sim-effect-ui.test.ts",
+              "test/reader-effect-ui.test.ts",
+              "test/skill-tree-effect-ui.test.ts",
+              "test/theme-toggle-effect-ui.test.ts"
+            ],
+            "options": {
+              "allowedExperimentalApis": [
+                "@effect/ui/html/testing#ssr",
+                "@effect/ui/testing/TestHost#layer",
+                "@effect/ui/testing/TestHost#settle"
+              ]
+            }
+          },
+          {
+            "include": ["src/client/effect-ui/component.ts"],
+            "options": {
+              "allowedExperimentalApis": ["@effect/ui/html/Html#component"]
+            }
+          },
+          {
+            "include": ["src/client/effect-ui/skills.ts"],
+            "options": {
+              "allowedExperimentalApis": [
+                "@effect/ui/Command#Command",
+                "@effect/ui/Command#make",
+                "@effect/ui/Component#Noop",
+                "@effect/ui/Component#noop",
+                "@effect/ui/Renderer#Refs",
+                "@effect/ui/html/Html#component"
+              ]
+            }
+          },
+          {
+            "include": ["src/client/effect-ui/hydration.ts"],
+            "options": {
+              "allowedExperimentalApis": [
+                "@effect/ui/html/HtmlHydrate#hydrateEffect"
+              ]
+            }
+          },
+          {
+            "include": ["src/features/reader-effect-ui.ts"],
+            "options": {
+              "allowedExperimentalApis": [
+                "@effect/ui/View#Input",
+                "@effect/ui/html/Html#H"
+              ]
+            }
+          },
+          {
+            "include": ["src/features/hugeicon.ts"],
+            "options": {
+              "allowedExperimentalApis": ["@effect/ui/html/Html#H"]
+            }
+          },
+          {
+            "include": ["src/features/skill-tree-effect-ui.ts"],
+            "options": {
+              "allowedExperimentalApis": [
+                "@effect/ui/Mount#makeStream",
+                "@effect/ui/Mount#map",
+                "@effect/ui/html/Html#H",
+                "@effect/ui/html/Html#ref"
+              ]
+            }
+          },
+          {
+            "include": [
+              "src/features/bench-notebook.ts",
+              "src/features/blueprint-sim-effect-ui.ts",
+              "src/features/theme-toggle-effect-ui.ts",
+              "src/features/video-player-effect-ui.ts"
+            ],
+            "options": {
+              "allowedExperimentalApis": [
+                "@effect/ui/Mount#make",
+                "@effect/ui/html/Html#H"
+              ]
+            }
+          },
+          {
+            "include": ["src/server/reader-effect-ui.ts"],
+            "options": {
+              "allowedExperimentalApis": [
+                "@effect/ui/html/HtmlServer#renderToHtml",
+                "@effect/ui/html/HtmlServer#serializeState"
+              ]
+            }
+          }
+        ],
+        "allowedUnstableApis": [
+          "@effect/platform-node-shared/NodeCrypto",
+          "@effect/platform-node/NodeFileSystem",
+          "@effect/platform-node/NodePath",
+          "@effect/platform-node/NodeServices",
+          "@effect/vitest",
+          "effect/Arbitrary",
+          "effect/FileSystem",
+          "effect/Path",
+          "effect/ai/McpProtocol",
+          "effect/ai/McpSchema",
+          "effect/ai/McpServer",
+          "effect/ai/Tool",
+          "effect/ai/Toolkit",
+          "effect/crypto/Digest",
+          "effect/http/FetchHttpClient",
+          "effect/http/HttpRouter",
+          "effect/http/HttpServerRequest",
+          "effect/http/HttpServerResponse",
+          "effect/process/ChildProcess",
+          "effect/process/ChildProcessSpawner",
+          "effect/rpc/RpcClient",
+          "effect/rpc/RpcSerialization",
+          "effect/rpc/RpcServer"
+        ]
+      }
+    ],
+    "allowImportingTsExtensions": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "noEmit": true,
+    "types": ["node", "vite/client"]
+  }
+}

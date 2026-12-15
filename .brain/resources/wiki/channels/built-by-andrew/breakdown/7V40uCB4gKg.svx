@@ -1,0 +1,27 @@
+---
+title: "Building a rolling workbench for a small shop: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/built-by-andrew/breakdown) · [Watch on YouTube: The Only Workbench My Small Shop Will Ever Need](https://www.youtube.com/watch?v=7V40uCB4gKg)
+
+Built By Andrew replaces a repeated outdoor saw setup with a rolling workbench and an adjustable platform for the saw.
+
+Runtime: 24:17. Views: 142,999 (Nov 24, 2026).
+
+## Build and payoff
+
+- [00:06](https://www.youtube.com/watch?v=7V40uCB4gKg&t=6s) The opening shows the routine the bench is meant to replace: carry the saw outside, make the cuts and haul it back.
+- [06:47](https://www.youtube.com/watch?v=7V40uCB4gKg&t=407s) The maker adds wheels before the frame grows too heavy to handle easily.
+- [11:52](https://www.youtube.com/watch?v=7V40uCB4gKg&t=712s) Supports keep the platform from sagging. Spacing keeps it from shifting sideways while the feet allow height adjustment.
+- [18:02](https://www.youtube.com/watch?v=7V40uCB4gKg&t=1082s) The trim attaches to the platform rather than the frame so the saw height can still be adjusted.
+- [23:55](https://www.youtube.com/watch?v=7V40uCB4gKg&t=1435s) The closing sequence shows how the finished bench can roll away after use.
+
+## Patterns
+
+- [Constraint at the cut](/patterns/constraint-at-the-cut) at [18:02](https://www.youtube.com/watch?v=7V40uCB4gKg&t=1082s): The maker attaches the trim only to the adjustable platform because fastening it to the frame would prevent height adjustment.
+- [A concrete promise](/patterns/concrete-promise) at [00:20](https://www.youtube.com/watch?v=7V40uCB4gKg&t=20s): The title promises a bench for one small shop. The opening makes the cost of setup explicit, and the closing sequence shows how the new bench stows.
+
+## What to borrow
+
+Open with the work the old setup costs, then close on the new setup doing the same job. The change is clearer as a workflow than as a feature list.

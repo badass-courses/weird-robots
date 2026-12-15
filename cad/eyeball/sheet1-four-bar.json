@@ -1,0 +1,750 @@
+{
+  "commands": [
+    {
+      "command": "component.create",
+      "params": {
+        "name": "Base_Board",
+        "parent": 0,
+        "activate": true,
+        "grounded": true
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [-46.0, -46.0, -4.05],
+        "length": 172.0,
+        "width": 132.0,
+        "height": 4.0,
+        "body_name": "Base_Board_Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0.0, 0.0, -4.55],
+        "axis": "Z",
+        "diameter": 4.4,
+        "height": 5.0,
+        "operation": "cut",
+        "targets": ["Base_Board_Body"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [100.0, 0.0, -4.55],
+        "axis": "Z",
+        "diameter": 4.4,
+        "height": 5.0,
+        "operation": "cut",
+        "targets": ["Base_Board_Body"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [50.0, 0.0, -4.55],
+        "axis": "Z",
+        "diameter": 3.0,
+        "height": 5.0,
+        "operation": "cut",
+        "targets": ["Base_Board_Body"]
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["Base_Board_Body"],
+        "material": "Oak"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["Base_Board_Body"],
+        "color": "#8b6b4a",
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.9,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "component.create",
+      "params": {
+        "name": "GROUND",
+        "parent": 0,
+        "activate": true,
+        "grounded": false
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [-8.0, -8.0, 0.0],
+        "length": 116.0,
+        "width": 16.0,
+        "height": 3.0,
+        "body_name": "GROUND_Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0.0, 0.0, -0.5],
+        "axis": "Z",
+        "diameter": 4.0,
+        "height": 4.0,
+        "operation": "cut",
+        "targets": ["GROUND_Body"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [100.0, 0.0, -0.5],
+        "axis": "Z",
+        "diameter": 4.0,
+        "height": 4.0,
+        "operation": "cut",
+        "targets": ["GROUND_Body"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [50.0, 0.0, -0.5],
+        "axis": "Z",
+        "diameter": 3.0,
+        "height": 4.0,
+        "operation": "cut",
+        "targets": ["GROUND_Body"]
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["GROUND_Body"],
+        "material": "Oak"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["GROUND_Body"],
+        "color": "#b5895a",
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.85,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "component.create",
+      "params": {
+        "name": "CRANK",
+        "parent": 0,
+        "activate": true,
+        "grounded": false
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [-8.0, -8.0, 3.4],
+        "length": 46.0,
+        "width": 16.0,
+        "height": 3.0,
+        "body_name": "CRANK_Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0.0, 0.0, 2.9],
+        "axis": "Z",
+        "diameter": 4.0,
+        "height": 4.0,
+        "operation": "cut",
+        "targets": ["CRANK_Body"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [30.0, 0.0, 2.9],
+        "axis": "Z",
+        "diameter": 4.0,
+        "height": 4.0,
+        "operation": "cut",
+        "targets": ["CRANK_Body"]
+      }
+    },
+    {
+      "command": "solid.move",
+      "params": {
+        "bodies": ["CRANK_Body"],
+        "origin": [0.0, 0.0, 3.4],
+        "axis": [0, 0, 1],
+        "angle": 90.0
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["CRANK_Body"],
+        "material": "Oak"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["CRANK_Body"],
+        "color": "#2d3138",
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.85,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "component.create",
+      "params": {
+        "name": "ROCKER",
+        "parent": 0,
+        "activate": true,
+        "grounded": false
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [92.0, -8.0, 3.4],
+        "length": 86.0,
+        "width": 16.0,
+        "height": 3.0,
+        "body_name": "ROCKER_Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [100.0, 0.0, 2.9],
+        "axis": "Z",
+        "diameter": 4.0,
+        "height": 4.0,
+        "operation": "cut",
+        "targets": ["ROCKER_Body"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [170.0, 0.0, 2.9],
+        "axis": "Z",
+        "diameter": 4.0,
+        "height": 4.0,
+        "operation": "cut",
+        "targets": ["ROCKER_Body"]
+      }
+    },
+    {
+      "command": "solid.move",
+      "params": {
+        "bodies": ["ROCKER_Body"],
+        "origin": [100.0, 0.0, 3.4],
+        "axis": [0, 0, 1],
+        "angle": 105.09055378875635
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["ROCKER_Body"],
+        "material": "Oak"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["ROCKER_Body"],
+        "color": "#c69b6d",
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.85,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "component.create",
+      "params": {
+        "name": "COUPLER",
+        "parent": 0,
+        "activate": true,
+        "grounded": false
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "corner": [-8.0, 22.0, 6.8],
+        "length": 106.0,
+        "width": 16.0,
+        "height": 3.0,
+        "body_name": "COUPLER_Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0.0, 30.0, 6.3],
+        "axis": "Z",
+        "diameter": 4.0,
+        "height": 4.0,
+        "operation": "cut",
+        "targets": ["COUPLER_Body"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [90.0, 30.0, 6.3],
+        "axis": "Z",
+        "diameter": 4.0,
+        "height": 4.0,
+        "operation": "cut",
+        "targets": ["COUPLER_Body"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [30.0, 30.0, 6.3],
+        "axis": "Z",
+        "diameter": 3.0,
+        "height": 4.0,
+        "operation": "cut",
+        "targets": ["COUPLER_Body"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [60.0, 30.0, 6.3],
+        "axis": "Z",
+        "diameter": 3.0,
+        "height": 4.0,
+        "operation": "cut",
+        "targets": ["COUPLER_Body"]
+      }
+    },
+    {
+      "command": "solid.move",
+      "params": {
+        "bodies": ["COUPLER_Body"],
+        "origin": [0.0, 30.0, 6.8],
+        "axis": [0, 0, 1],
+        "angle": 24.684622015616824
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["COUPLER_Body"],
+        "material": "Oak"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["COUPLER_Body"],
+        "color": "#d8b488",
+        "pbr": {
+          "metallic": 0.0,
+          "roughness": 0.85,
+          "dielectric_ior": 1.5
+        }
+      }
+    },
+    {
+      "command": "component.create",
+      "params": {
+        "name": "Brad_A",
+        "parent": 0,
+        "activate": true,
+        "grounded": false
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0.0, 0.0, -4.6],
+        "axis": "Z",
+        "diameter": 3.8,
+        "height": 11.149999999999999,
+        "body_name": "Brad_A_Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0.0, 0.0, -5.3],
+        "axis": "Z",
+        "diameter": 7.5,
+        "height": 1.2000000000000002,
+        "operation": "join",
+        "targets": ["Brad_A_Body"]
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["Brad_A_Body"],
+        "material": "Brass"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["Brad_A_Body"],
+        "appearance": "Brass - Polished"
+      }
+    },
+    {
+      "command": "component.create",
+      "params": {
+        "name": "Brad_D",
+        "parent": 0,
+        "activate": true,
+        "grounded": false
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [100.0, 0.0, -4.1],
+        "axis": "Z",
+        "diameter": 3.8,
+        "height": 11.1,
+        "body_name": "Brad_D_Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [100.0, 0.0, 6.45],
+        "axis": "Z",
+        "diameter": 7.5,
+        "height": 1.2000000000000002,
+        "operation": "join",
+        "targets": ["Brad_D_Body"]
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["Brad_D_Body"],
+        "material": "Brass"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["Brad_D_Body"],
+        "appearance": "Brass - Polished"
+      }
+    },
+    {
+      "command": "component.create",
+      "params": {
+        "name": "Brad_B",
+        "parent": 0,
+        "activate": true,
+        "grounded": false
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0.0, 30.0, 3.2],
+        "axis": "Z",
+        "diameter": 3.8,
+        "height": 7.2,
+        "body_name": "Brad_B_Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0.0, 30.0, 9.85],
+        "axis": "Z",
+        "diameter": 7.5,
+        "height": 1.200000000000001,
+        "operation": "join",
+        "targets": ["Brad_B_Body"]
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["Brad_B_Body"],
+        "material": "Brass"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["Brad_B_Body"],
+        "appearance": "Brass - Polished"
+      }
+    },
+    {
+      "command": "component.create",
+      "params": {
+        "name": "Brad_C",
+        "parent": 0,
+        "activate": true,
+        "grounded": false
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [81.77582689611357, 67.58608965371191, 3.2],
+        "axis": "Z",
+        "diameter": 3.8,
+        "height": 7.2,
+        "body_name": "Brad_C_Body"
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [81.77582689611357, 67.58608965371191, 9.85],
+        "axis": "Z",
+        "diameter": 7.5,
+        "height": 1.200000000000001,
+        "operation": "join",
+        "targets": ["Brad_C_Body"]
+      }
+    },
+    {
+      "command": "material.assign",
+      "params": {
+        "bodies": ["Brad_C_Body"],
+        "material": "Brass"
+      }
+    },
+    {
+      "command": "appearance.assign",
+      "params": {
+        "bodies": ["Brad_C_Body"],
+        "appearance": "Brass - Polished"
+      }
+    },
+    {
+      "command": "component.activate",
+      "params": {
+        "component": 0
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "name": "J_Base_Ground",
+        "type": "rigid",
+        "a": "Base_Board",
+        "b": "GROUND",
+        "at": {
+          "point": [50.0, 0.0, 0.0],
+          "z": [0, 0, 1]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "name": "J_Brad_A",
+        "type": "rigid",
+        "a": "GROUND",
+        "b": "Brad_A",
+        "at": {
+          "point": [0.0, 0.0, 0.0],
+          "z": [0, 0, 1]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "name": "J_Brad_D",
+        "type": "rigid",
+        "a": "GROUND",
+        "b": "Brad_D",
+        "at": {
+          "point": [100.0, 0.0, 0.0],
+          "z": [0, 0, 1]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "name": "J_Brad_B",
+        "type": "rigid",
+        "a": "CRANK",
+        "b": "Brad_B",
+        "at": {
+          "point": [0.0, 30.0, 6.6],
+          "z": [0, 0, 1]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "name": "J_Brad_C",
+        "type": "rigid",
+        "a": "ROCKER",
+        "b": "Brad_C",
+        "at": {
+          "point": [81.77582689611357, 67.58608965371191, 6.6],
+          "z": [0, 0, 1]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "name": "J_Crank_Ground",
+        "type": "revolute",
+        "a": "GROUND",
+        "b": "CRANK",
+        "at": {
+          "point": [0.0, 0.0, 3.2],
+          "z": [0, 0, 1]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "name": "J_Crank_Coupler",
+        "type": "revolute",
+        "a": "CRANK",
+        "b": "COUPLER",
+        "at": {
+          "point": [0.0, 30.0, 6.6],
+          "z": [0, 0, 1]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "name": "J_Coupler_Rocker",
+        "type": "revolute",
+        "a": "COUPLER",
+        "b": "ROCKER",
+        "at": {
+          "point": [81.77582689611357, 67.58608965371191, 6.6],
+          "z": [0, 0, 1]
+        }
+      }
+    },
+    {
+      "command": "joint.as_built",
+      "params": {
+        "name": "J_Ground_Rocker",
+        "type": "revolute",
+        "a": "GROUND",
+        "b": "ROCKER",
+        "at": {
+          "point": [100.0, 0.0, 3.2],
+          "z": [0, 0, 1]
+        }
+      }
+    },
+    {
+      "command": "motion.study",
+      "params": {
+        "name": "Crank_Full_Turn",
+        "steps": 180,
+        "keys": [
+          {
+            "joint": "J_Crank_Ground",
+            "points": [
+              [0, 0.0],
+              [180, 360.0]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "command": "motion.trace.keep",
+      "params": {
+        "name": "Coupler_60mm_Trace",
+        "occurrence": "COUPLER",
+        "point": [54.51721793074238, 55.057393102474606, 9.8],
+        "study": "Crank_Full_Turn",
+        "samples": 181
+      }
+    },
+    {
+      "command": "joint.list",
+      "params": {
+        "summary": true
+      }
+    },
+    {
+      "command": "assembly.mass_properties",
+      "params": {}
+    },
+    {
+      "command": "inspect.interference",
+      "params": {}
+    },
+    {
+      "command": "motion.plot",
+      "params": {
+        "study": "Crank_Full_Turn",
+        "joints": [
+          "J_Crank_Ground",
+          "J_Crank_Coupler",
+          "J_Coupler_Rocker",
+          "J_Ground_Rocker"
+        ],
+        "samples": 361
+      }
+    },
+    {
+      "command": "motion.trace",
+      "params": {
+        "occurrence": "COUPLER",
+        "point": [54.51721793074238, 55.057393102474606, 9.8],
+        "study": "Crank_Full_Turn",
+        "samples": 181
+      }
+    },
+    {
+      "command": "motion.interference",
+      "params": {
+        "study": "Crank_Full_Turn",
+        "samples": 181,
+        "budget_s": 60.0
+      }
+    },
+    {
+      "command": "file.export_mjcf",
+      "params": {
+        "path": "out/sheet1-four-bar.mjcf"
+      }
+    }
+  ]
+}

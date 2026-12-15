@@ -1,0 +1,98 @@
+---
+title: "Side quest: Electronics, power, and custom PCBs"
+---
+
+Status: <span class="project-badge">Optional side quest</span> · Skippable · Nothing in Class 2 depends on this
+
+Back to the bench: [Animatronic eyeball](/projects/eyeball) · [2.1 Your first powered servo](/projects/eyeball/first-servo)
+
+## Power decides whether your eye glitches or survives
+
+Most first-day animatronic bugs look like bad code and turn out to be bad power. Four `MG90S` servos snapping into a blink pull `2–4 A` in milliseconds, dragging an undersized rail down into a [brownout](/glossary/brownout) that reboots your controller mid-move.
+
+Every choice on the electrical side ripples across **wire gauge, fault protection, firmware feedback, heat inside the skull, and board assembly**. Pin every option below to the same Class 2 eyeball contract:
+
+- `4×` `MG90S` servos (`~150–300 mA` moving, `700–1000 mA` stall each, `2–4 A` peak blink bursts).
+- `3.3 V` Raspberry Pi Pico (`RP2040` / `Pico 2`) generating clean `50 Hz` [PWM pulse width](/glossary/pwm-pulse-width) commands with zero resets.
+- Fast, reliable power cutoffs when a lid jams or a script goes wrong.
+
+## The ripple matrix
+
+| Architecture / stage | Typical cost | Rail & current handling | Protection & switching | Telemetry & feedback | Build overhead | Skill-tree unlocks |
+| --- | --- | --- | --- | --- | --- | --- |
+| **1. Breadboard + Pico + `PCA9685` (Main Quest)** | `$18–$28` | External `5.0 V ≥ 4 A` PSU + `1000 µF` bulk cap | Inline `5 A` fuse + physical `SPST` kill switch | Multimeter + I2C scan (`0x40`) | Jumper harness, ~15 min | `bench-power`, `mcu-serial-pwm` |
+| **2. On-board buck (`12–24 V` → `5.0 V`)** | `$3–$10` | `3–5 A` synchronous DC-DC right behind eyes | Input fuse + local caps + reverse-polarity guard | Optional `PG` (power-good) flag | Thin neck cable, needs thermal layout | `bench-power` |
+| **3. Inline current sensing (`INA219` / shunt)** | `$2–$6` | `0.02–0.1 Ω` high-side shunt (`3.2 A+`) | Firmware backs off stall inside `<50 ms` | Live `mA` + bus volts over I2C | 4 extra wires + fast poll loop | `bench-power`, `mcu-serial-pwm` |
+| **4. MOSFET power switch + `SPST` kill** | `$1–$5` | Logic-level high-side P-FET (`<30 mΩ`) | Firmware sleep-cut + mandatory upstream `SPST` | Zero-buzz `0 mA` idle holds | Gate resistor + pull-up + flyback diode | `bench-power`, `smt-pick-and-place` |
+| **5. Custom 2/4-layer PCBA (`KiCad` + SMT)** | `$15–$50` (5 boards) | `2 oz` copper pours, star ground, integrated buck | On-board fuse clip, TVS diode, keyed JST headers | Optional per-rail `INA219` + thermistor | Schematic, layout, 5–10 day fab/reflow | `smt-pick-and-place` |
+| **6. `60–150 V` piezo HV driver (separate board)** | `$40–$150+` | Boost stage (`5–12 V` → `60–150 V`, `5–50 mA`) | Isolated HV PCB, `≥1.5–2.5 mm` clearance, bleeders | Isolated HV sense divider | Strict HV spacing + enclosure interlock | `smt-pick-and-place` |
+
+## Six electronics decisions on an eyeball bench
+
+### 1. Breadboard + Pico + Adafruit `PCA9685` (Main Quest pick)
+
+A Raspberry Pi Pico wired to an Adafruit `PCA9685` module over `GP4` (`SDA`) and `GP5` (`SCL`) offloads `16` channels of `12-bit` PWM timing for `$18–$28` total. A dedicated `5.0 V regulated` (`≥ 4 A`) bench supply feeds the servo terminal block behind a `5 A` fuse, an inline `SPST` switch, and a `1000 µF` bulk capacitor.
+
+**Where it wins:** Zero board wait time, instant multimeter probing, and one controller setup that carries straight from one servo to an 8-servo dual-eye rig.
+
+**Where it breaks:** Inside a moving head, loose DuPont jumpers vibrate out, high contact resistance (`0.05–0.2 Ω` per pin) causes voltage sag on blinks, and tangled wires snag rear [pushrods](/glossary/pushrod).
+
+### 2. Buck regulators (`12–24 V` bus → `5.0 V`) vs. isolated bench PSU
+
+An adjustable bench PSU (`5.0 V`, `4 A` current limit) is unbeatable on the desk because live amp digits expose binding immediately and limit short-circuit damage before a wire melts.
+
+Once the eye leaves the desk inside a head or full robot, routing `4–8 A` at `5.0 V` up thin `22 AWG` neck wires loses `0.4–0.8 V` in copper resistance. Running a `12–24 V` bus up the neck cuts cable current by `2.4–4.8×` and drops it to `5.0 V` at `88–94%` efficiency through a local synchronous buck converter mounted behind the eyes.
+
+**Where it wins:** Thin flexible neck harnesses, shared `12–24 V` robot battery rails, and stiff `5.0 V` delivery right at the servos.
+
+**Where it breaks:** Cheap `LM2596` modules droop under sharp `3 A` [saccade](/glossary/saccade) steps, get hot without airflow, and inject switching ripple into nearby analog sensors if you skimp on output capacitance.
+
+### 3. Inline current sensing (`INA219` / shunt + ADC)
+
+Hobby PWM servos give zero position or load feedback by default. Inserting a `0.02–0.1 Ω` high-side shunt resistor with an `INA219` I2C current sensor (or a current-sense amplifier feeding a Pico ADC pin) lets firmware watch rail current live.
+
+Free `MG90S` motion draws `150–300 mA` per axis, while a jammed eyelid jumps straight to `700–1000 mA`. If firmware sees `>650 mA` persist past `80 ms`, it cuts PWM or backs off the [software endstop](/glossary/software-endstop) before gears strip or PLA warps.
+
+**Where it wins:** Automatic stall protection, verifiable bench current logs, and early warning when a printed hinge starts binding.
+
+**Where it breaks:** Oversized shunts drop real rail voltage (`0.1 Ω × 4 A = 0.4 V` lost right at peak blink), and slow `10 Hz` polling reacts too late to save plastic gears on a hard crash.
+
+### 4. MOSFET power switching vs. physical `SPST` kill switch
+
+Adding a logic-level P-channel MOSFET (`Rds(on) < 30 mΩ`) on the high side of the `5.0 V` rail lets the Pico keep servos completely unpowered until [zeroing](/glossary/zeroing) pulses are active, and drop idle holding draw to `0 mA` with zero buzz during long pauses.
+
+Skip low-side N-FET switching on a servo rail: disconnecting servo `GND` while the PWM pin stays wired lets current back-feed through the servo's input protection diodes, causing erratic twitches or frying a Pico GPIO pin.
+
+**Why the physical `SPST` kill switch stays non-negotiable on first bench tests:** Firmware hangs, a shorted MOSFET fails closed, and a typo in a test script runs faster than you can hit `Ctrl-C`. A mechanical `SPST` rocker switch upstream of the rail opens the circuit every time with zero code in the path.
+
+### 5. Custom 2/4-layer PCBA (`KiCad` + SMT assembly)
+
+Once your pinout and skull envelope settle, designing a `40 × 40 mm` custom PCB in `KiCad` collapses the Pico (or bare `RP2040`), `PCA9685`, `5.0 V` buck, `INA219`, bulk cap, and keyed JST headers onto one rigid board that bolts behind the eyes. A 4-layer stack (`Signal / Solid GND / Power / Signal`) costs roughly `$5–$10` more per five-board batch and delivers clean I2C return paths with lower electrical noise.
+
+**Where it wins:** Repeatable kits, clean cable routing inside `63 mm` [IPD](/glossary/ipd) skulls, zero loose jumpers, and reliable `2 oz` power pours.
+
+**Where it breaks:** Spinning boards before the mechanics settle locks in yesterday's screw holes and servo count, burning weeks on revisions that a breadboard tests in five minutes.
+
+### 6. `60–150 V` piezo drivers (why high voltage lives on its own board)
+
+Ultrasonic and stick-slip piezo actuators (compared in [Servo types and design decisions](/projects/eyeball/servo-types)) trade `5 V` high-current rails for `60–150 V` boost stages at low milliamps.
+
+At `100–150 V`, IPC-2221 spacing rules require `1.0–2.5 mm` uncoated trace creepage and clearance, discharge bleed resistors across HV capacitors so the board stays safe after power-off, and digital or optical isolation between the HV driver and `3.3 V` logic.
+
+**Where it wins:** Silent micro-radian motion and zero-power friction holds without gears.
+
+**Where it breaks:** Mixing `120 V` traces onto your main microcontroller PCB turns one slipped multimeter probe into a fried Pico and a dead laptop USB port. Always isolate high voltage onto its own enclosed daughterboard.
+
+## How this connects to the skill tree
+
+Nothing in Class 2 asks for custom silicon or MOSFET power stages. Your breadboard, `5 A` fuse, `1000 µF` cap, and `SPST` switch carry you all the way through a working 4-[DOF](/glossary/dof) eye.
+
+When you are ready to level up, these paths map straight onto three nodes on the [skill tree](/skills):
+
+- `bench-power` — isolated rails, fusing, physical kill switches, and current-limited bench testing.
+- `mcu-serial-pwm` — I2C/PWM drivers, current-sense telemetry, and firmware stall protection.
+- `smt-pick-and-place` — moving from jumper harnesses to `KiCad` 4-layer layouts and desktop SMT assembly.
+
+---
+
+**Back to Main Quest →** [Animatronic eyeball](/projects/eyeball) · [2.1 Your first powered servo](/projects/eyeball/first-servo)

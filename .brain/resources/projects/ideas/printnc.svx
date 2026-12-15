@@ -1,0 +1,37 @@
+---
+title: "PrintNC"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Structural steel-tube DIY CNC router/mill (~$1,500–$3,000) rigid enough for aggressive aluminum and light steel cutting."
+---
+
+Status: <span class="project-badge">Tier 3 · Steel-frame CNC</span> · Evaluating · ~$1,500–$3,000 community BOM · Evaluated Dec 6, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/printnc-dark.svg" width="880" height="360"><img src="/ideas/blueprints/printnc.svg" alt="Two-panel schematic of PrintNC: Panel A front elevation showing heavy rectangular steel tube frame, HGR20 linear rails, SFU1610 ballscrews, and 2.2 kW spindle; Panel B rigidity step-up over aluminum extrusions for aggressive metal cutting." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of PrintNC: Panel A front elevation showing heavy rectangular steel tube frame, HGR20 linear rails, SFU1610 ballscrews, and 2.2 kW spindle; Panel B rigidity step-up over aluminum extrusions for aggressive metal cutting.</figcaption></figure>
+
+**PrintNC** is the flagship community open-source DIY CNC built from **rectangular structural steel tubing**, `HGR20` linear rails, `SFU1610` ballscrews, and a `2.2 kW` spindle — using 3D-printed parts initially as self-aligning drill jigs and temporary brackets that the machine can later cut out of solid aluminum or steel for itself.
+
+- **Sources (verified Dec 6, 2026):** [PrintNC Wiki](https://wiki.printnc.info/), Fusion parametric BOM generator, community SolidWorks mirror [bhowiebkr/PrintNC_Solidworks](https://github.com/bhowiebkr/PrintNC_Solidworks) (CC-BY-4.0, 38 stars), and motion stacks [LinuxCNC/linuxcnc](https://github.com/LinuxCNC/linuxcnc) (GPL-2.0, 2,558 stars, active Dec 6, 2026) or [bdring/FluidNC](https://github.com/bdring/FluidNC) (2,664 stars).
+- **Cost & space:** Community builds typically land around **`$1,500–$3,000`** depending on bed dimensions, spindle, and closed-loop steppers/servos. Needs garage or flex-space floor footprint and dust/chip enclosure.
+- **Why it is the step-up past Milo v1.5:** [Millennium Machines Milo v1.5](/projects/ideas/milo-v15) excels as a compact benchtop aluminum mill, while PrintNC scales to larger robot chassis plates, fixture tables, and much higher material-removal rates in aluminum and light mild steel.
+
+## Degrees of freedom and the core physics
+
+A classic **3-[DOF](/glossary/dof) Cartesian (`X, Y, Z`)** moving-gantry mill engineered around structural modulus:
+
+- **Steel beats aluminum extrusion on stiffness-per-dollar:** Structural steel has roughly **3× the Young’s modulus** of aluminum (`~200 GPa` vs. `~69 GPa`) at a fraction of the price per pound — slashing gantry deflection under side-milling loads.
+- **Bootstrap fabrication loop:** Printed plastic brackets hold tight enough tolerances to drill the steel tubes accurately and cut gentle first passes in aluminum; those freshly milled metal plates then replace the plastic mounts permanently.
+- **Tramming & squareness:** Dual-Y motors auto-square the gantry on homing, and dial-indicator tramming aligns spindle axis perpendicular to the bed so wide face-milling passes leave flat surfaces instead of steps.
+
+## From cardboard to the full build
+
+1. **Benchtop CNC fundamentals first:** Learn CAM, feeds/speeds, workholding, and dial-indicator tramming on a smaller rig like [Millennium Machines Milo v1.5](/projects/ideas/milo-v15) (or verify your toolpaths in simulation first).
+2. **Parametric BOM sizing:** Choose your exact cut envelope in the PrintNC calculator before ordering steel RHS tubes and ballscrew lengths — bigger frames sacrifice rigidity exponentially with span.
+3. **Frame drilling & alignment:** Print the drill jigs, tap/bolt the steel frame square, mount `HGR20` rails and `SFU1610` ballscrews, and bring up `LinuxCNC` or `FluidNC` with hardware limit switches and an NC E-stop.
+4. **Self-replication pass:** Cut replacement aluminum Z-plates and motor mounts on the machine itself, then put it to work cutting metal robot frames and injection molds.
+
+## Graph connections
+
+- **Shop-machine siblings:** Direct structural step-up from [Millennium Machines Milo v1.5](/projects/ideas/milo-v15); pairs with turning on [Modulathe + NanoELS](/projects/ideas/modulathe-nanoels), hard-metal cutting on [Betta-Wire V1.0 + Powercore](/projects/ideas/betta-wire), and mold-making for [Buster Beagle 3D MK4](/projects/ideas/buster-beagle-mk4).
+- **Skill tree:** Connects to `cnc-aluminum` and `sheet-metal-fab` on [Skill tree](/skills).

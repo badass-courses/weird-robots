@@ -1,0 +1,65 @@
+---
+title: "Side quest: Open-loop steppers vs. closed-loop FOC and QDD"
+---
+
+Status: <span class="project-badge">Optional side quest</span> · Skippable · Nothing in M1–M7 depends on this
+
+Back to the bench: [PAROL6](/projects/parol6) · [M1: Bench it](/projects/parol6/m1-bench-it)
+
+## One motor swap changes what the whole arm can feel
+
+Swapping the motors inside a 6-[DOF](/glossary/dof) desktop robot arm never stops at the motor. One drive choice ripples across **power, control buses, gearbox ratios, homing, contact safety, and how you teach the arm**.
+
+Pin every option below to the same PAROL6 job on your desk: hold repeatable coordinates (`~0.1 mm`), turn Eurorack knobs, patch `3.5 mm` cables, and later learn new tasks with [LeRobot](/projects/parol6/lerobot).
+
+- Hold a six-axis arm steady against gravity without jitter or thermal runaway.
+- Survive a bumped tabletop or missed `3.5 mm` jack without wrecking hardware.
+- Keep cost, wiring, and tuning realistic for a single bench.
+
+## The ripple matrix
+
+| Path | Typical cost per joint | Driver & bus | Back-drivability & power-off drop | Position / torque sensing | Contact safety | Skill-tree unlocks |
+| --- | --- | --- | --- | --- | --- | --- |
+| **1. Open-loop stepper + high-ratio gearbox (`PAROL6` — Main Quest)** | `~$25–$85` | `24 V` DC + `TMC5160` step/dir (SPI setup, `10 ms` USB host loop) | Never back-drive by hand; drops under gravity when mains cut (no brake) | None — counts steps from limit / inductive homing | Blind to collisions; stalls lose steps silently; relies on soft TPU fingers or mains stop | `kinematics-frames`, `imitation-learning` |
+| **2. Closed-loop stepper (shaft encoder + high-ratio reducer)** | `~$55–$140` | `24–48 V` DC + local closed-loop step/dir, UART, or CAN board | Still high-ratio (`10:1–20:1`), stiff to push by hand; drops without a brake | Shaft encoder catches skipped steps and scales coil current | Detects hard stalls and faults instead of drifting silently; gear friction still masks light touch | `kinematics-frames` |
+| **3. Brushless QDD + FOC (`Damiao` / `RobStride` / `moteus`)** | `~$90–$300+` | `24–48 V` high-current DC + daisy-chained `1 Mbps` CAN / CAN-FD (`500 Hz–1 kHz`) | Smoothly back-drivable by hand; coasts freely when unpowered | `14–17 bit` magnetic encoder + kilohertz phase-current (`Iq`) torque sensing | True torque-controlled compliance — yields safely to a human hand or synth panel | `can-qdd-foc`, `imitation-learning`, `dynamic-legged-foc`, `contact-manipulation` |
+
+## Where each architecture wins and where it breaks
+
+### 1. Open-loop steppers + high-ratio gearboxes (PAROL6 — Main Quest pick)
+
+PAROL6 drives six `NEMA 17` steppers (`200` full steps per turn, sliced into `32` microsteps for `6,400` microsteps/turn) with six `TMC5160` drivers off a single `24 V` (`≥ 5 A`) supply. Joints 2 and 3 add `20:1` EG planetary gearboxes (`15–20` arc-minutes of [backlash](/glossary/backlash)), joint 6 uses `10:1`, and belts carry the remaining axes.
+
+**Where it wins:** Lowest cost per joint, simple step/dir wiring, strong holding torque while powered, and zero current-loop tuning. Once homed to its limit switches and inductive sensors, the arm hits `~0.1 mm` repeatability on scripted moves and gets you straight into [M1](/projects/parol6/m1-bench-it) through [M7](/projects/parol6/m7-play-it).
+
+**Where it breaks:** The control board has zero position feedback. If the elbow clips the bench or a patch plug catches a jack rim, the motor stalls and loses steps silently while `parol6-server` keeps counting — every coordinate shifts permanently until you home again. High gear reduction also means you **never back-drive PAROL6 by hand**, so recording [LeRobot](/projects/parol6/lerobot) demos requires a separate leader arm or phone instead of guiding the wrist directly. When `24 V` mains cut, steppers have no mechanical brake and **the arm drops under gravity**. On [M6](/projects/parol6/m6-patch-a-cable), you add compliant TPU fingers and spiral search precisely because the motors cannot feel insertion force.
+
+### 2. Closed-loop steppers (encoder on the motor shaft)
+
+Bolt a magnetic or optical encoder onto the rear shaft of each stepper and run a tight position loop directly on the motor driver.
+
+**Where it wins:** The driver catches skipped steps on the spot, corrects small lags automatically, and trips a fault on a hard stall instead of drifting into silent amnesia. It also scales coil current to match real load, cutting motor heat and buzz while holding a pose, while keeping familiar `NEMA 17` bolt patterns and simple step/dir or lightweight bus wiring.
+
+**Where it breaks:** Physics still traps you behind the gearbox. Stepper motors produce modest torque at low speed, so an arm still needs `10:1–20:1` planetary gearboxes or tight belts to lift its own links. Friction and reflected rotor inertia across that high ratio stay high: the joint remains **non-back-drivable by hand**, gear friction hides gentle contact forces against a synth knob, and cutting mains still drops the arm unless you bolt on an electromagnetic brake.
+
+### 3. Brushless QDD (Quasi-Direct Drive) + FOC (`can-qdd-foc`)
+
+Pair a wide, high-torque brushless outrunner with a low-ratio planetary stage (`6:1–10:1`), a `14–17 bit` magnetic encoder, and an onboard Field-Oriented Control (`FOC`) controller on a daisy-chained CAN or CAN-FD bus.
+
+**Where it wins:** Reflected rotor inertia scales with the **square** of the gear ratio. Dropping from `20:1` to `8:1` cuts reflected inertia by more than `6×`, turning the joint **smoothly back-drivable by hand**. Because FOC regulates phase current (`Iq`) directly at kilohertz rates, current maps cleanly to output torque with no external force sensor. The arm yields safely against a human hand or Eurorack panel, survives ground impacts on dynamic legs, and lets you guide a QDD leader arm directly by hand during bimanual imitation learning — the exact physical gap separating hand-guided QDD rigs from PAROL6's teleop workflow.
+
+**Where it breaks:** Price jumps to `$90–$300+` per joint, and real torque outgrows printed PETG links fast, pulling you into bent sheet metal or machined aluminum frames. You also need a high-current DC rail with regeneration handling (so hard braking does not spike the supply into a fault or [brownout](/glossary/brownout)), clean `1 Mbps` CAN termination, and PD/impedance gain tuning. With almost zero passive gearbox friction, unpowered QDD joints also fall freely the instant power drops unless parked in a rest cradle.
+
+## Skill-tree unlocks and how this fits the graph
+
+Nothing in PAROL6 M1–M7 asks you to ditch open-loop steppers. Stick with the stock `TMC5160` rig through the Main Quest so you finish a working arm first, then read these five branches on the [skill tree](/skills) with real bench instincts behind them:
+
+- `kinematics-frames` — what PAROL6 teaches directly: homing, witness marks, forward/inverse kinematics, and TCP frames on low-cost open-loop hardware.
+- `imitation-learning` — why [LeRobot](/projects/parol6/lerobot) pairs PAROL6 with a phone or SO-101 teleop leader instead of hand-guiding high-ratio steppers.
+- `can-qdd-foc` — the level-3 jump to CAN-bus brushless QDD actuator chains (`reBot-DevArm B601`, `OpenArm`) with live position, velocity, and torque limits.
+- `dynamic-legged-foc` — high-rate CAN-FD torque control for full-metal quadrupeds and jumping legs that absorb real floor impacts.
+- `contact-manipulation` — torque-compliant peg-in-hole insertion and bimanual [Physical AI](/glossary/physical-ai) handoffs where the actuators feel contact directly instead of relying on blind spiral searches.
+
+---
+
+**Back to Main Quest →** [PAROL6](/projects/parol6) · [M1: Bench it](/projects/parol6/m1-bench-it) · [The PAROL6 milestones](/projects/parol6/milestones)

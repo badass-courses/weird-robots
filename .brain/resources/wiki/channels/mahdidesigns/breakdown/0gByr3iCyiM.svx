@@ -1,0 +1,26 @@
+---
+title: "A Switch Pro controller in SolidWorks: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/mahdidesigns/breakdown) · [SolidWorks Surfacing - Nintendo Switch Controller](https://www.youtube.com/watch?v=0gByr3iCyiM)
+
+Mahdi Designs models the shape of a Nintendo Switch Pro controller as a surfacing exercise.
+
+Published Mar 29, 2025 · 1:01:32 · 4,327 views (YouTube, Nov 27, 2026).
+
+## Build and payoff
+
+- [00:42](https://www.youtube.com/watch?v=0gByr3iCyiM&t=42s) The maker introduces zebra stripes as a way to read how light would flow across surface joins.
+- [04:34](https://www.youtube.com/watch?v=0gByr3iCyiM&t=274s) The maker explains why they model half of the symmetric shell before mirroring it.
+- [18:38](https://www.youtube.com/watch?v=0gByr3iCyiM&t=1118s) The maker opens a boundary surface and describes why it is the tool used for much of the model.
+- [54:19](https://www.youtube.com/watch?v=0gByr3iCyiM&t=3259s) The trigger shapes start from sketches. Their surfaces are knit into solids before the fillets are added.
+- [57:05](https://www.youtube.com/watch?v=0gByr3iCyiM&t=3425s) The maker mirrors the modeled half to complete the body.
+
+## Patterns
+
+[Explain the principle before the part](/patterns/explain-the-principle). At [00:42](https://www.youtube.com/watch?v=0gByr3iCyiM&t=42s) the maker explains the stripe display before using it to assess the shell, so viewers know what the diagnostic lines mean.
+
+## What to borrow
+
+Show a bad join and a good join with the same diagnostic display before asking a viewer to interpret it on a complex part.

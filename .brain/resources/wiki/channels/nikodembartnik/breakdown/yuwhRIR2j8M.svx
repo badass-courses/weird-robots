@@ -1,0 +1,26 @@
+---
+title: "Stress-testing a printed planetary gearbox: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/nikodembartnik/breakdown) · [Watch: 3D Printed Gearboxes for Real Robots](https://www.youtube.com/watch?v=yuwhRIR2j8M)
+
+Published May 9, 2026 · 29,406 views on Nov 27, 2026 · 957 seconds.
+
+Nikodem Bartnik designs a 3D-printed planetary gearbox, runs a wear test and puts the design in a small robot chassis.
+
+## Build and payoff
+
+- [00:42](https://www.youtube.com/watch?v=yuwhRIR2j8M&t=42s) Bartnik starts the gear layout in CAD and discusses why the stages can be stacked.
+- [04:24](https://www.youtube.com/watch?v=yuwhRIR2j8M&t=264s) A Python application runs the stress test and records readings so Bartnik can see when the gearbox starts to fail.
+- [08:17](https://www.youtube.com/watch?v=yuwhRIR2j8M&t=497s) Bartnik starts a repeated-load run. Later in the test, motor heating prompts a lower torque target.
+- [11:41](https://www.youtube.com/watch?v=yuwhRIR2j8M&t=701s) After disassembly, Bartnik points out a tooth pressed into the outer gear and discusses how the test concentrated wear.
+- [15:24](https://www.youtube.com/watch?v=yuwhRIR2j8M&t=924s) Bartnik assembles the mobile chassis with the printed gearboxes and demonstrates its motion.
+
+## Patterns
+
+[Find the limit](/patterns/find-the-limit) · [08:17](https://www.youtube.com/watch?v=yuwhRIR2j8M&t=497s): Bartnik runs repeated loads, adjusts the test after motor heating and later opens the gearbox to show wear.
+
+## What to borrow
+
+End a stress test by opening the part. A cycle count says when the run stopped; the wear you can point to says where to inspect next.

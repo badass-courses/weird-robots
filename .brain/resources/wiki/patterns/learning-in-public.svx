@@ -1,0 +1,27 @@
+---
+title: "21. LEARNING IN PUBLIC"
+---
+
+<!-- pattern-confidence: learning-in-public -->
+
+**Context.** A [series arc with stakes](/patterns/series-arc) can follow the builder learning a skill or changing approach as the build progresses.
+
+❖ ❖ ❖
+
+**A finished result alone does not show which part was difficult or what approach changed.**
+
+Rewilding Jude and Back to Engineering name a starting point. Cinema Mechanics, Artisan Makes and Will Cogley name an abandoned approach, an unexpected difficulty or a redesign.
+
+## Evidence
+
+<!-- pattern-evidence: learning-in-public -->
+
+**Therefore:** Name the starting point or the difficulty. Where a setback changed the build, frame the episode around what went wrong or what had to be redone.
+
+❖ ❖ ❖
+
+**Smaller patterns.** Use [a concrete promise in the title](/patterns/concrete-promise) to name the difficulty. For a later redesign, see [Second pass](/patterns/second-pass). [Edit](/playbook#edit) is production context.
+
+## Setbacks as story
+
+A hard job, abandoned approach or forced restart can be the subject rather than a detail in a finished-build reveal. The title evidence above shows the framing, not what failure footage the creator kept in the edit. The Nov 23 research separately noted Yulia’s three-hour calibration fail.

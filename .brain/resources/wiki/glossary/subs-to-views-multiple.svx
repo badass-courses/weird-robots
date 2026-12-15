@@ -1,0 +1,9 @@
+---
+title: "Subs-to-views multiple"
+---
+
+The subs-to-views multiple is a video’s views divided by its channel’s subscribers. It compares how far a single upload traveled past the channel’s existing audience; it does not measure how many viewers subscribed.
+
+## Why it matters in research
+
+Because the multiple strips out channel size, it gives a fast way to spot an [outlier](/glossary/outlier) or a [breakout](/glossary/breakout) while scanning search results. A high multiple is a pointer to inspect the video and the channel’s growth history in the [method](/method) and [research fields](/fields), never proof on its own that a channel will keep growing.

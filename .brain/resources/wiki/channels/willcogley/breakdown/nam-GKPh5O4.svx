@@ -1,0 +1,26 @@
+---
+title: "Moving face tracking off the laptop: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/willcogley/breakdown) · [Watch on YouTube: This Robot Watches You](https://www.youtube.com/watch?v=nam-GKPh5O4)
+
+Will Cogley tries to run an animatronic eye and neck mechanism on a compact vision board instead of relying on a gaming laptop for tracking.
+
+Runtime: 08:06.
+
+## Build and payoff
+
+- [00:00](https://www.youtube.com/watch?v=nam-GKPh5O4&t=0s) Cogley compares the laptop with a compact board and asks whether the smaller setup can do the same job.
+- [01:43](https://www.youtube.com/watch?v=nam-GKPh5O4&t=103s) Cogley uses a small camera on a flexible cable so it can fit inside an eyeball.
+- [03:54](https://www.youtube.com/watch?v=nam-GKPh5O4&t=234s) The vision board communicates with the motion hardware, but the message exchange slows the movement code.
+- [06:31](https://www.youtube.com/watch?v=nam-GKPh5O4&t=391s) Cogley runs the battery from full charge until the mechanism stops and notes that the servos do not necessarily need to run continuously.
+- [07:33](https://www.youtube.com/watch?v=nam-GKPh5O4&t=453s) Cogley names false detections and communication between boards as the next problems to address.
+
+## Patterns
+
+- [Say what's next](/patterns/whats-next) at [07:33](https://www.youtube.com/watch?v=nam-GKPh5O4&t=453s): Cogley names two follow-up jobs: improve the detection confidence threshold and speed up communication between boards.
+
+## What to borrow
+
+Finish a swap with the problems it moved rather than just the hardware it saved. That gives the next episode a concrete job.

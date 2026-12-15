@@ -1,0 +1,166 @@
+---
+title: "PAROL6 build wiki"
+preview:
+  kind: "PAROL6 project"
+  headline: "PAROL6"
+  detail: "Can a six-axis robot arm play my modular synth?"
+  art: "/art/synth-arm-light.webp"
+---
+
+Joel's <picture class="ink notebook-spot compact"><source media="screen and (prefers-color-scheme: dark)" srcset="/art/synth-arm-dark.webp"><img src="/art/synth-arm-light.webp" width="1536" height="1024" alt="A robot arm reaches over a modular synth with a patch cable."></picture>public build wiki for [PAROL6](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm), an open-source six-axis desktop robot arm from Source Robotics. The build runs from a bare control board to an arm that patches cables and turns knobs on a compact modular-synth case (a Eurorack skiff). Every build fact links to the [official manual](https://docs.source-robotics.com/PAROL-docs/1.1/).
+
+## Print timelapses
+
+- **Latest plate:** [Plate 9c: electronics lid](/projects/parol6/timelapses#timelapse-plate9c-lid). Parts: `BASE/lid_electronics`. Print time: about 1 h 6 min.
+
+    <video-player provider="mux" video-id="MkDCG0078ZIDo9E4n6MUKYFrt4eNobpHNCe7orTAjRT8" title="Plate 9c: electronics lid" poster-time="55"></video-player>
+
+    [Watch the timelapse (MP4)](https://stream.mux.com/MkDCG0078ZIDo9E4n6MUKYFrt4eNobpHNCe7orTAjRT8/highest.mp4).
+- **Earlier plate:** <a href="/projects/parol6/timelapses#timelapse-plate9b-base">Plate 9b: main base.<video-poster provider="mux" video-id="GHdFn1P848FUL1J1sP5LIg5uVOrhAEghWtkg025cUZ1Y" title="Plate 9b: main base" poster-time="57"></video-poster></a> Parts: `BASE/main_base_blocker`. Print time: about 7 h 33 min.
+- **Earlier plate:** <a href="/projects/parol6/timelapses#timelapse-plate9a-electronics">Plate 9a: electronics case.<video-poster provider="mux" video-id="kMG4OW1xvuGLmv3afYg8Urv702LPsLthAVHY5g9y00J4U" title="Plate 9a: electronics case" poster-time="58"></video-poster></a> Parts: `BASE/Electronics_case_v1_1`, `BASE/fan_cover`, `BASE/J1_bottom_lid`, `SHOULDER/J2_stopper_block`. Print time: about 4 h 26 min.
+- **Earlier plate:** <a href="/projects/parol6/timelapses#timelapse-plate8-shoulder">Plate 8: shoulder parts.<video-poster provider="mux" video-id="p00c8k4gsSjS1bkHknye5iWM5VIlLCNg400OeLMBkTOZA" title="Plate 8: shoulder parts" poster-time="58"></video-poster></a> Parts: `SHOULDER/J1_turret_motor_holder`, `SHOULDER/J1_backplate`, `SHOULDER/J1_belt_cover_rework`, `SHOULDER/J1_wires_cover_rework`, `SHOULDER/J2_limit_switch_cover`. Print time: about 3 h 40 min.
+
+[Latest plate poster](https://image.mux.com/MkDCG0078ZIDo9E4n6MUKYFrt4eNobpHNCe7orTAjRT8/thumbnail.jpg?time=55)
+
+[All print timelapses](/projects/parol6/timelapses).
+
+## Start here
+
+1. [How milestones work](/projects/parol6/milestones): seven build stages, M1 to M7, each with a bench check and a video.
+2. [M1. Bench it](/projects/parol6/m1-bench-it): the first milestone, power, one motor and a safe stop.
+3. [Glossary](/projects/parol6/glossary): the build's terms, each sourced to an official page.
+4. [Search](https://parol6.build/search) every page of the wiki.
+
+## Milestone status
+
+Each milestone ends in a power-off-to-working bench check (cold start) and has a planned video. No milestone video is recorded yet.
+
+- **[M1. Bench it](/projects/parol6/m1-bench-it)**: Power the board, turn one motor, stop it safely. Official docs. Video [planned](/projects/parol6/video-m1).
+- **[M2. One joint end to end](/projects/parol6/m2-one-joint)**: Build the wrist and measure a commanded move of joint 6. Official docs. Video [planned](/projects/parol6/video-m2).
+- **[M3. The whole arm moves](/projects/parol6/m3-whole-arm)**: Build the rest of the arm, then home, jog and check the alignment holes (witness marks). Official docs. Video [planned](/projects/parol6/video-m3).
+- **[M4. Pick and place](/projects/parol6/m4-pick-and-place)**: Fit a gripper and measure a repeated loop. Official docs. Video [planned](/projects/parol6/video-m4).
+- **[M5. Touch the skiff](/projects/parol6/m5-touch-the-skiff)**: Register the skiff, turn a knob, press a button. Our design. Video [planned](/projects/parol6/video-m5).
+- **[M6. Patch a cable](/projects/parol6/m6-patch-a-cable)**: Insert a patch cable and verify it. Our design. Video [planned](/projects/parol6/video-m6).
+- **[M7. Play it](/projects/parol6/m7-play-it)**: Perform a short written piece. Our design. Video [planned](/projects/parol6/video-m7).
+
+## Browse the wiki
+
+- [Build steps](/projects/parol6/build-steps): the official how-to pages, milestone by milestone.
+- [Parts](/projects/parol6/parts): what goes on the bench at each milestone.
+- [Concepts](/projects/parol6/concepts): the ideas behind each milestone.
+- [Milestone videos](/projects/parol6/videos): one per milestone.
+- [Print timelapses](/projects/parol6/timelapses): each printed plate, sped up.
+- [The skiff target](/projects/parol6/skiff-target): the synth the arm plays from M5 on.
+- [Sources and licences](/projects/parol6/sources): the official manual and repository.
+- [All pages](#all-pages).
+
+### Side quests (optional deep dives)
+
+Skippable detours that unpack the hardware trade-offs behind the build — nothing in M1–M7 depends on them:
+
+- [Open-loop steppers vs. closed-loop FOC and QDD](/projects/parol6/steppers-vs-foc): why PAROL6 uses open-loop `TMC5160` steppers, what shaft encoders fix, and when brushless QDD unlocks back-drivable torque compliance.
+- [Electronics and PCB design](/projects/eyeball/electronics-and-pcb): cross-course deep dive from bare bench rails and driver protection to custom PCBs.
+- [Materials and manufacturing](/projects/eyeball/materials-and-manufacturing): cross-course deep dive comparing printed plastics, compliant TPU flexures, sheet metal, and machined aluminum.
+
+## Recent changes
+
+- 2026-11-13: [Parts by milestone](/projects/parol6/parts), in [6d3e5f3](https://github.com/joelhooks/PAROL6/commit/6d3e5f3a28cf1c903af71b34a2edb01c6c0ade89)
+- 2026-11-13: [Print QC: when a printed part passes](/projects/parol6/print-qc), in [6d3e5f3](https://github.com/joelhooks/PAROL6/commit/6d3e5f3a28cf1c903af71b34a2edb01c6c0ade89)
+- 2026-11-12: [Learning map: robotics resources by milestone](/projects/parol6/learning-map), in [31e838e](https://github.com/joelhooks/PAROL6/commit/31e838e3affc5c1240c8840c9b660e06eb8b8d4d)
+- 2026-11-12: [LeRobot: teaching PAROL6 by showing it (planned)](/projects/parol6/lerobot), in [31e838e](https://github.com/joelhooks/PAROL6/commit/31e838e3affc5c1240c8840c9b660e06eb8b8d4d)
+- 2026-11-12: [The PAROL6 milestones](/projects/parol6/milestones), in [31e838e](https://github.com/joelhooks/PAROL6/commit/31e838e3affc5c1240c8840c9b660e06eb8b8d4d)
+- 2026-11-12: [We checked a 6-month robotics roadmap against a real build](/projects/parol6/roadmap-review), in [31e838e](https://github.com/joelhooks/PAROL6/commit/31e838e3affc5c1240c8840c9b660e06eb8b8d4d)
+- 2026-11-09: [M1. Bench it: power, one motor, a safe stop](/projects/parol6/m1-bench-it), in [eb15ab8](https://github.com/joelhooks/PAROL6/commit/eb15ab8ea3813c6b08a74b7903f90e030c18f273)
+- 2026-11-09: [M2. One joint end to end: the wrist and joint 6](/projects/parol6/m2-one-joint), in [eb15ab8](https://github.com/joelhooks/PAROL6/commit/eb15ab8ea3813c6b08a74b7903f90e030c18f273)
+
+The [change log](/projects/parol6/changes) lists every change to the files served here.
+
+## Honesty markers
+
+**needs\_source** marks a claim the official sources do not cover yet. **Our design** marks milestones 5 to 7, which go past the official manual. **Stub** marks a page that gathers other pages and holds no facts of its own yet. All three stay visible until a source or a measurement settles them.
+
+## Licences
+
+PAROL6's hardware is under CERN-OHL-S-2.0 and its firmware under GPL-3.0, as the [repository README](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm) states. This wiki links official images and PDFs and does not copy them.
+
+## For agents
+
+Paste this into your coding agent to read the wiki:
+
+```text
+Read https://parol6.build/llms.txt and use the PAROL6 build wiki as the
+reference for this build. Cite the official PAROL6 manual for every
+build fact, and flag anything marked needs_source.
+```
+
+The PAROL6 source site's search and read tools are also on its [MCP (Model Context Protocol)](https://parol6.build/.well-known/mcp.json) server:
+
+```sh
+# Claude Code
+claude mcp add --transport http parol6 https://parol6.build/mcp
+
+# Codex
+codex mcp add parol6 --url https://parol6.build/mcp
+```
+
+- [Short agent guide](https://parol6.build/llms.txt)
+- [Everything on one page](https://parol6.build/llms-full.txt)
+- [HTTP API docs](https://parol6.build/openapi.json)
+
+The site runs on [rat-stack](https://github.com/joelhooks/rat-stack): Effect, Foldkit and Alchemy, behind a fence of type checks, lint rules and commit hooks.
+
+## Source files
+
+- [Agent rules for the PAROL6 wiki (AGENTS.md)](https://github.com/joelhooks/PAROL6/blob/dfbbe6059b69fc204619c7264e6320ea537d2ab7/AGENTS.md)
+- [Purpose of the PAROL6 build wiki (VISION.md)](https://github.com/joelhooks/PAROL6/blob/dfbbe6059b69fc204619c7264e6320ea537d2ab7/VISION.md)
+- [Build and run the PAROL6 wiki (README.md)](/projects/parol6/readme)
+- [Dependency vendoring rules (vendor/README.md)](https://github.com/joelhooks/PAROL6/blob/dfbbe6059b69fc204619c7264e6320ea537d2ab7/vendor/README.md)
+- [Exact workspace dependency pins (pins.md)](https://parol6.build/pins.md)
+- [Change log](/projects/parol6/changes)
+- [Source change history (log.md)](/projects/parol6/changes)
+- [Lint and type escape ledger (debt.md)](https://parol6.build/debt.md)
+- [Learn the PAROL6 build as cards](/projects/parol6/learn)
+
+## All pages
+
+Every page of the PAROL6 build wiki: the milestones, their videos, and the sources behind them.
+
+### Milestones
+
+- [LeRobot: teaching PAROL6 by showing it (planned)](/projects/parol6/lerobot) — A planned stage after M3: connect Hugging Face's LeRobot to PAROL6 through the official controller, then record demonstrations and train policies, from L0 to L5.
+- [M1. Bench it: power, one motor, a safe stop](/projects/parol6/m1-bench-it) — The first milestone takes a bare control board and one motor to a live bench rig that powers on, turns a motor and stops when the mains switch goes off.
+- [M2. One joint end to end: the wrist and joint 6](/projects/parol6/m2-one-joint) — The second milestone prints, assembles and wires the wrist, proves its homing sensor triggers, then jogs joint 6 to a commanded angle and measures the result.
+- [M3. The whole arm moves](/projects/parol6/m3-whole-arm) — The third milestone builds the rest of the arm from the wrist down to the base, tests the wiring, then homes the arm, jogs every joint and checks the alignment holes (witness marks).
+- [M4. Pick and place, repeatably](/projects/parol6/m4-pick-and-place) — The fourth milestone fits a gripper, programs a pick-and-place loop and measures how well it repeats.
+- [M5. Touch the skiff](/projects/parol6/m5-touch-the-skiff) — The fifth milestone registers a Eurorack skiff in the robot's frame, then presses a button and turns a knob to a set position.
+- [M6. Patch a cable](/projects/parol6/m6-patch-a-cable) — The sixth milestone grips a 3.5 mm patch cable, inserts it into a target jack, verifies the patch electrically and pulls it back out.
+- [M7. Play it](/projects/parol6/m7-play-it) — The capstone milestone runs a script that patches cables and moves knobs on cue to perform a short written piece.
+- [The PAROL6 milestones](/projects/parol6/milestones) — Seven milestones take the build from a bare control board to a robot arm that plays a Eurorack skiff.
+
+### Videos
+
+- [Print timelapses](/projects/parol6/timelapses) — Every PAROL6 print plate as a sped-up video from the printer's camera, with its parts, material, layer count, print time and milestones.
+- [M1 video: Bench it](/projects/parol6/video-m1) — The video for milestone 1 is planned and not yet recorded.
+- [M2 video: One joint end to end](/projects/parol6/video-m2) — The video for milestone 2 is planned and not yet recorded.
+- [M3 video: The whole arm moves](/projects/parol6/video-m3) — The video for milestone 3 is planned and not yet recorded.
+- [M4 video: Pick and place](/projects/parol6/video-m4) — The video for milestone 4 is planned and not yet recorded.
+- [M5 video: Touch the skiff](/projects/parol6/video-m5) — The video for milestone 5 is planned and not yet recorded.
+- [M6 video: Patch a cable](/projects/parol6/video-m6) — The video for milestone 6 is planned and not yet recorded.
+- [M7 video: Play it](/projects/parol6/video-m7) — The video for milestone 7 is planned and not yet recorded.
+- [Milestone videos](/projects/parol6/videos) — Each milestone ends in one video, and every video is planned until Joel publishes it.
+
+### Build reference
+
+- [Build steps by milestone](/projects/parol6/build-steps) — The official how-to pages for each milestone, in build order, gathered from the milestone pages.
+- [Concepts by milestone](/projects/parol6/concepts) — The mental models each milestone teaches, gathered from the milestone pages, with the glossary for single terms.
+- [Learning map: robotics resources by milestone](/projects/parol6/learning-map) — The free robotics resources we would open at each PAROL6 milestone, picked from Ronin's six-month roadmap and checked link by link.
+- [Parts by milestone](/projects/parol6/parts) — What goes on the bench at each milestone, gathered from the milestone pages and the official bill of materials.
+- [We checked a 6-month robotics roadmap against a real build](/projects/parol6/roadmap-review) — A fact-check of Ronin's six-month robotics roadmap: what holds, what is wrong or out of date, what it leaves out, and the parts a PAROL6 build keeps.
+
+### Reference
+
+- [Print QC: when a printed part passes](/projects/parol6/print-qc) — What makes a printed PAROL6 part fail, what is only cosmetic, and how to check each part, with the official docs' rules and our own judgement marked.
+- [Side quest: Open-loop steppers vs. closed-loop FOC and QDD](/projects/parol6/steppers-vs-foc) — Optional deep dive comparing PAROL6's open-loop `TMC5160` steppers against closed-loop steppers and CAN-bus brushless QDD + FOC actuators.
+- [The skiff target](/projects/parol6/skiff-target) — The skiff is the Eurorack case the robot plays from milestone 5 on, and its choice is still open.
+- [Steam Deck as a robot controller](/steam-deck) — Using a tethered SteamOS handheld (dual sticks, haptic trackpads, rear dead-man paddle) as a compact bench teach pendant for jogging joints and checking endstops beside the arm.
+- [PAROL6 sources and licences](/projects/parol6/sources) — Every build fact on this wiki comes from the official PAROL6 manual and repository, which are linked here with their licences.

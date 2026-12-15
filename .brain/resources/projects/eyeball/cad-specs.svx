@@ -1,0 +1,78 @@
+---
+title: "Stage 1 CAD specs and SolidCraft reference"
+---
+
+This reference page holds the exact millimeter dimensions, volumes, parametric SolidCraft configuration, and simulation export notes for [Class 2](/projects/eyeball/class-2-alpha-1) so the bench lessons stay uncluttered.
+
+## Stage 1 v3 printable rig (Session 2.1)
+
+Both Stage 1 parts print flat on a standard filament (FDM) build plate with zero supports (~30 minutes total):
+
+- **Interactive 3D viewer (phone-friendly):** [Open Stage 1 3D CAD viewer](https://eyeball-stage1-cad.wzrrd.sh/) — drag to orbit, explode view, X-ray the stand pocket, and preview `±35°` yaw [saccades](/glossary/saccade) on the SolidCraft meshes.
+- **Stand v3 (`56 × 42 × 30 mm`):** [Download stage1-servo-mount.3mf](https://weirdrobots.com/eyeball/stage1-servo-mount.3mf)
+  - `4.0 mm` solid floor with `2.5 mm` base load fillets and four ISO M3 base holes
+  - Vertical MG90S pocket at `23.2 × 12.6 mm` with `0.6 mm` lead-in chamfer
+  - `-X` cable insertion channel (`3.1 × 5.0 mm` with `1.5 mm` entry chamfer) + `7.0 × 17.0 mm` under-ear wire relief windows
+  - `9.0 mm` ear bridge (`3.0 mm` solid wall under `6.0 mm`-deep `Ø1.8 mm` self-tapping M2 pilot holes) and `X = -5.5 mm` center mark on the stand
+  - Verified zero part collision (`0.00 mm³` overlap) all the way through top-down servo insertion (`dz = 0` to `+18 mm`)
+- **30 mm vented hollow eyeball target v3 (`shells = 1`, `11.40 g`):** [Download stage1-eye-target.3mf](https://weirdrobots.com/eyeball/stage1-eye-target.3mf)
+  - Vented single-shell (`shells = 1`) hollow cavity with flat print base at `Z = -9.0 mm`
+  - Recessed `Ø14 × 2.2 mm` front iris pocket
+  - Unbroken `6.2 × 18.0 × 2.6 mm` underside horn slot (+ `Ø7.8 mm` hub bore) and `Ø1.8 mm` self-tapping M2 pilot holes
+  - Top `Ø5.6 mm` screwdriver access bore aligned to the `Ø2.6 mm` center shaft screw bore
+- **Full assembly CAD v3:** [Download stage1-assembly.step](https://weirdrobots.com/eyeball/stage1-assembly.step)
+
+## Bench power and wiring reference (Session 2.1)
+
+- **Servo rail:** `5.0 V` regulated `≥ 4 A` supply — stays inside the `MG90S` `4.8–6.0 V` spec, runs cooler under stall than `6.0 V`, and gives a reliable `3.3 V` PWM logic trigger on clone servo inputs.
+- **Protection & switching:** inline `5 A` fuse + `SPST` kill switch in series with `V+`, plus a `1000 µF 16 V` electrolytic bulk capacitor directly across the PCA9685 screw terminals.
+- **I2C bus:** The Adafruit 815 `PCA9685` breakout already includes onboard `10 kΩ` pull-up resistors on `SDA` and `SCL` (to `3.3 V` `VCC`) plus an onboard `OE` pull-down, so no external pull-up resistors are needed on a short bench harness.
+
+> [!NOTE] In plain English: Why 5.0 V beats 6.0 V on a 3.3 V bench
+> Standard `MG90S` micro servos are rated for `4.8–6.0 V`. Running a regulated `5.0 V` rail stays well inside spec, runs noticeably cooler under stall than `6.0 V`, and keeps `3.3 V` PWM control pulses from the Pico/`PCA9685` triggering reliably across clone servo input stages (some clone boards get twitchy or miss `3.3 V` pulses once `V+` climbs to `6.0 V`).
+
+## Parametric SolidCraft baseline (eyeball-demo.json)
+
+When designing your own `2.3` replacement parts — or comparing 30 mm bench scale against 24 mm human scale — drive every shell from one shared parameter block so [concentric pivot](/glossary/concentric-pivot) clearances never drift apart:
+
+```json
+{
+  "eye_od": "30 mm",
+  "eye_wall": "2.0 mm",
+  "lid_gap": "0.8 mm",
+  "lid_thick": "1.6 mm",
+  "iris_d": "14 mm",
+  "pivot_d": "2.4 mm",
+  "ring_gap": "1.0 mm",
+  "ring_thick": "2.5 mm"
+}
+```
+
+Evaluated with SolidCraft 0.50.0 CLI, the six closed bodies measure **20.95 g** total (default `1.29 g/cm³` density, zero open bodies):
+
+```bash
+solidcraft-cli run eyeball-demo.json \
+  --out out/eyeball-demo.step \
+  --out out/eyeball-demo.stl \
+  --save out/eyeball-demo.sc
+```
+
+| Body | Key dimensions | Role in the prototype |
+| --- | --- | --- |
+| `Eyeball_Sclera` | Ø30.0 mm OD, 2.0 mm wall, Ø14 mm front recess, Ø2.4 mm X-pivot bore | Hollow eyeball shell with recessed iris pocket and rear linkage access |
+| `Iris_Insert` | Ø13.6 × 1.4 mm disk seated 3.0 mm behind front pole | Drop-in iris target behind a clear cornea dome |
+| `Upper_Eyelid` | R 15.8–17.4 mm spherical cap, Ø2.4 mm X-pivot bore | Concentric upper shell sharing `(0, 0, 0)` origin |
+| `Lower_Eyelid` | R 15.8–17.4 mm lower spherical cap | Concentric lower shell with resting lid gap |
+| `Rear_Gimbal_Cradle` | R 18.4–20.9 mm rear arc | Shows side clearance around the middle of the ball for nested gimbal rings vs. rear [pushrods](/glossary/pushrod) |
+| `MG90S_Servo_Ref` | 22.8 × 12.2 × 22.5 mm keep-out envelope at `Y = -36 mm` | Packaging reference for rear servo bay layout |
+
+## Simulation export (URDF / MJCF)
+
+SolidCraft exports standard robot-model formats (**URDF** and **MJCF**) that physics simulators like MuJoCo load directly (`file.export_urdf`, `file.export_mjcf`). That gives a clean path to simulate saccade speeds, joint limits, and [eyelid-pitch coupling](/glossary/eyelid-pitch-coupling) ratios in MuJoCo (`sim-agent-loops` on the [skill tree](/skills)) before slicing revised linkages.
+
+> [!SIDEQUEST] Electronics, power, and custom PCBs
+> Ready to shrink the bench power rail, add `INA219` current sensing, or lay out a custom `KiCad` board behind the skull? Read [Electronics, power, and custom PCBs](/projects/eyeball/electronics-and-pcb).
+
+---
+
+[← Session 2.1: Your first powered servo](/projects/eyeball/first-servo) · [Session 2.3: Fix one real flaw](/projects/eyeball/fix-one-flaw) · [Class 2 overview](/projects/eyeball/class-2-alpha-1)

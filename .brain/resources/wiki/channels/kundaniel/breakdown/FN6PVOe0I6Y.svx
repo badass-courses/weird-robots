@@ -1,0 +1,24 @@
+---
+title: "A working miniature computer in a walnut: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/kundaniel/breakdown) · [Watch the video](https://www.youtube.com/watch?v=FN6PVOe0I6Y)
+
+Kun Daniel puts a display, buttons and electronics inside a hinged walnut shell and demonstrates a miniature desktop interface.
+
+## Build and payoff
+
+- [00:55](https://www.youtube.com/watch?v=FN6PVOe0I6Y&t=55s) The display and its driver board are separated because they do not fit together inside the shell.
+- [01:52](https://www.youtube.com/watch?v=FN6PVOe0I6Y&t=112s) The maker scans both shell halves to design the insert that holds the controls, display and hinge.
+- [03:24](https://www.youtube.com/watch?v=FN6PVOe0I6Y&t=204s) The buttons do double duty as keyboard and pointer controls in the interface.
+- [05:27](https://www.youtube.com/watch?v=FN6PVOe0I6Y&t=327s) A coin cell substitutes for a lithium battery the maker could not fit.
+- [07:10](https://www.youtube.com/watch?v=FN6PVOe0I6Y&t=430s) The assembled device is shown with its tiny desktop and preinstalled games.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise): the title gives the physical constraint. The footage pays it off by showing the shell open with the display and controls in use.
+
+## What to borrow
+
+Return to the same limit after each packaging decision. Show the finished object open and in use so the reveal tests the premise.

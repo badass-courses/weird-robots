@@ -1,0 +1,36 @@
+---
+title: "Maslow 4"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Portable 4-belt cable-driven 4x8 ft sheet CNC router running ESP32 FluidNC with automatic tension-based anchor calibration."
+---
+
+Status: <span class="project-badge">Tier 3 · Sheet CNC (cable-driven)</span> · Evaluating · 4×8 ft portable cable-driven CNC router · Evaluated Dec 6, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/maslow-4-dark.svg" width="880" height="360"><img src="/ideas/blueprints/maslow-4.svg" alt="Two-panel schematic of Maslow 4: Panel A 4x8 ft sheet workspace with four corner-anchored tensioned belts positioning a central router sled; Panel B 4-spool encoder + current-sense calibration loop on ESP32 FluidNC." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Maslow 4: Panel A 4x8 ft sheet workspace with four corner-anchored tensioned belts positioning a central router sled; Panel B 4-spool encoder + current-sense calibration loop on ESP32 FluidNC.</figcaption></figure>
+
+**Maslow 4** is a portable, open-source `4 × 8 ft` sheet CNC router that ditches heavy steel gantries for **four tensioned belts** radiating from a compact central router sled to four corner anchor pins, driven by an ESP32 running `FluidNC`.
+
+- **Sources (verified Dec 6, 2026):** [MaslowCNC/Maslow_4](https://github.com/MaslowCNC/Maslow_4) (110 stars, active Dec 6, 2026 — firmware & docs; check repo license notice) and [MaslowCNC/Boards](https://github.com/MaslowCNC/Boards) (KiCad PCBs + CSV BOMs), built atop [bdring/FluidNC](https://github.com/bdring/FluidNC) (2,664 stars, active Dec 6, 2026).
+- **Why it is wild & practical:** Cutting full `4 × 8 ft` plywood workbenches, robot enclosures, test arenas, and studio backdrops normally requires a massive permanent router table. Maslow 4 packs into a single tote when not cutting and teaches **cable-driven parallel robot (CDPR)** kinematics.
+- **Tradeoffs:** Reported retail kit cost fluctuates by batch and is not fixed here. Tensioned belts cannot push in compression, so cutting forces and accuracy degrade near the extreme edges of the frame compared with a rigid gantry like [PrintNC](/projects/ideas/printnc) — it is built for large sheet wood/MDF/plastics, not tight-tolerance aluminum machining.
+
+## Degrees of freedom and the core physics
+
+Four actuated belt spools (`L1..L4`) plus a router `Z` plunge axis control a **3-[DOF](/glossary/dof) (`X, Y, Z`)** sled across a planar sheet:
+
+- **Over-constrained tension kinematics:** Unlike a 2-chain hanging plotter that relies solely on gravity, 4 opposing belts pull against each other so the sled works horizontally on a floor or tilted upright against a wall — keeping positive tension on every belt while resisting router side loads.
+- **Self-calibrating anchor geometry:** Measuring motor current spikes as each belt pulls taut at multiple grid points lets the firmware solve the exact corner-anchor coordinates mathematically — compensating for non-square garage frames.
+- **Belt stretch & spool stack math:** Accuracy depends on knowing exact effective spool diameter as belt wraps accumulate, plus keeping all four belts coplanar to minimize sled tipping torque.
+
+## From cardboard to the full build
+
+1. **String-and-washer planar proof:** Pin 4 thumbtacks to a cardboard board with 4 strings tied to a pen washer; feel how tension vectors lock the center firmly while corner-edge stiffness drops as opposite string angles go shallow.
+2. **FluidNC bench bring-up:** Flash `FluidNC` onto an ESP32 board and test Wi-Fi web UI jogging, limit/encoder reads, and YAML axis config before building a frame.
+3. **Full Maslow 4 frame & first sheet cut:** Anchor 4 pins to a `4 × 8 ft` spoilboard (flat or leaning frame), run the automatic tension calibration pass, and cut interlocking plywood shop benches or robot test-arena walls.
+
+## Graph connections
+
+- **Shop-machine siblings:** Complements precision metal milling in [Millennium Machines Milo v1.5](/projects/ideas/milo-v15) and [PrintNC](/projects/ideas/printnc), and shares `FluidNC` ESP32 motion control with desktop shop builds.
+- **Skill tree:** Connects to `cnc-aluminum`, `kinematics-frames`, and `studio-factory-formats` on [Skill tree](/skills).

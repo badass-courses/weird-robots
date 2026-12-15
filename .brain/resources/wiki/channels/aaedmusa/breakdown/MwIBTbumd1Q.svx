@@ -1,0 +1,24 @@
+---
+title: "Testing a rope drive across three prototypes: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/aaedmusa/breakdown) · [Watch the video](https://www.youtube.com/watch?v=MwIBTbumd1Q)
+
+Aaed Musa builds a capstan drive, then applies it to a drawing linkage and a prototype quadruped leg. The tests expose limits as well as possible uses.
+
+## Build and payoff
+
+- [01:41](https://www.youtube.com/watch?v=MwIBTbumd1Q&t=101s) The first prototype uses shoelaces wrapped around drums.
+- [04:36](https://www.youtube.com/watch?v=MwIBTbumd1Q&t=276s) The actuator prototype replaces the shoelace with stainless-steel wire.
+- [07:11](https://www.youtube.com/watch?v=MwIBTbumd1Q&t=431s) The wire breaks in cycling tests. The maker repeats the test before changing the material.
+- [09:59](https://www.youtube.com/watch?v=MwIBTbumd1Q&t=599s) The maker compares signs of stretch in two synthetic ropes after testing.
+- [15:01](https://www.youtube.com/watch?v=MwIBTbumd1Q&t=901s) The drawing linkage traces several shapes; later, a leg prototype shows a different use of the drive.
+
+## Patterns
+
+[Learning in public](/patterns/learning-in-public): a failed material test changes the next prototype. The video gives the reason for changing materials rather than showing only the final one.
+
+## What to borrow
+
+Start with a cheap test piece. Carry the same mechanism into visibly different tasks so viewers can see what the test was for.

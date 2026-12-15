@@ -1,0 +1,133 @@
+---
+title: "2.3 Fix one real flaw"
+preview:
+  kind: "Weird Robots"
+  detail: "Change one part and try the same look again."
+  art: "/art/loupe-light.webp"
+---
+
+- **Yield:** A measured verdict on one change to your eye. Keep the version that works better.
+- **Bench time:** Plan three sittings: measure and design, print and fit, retest and play. Printing adds machine time.
+- **Sheet / CAD:** [Stage 1 CAD specs and SolidCraft reference](/projects/eyeball/cad-specs) · Teardown worksheet: [US Letter (8.5×11)](https://weirdrobots.com/eyeball/teardown-template.svg) · [A4](https://weirdrobots.com/eyeball/teardown-template-a4.svg).
+
+In [2.2 Build and tear down Will's 2017 α1.0](/projects/eyeball/alpha-1-teardown), you circled one flaw. Now you fix it your way. Change **one** thing and hold everything else the same. Then the before and after numbers tell you what your change did.
+
+The fix is your call. If you're stuck, try one of these ideas.
+
+- **Loose wire ends on the [pushrods](/glossary/pushrod):** a tighter joint, such as an `M2` ball-link or a printed clip.
+- **Fiddly central joint:** a holder that keeps yaw and pitch turning around one shared center, a [concentric pivot](/glossary/concentric-pivot).
+- **Servos that shift in their pockets:** screw ears or a snugger pocket. Our Stage 1 stand pocket in [CAD specs](/projects/eyeball/cad-specs) is one example. It was drawn for our stand, not for `α1.0`.
+- **Flat drawn iris:** a recessed iris behind a clear dome, sized to your eye.
+
+## Sketch it out
+
+Before you design anything, measure the original part with power disconnected. Use the example below if you need a method. Write two lines in your notebook or use the `CHANGE ONE THING` box on your [teardown worksheet](https://weirdrobots.com/eyeball/teardown-template.svg):
+
+1. **Changed:** the one part you'll replace, and what's different about it.
+2. **Expected:** the number you think you'll measure afterwards, in the same units as your baseline.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/sketch-fix-one-flaw-dark.webp"><img src="/eyeball/sketch-fix-one-flaw-light.webp" alt="Four possible changes pair a loose wire loop with a ball link, an off-center joint with a cradle, tape with screw mounts, and a flat iris with a clear dome." width="1536" height="1024" loading="lazy"></picture><figcaption>Pick one thing that bothers you about your eye. What could you measure before and after the fix?</figcaption></figure>
+
+## Set up your bench
+
+- **Stock & parts:** Your working 2.2 `α1.0` eye, its `servo-limits.json`, and your notes from 2.2; PLA or PETG; any hardware your fix needs.
+- **Tools on the mat:** Digital calipers, steel rule, masking tape, a pencil, a CAD tool (SolidCraft or your usual modeler), your 3D printer, `1.5 mm` hex driver, and your 2.1 power setup with its kill switch ([Bench kit](/projects/eyeball/bench-kit)).
+- **Prep check:** The `SPST` kill switch is **OFF**. Measure your baseline **before** you loosen a single screw.
+
+## Build it on the bench
+
+### 1. Measure before you change anything
+
+1. Pick one measurement that shows your flaw. Wiggle, rub, shift and iris depth all work.
+2. Measure three times, keep the middle reading and note the spread. Write down exactly how you did it so you can repeat it.
+3. Stop for a jam or damage. Otherwise remove any measuring aids. With the switch OFF, check the wiring and reconnect the supplies. In the Pico shell type `import eye_saccades`. Keep hands clear. Switch ON and repeat the 2.2 test, `eye_saccades.gaze_grid()`, then `eye_saccades.blink_now()` twice. Cut power for hum or rubbing. Note any sag.
+4. Switch **OFF** and disconnect both supplies.
+
+<details>
+<summary>Worked example (optional): measuring wiggle with the power off</summary>
+
+This is one way to measure play in a rod chain. The numbers are made up to show the method.
+
+1. Switch **OFF** and unplug both supplies. Tape a strip of graph paper to the frame, just below the pupil, clear of the moving parts. Sight straight on.
+2. Steady the horn with a finger so it stays still. Avoid forcing the gears.
+3. With your other hand, push the eye gently left with a cotton swab just until the linkage takes up the slack. Don't push harder. Mark where the pupil center sits.
+4. Push gently right the same way. Mark again.
+5. Measure between the marks. Do it three times and keep the middle reading.
+6. Hypothetical result: readings of `2.5`, `3.0` and `3.5 mm`, so the baseline is `3.0 mm`.
+7. You fit a tighter rod end and write `EXPECTED: under 1.5 mm`.
+8. Afterwards, readings of `1.0`, `1.5` and `1.0 mm` give `1.0 mm`. You write `HAPPENED: 3.0 → 1.0 mm`.
+
+Keep the same swab, the same paper strip and the same gentle push. Only the part should change.
+
+</details>
+
+### 2. Design and fit your one part
+
+1. Model only the part you're replacing. Check that it clears its neighbors across the travel you saved in 2.2.
+2. Print it. Dry fit it by hand with the power off. It should move freely before any servo drives it.
+3. Install it with power disconnected. Keep the original part.
+4. If you disturbed a horn, disconnect its rod and remove the horn. Follow [2.2](/projects/eyeball/alpha-1-teardown) to reconnect and check all four channels. Type `import eyeball_zero`, then run `eyeball_zero.center(channels=(n,))` with `n` replaced by its channel number. Re-seat the horn at the prompt, switch **OFF**, and reconnect the rod.
+5. Recheck clearance and re-calibrate before any powered test. With the switch OFF, reconnect and import `eyeball_zero` if necessary. Run `eyeball_zero.limits()`. It redoes all four channels. Follow the two power checks and calibration procedure in 2.2. Save all four together. Switch OFF and disconnect both supplies.
+
+### 3. Run the same test again
+
+1. Repeat your baseline measurement the same way.
+2. Repeat steps 3 and 4 of the baseline test, including shutdown. Cut power immediately if anything binds, buzzes or gets hot.
+3. Write `HAPPENED` next to `EXPECTED` in your notes.
+
+### 4. If the first try didn't help
+
+A first attempt that fails is still a result. Write it down as it happened. Then pick one:
+
+- Put the original part back and confirm the baseline number returns.
+- Change the same part once more and measure again.
+
+If you change the rig again, repeat the fit, calibration and bench test. Leave other flaws for another round.
+
+Keep the same criterion for a retry. A worse result is useful evidence. A rig that binds stays off.
+
+## Done check
+
+- **Bench test:** From rest, the eye passes the same 2.2 test with the part you kept, original or revised, through nine points, three blinks, no hum, no rub. No extra shims or side tweaks.
+- **Log:** `CHANGED`, `EXPECTED` and `HAPPENED` are filled in with numbers measured the same way before and after. An honest "no better" counts.
+
+> [!CHECK] Debrief your guess
+> Put `EXPECTED` next to `HAPPENED`. Is the difference bigger than the variation between your three measurements? If not, call it inconclusive. That's your next teardown note.
+
+## If it goes sideways
+
+Switch OFF first. Disconnect power before touching the mechanism. Use the [four-motor checks](/projects/eyeball/alpha-1-teardown) before powering up again.
+
+1. **Power rail steady at `5.0 V`?** Measure `V+` to `GND` at the `PCA9685` terminals under load and confirm common `GND`.
+2. **I2C (`0x40`) and PWM signal reaching the driver?** Confirm `0x40` answers on `3.3 V` logic with servo power off.
+3. **Horn centered at `1500 µs` before mounting?** Follow the one-channel centering steps in 2.2 with the rod and horn removed.
+4. **Linkage moves freely by hand with power off?** Flip the kill switch **OFF** and move the new part with your fingers to check for binding.
+
+- **New part matches the calipers but binds** → Printed holes come out a little small. Add clearance to sliding holes and reprint.
+- **Improvement is hard to see** → Check that only one thing changed, and that you measured exactly the same way both times.
+- **`REFUSED` from `load_limits`** → `servo-limits.json` is missing a channel. Re-run `eyeball_zero.limits()` for all four.
+- **Servo hums after reassembly** → Pull that channel's stop in by `20–30 µs` after checks 3 and 4 above.
+
+> [!TIP] Why this matters: Caliper size vs. print clearance
+> A `3.0 mm` pin will not slide into a `3.0 mm` printed hole, because the plastic squeezes slightly inward as it cools. Start with a few tenths of a millimeter of clearance on sliding holes. A small test print tells you what your printer needs.
+
+## Is it thinking? (optional)
+
+Once the rig passes, bring back the pause from the [cardboard eyebrow](/projects/eyeball/four-bar-linkage). Try a glance and a blink, then put 600 milliseconds between them. The same code on the one-motor stand just glances and returns.
+
+1. Reconnect with the switch OFF. At the Pico prompt type `import eye_saccades`. If your copy lacks `beat`, disconnect motor power, replace only `eye_saccades.py` from the [current download](https://weirdrobots.com/eyeball/eye-firmware.zip), press `Ctrl-D` in the shell and import it again. Keep your calibration files.
+2. Clear the motion path. Switch ON and run `eye_saccades.beat(0)`. Switch OFF as soon as it returns. Stop immediately for rubbing or buzzing.
+3. Repeat with `eye_saccades.beat(600)`. Switch OFF and unplug both supplies.
+
+Same pose, same travel. Did either version look like the eye had a thought? If you film them, keep both at real speed from the same angle.
+
+## Where this leads next
+
+For another experiment, try to make the same eye look impatient by changing only the timing. Set a second `α1.0` beside it at human `63 mm` pupil spacing ([IPD](/glossary/ipd)), and the servo bays smash together. Study how Will Cogley cracked dual-eye packaging and snap-fits in [Will Cogley's 2017–2025 EyeMech lineage](/projects/eyeball/will-cogley-lineage), then preview Classes 3–5 in [Sketches and ideas](/projects/eyeball/sketches-and-ideas).
+
+> [!SIDEQUEST] Ready to explore bigger mechanical upgrades?
+> Dive into [Servo types and design decisions](/projects/eyeball/servo-types), [Materials and manufacturing trade-offs](/projects/eyeball/materials-and-manufacturing), or [Linkages, tendons, and transmission](/projects/eyeball/linkages-and-transmission) before starting a dual-eye redesign.
+
+---
+
+[← Previous · 2.2 Build and tear down Will's 2017 α1.0](/projects/eyeball/alpha-1-teardown) · [Next · Classes 3–5: Sketches and ideas →](/projects/eyeball/sketches-and-ideas)

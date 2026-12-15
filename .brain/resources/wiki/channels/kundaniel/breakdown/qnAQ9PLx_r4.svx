@@ -1,0 +1,24 @@
+---
+title: "An electric dirt bike assembled from salvaged parts: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/kundaniel/breakdown) · [Watch the video](https://www.youtube.com/watch?v=qnAQ9PLx_r4)
+
+Kun Daniel builds an electric dirt bike around parts from a donor motorcycle. The build shows revisions to the motor mount and the drive before the final ride.
+
+## Build and payoff
+
+- [02:07](https://www.youtube.com/watch?v=qnAQ9PLx_r4&t=127s) The maker identifies the parts to keep from the donor: the frame, transmission and clutch.
+- [04:21](https://www.youtube.com/watch?v=qnAQ9PLx_r4&t=261s) Salvaged material is set aside for the motor bracket.
+- [20:15](https://www.youtube.com/watch?v=qnAQ9PLx_r4&t=1215s) The maker explains that the solid mount blocks an airflow path in the motor and describes boring an opening.
+- [24:31](https://www.youtube.com/watch?v=qnAQ9PLx_r4&t=1471s) The drive keeps cutting out during testing, so the first working assembly is not the end of the build.
+- [37:22](https://www.youtube.com/watch?v=qnAQ9PLx_r4&t=2242s) The rebuilt bike is shown riding across a field.
+
+## Patterns
+
+[Learning in public](/patterns/learning-in-public): the cutouts interrupt the build and lead to another round of diagnosis rather than disappearing into the final riding montage.
+
+## What to borrow
+
+Show the first time it moves and the point where that version stops being good enough. They are different payoffs.

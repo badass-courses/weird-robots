@@ -1,0 +1,25 @@
+---
+title: "Putting the mini rally car on a real stage: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/garageavenger/breakdown) · [Watch the video](https://www.youtube.com/watch?v=dHlmdzPvn5w)
+
+Garage Avenger takes the previously built mini rally car to a rally and compares it with the full-size competition cars.
+
+## Build and payoff
+
+- [00:08](https://www.youtube.com/watch?v=dHlmdzPvn5w&t=8s) The opening compares the mini with a real rally car and asks how close it is.
+- [02:00](https://www.youtube.com/watch?v=dHlmdzPvn5w&t=120s) The maker explains that competition requires a technical and safety inspection.
+- [03:10](https://www.youtube.com/watch?v=dHlmdzPvn5w&t=190s) The crew compares details on neighboring rally cars before the mini is looked over.
+- [14:13](https://www.youtube.com/watch?v=dHlmdzPvn5w&t=853s) The maker explains that the mini will help open the rally.
+- [20:21](https://www.youtube.com/watch?v=dHlmdzPvn5w&t=1221s) The crew gets a separate invitation to drive on a stage.
+- [24:16](https://www.youtube.com/watch?v=dHlmdzPvn5w&t=1456s) The maker marks the end of the stage drive.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise): [20:21](https://www.youtube.com/watch?v=dHlmdzPvn5w&t=1221s) After the opening promises a real rally outing, the episode separates the opening duty from a later chance to drive a stage.
+
+## What to borrow
+
+Use the real setting as the test, but say which parts of the event the build actually took part in. An invited drive is not the same claim as entering a competition.

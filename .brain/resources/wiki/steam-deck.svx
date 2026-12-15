@@ -1,0 +1,68 @@
+---
+title: "Steam Deck as a robot controller"
+research: false
+preview:
+  kind: "Field controller"
+  art: "/art/gamepad-light.webp"
+  subtitle: "Two sticks, a screen and a robot on the other end."
+  detail: "Using a Valve Steam Deck (SteamOS Linux, dual sticks, haptic trackpads, 6-axis gyro, rear dead-man paddles, 7-inch HUD) as a unified handheld robot controller and cockpit."
+---
+
+A <picture class="ink notebook-spot compact"><source media="screen and (prefers-color-scheme: dark)" srcset="/art/gamepad-dark.webp"><img src="/art/gamepad-light.webp" width="1536" height="1024" alt="Two thumbs rest on the sticks of a handheld console."></picture>Valve Steam Deck is an Arch-based Linux PC wrapped in a ruggedized, dual-stick field controller with a built-in 7-inch touchscreen. Instead of balancing a laptop on a folding chair while juggling a loose Bluetooth gamepad and a phone clamp, one handheld gives you both the physical controls and the live camera, LiDAR, and telemetry HUD.
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/blueprints/steam-deck-controller-dark.svg" width="880" height="360"><img src="/blueprints/steam-deck-controller.svg" alt="Two-panel schematic of Valve Steam Deck as a field robot controller: Panel A front control surface showing 7-inch touchscreen live HUD, dual capacitive thumbsticks, dual 32.5 mm haptic trackpads, analog triggers, 6-axis gyro, and rear L4/L5/R4/R5 dead-man grip paddles; Panel B SteamOS transport stack bridging Browser Gamepad API, 50 Hz UDP, ROS 2/MAVLink, and USB-C serial to rovers, legs, ROVs, and arms." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Valve Steam Deck control surface, rear dead-man paddles, and SteamOS field transport stack.</figcaption></figure>
+
+## Why it works so well on the bench and outdoors
+
+Official Valve specifications ([steamdeck.com](https://www.steamdeck.com/en/tech), checked Dec 10, 2026) line up directly with what robot bring-up and field testing demand:
+
+- **Input density (16+ assignable channels):** Two full-size analog thumbsticks with capacitive thumb-touch detection, two `32.5 mm` pressure-sensitive haptic trackpads, dual analog triggers (`L2`/`R2`), dual bumpers (`L1`/`R1`), D-pad, `ABXY`, four rear grip paddles (`L4`/`L5`/`R4`/`R5`), and a 6-axis IMU gyroscope.
+- **Outdoor-readable HUD:** `1280 × 800` touchscreen (`7.0"` LCD at `400 nits` or `7.4"` OLED at `1,000 nits` peak) running native Chromium or Firefox for live video feeds, 2D LiDAR maps, joint temperatures, and rail current.
+- **Real Linux compute & I/O:** 4-core/8-thread AMD Zen 2 APU, `16 GB` LPDDR5 RAM, `USB-C 3.2 Gen 2` (Ethernet tether dongle, serial/CAN adapter, or external `DP 1.4` bench display), Wi-Fi 5 (LCD) or tri-band Wi-Fi 6E (OLED), Bluetooth 5.0/5.3, and a `40 Whr` (LCD) or `50 Whr` (OLED) battery.
+
+## Control grammar for robot design
+
+When designing a controller layout for a build, keep the same physical muscle memory across every robot so you never hunt for a stop button under pressure:
+
+- **Rear grip paddle (`L4` or `R4`) = software dead-man enable:** Require continuous squeeze for any actuator motion. Releasing the grip immediately sends zero-velocity or safe-hold frames.
+- **Left stick = base or body locomotion:** Tank/differential drive on tracked rovers, holonomic `vx/vy` translation on omni bases, or forward/lateral stride velocity on hexapods and quadrupeds.
+- **Right stick + `32.5 mm` haptic trackpads = arm, camera, or precision jog:** Use the right stick for yaw/pitch or coarse arm slewing, and bind the trackpads to fine Cartesian jogging, radial mode menus, or 2-axis gaze steering without thumbstick [deadband](/glossary/deadband) snap.
+- **Capacitive thumb-touch + 6-axis gyro = clutched orientation:** Enable gyro-driven wrist roll/pitch or gimbal aim only while your thumb rests on the right stick, so tilting the handheld while walking never drifts the robot.
+- **Analog triggers (`L2`/`R2`) = proportional gripper or vertical heave:** Smoothly modulate gripper pinch force, ROV dive/surface thrust, or CNC jog feed override.
+
+> [!DANGER] Software dead-man holds are not an E-stop
+> A dropped Wi-Fi packet or frozen browser tab can outlast a released grip paddle. Every lithium-powered rover, arm, or legged build still needs an onboard heartbeat timeout (zeroing outputs within `0.5–1.0 s` of link loss) plus a physical hardware emergency stop and inline fuse.
+
+## Four SteamOS transport paths
+
+Because SteamOS is standard Linux, you can talk to almost any robot on the [Idea board](/projects/ideas) without writing a custom handheld OS:
+
+1. **Browser Gamepad API + WebSocket / WebRTC (zero install):** Open a robot's web cockpit full-screen (for example `dimOS` on [MOSS](/projects/ideas/moss-rover) or the single-process browser UI on [ElectroPup](/projects/ideas/electropup)). Works straight out of Gaming Mode or Desktop Mode.
+2. **Python UDP / serial scripts (`evdev`, `pygame`, `sdl2`):** Stream compact fixed-rate control packets over Wi-Fi (`50 Hz` UDP to [RookiDroid Mochi](/projects/ideas/rookidroid-mochi) or [ESP-Drone](/projects/ideas/esp-drone)) or over a `USB-C` serial/CAN adapter on the bench.
+3. **ROS 2 `joy` / MAVLink / QGroundControl:** Plug a `USB-C` Gigabit Ethernet adapter into an underwater tether for [TinkerSub KB-1](/projects/ideas/tinkersub-kb1) and [Aqua Bots ROV hull](/projects/ideas/aquabots-rov-hull), or run wireless telemetry and flight control for [Crazyflie](/projects/ideas/crazyflie).
+4. **Bench jog pendant (`FluidNC` / `LinuxCNC` / `LeRobot`):** Open the machine's web jog UI over LAN to tram stock, test [zeroing](/glossary/zeroing), and verify [software endstops](/glossary/software-endstop) right beside the frame without walking back to a desk keyboard.
+
+## Projects on Weird Robots where Steam Deck fits best
+
+| Build | Why Steam Deck fits | Primary control link |
+| --- | --- | --- |
+| [MOSS (litter-picking rover)](/projects/ideas/moss-rover) | Left stick tracks, right stick SO-101 arm, triggers 90 mm jaw, 7" `dimOS` depth/wrist/LiDAR HUD outdoors | Wi-Fi / Tailscale web cockpit |
+| [RookiDroid Mochi](/projects/ideas/rookidroid-mochi) | Live tripod-gait steering + speed/height presets on rear paddles instead of a desk keyboard | `50 Hz` 44-byte Wi-Fi UDP |
+| [LeKiwi](/projects/ideas/lekiwi) | Holonomic omni drive (`vx/vy/yaw`) on sticks + quick dataset start/stop triggers for LeRobot | Wi-Fi / Python teleop |
+| [ElectroPup](/projects/ideas/electropup) | Pairs directly with ElectroPup's single-process Python + live browser UI overlay on one screen | Wi-Fi browser UI + Gamepad API |
+| [TinkerSub KB-1](/projects/ideas/tinkersub-kb1) & [Aqua Bots ROV hull](/projects/ideas/aquabots-rov-hull) | Poolside 6-[DOF](/glossary/dof) vectored dive control + live camera feed with zero wet laptop on deck | `USB-C` Ethernet tether + MAVLink |
+| [Open Duck Mini v2](/projects/ideas/open-duck-mini) & [Jumper (22-DoF crab)](/projects/ideas/jumper-crab) | Field gait velocity, sidestep, and claw grasp testing alongside live RL policy telemetry | Bluetooth / Wi-Fi gamepad |
+| [Crazyflie](/projects/ideas/crazyflie) & [ESP-Drone](/projects/ideas/esp-drone) | Dual-stick indoor flight + live `cflib` battery/estimator plots in one handheld | `USB-C` Crazyradio / Wi-Fi UDP |
+| [PAROL6](/projects/parol6) & [Animatronic eyeball](/projects/eyeball) | Tethered bench teach pendant: trackpad gaze steering, blink button, or joint-by-joint arm jogging | `USB-C` serial / LAN web UI |
+
+## Design checklist when adding Steam Deck support to a build
+
+- **Expose a read-only telemetry HUD over HTTP:** Even a tiny status page showing battery voltage, motor current, link latency, and active mode turns the 7-inch screen into a real diagnostic instrument.
+- **Enforce an onboard watchdog:** Drop actuators to safe/idle if control packets pause for more than `500–1,000 ms`.
+- **Keep one standard button map:** Reserve `L4`/`R4` for dead-man enable, `B` for immediate software halt, and `D-pad` for speed scaling (`25%` / `50%` / `100%`) so switching between robots on the bench stays predictable.
+
+## Related pages
+
+- [Parametric learning](/parametric-learning) — lock hardware already on your bench (like a Steam Deck) and solve the build around it.
+- [Bench gear](/gear) — checked tools and test instruments across active builds.
+- [Idea board](/projects/ideas) — all 45 ranked robot and shop-machine wikis.

@@ -1,0 +1,26 @@
+---
+title: "A post driver tested as a concrete breaker: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/builditwithbrett/breakdown) · [Can ONE Skid Steer Attachment Really Do BOTH Jobs?](https://www.youtube.com/watch?v=PGmtILyQTPY)
+
+Build It With Brett tests whether a single skid steer attachment can drive fence posts and break concrete.
+
+Published Aug 8, 2026 · 25:11 · 4,009 views (YouTube, Nov 27, 2026).
+
+## Build and payoff
+
+- [00:11](https://www.youtube.com/watch?v=PGmtILyQTPY&t=11s) The maker states the two jobs the attachment is supposed to do.
+- [05:03](https://www.youtube.com/watch?v=PGmtILyQTPY&t=303s) The maker shows a view from the cab and explains why seeing the tip becomes hard when it is straight up and down.
+- [18:24](https://www.youtube.com/watch?v=PGmtILyQTPY&t=1104s) The maker reports using the post driver for the full fence run.
+- [22:24](https://www.youtube.com/watch?v=PGmtILyQTPY&t=1344s) The verdict separates breaking material from doing it well: the attachment works, but visibility and angle limit it.
+- [24:35](https://www.youtube.com/watch?v=PGmtILyQTPY&t=1475s) The maker recommends it as a post driver with occasional breaking as a bonus, not as a dedicated breaker.
+
+## Patterns
+
+[Test and verdict](/patterns/test-and-verdict). At [24:35](https://www.youtube.com/watch?v=PGmtILyQTPY&t=1475s) the recommendation answers the original question separately for each use.
+
+## What to borrow
+
+When a tool promises two jobs, give each job its own result. Keep the operator’s point of view if visibility is part of the verdict.

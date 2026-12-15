@@ -1,0 +1,67 @@
+---
+title: "RookiDroid Mochi"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Open-source 3D-printed 18-DOF ESP32 Wi-Fi hexapod (~$155–$220 BOM) streaming live poses at 50 Hz over UDP."
+---
+
+Status: <span class="project-badge">Tier 1 · Weekend</span> · Shortlisted · 3D-printed · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/rookidroid-mochi-dark.svg" width="880" height="360"><img src="/ideas/blueprints/rookidroid-mochi.svg" alt="Two-panel schematic of RookiDroid Mochi: Panel A top plan of 6-leg alternating tripod gait (3 grounded, 3 swinging); Panel B single 3-DOF coxa/femur/tibia leg geometry (36/44/85 mm) + 44-byte UDP packet." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of RookiDroid Mochi: Panel A top plan of 6-leg alternating tripod gait (3 grounded, 3 swinging); Panel B single 3-DOF coxa/femur/tibia leg geometry (36/44/85 mm) + 44-byte UDP packet.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/mochi.jpg" alt="RookiDroid Mochi 18-DOF 3D-printed hexapod" width="720" height="720" loading="lazy"><figcaption>RookiDroid Mochi (photo: rookidroid/hexapod)</figcaption></figure>
+
+<video-player provider="youtube" video-id="O8ao6ZkVAw0" title="Hexapod Mochi"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=O8ao6ZkVAw0) · RookiDroid demo (0:19)
+
+An open-source, 3D-printed 18-servo walking robot running on an ESP32 with browser-based servo calibration, OTA firmware updates, and 50 Hz real-time pose streaming over Wi-Fi UDP. Surfaced via [Praveen Kumar Verma on X](https://x.com/Alacritic_Super/status/2125983363588907469).
+
+- **Sources:** [rookidroid/hexapod](https://github.com/rookidroid/hexapod) (GPL-3.0, 172 stars, `v3.2.0`, active as of Nov 26, 2026), [rookidroid/hexapod-link](https://github.com/rookidroid/hexapod-link) (MIT desktop 3D simulator & pose sequencer, active Nov 25, 2026), [Mochi build guide](https://github.com/rookidroid/hexapod/tree/main/robots/mochi), and [rookidroid.com](https://rookidroid.com/).
+
+## Sibling comparison
+
+All three frames share the same ESP32 firmware, Python gait generator (`software/path_tool/`), and `hexapod-link` desktop app:
+
+| Model | Servos (18×) | Leg links (coxa / femur / tibia) | Battery | Controller board (shop) |
+| --- | --- | --- | --- | --- |
+| **Mochi** | MG92B micro (180°) | 36 / 44 / 85 mm | 2 × 18650 (2S) | $45.99–$55.99 |
+| **Nougat** | 21G digital (180°) | 38 / 54 / 97 mm | 2 × 18650 (2S1P) | $45.99–$55.99 |
+| **Macaroon** | 25 kg digital (8.4 V) | 62 / 76 / 132 mm | 4 × 18650 (2S2P) | $35.99–$45.99 |
+
+## Mochi BOM and build scope
+
+Estimated total: **$155–$220** with RookiDroid’s pre-assembled carrier board (less with a generic ESP32, dual PCA9685 breakouts, and a high-current buck converter). Reported build time is **8–12 hours** including printing, assembly, and calibration.
+
+- **Actuators:** 18 × TowerPro MG92B metal-gear micro servos (~$70–$100; buy from one batch for matching centering and deadband).
+- **Control & power:** ESP32 + dual PCA9685 PWM drivers (`0x40` / `0x41`), 2 × protected 18650 Li-ion cells (2000 mAh+), 2S battery holder, 12 mm SPST toggle switch (~$56–$71 with the plug-in carrier board; no soldering required).
+- **Hardware:** 36 × M2×6 hex socket screws, 180 × M2×12 countersunk screws, 216 × M2 hex nuts, 18 × M4×6 stainless pins, 18 × MR74-2RS bearings (~$10–$20).
+- **3D printing:** Free STLs plus a ready-to-print Bambu Studio project (`hexapod_mochi.3mf`), 0.2 mm layers, 20–30% infill in PLA or PETG with TPU foot tips (~1–1.5 spools, $20–$30).
+
+## What makes it strong
+
+- **Clean 50 Hz host-streaming protocol:** Port `1234` accepts a 44-byte binary UDP packet (`0xA6`) carrying raw ticks (`int16[6][3]`, ~0.44°/tick) for all 18 joints, with on-board per-joint slew limiting, reorder filtering, and a 1 s failsafe back to standby. A laptop, vision loop, or AI agent can drive custom poses live over Wi-Fi without touching firmware.
+- **Low-friction bring-up:** Joins 2.4 GHz Wi-Fi (or falls back to its own AP at `192.168.4.1`), serves a browser drive and calibration UI that persists ±100-tick offsets to NVS flash, and supports Wi-Fi OTA updates.
+- **Fast contrast to PAROL6:** Ships with a Bambu `.3mf` and plug-in carrier board for a weekend-scale build instead of a multi-week shop project. `hexapod-link` also runs without hardware (Linux AppImage/deb and Windows) to test kinematics first.
+- **Strong video pattern fit:** Maps directly onto [a concrete promise in the title](/patterns/concrete-promise) (“$200 18-servo hexapod”), [AI and hardware](/patterns/ai-and-hardware) (offboard model or vision streaming 50 Hz poses to a six-legged walker), and [few videos, high craft](/patterns/few-videos).
+
+## Tradeoffs and risks
+
+- **Open-loop PWM servos only:** PCA9685 + MG92B gives no joint-angle readout, current/torque feedback, or foot-contact sensing. Closed-loop proprioceptive RL or terrain compliance is out unless you add external sensors (IMU, foot switches, or an offboard camera).
+- **Tiny payload headroom:** MG92B micro servos are sized for desktop agility, not carrying an onboard SBC and camera. Keep compute offboard over Wi-Fi on Mochi, or step up to **Macaroon** (25 kg servos, 4 × 18650) if onboard compute matters.
+- **Small-fastener assembly tedium:** 216 M2 nuts and 180 M2×12 screws across six mirrored/standard leg assemblies, plus servo-horn alignment during calibration.
+- **Small maintainer footprint:** Active development (commits Nov 2026) and thorough docs, but a small community (172 stars on `hexapod`, 2 on `hexapod-link`) and shop shipping lead time if ordering the official carrier board.
+
+## Verdict
+
+**Shortlist for a fast offboard-AI build.** Test `hexapod-link` locally first; if the streaming workflow clicks, Mochi is an inexpensive, high-visual-payoff weekend build for driving 18-DOF hardware from a host model over UDP. Pick **Macaroon** instead only if the build needs to carry onboard compute or cameras.
+
+## Degrees of freedom and bench progression
+
+Six legs × 3 joints (`coxa`, `femur`, `tibia`) give **18 active [DOF](/glossary/dof)** — static stability means three legs can stay planted in a tripod gait at every instant. Before printing 6 legs and wrangling 216 M2 nuts, cut one 3-joint cardboard leg to verify reach and body clearance, test `hexapod-link` kinematics on desktop, then bring up one 3-servo leg on the bench to check [zeroing](/glossary/zeroing), [deadband](/glossary/deadband), and power-rail [brownout](/glossary/brownout).
+
+## Graph connections
+
+- **Servo-walker & modular siblings:** Shares `MG92B` micro-servo bench habits with [Dtto](/projects/ideas/dtto) and contrasts open-loop PWM walking against RL walking in [Open Duck Mini v2](/projects/ideas/open-duck-mini) and BLDC legs in [ElectroPup](/projects/ideas/electropup).
+- **Active curriculum:** Builds directly on [Your first powered servo](/projects/eyeball/first-servo), [Skill tree](/skills) (`mcu-serial-pwm`, `servo-streaming`), and [Steam Deck as a robot controller](/steam-deck) for handheld `50 Hz` UDP gait steering.

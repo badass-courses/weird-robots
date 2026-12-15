@@ -1,0 +1,55 @@
+{
+  "name": "weird-robots",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A workshop notebook for building weird robots.",
+  "homepage": "https://weirdrobots.com/",
+  "license": "MIT",
+  "repository": "github:badass-courses/weird-robots",
+  "type": "module",
+  "scripts": {
+    "prepare": "effect-tsgo patch && if git rev-parse --git-dir >/dev/null 2>&1; then lefthook install; fi",
+    "fix": "ultracite fix && oxfmt .",
+    "format": "oxfmt",
+    "lint": "ultracite check && oxfmt --check .",
+    "alchemy": "pnpm --filter @rat-stack/infra exec alchemy",
+    "infra:plan": "pnpm --filter @rat-stack/infra plan",
+    "infra:deploy": "pnpm --filter @rat-stack/infra deploy",
+    "check": "ultracite check && oxfmt --check .",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "dev": "pnpm --filter @rat-stack/web dev"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.5.2",
+    "@effect/tsgo": "0.69.0",
+    "@oxlint/plugins": "1.93.0",
+    "@types/node": "24.19.2",
+    "@yielded/effect-tsrs": "0.2.3",
+    "effect": "4.1.4",
+    "lefthook": "2.2.2",
+    "oxfmt": "0.78.0",
+    "oxlint": "1.93.0",
+    "oxlint-tsgolint": "7.0.2007",
+    "turbo": "2.11.11",
+    "typescript": "7.0.2",
+    "ultracite": "8.2.0"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "11.3.0",
+      "onFail": "warn"
+    },
+    "runtime": {
+      "name": "node",
+      "version": ">=24.18.0",
+      "onFail": "warn"
+    }
+  },
+  "engines": {
+    "node": ">=24.18.0",
+    "pnpm": ">=11.1.2"
+  },
+  "packageManager": "pnpm@11.3.0"
+}

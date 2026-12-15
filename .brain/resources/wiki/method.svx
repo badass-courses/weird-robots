@@ -1,0 +1,41 @@
+---
+title: "Method"
+preview:
+  kind: "Maker research"
+  detail: "How I picked the channels and checked their public figures."
+---
+
+## Data sources
+
+- Subscriber counts and video views are from each channel's YouTube page, pulled Nov 23, 2026.
+- Growth is from vidIQ's public monthly table (vidiq.com/youtube-stats/channel/@handle/). "Oct '25 → now" compares subs at the end of October 2025 with the research date. "28d" is subs gained in the last 28 days, per vidIQ.
+- An [outlier](/glossary/outlier) ratio is a video's views divided by the channel's subscribers.
+- Where vidIQ had no history, the growth signal comes from views alone and the table says so.
+- Nothing is estimated beyond those sources.
+
+## How to find more channels
+
+1. **Outlier search on YouTube.**
+   - Search phrase-style titles like "I built a robot", "building my workshop", "robot arm build", "I built my dream shop" or "CNC machine garage".
+   - Then set Filters → Upload date: This month, and Sort by: View count. The URL parameter `&sp=CAMSAggE` does both.
+   - Scan for unfamiliar channel names with big view counts, open the channel, and divide the video's views by the channel's subs.
+   - A [subs-to-views multiple](/glossary/subs-to-views-multiple) of 3× or more is interesting; 20× or more is a [breakout](/glossary/breakout).
+   - This one search surfaced [Sea 2 Shed](/channels/sea2shed), [Built by Andrew](/channels/built-by-andrew), [Mahdi Designs](/channels/mahdidesigns), [Arctos](/channels/arctosrobotics), [Dr. Kun Dániel](/channels/kundaniel), [Rewilding Jude](/channels/rewildingjude) and [Billy Built](/channels/billy-built).
+2. **Check whether it's growth or a fluke on vidIQ.** Open `vidiq.com/youtube-stats/channel/@handle/`, which is free and needs no login. Its monthly table shows subscribers gained per month and gives a 28-day number. Social Blade and viewstats.com do the same job. Look for a channel that kept gaining after its breakout.
+3. **Breakout radars.**
+   - breakoutlens.com lists videos that beat 3× their channel's subs on channels under 100K. It skews toward faceless and AI channels, but the "Builds / Transformations" and "Explainer / Science" boards are worth a scan.
+   - vidIQ's "[outlier](/glossary/outlier) score" on any video does the same thing per channel.
+4. **Community lists.**
+   - Reddit threads like "favorite machining channels" (r/Machinists), "favorite robotics channels" (r/robotics), "good small shop YT" (r/woodworking) and r/Skookum.
+   - LittleMachineShop's machinists list.
+   - Sort by recent and skip the names everyone already knows.
+5. **Follow the sponsors and collabs.** Small rising robotics creators get sponsored by Seeed Studio, PCBWay, Bambu Lab and Makera, and YouTube shows collabs as "X and Seeed Studio" on the video. Pull the sponsor's recent sponsored videos to find more people.
+6. **Follow the news coverage.** Hackaday and CircuitDigest write up individual builds and link the creator. [jakkuh](/channels/jakkuh-t)'s mower and [Food For Robots](/channels/foodforrobots)' actuator both turned up this way.
+7. **Track monthly.** Keep the [channel table](/channels) and re-run the [outlier](/glossary/outlier) search on the first of each month. Add a channel only once it has shown two good months in a row.
+
+## Search queries that worked
+
+- `I built a robot`, `robot arm build`, `humanoid robot build`, `3D printed robot`: these turned up the AI + robot breakouts.
+- `building my workshop`, `I built my dream shop`, `dream shop build`: these turned up the shop-build series.
+- `CNC machine garage`, `home machine shop`: noisy, but [Sea 2 Shed](/channels/sea2shed) came from here.
+- `LeRobot SO-101`: physical-AI education creators.

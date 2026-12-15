@@ -1,0 +1,10 @@
+---
+title: "Underactuated"
+research: false
+---
+
+An underactuated robot has fewer independent motor inputs than total [degrees of freedom (DOF)](/glossary/dof), so it relies on geometry, passive compliance, or body dynamics to move along the remaining axes.
+
+## Why it matters on the bench
+
+Adding a dedicated motor to every axis makes a robot heavy, expensive, and hard to wire. Underactuated designs trade direct control for elegance: a four-rotor quadcopter like [Crazyflie](/projects/ideas/crazyflie) or [ESP-Drone](/projects/ideas/esp-drone) tilts its whole body to move sideways across 6-DOF space, [OpenFish-Edu](/projects/ideas/openfish-edu) drives one crank motor into a flexible tail that bends passively in water, and [Aqua Bots ROV hull](/projects/ideas/aquabots-rov-hull) lets buoyancy handle roll stability so four thrusters cover every needed move.

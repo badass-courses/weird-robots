@@ -1,0 +1,12 @@
+---
+title: "Parallelogram linkage"
+research: false
+---
+
+A parallelogram linkage is a four-bar linkage with equal-length opposite links that copies input rotation 1:1 to the output shaft.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/napkin-parallelogram-linkage-dark.webp"><img src="/eyeball/napkin-parallelogram-linkage-light.webp" alt="Two parallel 30 mm arms lean 35° from vertical. The 54 mm connecting rod matches the distance between the two fixed pivots." width="1536" height="1024" loading="lazy"></picture><figcaption>Turn the hand lever 35° and the eye turns 35° with it.</figcaption></figure>
+
+## Why it matters on the bench
+
+When you want to move a remote pivot by the exact angle of a hand lever or servo horn — without gears or belts — a parallelogram linkage transfers the motion across space cleanly. It sits right on the boundary of the [Grashof condition](/glossary/grashof-condition), so unlike a [crank-rocker](/glossary/crank-rocker) it needs reasonable [transmission angle](/glossary/transmission-angle) limits to stay away from the collinear fold where the bars can flip over. Used with a [pushrod](/glossary/pushrod) and [tiller](/glossary/tiller) for the hand-driven yaw rig in [Class 1: Cardboard and paper mechanics](/projects/eyeball/class-1-cardboard).

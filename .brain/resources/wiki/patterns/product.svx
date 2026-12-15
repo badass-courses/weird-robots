@@ -1,0 +1,23 @@
+---
+title: "2. A CHANNEL THAT FEEDS A PRODUCT"
+---
+
+<!-- pattern-confidence: product -->
+
+**Context.** In the [maker library](/patterns), some channels make or sell the thing they demonstrate.
+
+❖ ❖ ❖
+
+**A product name says what the object is, but it does not tell viewers what they will learn by watching.**
+
+Will Cogley names Coglet in its introduction; the channel record identifies it as his product. Clough42 uses a copy of his product as the subject of an episode. The Arctos and Just ’Cuz channel records identify products, but the titles reviewed here do not identify a specific product episode.
+
+## Evidence
+
+<!-- pattern-evidence: product -->
+
+**Therefore:** Name the product. Give it a specific role in the episode, such as its introduction or a comparison with a copy.
+
+❖ ❖ ❖
+
+**Smaller patterns.** Use [a concrete promise in the title](/patterns/concrete-promise) to name the question or job.

@@ -1,0 +1,25 @@
+---
+title: "Testing offline CAD on parts and an assembly: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/artisanmakes/breakdown) · [Watch: Testing AI Cloned CAD Software - Solidcraft](https://www.youtube.com/watch?v=QmJBZDugezE)
+
+Published Nov 14, 2026 · 89,924 views on Nov 27, 2026 · 1,157 seconds.
+
+Artisan Makes tries an offline CAD tool on familiar workshop parts before moving on to a cycloidal gearbox assembly.
+
+## Build and payoff
+
+- [04:06](https://www.youtube.com/watch?v=QmJBZDugezE&t=246s) The maker explains the attraction of an offline CAD tool after discussing access and reliability problems with the current setup.
+- [08:51](https://www.youtube.com/watch?v=QmJBZDugezE&t=531s) A drawer label holder demonstrates export and print at the intended size, rather than only a shape on screen.
+- [09:04](https://www.youtube.com/watch?v=QmJBZDugezE&t=544s) The maker recreates a camera trigger mount originally made in another CAD package to compare the workflow on a familiar part.
+- [17:02](https://www.youtube.com/watch?v=QmJBZDugezE&t=1022s) The gearbox parts are mated in the assembly, and the maker later checks that the model spins without binding.
+
+## Patterns
+
+[Find the limit](/patterns/find-the-limit) · [08:51](https://www.youtube.com/watch?v=QmJBZDugezE&t=531s): Artisan Makes starts with a printable part before moving to a recreated mount, more complex geometry and an assembly motion check.
+
+## What to borrow
+
+Test a replacement tool on progressively harder work from your own bench. Keep a first usable export separate from the more demanding assembly verdict.

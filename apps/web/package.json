@@ -1,0 +1,28 @@
+{
+  "name": "@rat-stack/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter @rat-stack/site generate && vite dev",
+    "check": "effect-tsrs diagnostics --project tsconfig.json --strict --type-check",
+    "test": "vitest run",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@effect/ui": "https://pkg.pr.new/Effect-TS/ui/@effect/ui@e2cb60ec",
+    "@hugeicons/core-free-icons": "4.4.0",
+    "@rat-stack/capability": "workspace:*",
+    "@rat-stack/core": "workspace:*",
+    "@rat-stack/site": "workspace:*",
+    "alchemy-fatedb": "github:joelhooks/alchemy-fatedb#7f2aa9cad2e5c0f5b271fd7b1fd1987226c94d36",
+    "effect": "4.1.4"
+  },
+  "devDependencies": {
+    "@effect/vitest": "4.1.4",
+    "@types/node": "24.19.2",
+    "jsdom": "31.0.0",
+    "vite": "8.3.8",
+    "vitest": "5.1.0"
+  }
+}

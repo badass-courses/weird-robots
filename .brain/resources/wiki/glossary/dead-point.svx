@@ -1,0 +1,12 @@
+---
+title: "Dead point"
+research: false
+---
+
+A dead point is the moment in a linkage cycle when the input crank and coupler line up straight, causing the output rocker to pause and reverse direction.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/napkin-dead-point-dark.webp"><img src="/eyeball/napkin-dead-point-light.webp" alt="One linkage bends about 70° where the coupler meets the rocker. A second example lines up all four pins, so the push points straight at the fixed pin." width="1536" height="1024" loading="lazy"></picture><figcaption>In the straight-line example, which way would the joint fold? Compare that with the bent linkage on the left.</figcaption></figure>
+
+## Why it matters on the bench
+
+At a dead point, pushing on the output rocker cannot turn the crank — all the force goes straight into the pivot pins instead of producing torque. In a [crank-rocker](/glossary/crank-rocker) driven from the crank side, the dead points mark the exact limits of the rocker’s swing, while poor [transmission angle](/glossary/transmission-angle) near those limits makes a hand-driven rig feel stiff or sticky if the [Grashof condition](/glossary/grashof-condition) is tight. Felt directly on Sheet 0 in [Class 1: Cardboard and paper mechanics](/projects/eyeball/class-1-cardboard).

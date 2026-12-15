@@ -1,0 +1,12 @@
+---
+title: "Concentric pivot"
+research: false
+---
+
+A concentric pivot places two nested parts, such as an eyeball and its eyelids, on the exact same center axis so their clearance gap stays constant through the entire sweep.
+
+<figure class="idea-photo"><picture class="ink"><source media="screen and (prefers-color-scheme: dark) and (max-width: 639.98px)" srcset="/eyeball/glossary-concentric-pivot-mobile-dark.svg" width="420" height="654"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/glossary-concentric-pivot-dark.svg" width="880" height="320"><source media="screen and (max-width: 639.98px)" srcset="/eyeball/glossary-concentric-pivot-mobile.svg" width="420" height="654"><img src="/eyeball/glossary-concentric-pivot.svg" alt="Cross-section comparison of a Ø40 mm eyeball and R23–25 eyelid sharing a concentric (0, 0) pivot with a uniform +3.0 mm gap across a 65° blink versus a pivot offset 5.0 mm aft that balloons to +8.0 mm above and collides −2.0 mm into the front of the ball" width="880" height="320" loading="lazy"></picture><figcaption>Sharing one pivot origin holds a uniform +3.0 mm clearance across the 65° blink, whereas shifting the lid hinge 5.0 mm back scrapes the front of the ball.</figcaption></figure>
+
+## Why it matters on the bench
+
+If the eyelid hinge sits even a few millimeters off the sphere’s center, the lid traces an eccentric arc: the gap opens wide on one side of the blink and scrapes straight into the eyeball on the other. Lining up the axes keeps thin shells clearing cleanly while sharing compact space inside a human [IPD](/glossary/ipd) budget and lets [eyelid-pitch coupling](/glossary/eyelid-pitch-coupling) track the iris without rubbing. Built by hand in [Class 1: Cardboard and paper mechanics](/projects/eyeball/class-1-cardboard).

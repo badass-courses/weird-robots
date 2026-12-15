@@ -1,0 +1,50 @@
+{
+  "name": "@rat-stack/site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./agent-skills": "./src/agent-skills.ts",
+    "./blueprint-sim-tools": "./src/blueprint-sim-tools.ts",
+    "./rat.css": "./src/rat.css",
+    "./content": "./dist/pages.json",
+    "./mcp-skills": "./dist/mcp-skills.json",
+    "./redirects": "./dist/redirects.json",
+    "./og-export": "./scripts/og-export.ts",
+    "./pattern-browser.css": "./dist/pattern-browser.css",
+    "./skill-tree": "./dist/skill-tree.json",
+    "./skill-tree-model": "./src/skill-tree.ts",
+    "./suggestion-tool": "./src/suggestion-tool.ts",
+    "./wiki-tools": "./src/wiki-tools.ts"
+  },
+  "scripts": {
+    "generate": "node scripts/generate-content.ts",
+    "smoke:og": "node scripts/smoke-og.ts",
+    "check": "effect-tsrs diagnostics --project tsconfig.json --strict --type-check",
+    "check:parol6-redirects": "node scripts/check-parol6-redirects.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@rat-stack/capability": "workspace:*",
+    "@rat-stack/core": "workspace:*",
+    "@rat-stack/lore": "workspace:*",
+    "effect": "4.1.4"
+  },
+  "devDependencies": {
+    "@effect/platform-node": "4.1.4",
+    "@effect/vitest": "4.1.4",
+    "@rat-stack/code-snippets": "workspace:*",
+    "@resvg/resvg-js": "2.6.2",
+    "@types/mdast": "4.0.4",
+    "@types/node": "24.19.2",
+    "@types/unist": "3.0.3",
+    "htmlparser2": "12.0.0",
+    "remark-gfm": "4.0.1",
+    "remark-parse": "11.0.0",
+    "remark-stringify": "11.0.0",
+    "sharp": "0.35.5",
+    "unified": "11.0.5",
+    "vitest": "5.1.0",
+    "yaml": "2.9.1"
+  }
+}

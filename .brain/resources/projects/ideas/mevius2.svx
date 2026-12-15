@@ -1,0 +1,33 @@
+---
+title: "MEVIUS2"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Spot-sized open-source welded sheet-metal and CNC quadruped with 12× RobStride03 CAN actuators and Livox LiDAR."
+---
+
+Status: <span class="project-badge">Tier 4 · Flagship metal</span> · Shortlisted · Full metal (welded sheet metal + CNC) · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/mevius2-dark.svg" width="880" height="360"><img src="/ideas/blueprints/mevius2.svg" alt="Two-panel schematic of MEVIUS2: Panel A Spot-sized welded sheet-metal quadruped elevation with top Livox LiDAR scan dome; Panel B e-commerce STEP-to-metal ordering (Meviy/Misumi) eliminating plastic leg snap." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of MEVIUS2: Panel A Spot-sized welded sheet-metal quadruped elevation with top Livox LiDAR scan dome; Panel B e-commerce STEP-to-metal ordering (Meviy/Misumi) eliminating plastic leg snap.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/mevius2.jpg" alt="MEVIUS2 full-metal welded sheet-metal quadruped design" width="960" height="293" loading="lazy"><figcaption>MEVIUS2 sheet-metal quadruped design (photo: haraduka/mevius2)</figcaption></figure>
+
+<video-player provider="youtube" video-id="xzfZkmQ2rrQ" title="MEVIUS2: Practical Open-Source Quadruped Robot with Multimodal Perception"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=xzfZkmQ2rrQ) · JSK / EVARL / Kento Kawaharazuka demo (3:42)
+
+A Spot-sized, open-source quadruped intentionally engineered around **sheet-metal welding and CNC machining** instead of fragile 3D-printed legs, designed so every metal part can be quoted and ordered straight from STEP files through e-commerce fab houses (Misumi/Meviy).
+
+- **Sources:** [haraduka/mevius2](https://github.com/haraduka/mevius2) (MIT, 187 stars, pushed Mar 24, 2026), [MEVIUS2 project page](https://haraduka.github.io/mevius2-hardware/), [arXiv:2603.22031](https://arxiv.org/abs/2603.22031), and original [haraduka/mevius](https://github.com/haraduka/mevius) (262 stars).
+- **Actuators & stack:** 12 × **RobStride03** QDD brushless actuators over CAN, Livox LiDAR + FAST-LIO odometry + CuPy elevation mapping, IsaacGym (`legged_gym`) RL training, MuJoCo sim, and ROS.
+- **Why it stands out:** Solves the #1 failure mode of DIY robot dogs (snapping printed legs on real ground) while showing how a small shop can fabricate or order industrial-grade welded metal hardware. Killer multi-episode [series arc](/patterns/series-arc) + [AI and hardware](/patterns/ai-and-hardware) build.
+- **Tradeoffs:** Multi-thousand-dollar build once you tally 12× RobStride03 motors, Livox LiDAR, and sheet-metal welding/machining; software stack leans on ROS 1 / `ROS-O` and IsaacGym rather than plug-and-play consumer tools.
+
+## Degrees of freedom and bench progression
+
+Twelve QDD brushless joints (`3 DOF` per leg) mounted to a welded sheet-metal chassis solve the single biggest weakness of plastic quadrupeds: impact fracture on real outdoor terrain. Start in the MuJoCo / IsaacGym sim, order or fold one single sheet-metal leg bracket to verify tolerances and weld distortion, and prove one `RobStride03` CAN actuator on a bench jig before committing to twelve.
+
+## Graph connections
+
+- **Quadruped lineage:** Steps up from printed BLDC legs in [ElectroPup](/projects/ideas/electropup) and sits beside custom FOC hardware in [mjbots quad A1 + moteus](/projects/ideas/mjbots-quad-a1).
+- **Skill tree:** Connects to `sheet-metal-fab` and `dynamic-legged-foc` on [Skill tree](/skills).

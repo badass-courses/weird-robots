@@ -1,0 +1,24 @@
+---
+title: "Making a robotic jellyfish swim: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/robert-skinner/breakdown) · [Watch the video](https://www.youtube.com/watch?v=35T9oz1o83g)
+
+Robert Skinner builds a light-powered robotic jellyfish, testing the drive and the collapsing shape before putting the assembled robot in water.
+
+## Build and payoff
+
+- [03:26](https://www.youtube.com/watch?v=35T9oz1o83g&t=206s) Skinner uses a cup of water as an analogy for storing enough energy to pulse the motor.
+- [11:26](https://www.youtube.com/watch?v=35T9oz1o83g&t=686s) An early printed mechanism jams as soon as it is tried.
+- [15:28](https://www.youtube.com/watch?v=35T9oz1o83g&t=928s) A rough test shows the collapsing shape can push water, even before the geometry is settled.
+- [16:23](https://www.youtube.com/watch?v=35T9oz1o83g&t=983s) Skinner redesigns the base and then describes the barrier between water and the dome.
+- [26:42](https://www.youtube.com/watch?v=35T9oz1o83g&t=1602s) The closing sequence presents the jellyfish swimming in an enclosure.
+
+## Patterns
+
+[Second pass](/patterns/second-pass) · [16:23](https://www.youtube.com/watch?v=35T9oz1o83g&t=983s). Robert Skinner uses a rough water test as the bridge from an early collapsing prototype to a redesigned base.
+
+## What to borrow
+
+Test the smallest version of the motion first. A rough water test can establish what to keep before making an enclosure that has to swim.

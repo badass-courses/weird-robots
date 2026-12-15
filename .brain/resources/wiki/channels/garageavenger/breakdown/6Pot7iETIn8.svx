@@ -1,0 +1,26 @@
+---
+title: "Stripping and mocking up a tiny race car: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/garageavenger/breakdown) · [This Tiny Race Car is about to get Stupid!](https://www.youtube.com/watch?v=6Pot7iETIn8)
+
+Published Jul 3, 2026 · 105,804 views as of Nov 27, 2026 · 38:19 runtime.
+
+Garage Avenger strips a donor race car and begins a Subaru-inspired conversion. The episode ends with a fit problem, not a running conversion.
+
+## Build and payoff
+
+- [07:10](https://www.youtube.com/watch?v=6Pot7iETIn8&t=430s) Smaller wheels would change the gearing as well as the clearance around the brakes.
+- [18:35](https://www.youtube.com/watch?v=6Pot7iETIn8&t=1115s) The donor car has been stripped and is ready for modification.
+- [23:41](https://www.youtube.com/watch?v=6Pot7iETIn8&t=1421s) The presenter sits in the donor chassis to check the driving position before committing to the new layout.
+- [25:08](https://www.youtube.com/watch?v=6Pot7iETIn8&t=1508s) A suspension fit check exposes a problem with the mock-up and sends it back for rework.
+- [37:59](https://www.youtube.com/watch?v=6Pot7iETIn8&t=2279s) The presenter says the project is still essentially a stripped chassis as the next pitch approaches.
+
+## Patterns
+
+[Series arc with stakes](/patterns/series-arc) · [37:59](https://www.youtube.com/watch?v=6Pot7iETIn8&t=2279s). The episode closes by contrasting the imagined car with the stripped chassis the presenter actually has to show.
+
+## What to borrow
+
+Put the mock-up against the real donor before cutting away to the next job. Let the audience see which existing part sets the shape.

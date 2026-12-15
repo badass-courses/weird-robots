@@ -1,0 +1,12 @@
+---
+title: "IPD"
+research: false
+---
+
+IPD stands for interpupillary distance: the center-to-center spacing between human pupils, about 63 mm on an adult face.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/napkin-ipd-dark.webp"><img src="/eyeball/napkin-ipd-light.webp" alt="Two 30 mm eyes sit 63 mm apart from pupil to pupil. A bracket spans the 33 mm gap between their inner edges." width="1536" height="1024" loading="lazy"></picture><figcaption>The nose bridge and both inner lids have to share those 33 mm.</figcaption></figure>
+
+## Why it matters on the bench
+
+Once you build a dual-eye head, 63 mm is a tight packaging box. Two eyeballs, their [concentric pivots](/glossary/concentric-pivot), eyelid cradles, [tillers](/glossary/tiller), and [pushrods](/glossary/pushrod) all compete for the same millimeters across the nose bridge, which is why compact dual-eye rigs mount servos behind the sockets rather than beside them. Sets the hard horizontal width budget in [Sketches and ideas](/projects/eyeball/sketches-and-ideas) and [Will Cogley's 2017–2025 EyeMech lineage](/projects/eyeball/will-cogley-lineage).

@@ -1,0 +1,85 @@
+---
+title: "M5. Touch the skiff"
+---
+
+**What you'll build:** Register a Eurorack skiff in the robot's frame, then press a button and turn a knob to a set position.
+
+> [!NOTE] Our design
+> The PAROL6 manual stops at pick-and-place. From here on the plan is ours, built on the [Python API](https://docs.source-robotics.com/PAROL-docs/1.1/programming/02-python-api/) and the [end-effector docs](https://docs.source-robotics.com/PAROL-docs/1.1/end-effectors/).
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/parol6/napkin-parol6-m5-dark.webp"><img src="/parol6/napkin-parol6-m5-light.webp" alt="Three crosshairs mark corners of a Eurorack skiff. Beside it, a slightly off-center knob compresses one gripper pad more than the other." width="1536" height="1024" loading="lazy"></picture><figcaption>Touch the three marks to locate the skiff. A flexible pad can take up a small error before the gripper bends the knob shaft.</figcaption></figure>
+
+## Parts
+
+- **Minimum skiff spec:** a shallow 3U Eurorack skiff (see [the skiff target](/projects/parol6/skiff-target); final choice open) that fits inside the arm's workspace on the shared plate and exposes at least one unobstructed knob (potentiometer), one push button, and one analog `CV` output jack that tracks the knob — any CV offset, attenuverter, or voltage-source module whose jack outputs DC tracking the knob works as the CV-readback target.
+- A rigid shared base plate for the arm and the skiff. The robot's base mounts on 30×30 mm aluminum T-slot rail (profile) ([Mounting](https://docs.source-robotics.com/PAROL-docs/1.1/04-installation/mounting/)).
+- **Touch-off pointer / stylus + feeler paper** (a printed conical probe mounted on the J6 flange plus a strip of 0.05–0.1 mm feeler paper or printer paper) for manual 3-point fiducial jogging without mashing the faceplate.
+- A knob-turning end effector: a printed knob socket or a TPU-padded finger.
+- **CV readback chain:** a multimeter, oscilloscope, or DC-coupled audio interface / voltage-divided ADC to measure the knob's analog `CV` output objectively (verify input voltage ratings first — Eurorack CV commonly swings `0–10 V` or `±5 V` / `±10 V`).
+
+## Concepts
+
+- **Coordinate frames and registration.** Touch three known corner reference marks (fiducials) on the skiff panel to find its pose in the robot's frame ([Reference frames](https://docs.source-robotics.com/PAROL-docs/1.1/theory/reference-frames/)).
+
+> [!NOTE] In plain English: Why touching three points locates the whole synth
+> Bump the Eurorack case a few millimeters on the bench and every hardcoded knob coordinate goes stale. Touching three known corner marks (fiducials) with the robot tip locks down the panel's exact position and tilt in 3D space, so your script can recalculate every button, knob, and jack on the panel automatically.
+
+- **Eurorack mechanics.** Rails, Horizontal Pitch (HP — the standard 5.08 mm / 0.2-inch width unit used by modular synth panels, from [Doepfer's A-100 construction details](https://www.doepfer.de/a100_man/a100m_e.htm)), and the jack and knob geometry of each module.
+- **Why compliance matters** when a rigid arm touches something rigid.
+
+> [!TIP] Why this matters: Soft fingers save rigid knobs
+> Because open-loop steppers have zero sense of touch, a hard plastic tool off by half a millimeter will shove sideways until it snaps a knob shaft or stalls the wrist. Padding the tool with squishy TPU rubber builds in mechanical give ("compliance") so small alignment errors squish instead of breaking hardware.
+
+**needs\_source:** the jack and knob positions of each module, measured from the real panels.
+
+## How-to
+
+> [!WARNING] Synth safety before moving over the skiff
+> An open-loop arm will drive straight into a panel or snap a potentiometer shaft if a coordinate sign or `Z` height is off:
+>
+> - **Approach speed cap:** cap Cartesian approach and touch-off jogs to a crawl (≤10% speed / fine step increments) whenever the tool is near the faceplate.
+> - **Safe `Z` travel height:** clear the tallest knob shaft and plugged jack by at least 20–30 mm on every lateral transit; descend vertically only once directly over the target.
+> - **Soft limits:** enforce workspace and `Z`-floor bounds in software above the panel plane before running any automated move.
+> - **Hand on the mains switch:** keep the switched mains strip in reach (and remember cutting mains drops the arm under gravity — support the arm or stay clear of the skiff if you have to cut power).
+
+- **Bridging M4 → M5 (manual touch-off registration):** mount the touch-off pointer/stylus on the J6 flange, register its `TCP` offset as in [M4](/projects/parol6/m4-pick-and-place), and jog down slowly over each of the three corner fiducials until a strip of feeler paper just drags between tip and faceplate. Record those three coordinates to compute the skiff's transform.
+- **CV readback verification:** patch the target knob's `CV` output into your CV readback chain (multimeter, oscilloscope, or properly rated interface/divider) and log the voltage at full counter-clockwise and noon before running automated knob turns.
+- Python API motion, the tool frame and slow approach moves ([Python API](https://docs.source-robotics.com/PAROL-docs/1.1/programming/02-python-api/)).
+- **Planned: starter script not written yet.** Our registration starter script (leaving the final touch-off step for you to write) is planned and has not been built or tested on hardware yet.
+
+## Practice
+
+- Caliper measurement of the panel geometry.
+- Touch-off drills.
+- Tuning the approach speed.
+
+## Done check
+
+Place the skiff at a fresh pose and register it in under 5 minutes. Then have the arm turn a named knob from fully counter-clockwise to noon, verified by reading the synth's analog control-voltage (`CV`) output, and press a button 10 times out of 10.
+
+## Terms
+
+- **registration**: finding where an object sits in the robot's frame by touching known points on it. This is our design, built on the frames in [Reference frames](https://docs.source-robotics.com/PAROL-docs/1.1/theory/reference-frames/).
+- **fiducial**: a known reference point on the skiff panel that the tool touches during registration. Our design.
+- **compliance**: give in the tool, so that a small position error does not become a large force. Our design, needed because open-loop steppers cannot feel force ([Drives, ratios and resolution](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)).
+
+## Video
+
+[The M5 video](/projects/parol6/video-m5) is planned.
+
+## Sources
+
+1. [Python API, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/programming/02-python-api/)
+   Source Robotics. Motion, the tool frame and slow approach moves, the base for our registration script. Accessed 2026-11-07.
+
+2. [Reference frames, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/theory/reference-frames/)
+   Source Robotics. The frames that registration maps between. Accessed 2026-11-07.
+
+3. [Mounting, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/04-installation/mounting/)
+   Source Robotics. The base mounts on 30 by 30 mm profile. Accessed 2026-11-07.
+
+4. [Custom tools, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/end-effectors/custom-tools/)
+   Source Robotics. Mounting and registering a printed knob-turning tool. Accessed 2026-11-07.
+
+5. [A-100 construction details](https://www.doepfer.de/a100_man/a100m_e.htm)
+   Doepfer Musikelektronik. Eurorack panel height and the HP grid of 5.08 mm. Accessed 2026-11-07.

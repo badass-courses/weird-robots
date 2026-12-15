@@ -1,0 +1,25 @@
+---
+title: "Machining two locomotive dome saddles: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/blondihacks/breakdown) · [Watch: Dome Bases! - Pennsylvania A3 Switcher, Part 107](https://www.youtube.com/watch?v=Fa9Fqjs1yBw)
+
+Published Oct 10, 2026 · 161,376 views on Nov 27, 2026 · 1,770 seconds.
+
+Blondihacks starts the steam and sand dome saddles for a model locomotive, carrying both through the same basic sequence before checking their fit.
+
+## Build and payoff
+
+- [00:24](https://www.youtube.com/watch?v=Fa9Fqjs1yBw&t=24s) Blondihacks explains why the saddles are made together: much of the machining is shared.
+- [10:44](https://www.youtube.com/watch?v=Fa9Fqjs1yBw&t=644s) The smaller sand dome base reaches the same stage as the steam dome base by repeating the operations.
+- [14:59](https://www.youtube.com/watch?v=Fa9Fqjs1yBw&t=899s) Blondihacks locates the faceplate center because the saddle radius must be cut around the lathe's axis.
+- [27:53](https://www.youtube.com/watch?v=Fa9Fqjs1yBw&t=1673s) A trial fit leaves gaps. Blondihacks attributes them to the boiler jacket riding up around the bushings and leaves jacket work for later.
+
+## Patterns
+
+[Constraint at the cut](/patterns/constraint-at-the-cut) · [14:59](https://www.youtube.com/watch?v=Fa9Fqjs1yBw&t=899s): Blondihacks locates the faceplate center before cutting the radius because it defines the lathe's axis of rotation.
+
+## What to borrow
+
+Show the fit on the actual assembly. Two smoothly machined saddles can still sit poorly on a curved jacket.

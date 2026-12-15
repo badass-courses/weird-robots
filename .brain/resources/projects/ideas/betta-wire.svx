@@ -1,0 +1,33 @@
+---
+title: "Rack Robotics Betta-Wire V1.0 + Powercore"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Open-source 4-axis desktop wire EDM (100 × 200 mm) slicing hardened steel and titanium with zero cutting force."
+---
+
+Status: <span class="project-badge">Tier 4 · Deep process</span> · Shortlisted · 3D-printed + metal motion hardware + RP2040 EDM PSU · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/betta-wire-dark.svg" width="880" height="360"><img src="/ideas/blueprints/betta-wire.svg" alt="Two-panel schematic of Rack Robotics Betta-Wire + Powercore: Panel A 4-axis tilted brass wire eroding hardened steel in a dielectric bath; Panel B RP2040 EDM pulse generator and zero-force flexures." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Rack Robotics Betta-Wire + Powercore: Panel A 4-axis tilted brass wire eroding hardened steel in a dielectric bath; Panel B RP2040 EDM pulse generator and zero-force flexures.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/betta-wire.jpg" alt="Rack Robotics Betta-Wire V1.0 open-source 4-axis desktop wire EDM" width="960" height="592" loading="lazy"><figcaption>Betta-Wire V1.0 4-axis wire EDM (photo: Rack-Robotics/Betta-Wire-V1.0)</figcaption></figure>
+
+<video-player provider="youtube" video-id="D6MygL8R9kM" title="Meet the Powercore - The World's Most Affordable EDM"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=D6MygL8R9kM) · Rack Robotics Powercore overview (1:32) · Also see [Morlock’s 3D-printed 4-axis wire EDM build](https://www.youtube.com/watch?v=nTMlIvt_CDY)
+
+An open-source 4-axis (`X, Y, U, V`) desktop electrical-discharge machining system that cuts steel, hardened tool steel, aluminum, and titanium using a thin brass wire and dielectric bath instead of spindle cutting forces.
+
+- **Sources:** [Rack-Robotics/Betta-Wire-V1.0](https://github.com/Rack-Robotics/Betta-Wire-V1.0) (CC-BY-NC-4.0, 136 stars, pushed Nov 18, 2025), [Rack-Robotics/Powercore-V3](https://github.com/Rack-Robotics/Powercore-V3) (88 stars, pushed Sep 30, 2025), [Rack-Robotics/Powercore-V2.0](https://github.com/Rack-Robotics/Powercore-V2.0) (260 stars), and community sibling [OpenEDM/OpenEDM-wire-machine](https://github.com/OpenEDM/OpenEDM-wire-machine) + [OpenEDM-arc-generator](https://github.com/OpenEDM/OpenEDM-arc-generator) (pushed Nov 15, 2026).
+- **Specs & stack:** **100 × 200 mm** cutting envelope, independent upper/lower guides for tapered 4-axis cuts, Klipper motion firmware, KiCAD + RP2040 open-source EDM pulse generator (`Powercore-V3`), and [EDMWeb](https://github.com/Rack-Robotics/EDMWeb) (AGPL-3.0) CAM.
+- **Why it stands out:** Zero cutting force lets a lightweight desktop frame slice hardened steel gears, flexure linkages, punch dies, and tight internal corners that a small CNC mill like Milo cannot touch. High [few videos, high craft](/patterns/few-videos) and [concrete promise](/patterns/concrete-promise) potential.
+- **Tradeoffs:** Slow material removal compared to milling, dielectric water filtration/deionization housekeeping, wire-break tuning, and non-commercial CC-BY-NC-4.0 licensing on `Betta-Wire-V1.0`.
+
+## Degrees of freedom and bench progression
+
+Four coordinated linear axes (`X`, `Y` lower guide + `U`, `V` upper guide) steer a moving brass wire across a dielectric water bath to cut straight or tapered profiles in conductive metals with near-zero mechanical force. Start by tracing 2D wire-path kerf offsets and start-hole threading on paper before bringing up the `Powercore-V3` RP2040 pulse generator and dielectric conductivity loop.
+
+## Graph connections
+
+- **Metal-fab contrast:** Complements spindle cutting on [Millennium Machines Milo v1.5](/projects/ideas/milo-v15) by slicing hardened steel flexures, internal corners, and gears a small mill cannot touch.
+- **Skill tree:** Anchors `wire-edm` on [Skill tree](/skills).

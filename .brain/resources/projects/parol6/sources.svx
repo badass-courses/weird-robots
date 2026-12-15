@@ -1,0 +1,45 @@
+---
+title: "PAROL6 sources and licences"
+---
+
+## The official sources
+
+- **[The PAROL6 manual](https://docs.source-robotics.com/PAROL-docs/1.1/)**, release 1.1, by Source Robotics. Milestones 1 to 4 follow it step by step. Its source lives in [PAROL-docs](https://github.com/Source-Robotics/PAROL-docs).
+- **[The robot repository](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm)**: STL files, the BOM, the [building instructions PDF](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm/blob/main/Building%20instructions/Parol%20building%20instructions.pdf), the [print table](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm/blob/main/Print%20table/PR_EXCEL.xlsx), and the firmware.
+- **[The commander software](https://github.com/Source-Robotics/PAROL-commander-software)**: jogging, a 3D simulator and RBTscript programs.
+
+## Licences
+
+The [repository README](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm) states the licences:
+
+- **Hardware** is under the CERN Open Hardware Licence Version 2, Strongly Reciprocal (CERN-OHL-S-2.0). That covers everything in the repository except the firmware: the STL files, the BOM, the building instructions, the print table and the robot models.
+- **Firmware** in the main software and test code folders is under GPL-3.0. The libraries in their `lib` folders keep their own licences.
+
+This wiki links official images and PDFs and does not copy them. Quotes stay short and cite their page.
+
+## Other sources
+
+- [Doepfer's A-100 construction details](https://www.doepfer.de/a100_man/a100m_e.htm) define the Eurorack format used from [M5](/projects/parol6/m5-touch-the-skiff) on.
+
+## Terms
+
+- **CERN-OHL-S-2.0**: the strongly reciprocal CERN Open Hardware Licence, version 2, which covers PAROL6's hardware files ([repository README](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm)).
+- **GPL-3.0**: the GNU General Public License, version 3, which covers PAROL6's firmware ([repository README](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm)).
+- **official sources**: the Source Robotics manual and repositories listed on this page.
+
+## Sources
+
+1. [PAROL6 documentation 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/)
+   Source Robotics. The official manual: overview, safety, technical data, installation, operation, build, board and programming. Accessed 2026-11-07.
+
+2. [PAROL6-Desktop-robot-arm](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm)
+   Source Robotics on GitHub. STL files, BOM, building instructions, print table, firmware and the licence statement. Accessed 2026-11-07.
+
+3. [PAROL-commander-software](https://github.com/Source-Robotics/PAROL-commander-software)
+   Source Robotics on GitHub. The commander desktop software for jogging, simulation and RBTscript programs. Accessed 2026-11-07.
+
+4. [PAROL-docs](https://github.com/Source-Robotics/PAROL-docs)
+   Source Robotics on GitHub. The source of the official manual. Accessed 2026-11-07.
+
+5. [A-100 construction details](https://www.doepfer.de/a100_man/a100m_e.htm)
+   Doepfer Musikelektronik. The Eurorack mechanical format: 3U panels and the HP grid. Accessed 2026-11-07.

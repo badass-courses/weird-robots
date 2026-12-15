@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Explicit decoder thread limit, and never let ffmpeg read a caller's terminal.
+exec /usr/bin/ffmpeg -nostdin -filter_threads 8 -filter_complex_threads 8 -threads 8 "$@"

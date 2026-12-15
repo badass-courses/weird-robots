@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="470" viewBox="0 0 720 470">
+<title>Which way does the paper fastener go?</title>
+<desc>Left base pin points up, right base pin points down. Both moving pins point up through two strips only.</desc>
+<defs><pattern id="flute" width="16" height="18" patternUnits="userSpaceOnUse"><path d="M0 9q4 -15 8 0t8 0" fill="none" stroke="#fff" stroke-width="1.5"/></pattern></defs>
+<path fill="#181825" d="M0 0h720v470H0z"/>
+<g font-family="DejaVu Sans Mono,monospace" font-size="18" fill="#fff">
+<text x="28" y="36" font-size="22" font-weight="700">TWO PINS THROUGH THE BOX</text>
+<text x="52" y="77" font-size="18" font-weight="700">LEFT  /  PUSH UP</text>
+<rect x="52" y="110" width="156" height="18" stroke="#fff" stroke-width="2" fill="#181825"/>
+<path d="M208 119h13" stroke="#fff" stroke-width="1.5"/>
+<text x="229" y="125" font-size="16" font-weight="700">CRANK</text>
+<rect x="52" y="136" width="156" height="18" stroke="#fff" stroke-width="2" fill="#181825"/>
+<path d="M208 145h13" stroke="#fff" stroke-width="1.5"/>
+<text x="229" y="151" font-size="16" font-weight="700">GROUND</text>
+<rect x="52" y="162" width="156" height="18" stroke="#fff" stroke-width="2" fill="url(#flute)"/>
+<path d="M208 171h13" stroke="#fff" stroke-width="1.5"/>
+<text x="229" y="177" font-size="16" font-weight="700">MAT + BOX</text>
+<g transform="translate(130,180) scale(1,1)"><path d="M-23 1Q-23 16 0 16T23 1Z M-5 0v-77h10V0Z M-54 -77h108v6H-54Z"/></g>
+<path d="M31 180v-70l-8 10m8 -10l8 10" fill="none" stroke="#fff" stroke-width="3"/>
+<text x="400" y="77" font-size="18" font-weight="700">RIGHT  /  PUSH DOWN</text>
+<rect x="400" y="110" width="156" height="18" stroke="#fff" stroke-width="2" fill="#181825"/>
+<path d="M556 119h13" stroke="#fff" stroke-width="1.5"/>
+<text x="577" y="125" font-size="16" font-weight="700">ROCKER</text>
+<rect x="400" y="136" width="156" height="18" stroke="#fff" stroke-width="2" fill="#181825"/>
+<path d="M556 145h13" stroke="#fff" stroke-width="1.5"/>
+<text x="577" y="151" font-size="16" font-weight="700">GROUND</text>
+<rect x="400" y="162" width="156" height="18" stroke="#fff" stroke-width="2" fill="url(#flute)"/>
+<path d="M556 171h13" stroke="#fff" stroke-width="1.5"/>
+<text x="577" y="177" font-size="16" font-weight="700">MAT + BOX</text>
+<g transform="translate(478,110) scale(1,-1)"><path d="M-23 1Q-23 16 0 16T23 1Z M-5 0v-77h10V0Z M-54 -77h108v6H-54Z"/></g>
+<path d="M379 110v70l-8 -10m8 10l8 -10" fill="none" stroke="#fff" stroke-width="3"/>
+<path d="M26 224H694" stroke="#fff" stroke-dasharray="6 4"/>
+<text x="28" y="264" font-size="22" font-weight="700">TWO PINS THROUGH MOVING STRIPS ONLY</text>
+<text x="52" y="305" font-size="18" font-weight="700">LEFT  /  PUSH UP</text>
+<rect x="52" y="338" width="156" height="18" stroke="#fff" stroke-width="2" fill="#181825"/>
+<path d="M208 347h13" stroke="#fff" stroke-width="1.5"/>
+<text x="229" y="353" font-size="16" font-weight="700">COUPLER</text>
+<rect x="52" y="364" width="156" height="18" stroke="#fff" stroke-width="2" fill="#181825"/>
+<path d="M208 373h13" stroke="#fff" stroke-width="1.5"/>
+<text x="229" y="379" font-size="16" font-weight="700">CRANK</text>
+<g transform="translate(130,382) scale(1,1)"><path d="M-23 1Q-23 16 0 16T23 1Z M-5 0v-51h10V0Z M-54 -51h108v6H-54Z"/></g>
+<path d="M31 382v-44l-8 10m8 -10l8 10" fill="none" stroke="#fff" stroke-width="3"/>
+<text x="400" y="305" font-size="18" font-weight="700">RIGHT  /  PUSH UP</text>
+<rect x="400" y="338" width="156" height="18" stroke="#fff" stroke-width="2" fill="#181825"/>
+<path d="M556 347h13" stroke="#fff" stroke-width="1.5"/>
+<text x="577" y="353" font-size="16" font-weight="700">COUPLER</text>
+<rect x="400" y="364" width="156" height="18" stroke="#fff" stroke-width="2" fill="#181825"/>
+<path d="M556 373h13" stroke="#fff" stroke-width="1.5"/>
+<text x="577" y="379" font-size="16" font-weight="700">ROCKER</text>
+<g transform="translate(478,382) scale(1,1)"><path d="M-23 1Q-23 16 0 16T23 1Z M-5 0v-51h10V0Z M-54 -51h108v6H-54Z"/></g>
+<path d="M379 382v-44l-8 10m8 -10l8 10" fill="none" stroke="#fff" stroke-width="3"/>
+<text x="52" y="440" font-size="18" font-weight="700">Lift the loose ends clear of the box to pin them.</text>
+</g></svg>

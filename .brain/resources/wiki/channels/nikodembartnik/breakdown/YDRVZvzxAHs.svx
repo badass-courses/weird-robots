@@ -1,0 +1,25 @@
+---
+title: "A local camera that answers back: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/nikodembartnik/breakdown) · [Watch: Building a Security Camera That Yells at Trespassers](https://www.youtube.com/watch?v=YDRVZvzxAHs)
+
+Published Nov 2, 2026 · 18,021 views on Nov 27, 2026 · 797 seconds.
+
+Nikodem Bartnik prototypes a system that generates a spoken response to what a security camera sees, without sending the video to an outside server.
+
+## Build and payoff
+
+- [02:35](https://www.youtube.com/watch?v=YDRVZvzxAHs&t=155s) Bartnik chooses a model that can take images as input as well as text.
+- [04:07](https://www.youtube.com/watch?v=YDRVZvzxAHs&t=247s) A Bluetooth speaker supplies the first version of the audio output.
+- [10:52](https://www.youtube.com/watch?v=YDRVZvzxAHs&t=652s) Bartnik saves the frames and model replies, then reuses them to compare a revised prompt after a staged test yields an unhelpful description.
+- [11:29](https://www.youtube.com/watch?v=YDRVZvzxAHs&t=689s) Bartnik stages an indoor demonstration and hears the camera system describe the person at the door. That does not establish whether the system deters intruders.
+
+## Patterns
+
+[Mid-build rework](/patterns/mid-build-rework) · [10:52](https://www.youtube.com/watch?v=YDRVZvzxAHs&t=652s): Bartnik reuses saved camera inputs and replies to revise the prompt after a scripted doorstep test gives an inadequate response.
+
+## What to borrow
+
+Replay the same inputs when you edit a prompt. A new clip at the same time as a new prompt makes the change hard to judge.

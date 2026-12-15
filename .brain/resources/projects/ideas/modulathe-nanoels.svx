@@ -1,0 +1,35 @@
+---
+title: "Modulathe + NanoELS"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "MIT-licensed open desktop metal lathe with damped printed+metal bed and ESP32 electronic leadscrew for turning shafts and threads."
+---
+
+Status: <span class="project-badge">Tier 3 · Shop machine (turning)</span> · Evaluating · Open metal lathe + [electronic leadscrew](/glossary/electronic-leadscrew) · Evaluated Dec 6, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/modulathe-nanoels-dark.svg" width="880" height="360"><img src="/ideas/blueprints/modulathe-nanoels.svg" alt="Two-panel schematic of Modulathe and NanoELS: Panel A desktop lathe elevation showing headstock chuck, spindle encoder, epoxy/cement-damped bed, and ballscrew carriage; Panel B ESP32 electronic leadscrew locking carriage steps to spindle angle." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Modulathe and NanoELS: Panel A desktop lathe elevation showing headstock chuck, spindle encoder, epoxy/cement-damped bed, and ballscrew carriage; Panel B ESP32 electronic leadscrew locking carriage steps to spindle angle.</figcaption></figure>
+
+**Modulathe** is an open-source, modular desktop metal lathe combining linear rails, ballscrews, and composite-damped 3D-printed structural bodies, paired with **NanoELS** — an ESP32 [electronic leadscrew](/glossary/electronic-leadscrew) that replaces mechanical change gears with real-time spindle-synchronized stepper control.
+
+- **Sources (verified Dec 6, 2026):** [kachurovskiy/modulathe](https://github.com/kachurovskiy/modulathe) (MIT, 584 stars, active Jun 2026) and [kachurovskiy/nanoels](https://github.com/kachurovskiy/nanoels) (MIT, 400 stars, active Nov 2026). For retrofitting an existing benchtop cast-iron mini lathe with a TI C2000 electronic leadscrew, also see [clough42/electronic-leadscrew](https://github.com/clough42/electronic-leadscrew) (MIT, 372 stars).
+- **Why turning matters next to milling:** Half of real robotics hardware is round — bearing seats, motor shaft adapters, spacers, pulleys, leadscrew end journals, and underwater O-ring grooves for [TinkerSub KB-1](/projects/ideas/tinkersub-kb1). A 3-axis mill like [Milo v1.5](/projects/ideas/milo-v15) struggles to hold tight concentricity on cylindrical parts; a lathe turns them concentric in one chucking.
+- **Tradeoffs:** Reported total BOM cost varies with spindle/chuck sourcing and is not fixed as a single kit price. As with any light desktop lathe, rigidity and vibration damping cap depth of cut in steel compared with a heavy cast-iron bench lathe — though NanoELS works equally well on a conventional mini lathe retrofit.
+
+## Degrees of freedom and the core physics
+
+A lathe needs only **2 linear axes (`X` cross-slide, `Z` carriage) plus 1 tracked rotary spindle (`C`)**, yet teaches two foundational shop-machine physics lessons:
+
+- **Electronic gearing (phase lock):** Thread cutting requires exact synchronization between spindle rotation and Z-axis travel (e.g., `1.00 mm` per revolution for M6). A quadrature spindle encoder feeds ticks to the ESP32, which emits step pulses to the Z ballscrew in strict proportion — eliminating change-gear stacks and enabling repeatable multi-pass threading.
+- **Stiffness and damping beat raw motor torque:** Metal turning excites chatter when tool overhang or bed compliance rings at the cutting frequency. Filling printed cavities with epoxy/cement composite adds mass and internal damping so light cuts stay smooth.
+
+## From cardboard to the full build
+
+1. **Bench electronic-leadscrew rig:** Wire a quadrature encoder and one NEMA 17/23 stepper to `NanoELS` on a breadboard; spin the encoder by hand and verify the stepper locks smoothly across multiple virtual pitch ratios without losing sync on direction reversal.
+2. **Alignment & runout fundamentals:** Practice indicating a test bar with a dial indicator (`0.01 mm` resolution) to feel spindle runout and tailstock coaxial alignment.
+3. **Full Modulathe build (or mini-lathe ELS retrofit):** Cast/damp the bed, align linear rails and ballscrews, bring up `NanoELS`, and turn aluminum/brass bearing spacers and threaded shafts for your robot builds.
+
+## Graph connections
+
+- **Shop-machine siblings:** Complements 3-axis milling in [Millennium Machines Milo v1.5](/projects/ideas/milo-v15), [PrintNC](/projects/ideas/printnc), and [Betta-Wire V1.0 + Powercore](/projects/ideas/betta-wire); watch lathe craft and setups from [Blondihacks](/channels/blondihacks/breakdown/wWwrWKtFH0g).
+- **Glossary & skill tree:** Anchors [Electronic leadscrew](/glossary/electronic-leadscrew) and connects to `cnc-aluminum` on [Skill tree](/skills).

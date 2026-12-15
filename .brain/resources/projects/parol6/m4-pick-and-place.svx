@@ -1,0 +1,90 @@
+---
+title: "M4. Pick and place, repeatably"
+---
+
+**What you'll build:** Fit a gripper and program a pick-and-place loop. Measure that it repeats.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/parol6/napkin-parol6-m4-dark.webp"><img src="/parol6/napkin-parol6-m4-light.webp" alt="The tool center sits between the gripper fingers, offset from the J6 flange. A solid arc goes from nest A to a target at B. A dashed arrow returns to A." width="1536" height="1024" loading="lazy"></picture><figcaption>Measure the offset to the part, then repeat the move 20 times. How tightly do the landings cluster?</figcaption></figure>
+
+## Parts
+
+One gripper, chosen at the start of this milestone ([End effectors](https://docs.source-robotics.com/PAROL-docs/1.1/end-effectors/)):
+
+- the [pneumatic gripper](https://docs.source-robotics.com/PAROL-docs/1.1/end-effectors/pneumatic-gripper/), which needs compressed air and a valve ([Pneumatics](https://docs.source-robotics.com/PAROL-docs/1.1/06-peripherals/pneumatics/));
+- the [SSG-48](https://docs.source-robotics.com/PAROL-docs/1.1/end-effectors/ssg-48/) or MSG electric gripper, over the forearm's industrial 2-wire data bus (CAN) at its threaded M8 plug;
+- a printed gripper of our own design with rubbery 3D-printed (TPU) fingers on the joint 6 coupler ([Custom tools](https://docs.source-robotics.com/PAROL-docs/1.1/end-effectors/custom-tools/)). This one is our design.
+
+Test and fixture hardware for the repeatability loop:
+
+- **Printed nests** (pick nest A and place nest B) bolted or clamped firmly to the bench, sized for a 3.5 mm cable plug.
+- **A dial indicator** (0.01 mm resolution) and **magnetic base** (with a steel reference plate or rigid bench clamp) to measure return-to-pose spread against the 0.1 mm spec.
+
+## Concepts
+
+- **The tool frame and the TCP.** The software positions the tool centre point, so the tool must be registered with its offset from the bare joint-6 mounting plate (flange) ([Custom tools](https://docs.source-robotics.com/PAROL-docs/1.1/end-effectors/custom-tools/); [Reference frames](https://docs.source-robotics.com/PAROL-docs/1.1/theory/reference-frames/)).
+
+> [!NOTE] In plain English: What TCP offset actually is
+> Out of the box, PAROL6 only knows where its bare wrist plate (the J6 flange) sits in space. Bolting on a gripper moves the real business end (the pinch point between the fingers) several centimeters forward. Registering that distance (the Tool Centre Point, or `TCP` offset) lets the arm pivot cleanly around the part it is holding instead of swinging the fingertips in a wide arc.
+
+- **Joint moves vs. Cartesian moves:** joint moves spin every motor independently (fast curved arc); Cartesian moves keep the gripper tip on a straight X/Y/Z line. This is also where a repeatability of 0.1 mm shows up ([Specifications](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/specifications/); [Drives, ratios and resolution](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)).
+
+> [!TIP] Why this matters: Repeatability (0.1 mm) isn't accuracy
+> A `0.1 mm` repeatability spec means if you teach the arm a spot and send it back 20 times, it lands inside a hair-thin `0.1 mm` circle every time — even if that spot sits `1 mm` off from what a ruler says. That is why teaching real bench positions beats typing blind CAD coordinates.
+
+- **The 10 ms packet cycle**, and why a slow PC makes the arm stutter ([What you need](https://docs.source-robotics.com/PAROL-docs/1.1/01-overview/what-you-need/)).
+
+## How-to
+
+- Gripper setup and the homing offset for the tool ([Homing, "Before you press Home"](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/homing/); [End effectors](https://docs.source-robotics.com/PAROL-docs/1.1/end-effectors/)).
+- RBTscript programs in the commander ([Running programs](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/running-programs/); [RBTscript](https://docs.source-robotics.com/PAROL-docs/1.1/programming/03-commander/rbtscript/)).
+- The [Python API](https://docs.source-robotics.com/PAROL-docs/1.1/programming/02-python-api/), and its [Tools and the TCP](https://docs.source-robotics.com/PAROL-docs/1.1/programming/02-python-api/tools-and-tcp/) page.
+
+## Practice
+
+- Teaching poses.
+- Writing short scripts.
+- The dial-indicator repeatability test.
+
+## Done check
+
+> [!WARNING] Keep clear during the 20-cycle loop
+> Watch for **pinch points** between the gripper fingers and the rigid printed nests — keep hands outside the sweep while the loop runs. Start at a low **speed cap** on the first cycle before ramping up, and if using the pneumatic gripper, keep **air pressure** regulated within its rated range and depressurize before adjusting fingers or nests.
+>
+> Keep [M3's 2-step stop ladder](/projects/parol6/m3-whole-arm#practice) in reach: **hit E-stop first while USB/server is alive** (holds the pose), and **cut mains only if the PC or USB hangs** (arm drops under gravity).
+
+Twenty cycles of picking a 3.5 mm cable plug from a printed nest and placing it in a second nest. Use the **dial indicator** (0.01 mm resolution) on its magnetic base from [Parts](#parts) to measure the return-to-pose spread across all 20 cycles. Compare the measured spread against the 0.1 mm spec and note what drove the gap (gear backlash, flex, or nest play).
+
+**needs\_source:** the measurement method. The official docs state the spec and give no test procedure.
+
+## Terms
+
+- **TCP** and **tool centre point**: the point on the tool that the software positions, set as a transform from the flange ([Custom tools](https://docs.source-robotics.com/PAROL-docs/1.1/end-effectors/custom-tools/)).
+- **repeatability**: how closely the arm returns to a taught pose. PAROL6 specifies 0.1 mm ([Specifications](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/specifications/)).
+- **RBTscript**: the program language of the commander software ([RBTscript](https://docs.source-robotics.com/PAROL-docs/1.1/programming/03-commander/rbtscript/)).
+
+## Video
+
+[The M4 video](/projects/parol6/video-m4) is planned.
+
+## Sources
+
+1. [End effectors, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/end-effectors/)
+   Source Robotics. The pneumatic gripper, the SSG-48 and MSG electric grippers, and custom tools. Accessed 2026-11-07.
+
+2. [Custom tools, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/end-effectors/custom-tools/)
+   Source Robotics. Registering a tool and its tool centre point offset in the Python API. Accessed 2026-11-07.
+
+3. [Specifications, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/specifications/)
+   Source Robotics. Repeatability of 0.1 mm. Accessed 2026-11-07.
+
+4. [Drives, ratios and resolution, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)
+   Source Robotics. Why repeatability is specified at 0.1 mm rather than at the step size. Accessed 2026-11-07.
+
+5. [Running programs, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/05-operation/running-programs/)
+   Source Robotics. RBTscript programs in the commander. Accessed 2026-11-07.
+
+6. [Python API, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/programming/02-python-api/)
+   Source Robotics. Motion, tools and the TCP from Python. Accessed 2026-11-07.
+
+7. [What you need, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/01-overview/what-you-need/)
+   Source Robotics. The 10 ms packet cycle and why a slow PC stutters. Accessed 2026-11-07.

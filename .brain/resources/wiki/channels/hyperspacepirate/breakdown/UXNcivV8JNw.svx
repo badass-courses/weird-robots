@@ -1,0 +1,25 @@
+---
+title: "Making a gas sample for a synthetic-fuel series: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/hyperspacepirate/breakdown) · [Watch: DIY Synthetic Fuel Part I - Making Syngas And A High Pressure Compressor](https://www.youtube.com/watch?v=UXNcivV8JNw)
+
+Published Sep 26, 2026 · 321,145 views on Nov 27, 2026 · 903 seconds.
+
+Hyperspace Pirate attempts to produce synthesis gas from charcoal as the first installment in a synthetic-fuel project.
+
+## Build and payoff
+
+- [00:51](https://www.youtube.com/watch?v=UXNcivV8JNw&t=51s) The maker introduces synthesis gas as the intermediate rather than claiming to have made liquid fuel in this episode.
+- [09:14](https://www.youtube.com/watch?v=UXNcivV8JNw&t=554s) The first output will not sustain a flame on its own; the maker reports getting flammable output later in the run.
+- [12:54](https://www.youtube.com/watch?v=UXNcivV8JNw&t=774s) The maker weighs the collected sample and separately discusses material lost from the reactor. The two masses do not close the balance.
+- [14:30](https://www.youtube.com/watch?v=UXNcivV8JNw&t=870s) The end names the work still ahead: prepare the catalyst and build a reactor for the next stage.
+
+## Patterns
+
+[Say what's next](/patterns/whats-next) · [14:30](https://www.youtube.com/watch?v=UXNcivV8JNw&t=870s): Hyperspace Pirate treats gas production as the first stage and names the catalyst and reactor as the next installment's work.
+
+## What to borrow
+
+End the first installment on the intermediate you actually made. Name the part that still stands between that result and the series goal.

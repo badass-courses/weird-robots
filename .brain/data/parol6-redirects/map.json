@@ -1,0 +1,5761 @@
+[
+  {
+    "from": "/",
+    "to": "/projects/parol6",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/AGENTS.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Rat-stack workspace and agent contribution rules; inherited. The live related links point to project pages, not build instructions here."
+  },
+  {
+    "from": "/AGENTS.md.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /AGENTS.md; not a public route in the manifest."
+  },
+  {
+    "from": "/AGENTS.md.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /AGENTS.md."
+  },
+  {
+    "from": "/README.md",
+    "to": "/projects/parol6/readme",
+    "status": 301,
+    "rule": "desk IA",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Proposed page for the project-specific wiki intro and authoring instructions. Port that material before redirecting; the inherited template sections are not the target."
+  },
+  {
+    "from": "/README.md.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /README.md; not a public route in the manifest."
+  },
+  {
+    "from": "/README.md.md",
+    "to": "/projects/parol6/readme",
+    "status": 301,
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /README.md."
+  },
+  {
+    "from": "/VISION.md",
+    "to": "/projects/parol6",
+    "status": 301,
+    "rule": "desk IA",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Pending About: the council 2/3 choice was /about, which does not exist yet."
+  },
+  {
+    "from": "/VISION.md.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /VISION.md; not a public route in the manifest."
+  },
+  {
+    "from": "/VISION.md.md",
+    "to": "/projects/parol6",
+    "status": 301,
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /VISION.md."
+  },
+  {
+    "from": "/_content/cafe.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/catalog.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/graph.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/learn.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL200LXBpY2stYW5kLXBsYWNl.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL201LXRvdWNoLXRoZS1za2lmZg.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL202LXBhdGNoLWEtY2FibGU.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL203LXBsYXktaXQ.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL20xLWJlbmNoLWl0.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL20yLW9uZS1qb2ludA.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL20zLXdob2xlLWFybQ.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL21pbGVzdG9uZXM.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL2J1aWxkLXN0ZXBz.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL2NvbmNlcHRz.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL2xlYXJuaW5nLW1hcA.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL2xlcm9ib3Q.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL3BhcnRz.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL3ByaW50LXFj.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL3JvYWRtYXAtcmV2aWV3.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL3NraWZmLXRhcmdldA.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL3NvdXJjZXM.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL3RpbWVsYXBzZXM.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL3ZpZGVvLW00.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL3ZpZGVvLW01.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL3ZpZGVvLW02.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL3ZpZGVvLW03.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL3ZpZGVvLW0x.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL3ZpZGVvLW0y.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL3ZpZGVvLW0z.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9sb3JlL3ZpZGVvcw.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9yZXBvL0FHRU5UUy5tZA.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9yZXBvL1JFQURNRS5tZA.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9yZXBvL1ZJU0lPTi5tZA.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9yZXBvL2RlYnQubWQ.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9yZXBvL2xvZw.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9yZXBvL2xvZy5tZA.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9yZXBvL3BpbnMubWQ.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9yZXBvL3Jlc291cmNlcy9sZWFybi1tb2RlLnN2eA.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9yZXBvL3ZlbmRvci9SRUFETUUubWQ.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvYWRkLWEtY2FwYWJpbGl0eQ.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvYWRkLWEtZmVhdHVyZS1mbGFn.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvYWRkLWEtbGlmZWN5Y2xlLW1hY2hpbmU.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvYWRkLWEtc3RvcmU.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvZ2FyZGVuZXI.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvZHVyYWJpbGl0eQ.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvZmluZC1wZWVycw.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMva2VlcC1vci1jdXQ.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvaW52ZXN0aWdhdGUtYS1mYWlsdXJl.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvb25ib2FyZC1hLWxpc3Q.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvbGVhcm4.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvbGVhcm4tYWxjaGVteQ.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvbGVhcm4tcmF0LXN0YWNr.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvc2VjdXJpdHktYXVkaXQ.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvc2hpcA.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvcHJvZmlsZS1hLXdvcmtlcg.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvcXVlcnktZGVzaWdu.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvcmF0LXN0YWNrLW1vZGU.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvd3JpdGUtYS13aWtpLXBhZ2U.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvdGVzdC1iZWhhdmlvdXI.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvdW5jb21wbGVjdA.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9za2lsbHMvdXNlLWEtcHJvbXB0.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/pages/cmF0c3RhY2s6Ly9zeXN0ZW1zL21vdGlvbg.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/prompts.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/search.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/tokenmaxx.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/_content/workshop.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json data"],
+    "note": "Build data; no public redirect proposed."
+  },
+  {
+    "from": "/a2a",
+    "to": null,
+    "status": "none",
+    "rule": "council 3/3",
+    "evidence": ["baseline apps/site/src/app.ts"],
+    "note": "Bypass the redirect layer without reading the body."
+  },
+  {
+    "from": "/all-stars",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars."
+  },
+  {
+    "from": "/all-stars.xml",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["live llms.txt"],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/acoyfellow",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/acoyfellow.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/acoyfellow; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/acoyfellow.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/acoyfellow."
+  },
+  {
+    "from": "/all-stars/agcty",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/agcty.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/agcty; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/agcty.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/agcty."
+  },
+  {
+    "from": "/all-stars/alchemy-run",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/alchemy-run.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/alchemy-run; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/alchemy-run.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/alchemy-run."
+  },
+  {
+    "from": "/all-stars/armancharan",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/armancharan.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/armancharan; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/armancharan.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/armancharan."
+  },
+  {
+    "from": "/all-stars/artile",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/artile.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/artile; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/artile.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/artile."
+  },
+  {
+    "from": "/all-stars/blankparticle",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/blankparticle.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/blankparticle; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/blankparticle.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/blankparticle."
+  },
+  {
+    "from": "/all-stars/codician-team",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/codician-team.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/codician-team; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/codician-team.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/codician-team."
+  },
+  {
+    "from": "/all-stars/danieljvdm",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/danieljvdm.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/danieljvdm; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/danieljvdm.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/danieljvdm."
+  },
+  {
+    "from": "/all-stars/davidkpiano",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/davidkpiano.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/davidkpiano; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/davidkpiano.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/davidkpiano."
+  },
+  {
+    "from": "/all-stars/devinjameson",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/devinjameson.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/devinjameson; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/devinjameson.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/devinjameson."
+  },
+  {
+    "from": "/all-stars/dmmulroy",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/dmmulroy.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/dmmulroy; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/dmmulroy.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/dmmulroy."
+  },
+  {
+    "from": "/all-stars/doeixd",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/doeixd.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/doeixd; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/doeixd.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/doeixd."
+  },
+  {
+    "from": "/all-stars/effect-ts",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/effect-ts.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/effect-ts; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/effect-ts.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/effect-ts."
+  },
+  {
+    "from": "/all-stars/elianiva",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/elianiva.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/elianiva; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/elianiva.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/elianiva."
+  },
+  {
+    "from": "/all-stars/ethanniser",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/ethanniser.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/ethanniser; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/ethanniser.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/ethanniser."
+  },
+  {
+    "from": "/all-stars/filipfalcon",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/filipfalcon.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/filipfalcon; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/filipfalcon.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/filipfalcon."
+  },
+  {
+    "from": "/all-stars/foldkit",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/foldkit.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/foldkit; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/foldkit.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/foldkit."
+  },
+  {
+    "from": "/all-stars/fubhy",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/fubhy.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/fubhy; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/fubhy.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/fubhy."
+  },
+  {
+    "from": "/all-stars/gcanti",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/gcanti.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/gcanti; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/gcanti.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/gcanti."
+  },
+  {
+    "from": "/all-stars/humanlayer",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/humanlayer.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/humanlayer; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/humanlayer.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/humanlayer."
+  },
+  {
+    "from": "/all-stars/imax153",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/imax153.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/imax153; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/imax153.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/imax153."
+  },
+  {
+    "from": "/all-stars/jem-computer",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/jem-computer.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/jem-computer; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/jem-computer.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/jem-computer."
+  },
+  {
+    "from": "/all-stars/joelhooks",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/joelhooks.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/joelhooks; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/joelhooks.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/joelhooks."
+  },
+  {
+    "from": "/all-stars/john-royal",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/john-royal.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/john-royal; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/john-royal.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/john-royal."
+  },
+  {
+    "from": "/all-stars/jtbeckman",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/jtbeckman.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/jtbeckman; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/jtbeckman.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/jtbeckman."
+  },
+  {
+    "from": "/all-stars/julia-script",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/julia-script.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/julia-script; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/julia-script.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/julia-script."
+  },
+  {
+    "from": "/all-stars/just-be-dev",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/just-be-dev.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/just-be-dev; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/just-be-dev.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/just-be-dev."
+  },
+  {
+    "from": "/all-stars/kitlangton",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/kitlangton.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/kitlangton; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/kitlangton.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/kitlangton."
+  },
+  {
+    "from": "/all-stars/letstri",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/letstri.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/letstri; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/letstri.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/letstri."
+  },
+  {
+    "from": "/all-stars/makisuo",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/makisuo.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/makisuo; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/makisuo.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/makisuo."
+  },
+  {
+    "from": "/all-stars/manzanita-research",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/manzanita-research.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/manzanita-research; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/manzanita-research.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/manzanita-research."
+  },
+  {
+    "from": "/all-stars/mapletechlabs",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/mapletechlabs.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/mapletechlabs; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/mapletechlabs.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/mapletechlabs."
+  },
+  {
+    "from": "/all-stars/mattiamanzati",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/mattiamanzati.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/mattiamanzati; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/mattiamanzati.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/mattiamanzati."
+  },
+  {
+    "from": "/all-stars/mattpocock",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/mattpocock.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/mattpocock; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/mattpocock.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/mattpocock."
+  },
+  {
+    "from": "/all-stars/maxedapps",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/maxedapps.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/maxedapps; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/maxedapps.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/maxedapps."
+  },
+  {
+    "from": "/all-stars/mikearnaldi",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/mikearnaldi.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/mikearnaldi; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/mikearnaldi.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/mikearnaldi."
+  },
+  {
+    "from": "/all-stars/mkassabov",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/mkassabov.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/mkassabov; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/mkassabov.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/mkassabov."
+  },
+  {
+    "from": "/all-stars/plannotator",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/plannotator.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/plannotator; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/plannotator.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/plannotator."
+  },
+  {
+    "from": "/all-stars/rankincodes",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/rankincodes.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/rankincodes; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/rankincodes.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/rankincodes."
+  },
+  {
+    "from": "/all-stars/rhyssullivan",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/rhyssullivan.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/rhyssullivan; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/rhyssullivan.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/rhyssullivan."
+  },
+  {
+    "from": "/all-stars/rivet-dev",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/rivet-dev.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/rivet-dev; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/rivet-dev.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/rivet-dev."
+  },
+  {
+    "from": "/all-stars/roninjin10",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/roninjin10.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/roninjin10; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/roninjin10.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/roninjin10."
+  },
+  {
+    "from": "/all-stars/sam-goodwin",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/sam-goodwin.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/sam-goodwin; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/sam-goodwin.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/sam-goodwin."
+  },
+  {
+    "from": "/all-stars/sandromaglione",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/sandromaglione.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/sandromaglione; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/sandromaglione.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/sandromaglione."
+  },
+  {
+    "from": "/all-stars/statelyai",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/statelyai.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/statelyai; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/statelyai.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/statelyai."
+  },
+  {
+    "from": "/all-stars/tanner-scadden",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/tanner-scadden.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/tanner-scadden; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/tanner-scadden.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/tanner-scadden."
+  },
+  {
+    "from": "/all-stars/tim-smart",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/tim-smart.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/tim-smart; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/tim-smart.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/tim-smart."
+  },
+  {
+    "from": "/all-stars/wking-io",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/wking-io.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/wking-io; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/wking-io.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/wking-io."
+  },
+  {
+    "from": "/all-stars/wmaurer",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/wmaurer.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/wmaurer; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/wmaurer.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/wmaurer."
+  },
+  {
+    "from": "/all-stars/yehudacohen",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/yehudacohen.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/yehudacohen; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/yehudacohen.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/yehudacohen."
+  },
+  {
+    "from": "/all-stars/zonko-ai",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE profile directory, individual profiles and Atom feed; inherited."
+  },
+  {
+    "from": "/all-stars/zonko-ai.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /all-stars/zonko-ai; not a public route in the manifest."
+  },
+  {
+    "from": "/all-stars/zonko-ai.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /all-stars/zonko-ai."
+  },
+  {
+    "from": "/api/*",
+    "to": null,
+    "status": "none",
+    "rule": "council 3/3",
+    "evidence": ["council verdict \u00a76"],
+    "note": "Bypass the redirect layer without reading the body."
+  },
+  {
+    "from": "/api/execute",
+    "to": null,
+    "status": "none",
+    "rule": "council 3/3",
+    "evidence": ["live llms.txt"],
+    "note": "Bypass the redirect layer without reading the body."
+  },
+  {
+    "from": "/apple-touch-icon.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/assets/app-BUh-oo-i.js",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["live / HTML", "live /lore/timelapses HTML"],
+    "note": "Build-specific browser bundle; no same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/assets/app-B_sfLGXm.js",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline Vite dist/client/assets"],
+    "note": "Build-specific browser bundle; no same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/assets/app-BtAfwaFe.css",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": [
+      "baseline Vite dist/client/assets",
+      "live / HTML",
+      "live /lore/timelapses HTML"
+    ],
+    "note": "Build-specific browser bundle; no same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/acoyfellow.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/agcty.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/alchemy-run.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/armancharan.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/artile.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/blankparticle.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/codician-team.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/danieljvdm.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/davidkpiano.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/devinjameson.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/dmmulroy.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/doeixd.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/effect-ts.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/elianiva.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/ethanniser.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/filipfalcon.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/foldkit.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/fubhy.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/gcanti.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/humanlayer.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/imax153.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/jem-computer.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/joelhooks.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/john-royal.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/jtbeckman.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/julia-script.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/just-be-dev.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/kitlangton.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/letstri.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/makisuo.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/manzanita-research.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/mapletechlabs.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/mattiamanzati.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/mattpocock.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/maxedapps.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/mikearnaldi.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/mkassabov.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/plannotator.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/rankincodes.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/rhyssullivan.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/rivet-dev.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/roninjin10.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/sam-goodwin.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/sandromaglione.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/statelyai.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/tanner-scadden.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/tim-smart.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/wking-io.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/wmaurer.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/yehudacohen.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/avatars/zonko-ai.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/confirm",
+    "to": null,
+    "status": "keep",
+    "rule": "council 2/3",
+    "evidence": ["baseline apps/site/src/interest/routes.ts"],
+    "note": "Pass through unchanged on parol6.build: retain token query and existing GET and POST handling."
+  },
+  {
+    "from": "/debt.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Generated lint/type exception ledger; inherited."
+  },
+  {
+    "from": "/debt.md.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /debt.md; not a public route in the manifest."
+  },
+  {
+    "from": "/debt.md.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /debt.md."
+  },
+  {
+    "from": "/directory",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE project directory; inherited."
+  },
+  {
+    "from": "/directory.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /directory; not a public route in the manifest."
+  },
+  {
+    "from": "/directory.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /directory."
+  },
+  {
+    "from": "/favicon.ico",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/favicon.svg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/glossary",
+    "to": "/projects/parol6/glossary",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/glossary.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /glossary; not a public route in the manifest."
+  },
+  {
+    "from": "/glossary.md",
+    "to": "/projects/parol6/glossary",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /glossary."
+  },
+  {
+    "from": "/index.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /; not a public route in the manifest."
+  },
+  {
+    "from": "/index.md",
+    "to": "/projects/parol6",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /."
+  },
+  {
+    "from": "/learn",
+    "to": "/projects/parol6/learn",
+    "status": 301,
+    "rule": "desk IA",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Council split on move, rewrite or alias; uses the desk target."
+  },
+  {
+    "from": "/learn.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /learn; not a public route in the manifest."
+  },
+  {
+    "from": "/learn.md",
+    "to": "/projects/parol6/learn",
+    "status": 301,
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /learn."
+  },
+  {
+    "from": "/llms-full.txt",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["live llms.txt"],
+    "note": "No equivalent corpus target. Decide whether to regenerate it independently."
+  },
+  {
+    "from": "/llms.txt",
+    "to": null,
+    "status": "none",
+    "rule": "council 2/3",
+    "evidence": ["council verdict \u00a76", "live llms.txt response"],
+    "note": "Regenerate independently on joel.build; do not redirect the old URL."
+  },
+  {
+    "from": "/log",
+    "to": "/projects/parol6/changes",
+    "status": 301,
+    "rule": "desk IA",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Council split on the changelog destination; uses the desk target."
+  },
+  {
+    "from": "/log.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /log; not a public route in the manifest."
+  },
+  {
+    "from": "/log.md",
+    "to": "/projects/parol6/changes",
+    "status": 301,
+    "rule": "desk IA",
+    "evidence": [
+      "live llms.txt",
+      "baseline manifest.json pages.route",
+      "baseline manifest.json pages.markdown"
+    ],
+    "note": "Council split on the changelog destination; uses the desk target."
+  },
+  {
+    "from": "/log.md.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /log.md; not a public route in the manifest."
+  },
+  {
+    "from": "/log.md.md",
+    "to": "/projects/parol6/changes",
+    "status": 301,
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /log.md."
+  },
+  {
+    "from": "/lore",
+    "to": "/projects/parol6",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": ["live sitemap.xml", "baseline manifest.json pages.route"]
+  },
+  {
+    "from": "/lore.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore; not a public route in the manifest."
+  },
+  {
+    "from": "/lore.md",
+    "to": "/projects/parol6",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore."
+  },
+  {
+    "from": "/lore/build-steps",
+    "to": "/projects/parol6/build-steps",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/build-steps.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/build-steps; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/build-steps.md",
+    "to": "/projects/parol6/build-steps",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/build-steps."
+  },
+  {
+    "from": "/lore/cartridges/snes-sfam-cartridges.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/lore/concepts",
+    "to": "/projects/parol6/concepts",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/concepts.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/concepts; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/concepts.md",
+    "to": "/projects/parol6/concepts",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/concepts."
+  },
+  {
+    "from": "/lore/dependency-injection-is-the-reason-to-choose-effect/dillon-mulroy-di.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/lore/infrastructure-as-effects/landscape.svg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/lore/infrastructure-as-effects/portrait.svg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/lore/learning-map",
+    "to": "/projects/parol6/learning-map",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/learning-map.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/learning-map; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/learning-map.md",
+    "to": "/projects/parol6/learning-map",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/learning-map."
+  },
+  {
+    "from": "/lore/lerobot",
+    "to": "/projects/parol6/lerobot",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/lerobot.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/lerobot; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/lerobot.md",
+    "to": "/projects/parol6/lerobot",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/lerobot."
+  },
+  {
+    "from": "/lore/m1-bench-it",
+    "to": "/projects/parol6/m1-bench-it",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/m1-bench-it.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/m1-bench-it; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/m1-bench-it.md",
+    "to": "/projects/parol6/m1-bench-it",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/m1-bench-it."
+  },
+  {
+    "from": "/lore/m2-one-joint",
+    "to": "/projects/parol6/m2-one-joint",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/m2-one-joint.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/m2-one-joint; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/m2-one-joint.md",
+    "to": "/projects/parol6/m2-one-joint",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/m2-one-joint."
+  },
+  {
+    "from": "/lore/m3-whole-arm",
+    "to": "/projects/parol6/m3-whole-arm",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/m3-whole-arm.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/m3-whole-arm; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/m3-whole-arm.md",
+    "to": "/projects/parol6/m3-whole-arm",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/m3-whole-arm."
+  },
+  {
+    "from": "/lore/m4-pick-and-place",
+    "to": "/projects/parol6/m4-pick-and-place",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/m4-pick-and-place.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/m4-pick-and-place; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/m4-pick-and-place.md",
+    "to": "/projects/parol6/m4-pick-and-place",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/m4-pick-and-place."
+  },
+  {
+    "from": "/lore/m5-touch-the-skiff",
+    "to": "/projects/parol6/m5-touch-the-skiff",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/m5-touch-the-skiff.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/m5-touch-the-skiff; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/m5-touch-the-skiff.md",
+    "to": "/projects/parol6/m5-touch-the-skiff",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/m5-touch-the-skiff."
+  },
+  {
+    "from": "/lore/m6-patch-a-cable",
+    "to": "/projects/parol6/m6-patch-a-cable",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/m6-patch-a-cable.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/m6-patch-a-cable; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/m6-patch-a-cable.md",
+    "to": "/projects/parol6/m6-patch-a-cable",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/m6-patch-a-cable."
+  },
+  {
+    "from": "/lore/m7-play-it",
+    "to": "/projects/parol6/m7-play-it",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/m7-play-it.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/m7-play-it; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/m7-play-it.md",
+    "to": "/projects/parol6/m7-play-it",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/m7-play-it."
+  },
+  {
+    "from": "/lore/milestones",
+    "to": "/projects/parol6/milestones",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/milestones.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/milestones; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/milestones.md",
+    "to": "/projects/parol6/milestones",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/milestones."
+  },
+  {
+    "from": "/lore/parts",
+    "to": "/projects/parol6/parts",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/parts.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/parts; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/parts.md",
+    "to": "/projects/parol6/parts",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/parts."
+  },
+  {
+    "from": "/lore/print-qc",
+    "to": "/projects/parol6/print-qc",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/print-qc.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/print-qc; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/print-qc.md",
+    "to": "/projects/parol6/print-qc",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/print-qc."
+  },
+  {
+    "from": "/lore/roadmap-review",
+    "to": "/projects/parol6/roadmap-review",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/roadmap-review.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/roadmap-review; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/roadmap-review.md",
+    "to": "/projects/parol6/roadmap-review",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/roadmap-review."
+  },
+  {
+    "from": "/lore/skiff-target",
+    "to": "/projects/parol6/skiff-target",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/skiff-target.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/skiff-target; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/skiff-target.md",
+    "to": "/projects/parol6/skiff-target",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/skiff-target."
+  },
+  {
+    "from": "/lore/sources",
+    "to": "/projects/parol6/sources",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/sources.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/sources; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/sources.md",
+    "to": "/projects/parol6/sources",
+    "status": 301,
+    "rule": "council 3/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/sources."
+  },
+  {
+    "from": "/lore/timelapses",
+    "to": "/projects/parol6/timelapses",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "fragments": [
+      "#timelapse-test-print",
+      "#timelapse-plate0-wrist-estop",
+      "#timelapse-plate1-forearm-j5",
+      "#timelapse-plate3-pulleys",
+      "#timelapse-plate4-elbow-upperarm",
+      "#timelapse-plate5-covers",
+      "#timelapse-plate6-high-infill",
+      "#timelapse-plate7-turret",
+      "#timelapse-plate8-shoulder",
+      "#timelapse-plate9a-electronics",
+      "#timelapse-plate9b-base",
+      "#timelapse-plate9c-lid"
+    ]
+  },
+  {
+    "from": "/lore/timelapses.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/timelapses; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/timelapses.md",
+    "to": "/projects/parol6/timelapses",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/timelapses."
+  },
+  {
+    "from": "/lore/video-m1",
+    "to": "/projects/parol6/video-m1",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/video-m1.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/video-m1; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/video-m1.md",
+    "to": "/projects/parol6/video-m1",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/video-m1."
+  },
+  {
+    "from": "/lore/video-m2",
+    "to": "/projects/parol6/video-m2",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/video-m2.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/video-m2; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/video-m2.md",
+    "to": "/projects/parol6/video-m2",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/video-m2."
+  },
+  {
+    "from": "/lore/video-m3",
+    "to": "/projects/parol6/video-m3",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/video-m3.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/video-m3; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/video-m3.md",
+    "to": "/projects/parol6/video-m3",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/video-m3."
+  },
+  {
+    "from": "/lore/video-m4",
+    "to": "/projects/parol6/video-m4",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/video-m4.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/video-m4; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/video-m4.md",
+    "to": "/projects/parol6/video-m4",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/video-m4."
+  },
+  {
+    "from": "/lore/video-m5",
+    "to": "/projects/parol6/video-m5",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/video-m5.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/video-m5; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/video-m5.md",
+    "to": "/projects/parol6/video-m5",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/video-m5."
+  },
+  {
+    "from": "/lore/video-m6",
+    "to": "/projects/parol6/video-m6",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/video-m6.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/video-m6; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/video-m6.md",
+    "to": "/projects/parol6/video-m6",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/video-m6."
+  },
+  {
+    "from": "/lore/video-m7",
+    "to": "/projects/parol6/video-m7",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/video-m7.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/video-m7; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/video-m7.md",
+    "to": "/projects/parol6/video-m7",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/video-m7."
+  },
+  {
+    "from": "/lore/videos",
+    "to": "/projects/parol6/videos",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ]
+  },
+  {
+    "from": "/lore/videos.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /lore/videos; not a public route in the manifest."
+  },
+  {
+    "from": "/lore/videos.md",
+    "to": "/projects/parol6/videos",
+    "status": 301,
+    "rule": "council 2/3",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /lore/videos."
+  },
+  {
+    "from": "/mcp",
+    "to": null,
+    "status": "none",
+    "rule": "council 3/3",
+    "evidence": ["live llms.txt", "baseline apps/site/src/app.ts"],
+    "note": "Bypass the redirect layer without reading the body."
+  },
+  {
+    "from": "/news",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "CAFE news and Atom feed; inherited."
+  },
+  {
+    "from": "/news.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /news; not a public route in the manifest."
+  },
+  {
+    "from": "/news.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /news."
+  },
+  {
+    "from": "/news.xml",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["live llms.txt"],
+    "note": "CAFE news and Atom feed; inherited."
+  },
+  {
+    "from": "/og/--no-verify.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/AGENTS.md.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/README.md.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/VISION.md.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/acoyfellow.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/agcty.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/alchemy-run.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/armancharan.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/artile.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/blankparticle.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/codician-team.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/danieljvdm.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/davidkpiano.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/devinjameson.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/dmmulroy.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/doeixd.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/effect-ts.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/elianiva.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/ethanniser.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/filipfalcon.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/foldkit.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/fubhy.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/gcanti.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/humanlayer.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/imax153.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/jem-computer.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/joelhooks.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/john-royal.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/jtbeckman.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/julia-script.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/just-be-dev.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/kitlangton.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/letstri.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/makisuo.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/manzanita-research.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/mapletechlabs.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/mattiamanzati.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/mattpocock.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/maxedapps.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/mikearnaldi.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/mkassabov.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/plannotator.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/rankincodes.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/rhyssullivan.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/rivet-dev.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/roninjin10.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/sam-goodwin.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/sandromaglione.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/statelyai.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/tanner-scadden.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/tim-smart.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/wking-io.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/wmaurer.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/yehudacohen.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/all-stars/zonko-ai.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/debt.md.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/directory.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/glossary.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/home.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/learn.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/log.md.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/log.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/build-steps.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/concepts.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/learning-map.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/lerobot.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/m1-bench-it.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/m2-one-joint.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/m3-whole-arm.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/m4-pick-and-place.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/m5-touch-the-skiff.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/m6-patch-a-cable.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/m7-play-it.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/milestones.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/parts.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/print-qc.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/roadmap-review.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/skiff-target.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/sources.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/timelapses.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/video-m1.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/video-m2.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/video-m3.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/video-m4.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/video-m5.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/video-m6.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/video-m7.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/lore/videos.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/news.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/pins.md.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/prompts.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/search.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/add-a-capability.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/add-a-feature-flag.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/add-a-lifecycle-machine.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/add-a-store.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/durability.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/find-peers.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/gardener.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/investigate-a-failure.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/keep-or-cut.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/learn-alchemy.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/learn-rat-stack.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/learn.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/onboard-a-list.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/profile-a-worker.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/query-design.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/rat-stack-mode.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/security-audit.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/ship.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/test-behaviour.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/uncomplect.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/use-a-prompt.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/skills/write-a-wiki-page.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/systems.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/systems/motion.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/tokenmaxx.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/tokenmaxx/exercises.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/tokenmaxx/links.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/tokenmaxx/prep.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/tokenmaxx/schedule.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/og/vendor/README.md.png",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/openapi.json",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["live llms.txt"],
+    "note": "API description, not a reader-page redirect."
+  },
+  {
+    "from": "/operator/*",
+    "to": null,
+    "status": "none",
+    "rule": "council 3/3",
+    "evidence": [
+      "council verdict \u00a76",
+      "baseline apps/site/src/interest/routes.ts"
+    ],
+    "note": "Bypass the redirect layer without reading the body."
+  },
+  {
+    "from": "/pins.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Generated dependency pin list; inherited."
+  },
+  {
+    "from": "/pins.md.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /pins.md; not a public route in the manifest."
+  },
+  {
+    "from": "/pins.md.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /pins.md."
+  },
+  {
+    "from": "/prompts",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["live sitemap.xml", "baseline manifest.json pages.route"],
+    "note": "Agent prompt library; inherited."
+  },
+  {
+    "from": "/prompts.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /prompts; not a public route in the manifest."
+  },
+  {
+    "from": "/prompts.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /prompts."
+  },
+  {
+    "from": "/robots.txt",
+    "to": null,
+    "status": "none",
+    "rule": "council 3/3",
+    "evidence": ["council verdict \u00a76", "baseline apps/site/src/app.ts"],
+    "note": "Regenerate independently on joel.build; do not redirect the old URL."
+  },
+  {
+    "from": "/rpc*",
+    "to": null,
+    "status": "none",
+    "rule": "council 3/3",
+    "evidence": [
+      "council verdict \u00a76",
+      "baseline apps/site/src/reader-website.ts"
+    ],
+    "note": "Bypass the redirect layer without reading the body."
+  },
+  {
+    "from": "/search",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "No target yet: joel.build /search returned HTTP 404."
+  },
+  {
+    "from": "/search.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /search; not a public route in the manifest."
+  },
+  {
+    "from": "/search.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /search."
+  },
+  {
+    "from": "/sitemap.xml",
+    "to": null,
+    "status": "none",
+    "rule": "council 3/3",
+    "evidence": ["council verdict \u00a76", "live sitemap.xml response"],
+    "note": "Regenerate independently on joel.build; do not redirect the old URL."
+  },
+  {
+    "from": "/skills",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["live sitemap.xml", "baseline manifest.json pages.route"],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills; not a public route in the manifest."
+  },
+  {
+    "from": "/skills.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills."
+  },
+  {
+    "from": "/skills/add-a-capability",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/add-a-capability.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/add-a-capability; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/add-a-capability.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/add-a-capability."
+  },
+  {
+    "from": "/skills/add-a-feature-flag",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/add-a-feature-flag.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/add-a-feature-flag; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/add-a-feature-flag.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/add-a-feature-flag."
+  },
+  {
+    "from": "/skills/add-a-lifecycle-machine",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/add-a-lifecycle-machine.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/add-a-lifecycle-machine; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/add-a-lifecycle-machine.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/add-a-lifecycle-machine."
+  },
+  {
+    "from": "/skills/add-a-store",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/add-a-store.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/add-a-store; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/add-a-store.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/add-a-store."
+  },
+  {
+    "from": "/skills/durability",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/durability.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/durability; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/durability.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/durability."
+  },
+  {
+    "from": "/skills/find-peers",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/find-peers.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/find-peers; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/find-peers.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/find-peers."
+  },
+  {
+    "from": "/skills/gardener",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/gardener.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/gardener; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/gardener.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/gardener."
+  },
+  {
+    "from": "/skills/investigate-a-failure",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/investigate-a-failure.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/investigate-a-failure; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/investigate-a-failure.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/investigate-a-failure."
+  },
+  {
+    "from": "/skills/keep-or-cut",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/keep-or-cut.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/keep-or-cut; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/keep-or-cut.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/keep-or-cut."
+  },
+  {
+    "from": "/skills/learn",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/learn-alchemy",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/learn-alchemy.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/learn-alchemy; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/learn-alchemy.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/learn-alchemy."
+  },
+  {
+    "from": "/skills/learn-rat-stack",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/learn-rat-stack.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/learn-rat-stack; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/learn-rat-stack.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/learn-rat-stack."
+  },
+  {
+    "from": "/skills/learn.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/learn; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/learn.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/learn."
+  },
+  {
+    "from": "/skills/onboard-a-list",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/onboard-a-list.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/onboard-a-list; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/onboard-a-list.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/onboard-a-list."
+  },
+  {
+    "from": "/skills/profile-a-worker",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/profile-a-worker.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/profile-a-worker; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/profile-a-worker.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/profile-a-worker."
+  },
+  {
+    "from": "/skills/query-design",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/query-design.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/query-design; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/query-design.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/query-design."
+  },
+  {
+    "from": "/skills/rat-stack-mode",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/rat-stack-mode.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/rat-stack-mode; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/rat-stack-mode.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/rat-stack-mode."
+  },
+  {
+    "from": "/skills/security-audit",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/security-audit.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/security-audit; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/security-audit.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/security-audit."
+  },
+  {
+    "from": "/skills/security-audit/AI-AND-LLM.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/ATTACK-CLASSES.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/CLIENT-SIDE.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/CLOUD-AND-DEPLOYMENT.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/DATA-ISOLATION-AND-LIFECYCLE.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/DESKTOP-MOBILE-AND-LOCAL-IPC.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/HUNTING.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/LICENSE",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/MEMORY-SAFETY-AND-BINARY.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/PROTOCOLS-RPC-AND-MESSAGING.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/RAT-STACK.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/RECONNAISSANCE.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/RESOURCE-EXHAUSTION-AND-AVAILABILITY.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/SKILL.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/SUPPLY-CHAIN-AND-RELEASE.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/UPSTREAM.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/VALIDATION-AND-REPORTING.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/WEB-PROTOCOL-AND-AUTH.md",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/report-schema.json",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/validate-coverage-ledger.cjs",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/validate-coverage-ledger.test.cjs",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/validate-findings.cjs",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/security-audit/validate-findings.test.cjs",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/skills/ship",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/ship.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/ship; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/ship.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/ship."
+  },
+  {
+    "from": "/skills/test-behaviour",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/test-behaviour.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/test-behaviour; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/test-behaviour.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/test-behaviour."
+  },
+  {
+    "from": "/skills/uncomplect",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/uncomplect.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/uncomplect; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/uncomplect.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/uncomplect."
+  },
+  {
+    "from": "/skills/use-a-prompt",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/use-a-prompt.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/use-a-prompt; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/use-a-prompt.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/use-a-prompt."
+  },
+  {
+    "from": "/skills/write-a-wiki-page",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Agent guides and reference downloads for software work; inherited. The index links to build milestones but does not teach them."
+  },
+  {
+    "from": "/skills/write-a-wiki-page.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /skills/write-a-wiki-page; not a public route in the manifest."
+  },
+  {
+    "from": "/skills/write-a-wiki-page.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /skills/write-a-wiki-page."
+  },
+  {
+    "from": "/systems",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["live sitemap.xml", "baseline manifest.json pages.route"],
+    "note": "Workspace component docs; Motion covers UI interpolation and animation, not robot motion. Inherited."
+  },
+  {
+    "from": "/systems.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /systems; not a public route in the manifest."
+  },
+  {
+    "from": "/systems.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /systems."
+  },
+  {
+    "from": "/systems/motion",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Workspace component docs; Motion covers UI interpolation and animation, not robot motion. Inherited."
+  },
+  {
+    "from": "/systems/motion.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /systems/motion; not a public route in the manifest."
+  },
+  {
+    "from": "/systems/motion.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /systems/motion."
+  },
+  {
+    "from": "/tokenmaxx",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["live sitemap.xml", "live llms.txt"],
+    "note": "Agent workshop landing, schedule, prep, links and exercises; inherited."
+  },
+  {
+    "from": "/tokenmaxx/confirm",
+    "to": null,
+    "status": "keep",
+    "rule": "council 2/3",
+    "evidence": ["baseline apps/site/src/interest/routes.ts"],
+    "note": "Pass through unchanged on parol6.build: retain token query and existing GET and POST handling."
+  },
+  {
+    "from": "/tokenmaxx/exercises",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["live sitemap.xml", "baseline manifest.json pages.route"],
+    "note": "Agent workshop landing, schedule, prep, links and exercises; inherited."
+  },
+  {
+    "from": "/tokenmaxx/exercises.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /tokenmaxx/exercises; not a public route in the manifest."
+  },
+  {
+    "from": "/tokenmaxx/exercises.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /tokenmaxx/exercises."
+  },
+  {
+    "from": "/tokenmaxx/four-comma-club.jpg",
+    "to": null,
+    "status": "none",
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json images"],
+    "note": "No same-file target confirmed on joel.build."
+  },
+  {
+    "from": "/tokenmaxx/links",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["live sitemap.xml", "baseline manifest.json pages.route"],
+    "note": "Agent workshop landing, schedule, prep, links and exercises; inherited."
+  },
+  {
+    "from": "/tokenmaxx/links.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /tokenmaxx/links; not a public route in the manifest."
+  },
+  {
+    "from": "/tokenmaxx/links.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /tokenmaxx/links."
+  },
+  {
+    "from": "/tokenmaxx/mcp",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["live llms.txt", "baseline apps/site/src/workshop-runtime.ts"],
+    "note": "Workshop protocol endpoint, not a template page; bypass without reading the body."
+  },
+  {
+    "from": "/tokenmaxx/prep",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["live sitemap.xml", "baseline manifest.json pages.route"],
+    "note": "Agent workshop landing, schedule, prep, links and exercises; inherited."
+  },
+  {
+    "from": "/tokenmaxx/prep.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /tokenmaxx/prep; not a public route in the manifest."
+  },
+  {
+    "from": "/tokenmaxx/prep.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /tokenmaxx/prep."
+  },
+  {
+    "from": "/tokenmaxx/rpc",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline apps/site/src/workshop-runtime.ts"],
+    "note": "Workshop protocol endpoint, not a template page; bypass without reading the body."
+  },
+  {
+    "from": "/tokenmaxx/schedule",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["live sitemap.xml", "baseline manifest.json pages.route"],
+    "note": "Agent workshop landing, schedule, prep, links and exercises; inherited."
+  },
+  {
+    "from": "/tokenmaxx/schedule.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /tokenmaxx/schedule; not a public route in the manifest."
+  },
+  {
+    "from": "/tokenmaxx/schedule.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /tokenmaxx/schedule."
+  },
+  {
+    "from": "/tokenmaxx/unsubscribe",
+    "to": null,
+    "status": "keep",
+    "rule": "council 2/3",
+    "evidence": ["baseline apps/site/src/interest/unsubscribe.ts"],
+    "note": "Pass through unchanged on parol6.build: retain token query and existing GET and POST handling."
+  },
+  {
+    "from": "/vendor/README.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": [
+      "live sitemap.xml",
+      "live llms.txt",
+      "baseline manifest.json pages.route"
+    ],
+    "note": "Workspace package vendoring rules; inherited."
+  },
+  {
+    "from": "/vendor/README.md.html",
+    "to": null,
+    "status": "none",
+    "rule": "desk IA",
+    "evidence": ["baseline manifest.json pages.document"],
+    "note": "Generated document backing /vendor/README.md; not a public route in the manifest."
+  },
+  {
+    "from": "/vendor/README.md.md",
+    "to": null,
+    "status": 410,
+    "rule": "open: needs Joel",
+    "evidence": ["baseline manifest.json pages.markdown"],
+    "note": "Markdown alias of /vendor/README.md."
+  }
+]

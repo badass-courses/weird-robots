@@ -1,0 +1,63 @@
+---
+title: "ESP-Drone"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Open-source ESP32-S2 mini quadcopter firmware derived from Crazyflie — learn flight PCBs, IMU filtering, and Wi-Fi control from scratch."
+---
+
+Status: <span class="project-badge">Tier 1–2 · DIY flight controller</span> · Evaluating · PCB airframe + ESP-IDF firmware · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/esp-drone-dark.svg" width="880" height="360"><img src="/ideas/blueprints/esp-drone.svg" alt="Two-panel schematic of Espressif ESP-Drone: Panel A all-in-one PCB-as-frame side profile showing motor buzz coupling into MPU6050 and downward optical flow cone; Panel B low-side MOSFET power stage and LiPo decoupling." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Espressif ESP-Drone: Panel A all-in-one PCB-as-frame side profile showing motor buzz coupling into MPU6050 and downward optical flow cone; Panel B low-side MOSFET power stage and LiPo decoupling.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/esp-drone.jpg" alt="Espressif ESP32-S2-Drone V1.2 mini quadcopter hardware" width="960" height="346" loading="lazy"><figcaption>ESP32-S2-Drone V1.2 hardware (photo: espressif/esp-drone, GPL-3.0)</figcaption></figure>
+
+<video-player provider="youtube" video-id="V_mZsiZcy7s" title="Build The Smallest ESP32 Drone You Can Fly with Your Phone | ESP-FLY"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=V_mZsiZcy7s) · Max Imagination community ESP32 mini-drone build (30:22)
+
+ESP-Drone is Espressif’s open-source mini-quadcopter firmware and reference PCB design for `ESP32` and `ESP32-S` microcontrollers, controlled over Wi-Fi from a phone app, `cfclient`, or an `ESP-BOX-3` joystick over `ESP-NOW`. Its flight-control core is ported directly from [Crazyflie](/projects/ideas/crazyflie) (`tag_2021_01`), making it the DIY scratch-built counterpart to Bitcraze’s commercial kit.
+
+## Degrees of freedom and the core physics
+
+Like [Crazyflie](/projects/ideas/crazyflie), ESP-Drone is an [underactuated](/glossary/underactuated) **6-[DOF](/glossary/dof)** flyer steered by **4 motor speeds**. What changes here is the physical architecture: the circuit board *is* the structural frame.
+
+Building a PCB-as-frame micro-drone exposes four real-world walls fast:
+
+- **Vibration leaks straight into the IMU.** When four high-RPM coreless motors bolt directly to the same fiberglass board as an `MPU6050` gyroscope, mechanical buzz shows up as phantom rotation unless motor mounts, propeller balance, and digital low-pass filters work together.
+- **High-current PWM switching sits millimeters from Wi-Fi radio traces.** Switching four brushed motors with MOSFETs pulls sharp current spikes off a tiny 1S LiPo while the `ESP32-S2` runs a 2.4 GHz Wi-Fi stack — sloppy ground return paths or weak decoupling trigger instant [brownout](/glossary/brownout) resets.
+- **Stabilize mode still drifts.** With only an `MPU6050`, the drone holds tilt angle (`Stabilize Mode`) but has zero idea where it sits over the floor. Holding altitude (`Height-hold`) or hovering in place (`Position-hold`) requires snapping on extension sensors such as a `PMW3901` optical flow camera and time-of-flight rangefinder.
+- **Wi-Fi latency vs. dedicated RF.** Skipping a custom USB radio dongle lowers parts count, but Wi-Fi jitter feels looser than low-latency 2.4 GHz links when you push aggressive maneuvers.
+
+## From cardboard to the full build
+
+Before ordering a flight PCB or flashing `ESP-IDF`, this proposed ladder isolates the structural, electrical, and control pieces one at a time:
+
+1. **Cardboard and foamboard X-frame inertia check:** Cut two identical X-frames — one from corrugated cardboard, one from thin foamcore — and tape four coin weights at the tips. Twist and flex both in your hands to feel how arm stiffness and tip mass control resonant wobble.
+2. **1-DOF bench motor and MOSFET stage:** Drive one brushed coreless motor from an `ESP32-S2` pin through a logic-level N-channel MOSFET, flyback diode, and bulk capacitor using [PWM pulse width](/glossary/pwm-pulse-width) / duty-cycle control. Measure voltage sag on the supply rail as you snap from 0% to 100% throttle.
+3. **1-axis PID balance beam:** Mount two opposing motors and an `MPU6050` on a pivoted strip of balsa or rigid cardboard. Stream pitch angle over serial and tune proportional, integral, and derivative gains by hand until the beam recovers cleanly from a finger tap.
+4. **4-motor custom frame bring-up:** Assemble the `ESP32-S2-Drone V1.2` reference layout (or a custom KiCad variant), verify motor numbering and spin direction with props off, then hover in `Stabilize Mode`.
+5. **Optical-flow extension:** Add the downward `PMW3901` + rangefinder deck to unlock `Height-hold` and `Position-hold` modes, comparing hand-piloted drift against sensor-locked hover.
+
+## Foundational disciplines and AI leverage
+
+- **Mechanical:** PCB-as-airframe rigidity, prop balancing, center-of-gravity centering, and lightweight crash guards.
+- **Electrical and power:** Low-side MOSFET switching, flyback protection, 1S LiPo current bursts, ground-plane separation between power traces and analog/RF sections.
+- **Embedded and control:** `ESP-IDF` FreeRTOS task timing, I2C IMU sampling, PID attitude stabilization, and Wi-Fi / `ESP-NOW` packet links.
+- **Where AI helps vs. where the bench wins:** LLMs excel at untangling `ESP-IDF` `menuconfig` targets, explaining Crazyflie’s ported stabilizer C code, and reviewing KiCad netlists for missing flyback diodes or wrong pull-ups. Bench hardware still owns ground-bounce debugging on a scope and checking whether a frame flexes under thrust.
+
+## Reference design, specs, and sources
+
+Checked Dec 6, 2026 from [espressif/esp-drone](https://github.com/espressif/esp-drone) (GPL-3.0, 2,347 stars, 546 forks, last push Oct 26, 2026) and the [ESP-Drone Hardware Reference](https://docs.espressif.com/projects/espressif-esp-drone/en/latest/hardware.html).
+
+- **Supported reference boards:** `ESP32-S2-Drone V1.2` (`ESP32-S2-WROVER` + `MPU6050`, all-in-one PCB; [mainboard schematic PDF](https://docs.espressif.com/projects/espressif-esp-drone/zh_CN/latest/_static/ESP32_S2_Drone_V1_2/SCH_Mainboard_ESP32_S2_Drone_V1_2.pdf)), `ESPlane-V2-S2`, and legacy `ESPlane-FC-V1` (`ESP32-WROOM-32D` + `MPU6050`).
+- **Firmware and toolchain:** Requires `ESP-IDF` `release/v5.5` or `release/v6.1` (`ESP32-S31` and `ESP32-P4` targets exist in preview/diagnostic form but need board-specific pin maps and validation).
+- **Control interfaces:** Open-source [iOS](https://github.com/EspressifApps/ESP-Drone-iOS) and [Android](https://github.com/EspressifApps/ESP-Drone-Android) apps, `cfclient` compatibility, and `ESP-BOX-3` over `ESP-NOW`.
+- **Reported cost:** Not recorded as a single BOM total in the repo; depends on self-sourcing PCB/motors vs. buying a third-party kit.
+- **Tradeoffs:** Espressif’s README notes **limited official support since December 2022** (while still accepting pull requests and keeping `ESP-IDF` targets updated). Brushed coreless builds also carry far less payload headroom than brushless platforms.
+
+## Graph connections
+
+- **Commercial sibling:** [Crazyflie](/projects/ideas/crazyflie) supplies the upstream flight-control lineage and a far deeper positioning/swarm ecosystem when you want to spend time on control instead of PCB bring-up.
+- **Electronics cross-links:** Direct overlap with custom PCB layout, power isolation, and MOSFET switching covered in [Electronics, power, and custom PCBs](/projects/eyeball/electronics-and-pcb) and [Your first powered servo](/projects/eyeball/first-servo).
+- **Maker patterns:** Building a palm-sized flight controller from bare components hits [constraint at the cut](/patterns/constraint-at-the-cut), [prove one part](/patterns/prove-one-part), and [find the limit](/patterns/find-the-limit) — compare the compact electronics craft of [Robert Skinner](/channels/robert-skinner) and [Nikodem Bartnik](/channels/nikodembartnik).

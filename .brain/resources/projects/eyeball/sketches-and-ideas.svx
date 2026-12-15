@@ -1,0 +1,51 @@
+---
+title: "Sketches and ideas: Classes 3–5 and bench experiments"
+---
+
+Status: <span class="project-badge">Working scratchpad</span> · Future classes
+
+Nothing on this page is a finished workshop yet. Classes 3, 4, and 5 stay intentionally brief here and only graduate into full bench pages once [Class 1](/projects/eyeball/class-1-cardboard) and [Class 2](/projects/eyeball/class-2-alpha-1) have been built and measured on the bench.
+
+## Future classes (3 to 5)
+
+### Class 3 · Dual-eye stereo rig (`γ1.0` / `δ1.0`)
+
+- **Why it comes next:** One single eye tracks and blinks cleanly, so now two eyes have to fit side by side inside human `~63 mm` [IPD](/glossary/ipd) without servo bays colliding.
+- **Core build:** Coupled dual-eye rear-[pushrod](/glossary/pushrod) rig (`γ1.0` / `δ1.0` pattern from [Will Cogley's lineage](/projects/eyeball/will-cogley-lineage)) sharing yaw, pitch, and lid linkages across both eyeballs.
+- **What proves it:** Synchronized 9-point stereo gaze grid with matched left/right alignment (`<2°` toe-in drift) and clean [eyelid-pitch coupling](/glossary/eyelid-pitch-coupling) on both eyes at once.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/sketch-ipd-collision-dark.webp"><img src="/eyeball/sketch-ipd-collision-light.webp" alt="Top view of two 30 mm α1.0 eyes with their centers 63 mm apart. Crosshatching marks where the two rear servo bays overlap." width="1536" height="1024" loading="lazy"></picture><figcaption>The eyeballs fit. The motors behind them want the same space. Where could you move them?</figcaption></figure>
+
+### Class 4 · Zero-fastener snap-fits (`ε2.0`), living motion, and optical depth
+
+- **Why it comes next:** Bolting dozens of M2 screws slows every iteration, linear joystick sweeps still look robotic, and bare painted PLA looks flat up close.
+- **Core build:** Snap-fit print-in-place clearance pass (`ε2.0` pattern), autonomous idle firmware running fast [saccades](/glossary/saccade) (`30–80 ms` at `300–500°/s`), dead-still holds with tiny gaze shifts, and `~120 ms` blink-coupled gaze jumps — paired with recessed irises (`~14 mm` on a `30 mm` eye) behind clear curved front domes.
+- **What proves it:** A 60-second autonomous idle run on the bench that looks alive rather than like a repeating sine wave, with zero motor hum during holds and real depth behind the clear dome.
+
+### Class 5 (Final Boss) · EyeMech ε3.1 / ε3.2 full build
+
+- **Why it comes next:** You have earned the clearances, optical finish, and motion habits; now assemble the current state of the art cleanly.
+- **Core build:** Print-in-place captive cone pivots from [`will-cogley/EyeMech_Epsilon`](https://github.com/will-cogley/EyeMech_Epsilon) (CC BY-NC-SA 4.0), Raspberry Pi Pico / RP2040 control, a handheld puppeteer controller (inspired by Will's clay-scanned grip in [bAvuMn8QTo4](https://www.youtube.com/watch?v=bAvuMn8QTo4)), and finished realistic eyes.
+- **What proves it:** Handheld puppeteering from power-on plus smooth handover to autonomous blinking and idle gaze on the bench, with a teardown note comparing `α1.0` (Class 2) directly against `ε3.1`/`ε3.2`.
+
+## Optional bonus tracks
+
+Parallel deep dives you can branch into once Class 3 or 4 is running:
+
+- **Hand-cast resin eyeballs:** 3D-printed sclera cores, layered acrylic iris painting, fine red-thread veining, two-part silicone molds, and crystal-clear UV or epoxy cornea casting ([Will Cogley's casting walkthrough](https://www.youtube.com/watch?v=RqZRKUbA_p0)).
+- **Custom RP2040 PCB layout:** Replace jumper wires and a separate PCA9685 breakout with one compact servo + power + button controller board (`smt-pick-and-place` path on the [skill tree](/skills)).
+- **Closed-loop camera vision:** Start with a desk webcam running MediaPipe/OpenCV over serial ([DIY TechRush](https://www.youtube.com/watch?v=Z2EtGsqiuIQ)), then test compact onboard vision boards without a host laptop (see our breakdown of Will Cogley's [This Robot Watches You](/channels/willcogley/breakdown/nam-GKPh5O4)).
+
+## Open bench ideas and tool experiments
+
+Notes from active desk prototyping that cut iteration time across every class:
+
+- **2D-to-3D paper prototyping:** Folded cereal-box jigs and scored `16 mm` shelves test clearances in 5 minutes instead of waiting 2 hours on a test print. Keep building paper rigs whenever a new dual-eye linkage or eyelid arc feels uncertain.
+- **Printed degree ticks:** Printing `30°` rotation ticks (`Sheet 0`) and `15°` blink ticks (`Sheet 2`) straight onto templates makes it easy to measure sweep angles by eye — or time blinks frame by frame with a phone in slow-mo.
+- **Large-format Epson inkjet + pen plotter templates:** Move beyond tiled US Letter / A4 sheets onto A3 or 24" roll bond on a large-format Epson inkjet, or plot directly onto heavy 300 gsm cardstock with a pen plotter. For plotter-native SVGs, use **Hershey single-line fonts** and **stroke hatches** (instead of outlined glyph paths and solid fills) so the pen draws crisp single-pass labels and shading without chewing up paper fibers.
+- **SolidCraft to MuJoCo simulation:** Export parametric eye assemblies via SolidCraft's `file.export_urdf` and `file.export_mjcf` straight into MuJoCo (`sim-agent-loops` on the [skill tree](/skills)) to sweep saccade speeds, joint limits, and eyelid-pitch coupling ratios in simulation before printing new parts.
+- **Steam Deck gaze & blink controller:** Plug a [Steam Deck](/steam-deck) over `USB-C` serial (or Wi-Fi) to steer 2-axis gaze on a `32.5 mm` haptic trackpad with zero thumbstick deadband, trigger natural blinks on a shoulder bumper, and watch live servo-angle telemetry on the 7-inch screen.
+
+---
+
+[← Previous · 2.3 Fix one real flaw](/projects/eyeball/fix-one-flaw) · [Reference · Will Cogley's 2017–2025 lineage](/projects/eyeball/will-cogley-lineage) · [Animatronic eyeball](/projects/eyeball)

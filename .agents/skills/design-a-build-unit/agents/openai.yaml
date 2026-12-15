@@ -1,0 +1,5 @@
+interface:
+  display_name: "Design a Build Unit"
+  short_description: "Design a 4C/ID physical build unit with saw-tooth fade, flex workshop anatomy, and a cold bench test."
+policy:
+  allow_implicit_invocation: false

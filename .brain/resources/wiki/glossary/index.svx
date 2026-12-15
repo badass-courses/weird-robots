@@ -1,0 +1,82 @@
+---
+title: "Glossary"
+research: false
+preview:
+  kind: "Glossary"
+  detail: "Alphabetical index of maker research metrics and workbench mechanics terms."
+---
+
+Alphabetical index of YouTube maker research metrics and workbench mechanics terms.
+
+[B](#b) · [C](#c) · [D](#d) · [E](#e) · [G](#g) · [I](#i) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [Z](#z)
+
+## B
+
+- [Backlash](/glossary/backlash)
+- [Breakout](/glossary/breakout)
+- [Brownout](/glossary/brownout)
+
+## C
+
+- [Center of buoyancy](/glossary/center-of-buoyancy)
+- [Concentric pivot](/glossary/concentric-pivot)
+- [Crank-rocker](/glossary/crank-rocker)
+
+## D
+
+- [Dead point](/glossary/dead-point)
+- [Deadband](/glossary/deadband)
+- [Differential mechanism](/glossary/differential-mechanism)
+- [DOF](/glossary/dof)
+
+## E
+
+- [Electronic leadscrew](/glossary/electronic-leadscrew)
+- [Eyelid-pitch coupling](/glossary/eyelid-pitch-coupling)
+
+## G
+
+- [Granular jamming](/glossary/granular-jamming)
+- [Grashof condition](/glossary/grashof-condition)
+
+## I
+
+- [IPD](/glossary/ipd)
+
+## O
+
+- [Outlier](/glossary/outlier)
+
+## P
+
+- [Parallelogram linkage](/glossary/parallelogram-linkage)
+- [Physical AI](/glossary/physical-ai)
+- [Pushrod](/glossary/pushrod)
+- [PWM pulse width](/glossary/pwm-pulse-width)
+
+## R
+
+- [Reaction wheel](/glossary/reaction-wheel)
+
+## S
+
+- [Saccade](/glossary/saccade)
+- [Selective compliance](/glossary/selective-compliance)
+- [Series arc](/glossary/series-arc)
+- [Software endstop](/glossary/software-endstop)
+- [Stick-slip](/glossary/stick-slip)
+- [Strain-limiting layer](/glossary/strain-limiting-layer)
+- [Subs-to-views multiple](/glossary/subs-to-views-multiple)
+
+## T
+
+- [Tiller](/glossary/tiller)
+- [Transmission angle](/glossary/transmission-angle)
+
+## U
+
+- [Underactuated](/glossary/underactuated)
+
+## Z
+
+- [Zeroing](/glossary/zeroing)

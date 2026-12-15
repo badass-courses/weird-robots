@@ -1,0 +1,62 @@
+---
+title: "Weird Robots"
+preview:
+  kind: "Home"
+  headline: "Weird Robots"
+  subtitle: "I want a ping-pong ball to give me the side-eye."
+  art: "/art/eye-rig.webp"
+  detail: "Weird Robots is my workshop notebook. First up, a cardboard eyebrow."
+---
+
+[Weird Robots](/studio)<picture class="ink notebook-spot"><source media="screen and (prefers-color-scheme: dark)" srcset="/art/side-eye-dark.webp"><img src="/art/side-eye-light.webp" width="1536" height="1024" alt="A sketch of a ping-pong eye on a skewer, looking sideways under one raised cardboard eyebrow."></picture> is my workshop notebook. I'm Joel Hooks. I'm learning to build an animatronic eye because I want to see if I can get a ping-pong ball to give me the side-eye.
+
+**[On my desk · A cereal-box eyebrow](/projects/eyeball/four-bar-linkage)**
+
+Four strips of cardboard and four brass fasteners. I want to see what happens if I hold the eyebrow up for one extra beat.
+
+[Print the cut sheet and measuring mat](https://weirdrobots.com/eyeball/first-build.pdf) ([A4](https://weirdrobots.com/eyeball/first-build-a4.pdf)) · [My six builds with the eye](/projects/eyeball) · [Maker research](/maker)
+
+**@weird_robots** on [YouTube](https://www.youtube.com/@weird_robots) and [X](https://x.com/weird_robots) · [Project files on GitHub](https://github.com/badass-courses/weird-robots)
+
+## Projects
+
+- [Project index](/projects)
+- [Moth Concierge](/projects/moth-concierge) · A walking lamp for a lost moth.
+- [Idea board](/projects/ideas): 45 individual robot and shop-machine wikis ranked by achievability — each with blueprints, degrees of freedom, cardboard-to-full-build ladders, and primary sources.
+- [Skill tree](/skills): Prerequisite graph mapping 28 skills, done-when checks, and the builds that teach them.
+- [Bench gear](/gear): Checked workshop tools, consumables, and stock with specs and backlinks to the builds that use them.
+- [Steam Deck as a robot controller](/steam-deck): Using a SteamOS handheld (dual sticks, haptic trackpads, 6-axis gyro, rear dead-man paddles, 7-inch live HUD) as a field controller and bench jog pendant.
+- [PAROL6](/projects/parol6) <span class="project-badge">Building</span>
+- [Animatronic eyeball](/projects/eyeball) <span class="project-badge">Active</span>: Six builds from cardboard to a four-servo eye. Three more classes are sketches.
+
+## Robot wikis
+
+Browse all 45 builds on the [Idea board](/projects/ideas), or jump straight into a track:
+
+- **Air and water:** [Crazyflie](/projects/ideas/crazyflie), [ESP-Drone](/projects/ideas/esp-drone), [OpenFish-Edu](/projects/ideas/openfish-edu), [Aqua Bots ROV hull](/projects/ideas/aquabots-rov-hull), [TinkerSub KB-1](/projects/ideas/tinkersub-kb1)
+- **Soft and pneumatic:** [Soft Robotics Toolkit (PneuNets)](/projects/ideas/soft-robotics-toolkit), [Programmable Air](/projects/ideas/programmable-air)
+- **Balancing and reaction wheels:** [Reaction-wheel pendulum & balancing cube](/projects/ideas/reaction-wheel-cube), [Mini-Wheelbot](/projects/ideas/mini-wheelbot)
+- **Swarms and modular:** [Dtto](/projects/ideas/dtto), [Kilobot](/projects/ideas/kilobot), [Zooids (SwarmUI)](/projects/ideas/zooids)
+- **Hands, walkers, and arms:** [Reachy Mini](/projects/ideas/reachy-mini), [RookiDroid Mochi](/projects/ideas/rookidroid-mochi), [Jumper (22-DoF crab)](/projects/ideas/jumper-crab), [Amazing Hand](/projects/ideas/amazing-hand), [Differential Robot Wrist](/projects/ideas/differential-wrist), [Aero Hand Open](/projects/ideas/aero-hand-open), [LeKiwi](/projects/ideas/lekiwi), [MOSS (litter rover)](/projects/ideas/moss-rover), [AlohaMini2](/projects/ideas/alohamini), [Open Duck Mini v2](/projects/ideas/open-duck-mini), [reBot-DevArm B601](/projects/ideas/rebot-devarm), [ElectroPup](/projects/ideas/electropup), [Annin Robotics AR4](/projects/ideas/annin-ar4)
+- **Benchtop machines and factory cells:** [Open Industry Project + OpenPLC](/projects/ideas/open-industry-plc), [Feeders, conveyors & Botrail](/projects/ideas/feeders-conveyors-botrail), [OpenSCARA & Vision Delta](/projects/ideas/openscara-delta), [CNC Wire Bender](/projects/ideas/cnc-wire-bender), [OpenActuator CoilWinder](/projects/ideas/openactuator-coilwinder), [bstrip](/projects/ideas/bstrip), [AutoProber & PROBoter](/projects/ideas/autoprober), [PyLabRobot + Opentrons](/projects/ideas/pylabrobot-opentrons), [Milo v1.5](/projects/ideas/milo-v15), [Modulathe + NanoELS](/projects/ideas/modulathe-nanoels), [Maslow 4](/projects/ideas/maslow-4), [PrintNC](/projects/ideas/printnc), [Jubilee3D](/projects/ideas/jubilee3d), [LumenPnP v4](/projects/ideas/lumenpnp), [Buster Beagle MK4](/projects/ideas/buster-beagle-mk4), [Betta-Wire EDM](/projects/ideas/betta-wire)
+- **Flagship metal and humanoids:** [Berkeley Humanoid Lite](/projects/ideas/berkeley-humanoid-lite), [OpenArm](/projects/ideas/openarm), [MEVIUS2](/projects/ideas/mevius2), [mjbots quad A1](/projects/ideas/mjbots-quad-a1)
+
+## Research
+
+- [Small, growing YouTube makers](/maker): The research overview.
+- [Creation patterns](/patterns): An Alexandrian pattern language built from maker videos.
+- Read [timestamped pattern examples](/examples), or browse the evidence [by creator](/patterns/by-creator) or [by pattern](/patterns/by-pattern).
+- [Ask the audience mid-build](/patterns/ask-the-audience-mid-build) and [answer the comments on camera](/patterns/answer-the-comments-on-camera): Two ways viewers can enter a build story, illustrated in the [Sea 2 Shed episode breakdowns](/channels/sea2shed/breakdown).
+- Recent video breakdowns: [cryocooler](/channels/hyperspacepirate/breakdown/9-Bq0iL6F8w), [moving PC panels](/channels/robert-skinner/breakdown/HHRPS41m8eU), [budget CNC mill](/channels/hyperspacepirate/breakdown/R29G3hUiZnU), [locomotive sanders](/channels/blondihacks/breakdown/wWwrWKtFH0g), [fixture table](/channels/artisanmakes/breakdown/93kHCza6eFY), [kinetic lamp](/channels/robert-skinner/breakdown/mKsrxO2bM0c) and [cycloidal drive](/channels/cinema-mechanics/breakdown/-rKncoNMLlY).
+- [Channel breakdowns](/channels): Browse creator profiles and breakdowns of sampled uploads.
+- [Ranked watch list](/watch): Selected long-form maker videos.
+- [YouTube playbook for technical creators](/playbook)
+- [Parametric learning](/parametric-learning): How a workshop curriculum re-solves around the tools, space, and skills already on your desk.
+- [Related references](/references): Creator-craft and studio-build videos outside the small-maker cohort.
+- [Fields](/fields): The research grouped by subject.
+- [Method](/method): How channels were selected and what the research records.
+- [Glossary](/glossary): Terms used in the maker research and workbench mechanics.
+
+## For agents
+
+Connect an MCP client to [https://weirdrobots.com/mcp](https://weirdrobots.com/mcp) using Streamable HTTP. It offers read-only research tools and five skills for working with the wiki. WebMCP-capable browsers expose the same read tools on the site.

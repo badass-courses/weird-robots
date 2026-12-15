@@ -1,0 +1,23 @@
+---
+title: "A printed actuator with a rope drive: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/foodforrobots/breakdown) · [Watch the video](https://www.youtube.com/watch?v=02vmEU2-5d4)
+
+Food for Robots prototypes a printed robotic actuator and measures the output of the assembled mechanism.
+
+## Build and payoff
+
+- [01:49](https://www.youtube.com/watch?v=02vmEU2-5d4&t=109s) The maker introduces the rope drive as the approach to try.
+- [05:09](https://www.youtube.com/watch?v=02vmEU2-5d4&t=309s) With the motor parts in hand, the maker moves on to the circuit board.
+- [09:08](https://www.youtube.com/watch?v=02vmEU2-5d4&t=548s) A temperature sensor goes into the motor to monitor the test.
+- [14:11](https://www.youtube.com/watch?v=02vmEU2-5d4&t=851s) In the load test, the maker identifies splitting pulley wheels as a source of friction.
+
+## Patterns
+
+[Learning in public](/patterns/learning-in-public): [14:11](https://www.youtube.com/watch?v=02vmEU2-5d4&t=851s) The maker points out where the pulley wheels split under load instead of presenting the test as a clean success.
+
+## What to borrow
+
+End the test on the part that limited it. A reading is more useful when the viewer knows what failed while it was taken.

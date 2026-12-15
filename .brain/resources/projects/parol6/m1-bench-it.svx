@@ -1,0 +1,132 @@
+---
+title: "M1. Bench it: power, one motor, a safe stop"
+---
+
+**What you'll build:** Take a bare control board and one motor from the box to a live bench rig. It powers on safely, reports its drivers, turns a motor, reads the E-stop and a switch, and stops when you cut the power.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/parol6/napkin-parol6-m1-dark.webp"><img src="/parol6/napkin-parol6-m1-light.webp" alt="A switched strip feeds a 24 V supply and one PAROL6 board with six drivers, a motor and a USB connection. Pressing the E-stop or cutting a wire opens the normally closed loop." width="1536" height="1024" loading="lazy"></picture><figcaption>Check GX16 polarity with a meter and inspect the six DIAG pins before switching on. The test firmware only reports the E-stop. Use the switched strip to cut power.</figcaption></figure>
+
+## Parts
+
+- The control board with six `TMC5160` stepper driver modules, the round 2-pin `GX16` power plug and its yellow `XT30` board connector, the emergency-stop (`E-stop`) button, one mechanical limit switch, and the power button with its small 2-pin `JST PH` plug. The [bill of materials](https://docs.source-robotics.com/PAROL-docs/1.1/build/bill-of-materials/) lists each one.
+- One NEMA 17 stepper motor (the standard 42 mm square motor size), loose on the bench.
+- A 24 V DC supply of at least 5 A ([Connecting, "The power supply"](https://docs.source-robotics.com/PAROL-docs/1.1/04-installation/connecting/)).
+- A USB-B cable, a switched power strip within reach, a multimeter, and a computer with a serial terminal.
+
+[Print timelapses](/projects/parol6/timelapses): [Plate 0: wrist and E-stop box](/projects/parol6/timelapses#timelapse-plate0-wrist-estop).
+
+## Concepts
+
+- **The robot system.** The arm, the control board and the PC each have a job. Every 10 ms the PC sends the board a packet ([Robot system](https://docs.source-robotics.com/PAROL-docs/1.1/01-overview/robot-system/); [Serial protocol](https://docs.source-robotics.com/PAROL-docs/1.1/board/10-serial-protocol/)).
+- **Steppers and drivers.** A motor has 200 full steps per turn. The drivers run at 32 microsteps, so one motor turn is 6,400 microsteps. The motors run open loop, with no encoder ([Drives, ratios and resolution](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)).
+
+> [!NOTE] In plain English: Microsteps and open-loop control
+> A stepper motor turns in 200 distinct clicks per full revolution, and the `TMC5160` driver slices each click into 32 tiny electrical sub-steps — 6,400 microsteps per turn for smooth, quiet motion. "Open loop" means the motor has no sensor checking where it actually ended up: the board just counts steps sent and assumes the arm kept up.
+
+- **Why the E-stop is normally closed.** Open means the board reports stop, so a cut wire or an unplugged button triggers the same stop state as a hit — `parol6-server` performs a software stop on main firmware, while the switched mains strip is the real stop on test firmware ([Connecting, "The E-stop"](https://docs.source-robotics.com/PAROL-docs/1.1/04-installation/connecting/); [Emergency stop](https://docs.source-robotics.com/PAROL-docs/1.1/02-safety/emergency-stop/)).
+- **Why the mains switch matters.** It is the stop that still works when the PC software has frozen ([What you need](https://docs.source-robotics.com/PAROL-docs/1.1/01-overview/what-you-need/)).
+
+> [!TIP] Why this matters: Normally closed (NC) E-stop vs. the mains strip
+> Wiring the E-stop normally closed means current flows through it continuously while the circuit is healthy, so slamming the button, unplugging it, or snipping a wire all open the loop. Be clear about what actually stops the motors:
+>
+> - **On the shipped test firmware (M1):** the E-stop switch is **only reported** in the serial terminal (`#IO`) — the test firmware never acts on it to stop the motors. Your switched **mains strip** is the real stop.
+> - **On the main firmware (M2 onward):** the control board still only reports the switch over USB, and `parol6-server` (or the commander) acts on it as a **software stop** ([Emergency stop](https://docs.source-robotics.com/PAROL-docs/1.1/02-safety/emergency-stop/)). If the PC freezes or USB drops, it cannot halt motion — still keep a hand on the switched mains strip during bring-up.
+
+- **Board protection.** The control board has no reverse-polarity, over-temperature, or hot-swap protection; four bench mistakes destroy it permanently ([Stepper drivers](https://docs.source-robotics.com/PAROL-docs/1.1/board/05-stepper-drivers/); [Electronics and wiring](https://docs.source-robotics.com/PAROL-docs/1.1/build/electronics-and-wiring/)).
+
+> [!DANGER] Four ways to kill the board
+> Any one of these four mistakes destroys the PAROL6 control board:
+>
+> 1. **Reverse polarity on the `GX16` 24 V input** — check `+` and `−` with a multimeter before mating the `XT30` (the `GX16` plug has no standard `+24 V` pin).
+> 2. **Running a `TMC5160` driver without its heatsink stuck on** — cement each heatsink on with thermal cement before powering up (not paste or tape).
+> 3. **Inserting a driver backwards** — verify that every module's `DIAG` pins point toward the red arrows on the PCB before every power-on after touching the drivers.
+> 4. **Hot-swapping stepper motors with `24 V` live** — never plug or unplug a stepper motor connector while `24 V` is on.
+
+> [!DANGER] Test firmware spins on boot
+> The test firmware turns every motor at 1000 steps per second from boot until the power goes off, and no command stops it. `#STOP` only ends a printout ([The test firmware](https://docs.source-robotics.com/PAROL-docs/1.1/board/09-test-firmware/), danger box).
+>
+> So in M1 the safe stop is the switched mains strip, and the motor sits loose on the bench. Nothing is mounted in a joint yet.
+
+## How-to
+
+Open these official pages at the step that needs them:
+
+- [Stepper drivers](https://docs.source-robotics.com/PAROL-docs/1.1/board/05-stepper-drivers/): the four ways to destroy the board, including a driver inserted backwards and a driver without its heatsink cemented on.
+- [Electronics and wiring](https://docs.source-robotics.com/PAROL-docs/1.1/build/electronics-and-wiring/) and [Connecting](https://docs.source-robotics.com/PAROL-docs/1.1/04-installation/connecting/): supply polarity. The GX16 plug has no standard +24 V pin, and the board has zero reverse-polarity protection — swap + and − once and you fry the board.
+- [The test firmware](https://docs.source-robotics.com/PAROL-docs/1.1/board/09-test-firmware/): open a serial terminal that sends a line feed (LF / newline), then use `#IO`, `#LIMIT` and `#STOP`.
+
+## Practice
+
+- Meter the supply output and mark + and −.
+- Crimp and solder the GX16 plug.
+- Check every driver's orientation using its two DIAG pins (the orientation pins that must point toward the red arrows in the manual — one backwards driver kills the board). Repeat this on every power-on after touching the drivers.
+- Drive the serial terminal until the commands are automatic.
+
+## Done check
+
+From a cold start:
+
+1. Polarity is metered and marked.
+2. The drivers are checked by their DIAG pins.
+
+> [!WARNING] Power-up current check
+> At power-up you should hear clicks and see about 1.5 A drawn at 24 V. If not, disconnect immediately ([PAROL6 setup and calibration, from 2:30](https://youtu.be/rv8zt6-3rvo?t=150)).
+
+3. Power goes on through the switched strip.
+4. The power-on report shows six `Connection is: GOOD` lines.
+5. The motor turns.
+6. `#IO` shows about 24000 mV (24 V) and follows the E-stop as it is pressed and released.
+7. `#LIMIT` names the switch while it is pressed.
+8. The strip switch stops everything.
+
+This is the build guide's own first check ([Firmware and first run](https://docs.source-robotics.com/PAROL-docs/1.1/build/firmware-and-first-run/), section 1), with only one motor connected.
+
+> [!NOTE] Settled: one motor is enough
+> The `GOOD` or `BAD` line is a chip-to-chip (SPI) check of the driver module, and the test firmware's unplugged-motor warning is commented out ([`main.cpp`, lines 868 to 936](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm/blob/e76f48d/PAROL6%20control%20board%20test%20code/src/main.cpp#L868-L936)). Swap motors only with the 24 V off.
+
+## Terms
+
+- **TMC5160**: the stepper driver module, in the StepStick format, that the board takes six of. The firmware configures it over SPI ([Stepper drivers](https://docs.source-robotics.com/PAROL-docs/1.1/board/05-stepper-drivers/)).
+- **microstep**: one of the 32 subdivisions of a full step the drivers run at, so one motor turn is 6,400 microsteps ([Drives, ratios and resolution](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)).
+- **open loop**: control with no position feedback. The motors have no encoders, so the position is the count of steps commanded since homing ([Drives, ratios and resolution](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)).
+- **normally closed**: a contact that conducts until it is pressed. The E-stop must be one, so pressing it, unplugging it or cutting its wire all open the loop and make the board report stop (mains strip is the real stop on test firmware; `parol6-server` performs a software stop on main firmware) ([Connecting](https://docs.source-robotics.com/PAROL-docs/1.1/04-installation/connecting/); [Emergency stop](https://docs.source-robotics.com/PAROL-docs/1.1/02-safety/emergency-stop/)).
+- **GX16**: the 2-pin circular connector that takes 24 V into the robot's base ([Connecting](https://docs.source-robotics.com/PAROL-docs/1.1/04-installation/connecting/)).
+- **XT30**: the power connector on the control board that the GX16 socket is wired to ([Electronics and wiring](https://docs.source-robotics.com/PAROL-docs/1.1/build/electronics-and-wiring/)).
+- **DIAG pins**: the two pins on a driver module that show its orientation. They must point at the red arrows in the official figure ([Stepper drivers](https://docs.source-robotics.com/PAROL-docs/1.1/board/05-stepper-drivers/)).
+- **test firmware**: the bench firmware every board ships with. It checks the six drivers, turns every motor slowly and reports the inputs over USB ([The test firmware](https://docs.source-robotics.com/PAROL-docs/1.1/board/09-test-firmware/)).
+
+## Video
+
+[The M1 video](/projects/parol6/video-m1) is planned.
+
+## Sources
+
+1. [Robot system, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/01-overview/robot-system/)
+   Source Robotics. The arm, the control board and the PC, and the 10 ms packet cycle. Accessed 2026-11-07.
+
+2. [Drives, ratios and resolution, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/03-technical-data/drives-and-ratios/)
+   Source Robotics. 200 steps per turn, 32 microsteps, open loop without encoders. Accessed 2026-11-07.
+
+3. [Connecting, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/04-installation/connecting/)
+   Source Robotics. GX16 power socket, polarity, the normally closed E-stop and the switch within reach. Accessed 2026-11-07.
+
+4. [Stepper drivers, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/board/05-stepper-drivers/)
+   Source Robotics. TMC5160 modules, DIAG pin orientation and the four ways to destroy the board. Accessed 2026-11-07.
+
+5. [The test firmware, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/board/09-test-firmware/)
+   Source Robotics. Power-on driver report, the #IO, #LIMIT and #STOP commands and the danger box. Accessed 2026-11-07.
+
+6. [Electronics and wiring, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/build/electronics-and-wiring/)
+   Source Robotics. The GX16 socket to the XT30 on the board, polarity checked twice. Accessed 2026-11-07.
+
+7. [Firmware and first run, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/build/firmware-and-first-run/)
+   Source Robotics. The build guide's first bench check, which this milestone's done check follows. Accessed 2026-11-07.
+
+8. [PAROL6 setup and calibration](https://youtu.be/rv8zt6-3rvo)
+   Source Robotics on YouTube. The power-up clicks and current draw to expect, at 2:30. Accessed 2026-11-07.
+
+9. [Emergency stop, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/02-safety/emergency-stop/)
+   Source Robotics. Why the E-stop is a software stop acted on by the PC (`parol6-server` / commander), while the mains switch is the hard stop. Accessed 2026-11-28.
+
+> [!SIDEQUEST] Optional deep dives: Driver boards and motor architectures
+> Curious how `TMC5160` step/dir drives compare with closed-loop steppers and CAN-bus brushless FOC, or how bare bench wiring scales to protected custom PCBs? Take the skippable detours to [Open-loop steppers vs. closed-loop FOC and QDD](/projects/parol6/steppers-vs-foc) and [Electronics and PCB design](/projects/eyeball/electronics-and-pcb).

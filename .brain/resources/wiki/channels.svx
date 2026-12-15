@@ -1,0 +1,19 @@
+---
+title: "Channels"
+---
+
+What can another maker learn from these channels? Placements are provisional. Select a tile to see why.
+
+<!-- channels-table -->
+
+Growth uses vidIQ monthly data unless noted. See [field definitions](/fields) and [which creators use which patterns](/patterns/by-creator) for the source-linked research.
+
+## Checked but passed over
+
+Skipped because growth was flat or uploads were quiet:
+- Team Panic: about 9K, +10 subs in 28 days.
+- K-Scale Labs: 6.4K, flat.
+- Aecert Robotics: 20.4K, no uploads in about a year.
+- Skyentific: 117K, about +1K per quarter.
+- Stefan Gotteswinter: 115K, flat.
+- Engineezy, Zack Freedman, Look Mum No Computer, Max Imagination, Pask Makes, Fireball Tool and Allen Pan are all too big.

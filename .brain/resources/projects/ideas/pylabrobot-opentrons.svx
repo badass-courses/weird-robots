@@ -1,0 +1,39 @@
+---
+title: "PyLabRobot + Opentrons / SideKick"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Open-source automated liquid-handling robotics (MIT PyLabRobot SDK, Apache-2.0 Opentrons, 3D-printed SideKick) teaching precision volumetric dispensing."
+---
+
+Status: <span class="project-badge">Tier 2–3 · Lab & dispensing cell</span> · Evaluating · Automated liquid-handling & dispensing gantry · Evaluated Dec 6, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/pylabrobot-opentrons-dark.svg" width="880" height="360"><img src="/ideas/blueprints/pylabrobot-opentrons.svg" alt="Two-panel schematic of PyLabRobot and Opentrons/SideKick: Panel A 3-axis gantry pipette with plunger syringe over a standardized 96-well deck and tip rack; Panel B hardware-agnostic Python protocol stack bridging lab pipetting and shop dispensing." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of PyLabRobot and Opentrons/SideKick: Panel A 3-axis gantry pipette with plunger syringe over a standardized 96-well deck and tip rack; Panel B hardware-agnostic Python protocol stack bridging lab pipetting and shop dispensing.</figcaption></figure>
+
+Automated liquid-handling robots are some of the highest-leverage "real work" desktop machines in existence — running thousands of repeatable microliter transfers unattended. Pairing **PyLabRobot** (a hardware-agnostic MIT Python SDK with a built-in visualizer/simulator) with **Opentrons** (Apache-2.0 open-source lab robots) or a 3D-printed DIY gantry like **SideKick** or [Jubilee3D](/projects/ideas/jubilee3d) unlocks precision dispensing for both wet-lab automation and shop fluids (epoxy, solder paste, silicone casting).
+
+- **Sources (verified Dec 6, 2026):**
+  - **SDK & sim:** [PyLabRobot/pylabrobot](https://github.com/PyLabRobot/pylabrobot) (MIT, 678 stars, active Dec 5, 2026 — unified Python control for Opentrons, Hamilton, pumps, and simulated decks).
+  - **Production open hardware/software:** [Opentrons/opentrons](https://github.com/Opentrons/opentrons) (Apache-2.0, 541 stars, active Dec 5, 2026).
+  - **DIY 3D-printed pipettor:** [rodolfokeesey/Liquid-Handler](https://github.com/rodolfokeesey/Liquid-Handler) ("SideKick", 32 stars — MicroPython desktop 96-well liquid handler).
+- **Why it bridges lab & robotics workshop:** Microliter air-displacement pipetting uses the exact same Cartesian positioning + leadscrew syringe-plunger control needed to mix two-part `Ecoflex 00-30` silicone for [Soft Robotics Toolkit](/projects/ideas/soft-robotics-toolkit), dispense conformal coatings, or lay precision solder paste alongside [LumenPnP v4](/projects/ideas/lumenpnp).
+- **Tradeoffs:** Commercial Opentrons hardware is multi-thousand-dollar lab gear, whereas DIY printed gantries (`SideKick` / `Jubilee` syringe toolhead) cost a few hundred dollars but require careful plunger seal calibration, dead-volume compensation, and drip/meniscus tuning for viscous shop fluids.
+
+## Degrees of freedom and the core physics
+
+A **3-[DOF](/glossary/dof) Cartesian gantry (`X, Y, Z`)** carries a **4th precision linear plunger axis (`P`)** (plus an optional tip-eject actuator):
+
+- **Volumetric resolution = plunger area × step pitch:** Moving a small-bore syringe plunger by `0.05 mm` displaces microliters repeatably — provided leadscrew [backlash](/glossary/backlash) is taken up on approach and air-cushion compressibility is modeled.
+- **Standardized deck coordinates:** Every SBS microplate, tip rack, and reservoir snaps into fixed deck slots so protocols stay portable across machines and simulators.
+- **Zero-contamination tip automation:** Press-fitting disposable tips on a tapered shaft and stripping them off over a trash chute teaches repeatable tool-change mechanics without motorized collets.
+
+## From cardboard to the full build
+
+1. **Zero-hardware PyLabRobot deck simulation:** Install `pylabrobot`, define a virtual 96-well deck + tip rack, and run a multi-step dilution/mixing protocol in the browser visualizer on Day 1.
+2. **1-axis motorized syringe dispenser:** Drive a 10 mL syringe on a single NEMA 17 leadscrew and weigh dispensed water drops on a `0.01 g` bench scale to measure repeatability and backlash.
+3. **Full benchtop dispensing gantry:** Mount the syringe toolhead on a `SideKick` frame or [Jubilee3D](/projects/ideas/jubilee3d) toolchanger plate and automate repeatable silicone/epoxy/reagent batches.
+
+## Graph connections
+
+- **Shop & fluidics siblings:** Shares CoreXY toolchanging & lab-automation heritage with [Jubilee3D](/projects/ideas/jubilee3d), feeds silicone/resin mixing for [Soft Robotics Toolkit (PneuNets)](/projects/ideas/soft-robotics-toolkit), and mirrors zero-force deck metrology in [AutoProber & PROBoter](/projects/ideas/autoprober).
+- **Skill tree:** Connects to `fluidics-and-sealing` and `industrial-cell-arms` on [Skill tree](/skills).

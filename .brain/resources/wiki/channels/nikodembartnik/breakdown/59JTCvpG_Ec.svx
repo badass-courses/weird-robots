@@ -1,0 +1,24 @@
+---
+title: "Building and training a low-cost robot arm: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/nikodembartnik/breakdown) · [Watch the video](https://www.youtube.com/watch?v=59JTCvpG_Ec)
+
+Nikodem Bartnik assembles a leader and follower arm from a kit and trains the follower to put a block into a container.
+
+## Build and payoff
+
+- [03:17](https://www.youtube.com/watch?v=59JTCvpG_Ec&t=197s) The parts laid out for the build include motors, a controller, cables and printed pieces.
+- [05:25](https://www.youtube.com/watch?v=59JTCvpG_Ec&t=325s) The maker explains why the motors had to be disconnected: each needed to be assigned its own ID.
+- [06:36](https://www.youtube.com/watch?v=59JTCvpG_Ec&t=396s) Adding cameras breaks the setup that had worked for manual control in a virtual machine.
+- [13:13](https://www.youtube.com/watch?v=59JTCvpG_Ec&t=793s) The maker varies the position of the block and container while recording training demonstrations.
+- [14:32](https://www.youtube.com/watch?v=59JTCvpG_Ec&t=872s) In a first inference run, the arm adjusts to the block’s position and attempts the drop.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise): the title names a low-cost robot arm, and the video shows what a kit build can do. The title price is not a verified total.
+
+## What to borrow
+
+Show the first working manual control separately from the model’s first attempt. Viewers can tell which problems the training step did and did not have to solve.

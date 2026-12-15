@@ -1,0 +1,26 @@
+---
+title: "Testing magnet polarity before gluing: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/clough42/breakdown) · [How to Identify Magnet Poles (And Never Glue Them Wrong Again)](https://www.youtube.com/watch?v=FsEUECK7Mho)
+
+Published Aug 29, 2026 · 181,460 views as of Nov 27, 2026 · 24:34 runtime.
+
+Clough42 revisits a printed magnet-placement tool, explains why its orientation matters to a clock sensor and tests an additional method suggested by a viewer.
+
+## Build and payoff
+
+- [00:24](https://www.youtube.com/watch?v=FsEUECK7Mho&t=24s) A comment on the previous clock build supplies the question: how did Clough42 identify the poles in the first place?
+- [04:24](https://www.youtube.com/watch?v=FsEUECK7Mho&t=264s) A Hall-effect sensor’s indicator responds to one pole at the front of the sensor.
+- [04:51](https://www.youtube.com/watch?v=FsEUECK7Mho&t=291s) Moving the magnet to the back isolates the importance of field direction rather than the pole name alone.
+- [17:32](https://www.youtube.com/watch?v=FsEUECK7Mho&t=1052s) Another viewer suggestion leads to a test using an electromagnet made from a relay coil.
+- [19:51](https://www.youtube.com/watch?v=FsEUECK7Mho&t=1191s) The loose magnet flips when the coil is switched on in the demonstration.
+
+## Patterns
+
+[Credit the source](/patterns/credit-the-source) · [17:32](https://www.youtube.com/watch?v=FsEUECK7Mho&t=1052s). Clough42 credits a viewer for the electromagnet method immediately before setting up and demonstrating that test.
+
+## What to borrow
+
+Show the sensor react before explaining the invisible field. Then let viewers see a separate check they can recognize before the magnet is committed to the build.

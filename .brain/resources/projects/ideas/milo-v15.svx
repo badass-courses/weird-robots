@@ -1,0 +1,33 @@
+---
+title: "Millennium Machines Milo v1.5"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Open-source desktop CNC mill ($800–$1,500) built to cut aluminum brackets, robot housings, and injection molds."
+---
+
+Status: <span class="project-badge">Tier 3 · Shop machine</span> · Shortlisted · Machined aluminum + extrusion + linear rails · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/milo-v15-dark.svg" width="880" height="360"><img src="/ideas/blueprints/milo-v15.svg" alt="Two-panel schematic of Milo v1.5: Panel A fixed-bridge front elevation showing linear rails, ballscrews, and aluminum plates; Panel B tramming and stiffness fundamentals for cutting aluminum." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Milo v1.5: Panel A fixed-bridge front elevation showing linear rails, ballscrews, and aluminum plates; Panel B tramming and stiffness fundamentals for cutting aluminum.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/milo-v15.jpg" alt="Millennium Machines Milo v1.5 open-source desktop aluminum CNC mill" width="720" height="720" loading="lazy"><figcaption>Millennium Machines Milo v1.5 (photo: MillenniumMachines/Milo-v1.5)</figcaption></figure>
+
+<video-player provider="youtube" video-id="r6zw4SjSlT4" title="The Open Source Desktop Mill - Milo v1.5 Millennium Machines at SMRRF"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=r6zw4SjSlT4) · Milo v1.5 showcase (9:09) · Also see [PrintNC true cost breakdown](https://www.youtube.com/watch?v=5BvZuybBrjU) for a larger welded-steel DIY CNC alternative
+
+An open-source benchtop CNC mill designed specifically to cut aluminum (plus composites, wood, and plastics) using machined aluminum plates, extrusions, linear rails, and ballscrews — **the shop machine that lets you machine metal parts, molds, and fixtures for your own robots**.
+
+- **Sources:** [MillenniumMachines/Milo-v1.5](https://github.com/MillenniumMachines/Milo-v1.5) (GPL-3.0, 1,054 stars, 98 forks) and [diycnc.xyz/docs](https://diycnc.xyz/docs).
+- **Cost & sibling option:** Roughly **$800–$1,000** self-sourced or **$1,200–$1,500** as an LDO hardware kit. If you want a larger envelope and enough rigidity for heavy aluminum and light steel, [PrintNC](https://wiki.printnc.info/) steps up to a welded/bolted square-steel tube frame with HGR linear rails and a 1.5–2.2 kW VFD spindle (**$1,500–$3,000+** realistic all-in).
+- **Why it stands out:** Classic “build the machine that builds the machines” shop arc — the exact pattern that broke out [Sea 2 Shed](/channels/sea2shed) (24× subs on a scratch CNC mill build) and pairs with [Practical Machinist](/channels/practicalmachinist) and [Clough42](/channels/clough42).
+- **Tradeoffs:** Desktop work envelope on Milo (fine for robot brackets, actuator housings, molds, and end-effector plates, not large chassis frames); PrintNC demands much more floor space, wiring, and steel fab.
+
+## Degrees of freedom and bench progression
+
+A 3-axis Cartesian mill (`X`, `Y`, `Z` on linear rails and ballscrews) lives or dies on structural stiffness, squareness, and tram — not raw motor torque. Before cutting aluminum, build intuition on spindle runout, tramming with a dial indicator, and soft-material test cuts (HDPE/wax/wood) to prove CAM feeds, workholding, and chip evacuation safely.
+
+## Graph connections
+
+- **Shop-machine siblings:** Cuts aluminum two-part molds for [Buster Beagle 3D MK4](/projects/ideas/buster-beagle-mk4) and metal brackets for [Annin Robotics AR4](/projects/ideas/annin-ar4) and [mjbots quad A1](/projects/ideas/mjbots-quad-a1); contrast cutting forces against zero-force spark erosion in [Betta-Wire V1.0 + Powercore](/projects/ideas/betta-wire).
+- **Makers & skill tree:** Mirrors [Sea 2 Shed](/channels/sea2shed), [Practical Machinist](/channels/practicalmachinist), and [Clough42](/channels/clough42), anchoring `cnc-aluminum` on [Skill tree](/skills).

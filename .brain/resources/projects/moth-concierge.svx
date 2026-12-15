@@ -1,0 +1,30 @@
+---
+title: "Moth Concierge"
+preview:
+  kind: "Sketchbook"
+  art: "/blueprints/moth-concierge-front.svg"
+  artAlt: "Front elevation of a three-legged robot under a globe lantern, holding a tiny THIS WAY sign."
+  subtitle: "One moth. One trip to the front door."
+  detail: "A felt-footed robot walks one moth at a time from the floor lamp to the front door."
+---
+
+The moth flew in through an open door. Now it's doing laps around the floor lamp. I think it needs a better lamp.
+
+<figure class="idea-photo"><picture class="ink"><source media="screen and (prefers-color-scheme: dark) and (max-width: 639.98px)" srcset="/blueprints/moth-concierge-mobile-dark.svg" width="400" height="1880"><source media="screen and (prefers-color-scheme: dark)" srcset="/blueprints/moth-concierge-dark.svg" width="800" height="940"><source media="screen and (max-width: 639.98px)" srcset="/blueprints/moth-concierge-mobile.svg" width="400" height="1880"><img src="/blueprints/moth-concierge.svg" width="800" height="940" alt="Four synchronized views of the Moth Concierge. A moth lands on the felt ring around a lantern. The tripod walks it across the room, presses the door lever with a folding arm and lets the moth fly away."></picture><figcaption>WR-0001 · Watch the little arm in the side view when the tripod reaches the door. The other two drawings show the route and a cutaway of the lantern.</figcaption></figure>
+
+[Open the animated drawing](https://weirdrobots.com/blueprints/moth-concierge.svg) · [Study the still drawing](https://weirdrobots.com/blueprints/moth-concierge-still.svg)
+
+## Notes from the drawing
+
+- One subject per escort. Capacity 1, tolerance +0 / −1.
+- Escort speed 0.3 m/s. Do not overtake the subject.
+- Replace felt pads every 400 km or one household complaint, whichever comes first.
+- Item 10. Moth, quantity one. **Not supplied.**
+
+## What I'd try first
+
+Tape a paper moth to the edge of a cardboard lamp. Walk the lamp to the door. Stop, tip it forward, then wait a beat before the moth leaves. How long does the lamp need to stay there before it looks like it's saying goodbye?
+
+This was the first drawing on weirdrobots.com, dated December 10, 2026. It's an animation study. I haven't built it or asked a moth.
+
+[Back to projects](/projects)

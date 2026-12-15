@@ -1,0 +1,12 @@
+---
+title: "Grashof condition"
+research: false
+---
+
+The Grashof condition is the four-bar link-length rule: if the shortest link plus the longest link is less than or equal to the sum of the other two links (`s + l <= p + q`), the shortest link can spin a full 360° without locking up.
+
+<figure class="idea-photo"><picture class="ink"><source media="screen and (prefers-color-scheme: dark) and (max-width: 639.98px)" srcset="/eyeball/glossary-grashof-condition-mobile-dark.svg" width="420" height="674"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/glossary-grashof-condition-dark.svg" width="880" height="320"><source media="screen and (max-width: 639.98px)" srcset="/eyeball/glossary-grashof-condition-mobile.svg" width="420" height="674"><img src="/eyeball/glossary-grashof-condition.svg" alt="Side-by-side four-bar linkage comparison of a Grashof crank-rocker (30 + 100 ≤ 70 + 90 mm, +30 mm margin, full 360° crank and 51.77° rocker sweep) versus a non-Grashof lockup (65 + 100 > 70 + 90 mm, −5 mm deficit) stalling at ±151° with a 58° unreachable zone" width="880" height="320" loading="lazy"></picture><figcaption>Passing s + l ≤ p + q with a 30 mm crank gives a full 360° turn, while stretching the crank to 65 mm violates Grashof and stalls across a 58° dead zone.</figcaption></figure>
+
+## Why it matters on the bench
+
+Before cutting links or printing arms, checking `s + l <= p + q` predicts whether a four-bar will turn cleanly as a [crank-rocker](/glossary/crank-rocker) or jam halfway through the stroke. Even when a linkage passes the inequality, staying comfortably inside the margin protects the [transmission angle](/glossary/transmission-angle) and keeps [dead points](/glossary/dead-point) smooth rather than violent. A [parallelogram linkage](/glossary/parallelogram-linkage) sits right on the boundary (`s + l = p + q`). Tested with a deliberate break in [Class 1: Cardboard and paper mechanics](/projects/eyeball/class-1-cardboard).

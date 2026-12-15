@@ -1,0 +1,60 @@
+---
+title: "AlohaMini2"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Apache-2.0 dual-arm mobile robot with a 30 kg motorized vertical lift, 5 cameras, and under-$1,000 self-build BOM for LeRobot."
+---
+
+Status: <span class="project-badge">Tier 2–3 · Mobile bimanual</span> · Evaluating · 3D-printed dual-arm + motorized lift base · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/alohamini-dark.svg" width="880" height="360"><img src="/ideas/blueprints/alohamini.svg" alt="Two-panel schematic of AlohaMini2: Panel A side elevation showing 70 kg mobile base, 30 kg motorized lift column, 52 cm reach AM-ARM200 arms, and 5 camera cones; Panel B tipping-moment stability check." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of AlohaMini2: Panel A side elevation showing 70 kg mobile base, 30 kg motorized lift column, 52 cm reach AM-ARM200 arms, and 5 camera cones; Panel B tipping-moment stability check.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/alohamini.jpg" alt="AlohaMini open-source dual-arm mobile robot with vertical lift" width="960" height="640" loading="lazy"><figcaption>AlohaMini open-source dual-arm mobile platform (photo: liyiteng/AlohaMini, Apache-2.0)</figcaption></figure>
+
+AlohaMini2 is an open-source (**Apache-2.0**) dual-arm mobile manipulator with a **motorized vertical lift column** — designed to print on a consumer-bed printer (`Bambu P2S`), assemble at home in roughly 120 minutes, and keep its self-build BOM **under $1,000** while running Hugging Face LeRobot and `π0.5` (`openpi`) policies out of the box. It is the natural bimanual-plus-elevation step beyond single-arm mobile bases like [LeKiwi](/projects/ideas/lekiwi).
+
+## Degrees of freedom and the core physics
+
+AlohaMini2 combines **three distinct motion subsystems** into one roaming body:
+
+- **Mobile base (3 planar [DOF](/glossary/dof)):** Rated up to **70 kg** base load, carrying batteries, compute, and two cameras (forward + backward) so the robot navigates a room or shop floor.
+- **Motorized vertical lift (1 linear DOF):** Rated up to **30 kg** lift capacity — solving the biggest practical limitation of fixed-height wheeled robots (reaching both a low coffee table and a high kitchen counter without enormous heavy arms).
+- **Dual `AM-ARM200` arms (`2 × (6 + 1)` DOF):** Two 6-DOF arms plus grippers (`1 kg` arm payload, `52 cm` reach each) paired with chest and dual-wrist cameras (5 cameras total) for true two-handed tasks like holding a jar while unscrewing the lid.
+
+## From cardboard to the full build
+
+Building a roaming, lifting, 14-DOF bimanual platform all at once mixes mechanical, mobile-base, and camera-calibration headaches. This proposed ladder breaks it down cleanly:
+
+1. **Workspace & center-of-gravity cardboard check:** Mock up the footprint and lift travel with corrugated boxes on the studio floor, marking where the arms extend `52 cm` forward at full lift height. Feel how forward reach shifts the tipping moment and why a heavy low battery pack in the base keeps the column stable.
+2. **URDF simulation first (`simulation/src/Aloha/`):** Load the repo’s URDF and test reach envelopes, self-collision margins between left and right arms, and camera sightlines before printing hardware.
+3. **Single-arm + lift bench proof:** Print and verify one `AM-ARM200` arm (`6 + 1` DOF) and the reinforced vertical lift column separately on the bench — checking lift lead-screw/rail binding and payload sag at `1 kg`.
+4. **Mobile base & 5-camera bring-up:** Assemble `mobile_base2`, validate power distribution across the base drive, lift actuator, and dual arms, and verify all five camera streams stay synchronized without USB bandwidth drops.
+5. **Bimanual teleoperation & LeRobot / `π0.5` policies:** Collect matched two-handed teleoperation episodes and run fine-tuned LeRobot or `π0.5` (`examples/pi0.5_openpi`) policies on real studio chores.
+
+## Foundational disciplines and AI leverage
+
+- **Mechanical:** Cantilever lift-column stiffness (reinforced in v2 from `5 kg` to `30 kg` capacity), base tipping stability, dual-arm shoulder spacing, and consumer-bed (`Bambu P2S`) part partitioning.
+- **Electrical and power:** Multi-rail power budgeting for drive wheels, vertical lift motor, 14 arm actuators, and 5 simultaneous USB/CSI camera feeds.
+- **Physical AI and perception:** Multi-view camera placement (front, rear, chest, dual wrist), bimanual teleoperation data collection, and fine-tuning vision-language-action policies (`LeRobot`, `π0.5`).
+- **Where AI helps vs. where the bench wins:** This platform is built directly for modern VLA policies (`openpi` / `LeRobot`), and LLMs help wire data pipelines, URDF checks, and camera calibration scripts. Only real hardware exposes USB bus dropouts across five cameras, lift-rail wobble when both arms stop abruptly, and threshold bumps on real floors.
+
+## Reference design, specs, and sources
+
+Checked Dec 6, 2026 from [liyiteng/AlohaMini](https://github.com/liyiteng/AlohaMini) (**Apache-2.0**, 1,121 stars, 142 forks, last push Nov 19, 2026) and companion arm repo [liyiteng/AM-ARM](https://github.com/liyiteng/AM-ARM).
+
+| Spec | AlohaMini (v1) | AlohaMini2 (current, Jun 2026) |
+| --- | --- | --- |
+| Arms | `SO-ARM100` / `SO-ARM101` (`5+1` DoF, `40 cm`, `0.3 kg`) | `AM-ARM200` (`6+1` DoF, `52 cm` reach, `1 kg` payload) |
+| Base max load / lift capacity | `10 kg` base / `5 kg` lift | `70 kg` base / `30 kg` lift |
+| Cameras | 5 | 5 (forward, backward, chest, dual wrist) |
+| Printer requirement | Large-format FDM (`≥ 380 mm` bed) | Consumer-grade (`Bambu P2S`) |
+| Reported self-build BOM | — | **Under $1,000** (major robot components, excluding leader arm) |
+
+- **Tradeoffs:** The under-$1,000 headline BOM **excludes the leader teleoperation arms**, and while `AlohaMini2` specs and CAD/URDF are live, check each subsystem folder carefully because `AlohaMini1` and `AlohaMini2` assets sit side by side in the repository.
+
+## Graph connections
+
+- **Mobile-manipulator stepping stone:** Start with single-arm [LeKiwi](/projects/ideas/lekiwi) (`$482–$499`) before jumping to dual arms and a vertical lift column; compare all-metal bimanual durability in [OpenArm](/projects/ideas/openarm) (`$6,500`).
+- **Skill tree & makers:** Directly anchors `imitation-learning` and bridges toward `contact-manipulation` on [Skill tree](/skills), fitting the hands-on LeRobot tutorials of [Back to Engineering](/channels/backtoengineering) and [Brogan M. Pratt](/channels/broganmpratt).
+- **Maker patterns:** Upgrading a single desk arm into a roaming, height-adjusting bimanual robot hits [concrete promise](/patterns/concrete-promise) (“under-$1,000 dual-arm mobile robot”), [series arc](/patterns/series-arc), and [then and now](/patterns/then-and-now).

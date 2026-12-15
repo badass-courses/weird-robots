@@ -1,0 +1,43 @@
+---
+title: "Patterns"
+---
+
+In [“The longform era of content”](https://x.com/orenmeetsworld/status/2125264104529215776), Oren argues that short-form content is crowded and that titles, thumbnails, search and positioning make long-form harder to do consistently. He writes that “it is a slow process.” [Joel asks what patterns might emerge](https://x.com/joelhooks/status/2125300477520974324):
+
+<blockquote><p>It's interesting to think about this in the context of content creation patterns and what will emerge in the sea of algorithmic decline.</p></blockquote>
+
+An ongoing build gives this question a concrete shape: the same project runs through a [series arc](/patterns/series-arc), while [one milestone per episode](/patterns/one-milestone-per-episode) gives each installment its own job. Could viewer comments shape the next installment? [Comments to build](/patterns/comments-to-build) is a hypothesis, not a verified pattern. The [YouTube playbook](/playbook) covers the work of making the videos, from the title to the final cut.
+
+## Patterns and evidence
+
+The [research pass](/method) describes what turned up, not what caused a channel to grow. [Who uses which pattern](/patterns/by-creator) links each tag to its source. One star means video evidence from at least two creators. Two stars means at least four. Below two, the pattern stays a hypothesis.
+
+### Channels
+
+- [A channel that feeds a product](/patterns/product)
+- [An insider’s industry voice](/patterns/industry-voice)
+
+### Series
+
+- [A series arc with stakes](/patterns/series-arc)
+- [Long numbered series](/patterns/numbered-series)
+
+### Episodes and titles
+
+- [One milestone per episode](/patterns/one-milestone-per-episode)
+- [Learning in public](/patterns/learning-in-public)
+- [Second pass](/patterns/second-pass)
+- [Ask the audience mid-build](/patterns/ask-the-audience-mid-build)
+- [A concrete promise in the title](/patterns/concrete-promise)
+
+## Hypotheses
+
+- [Few videos, high craft](/patterns/few-videos)
+- [Shorts to long-form](/patterns/shorts)
+- [Comments to build](/patterns/comments-to-build)
+- [Answer the comments on camera](/patterns/answer-the-comments-on-camera)
+- [Numbered build mailbag](/patterns/numbered-build-mailbag)
+
+## Channel fields
+
+- [AI and hardware](/patterns/ai-and-hardware): what a channel covers, not how it tells the story.

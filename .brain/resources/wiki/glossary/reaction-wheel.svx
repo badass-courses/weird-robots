@@ -1,0 +1,12 @@
+---
+title: "Reaction wheel"
+research: false
+---
+
+A reaction wheel is a motorized flywheel that accelerates or brakes internally to push a robot body in the opposite direction via conservation of angular momentum — exerting real torque without pushing against the floor or air.
+
+## Why it matters on the bench
+
+Hold a spinning bicycle wheel by its axle and twist it, or spin a heavy metal disk on a bare brushless motor in your palm: every sudden speed change kicks the motor housing the opposite way. That internal kick lets [underactuated](/glossary/underactuated) balancing robots catch themselves on a sharp edge, balance on one corner, or snap upright from lying flat.
+
+Because a wheel can only accelerate until it hits its top speed limit (saturation), reaction-wheel control teaches torque saturation, high-rate IMU feedback, and smooth gearless brushless torque. Explore the 1-axis-to-3-axis ladder in [Reaction-wheel pendulum & balancing cube](/projects/ideas/reaction-wheel-cube) and jumping unicycle dynamics in [Mini-Wheelbot](/projects/ideas/mini-wheelbot).

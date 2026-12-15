@@ -1,0 +1,36 @@
+---
+title: "OpenActuator CoilWinder"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "MIT-licensed 2-axis synchronized coil winder for orthocyclic winding of custom solenoids, bowl-feeder coils, voice coils, and BLDC stators."
+---
+
+Status: <span class="project-badge">Tier 2 · Electromagnetic fab</span> · Evaluating · 2-axis synchronized coil winder · Evaluated Dec 6, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/openactuator-coilwinder-dark.svg" width="880" height="360"><img src="/ideas/blueprints/openactuator-coilwinder.svg" alt="Two-panel schematic of OpenActuator CoilWinder: Panel A synchronized spindle bobbin, leadscrew traverse nozzle, and wire tensioner; Panel B orthocyclic winding pitch math for custom solenoids, electromagnets, and BLDC stators." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of OpenActuator CoilWinder: Panel A synchronized spindle bobbin, leadscrew traverse nozzle, and wire tensioner; Panel B orthocyclic winding pitch math for custom solenoids, electromagnets, and BLDC stators.</figcaption></figure>
+
+**OpenActuator CoilWinder** (and standalone ESP32 cousins like `coilwinder_esp32`) synchronizes a rotating bobbin spindle with a leadscrew linear wire guide so enameled magnet wire lays down in tight, counted **orthocyclic layers** — letting a home workshop manufacture its own solenoids, electromagnets, vibratory-feeder coils, and custom BLDC stators.
+
+- **Sources (verified Dec 6, 2026):** [OpenActuator/CoilWinder](https://github.com/OpenActuator/CoilWinder) (MIT, 25 stars — Arduino Nano + dual steppers + printable mechanics) and [hww/coilwinder_esp32](https://github.com/hww/coilwinder_esp32) (5 stars — standalone ESP32 + LCD + encoder supporting orthocyclic and helical winding).
+- **Why it unlocks deeper hardware builds:** Winding 800 neat turns of 28 AWG magnet wire by hand produces spongy, loose coils with terrible copper fill factor and unpredictable resistance. A 2-axis winder holds exact turn count, tight packing density, and repeatable inductance/resistance across batches.
+- **Tradeoffs:** Low BOM cost (two NEMA 17 steppers, one leadscrew, basic MCU/drivers, 3D-printed frame; exact dollar total not standardized as a single kit). Fine wire (`> 32 AWG`) snaps easily if the tensioner has [stick-slip](/glossary/stick-slip) friction instead of smooth felt-pad or magnetic-hysteresis drag.
+
+## Degrees of freedom and the core physics
+
+Two electronically geared [DOF](/glossary/dof) — **spindle rotation (`M1`)** and **linear traverse (`M2`)** — mirror the exact synchronization math of an [electronic leadscrew](/glossary/electronic-leadscrew):
+
+- **Orthocyclic pitch lock:** For every `1` revolution of the bobbin, the guide nozzle advances by exactly `1 × wire_diameter` (accounting for enamel insulation thickness), then reverses smoothly at each flange wall so subsequent layers nest into the grooves below for maximum copper fill factor.
+- **Constant wire tension:** Too little tension makes turns slip off the flange; too much stretches thin copper (raising resistance) or snaps the wire mid-wind.
+- **Turn count = magnetic force:** Force and back-EMF scale directly with amp-turns ($N \cdot I$), so exact turn counting lets you design coils predictably instead of guessing.
+
+## From cardboard to the full build
+
+1. **Hand-wound baseline solenoid:** Wind 150 turns of 26 AWG magnet wire onto a printed bobbin around a steel nail by hand; measure DC resistance, inductance, and pull force on a bench supply to feel why fill factor matters.
+2. **Breadboard 2-stepper pitch sync:** Lock two NEMA 17 steppers so motor 2 advances `0.40 mm` per full revolution of motor 1, reversing cleanly between software flange endstops.
+3. **Full CoilWinder assembly:** Add a smooth felt or spring-arm tensioner and wind matched coils for a DIY vibratory bowl feeder ([Feeders, conveyors & Botrail](/projects/ideas/feeders-conveyors-botrail)) or custom electromagnetic latches.
+
+## Graph connections
+
+- **Shop & actuator siblings:** Winds the drive coils for [Feeders, conveyors & Botrail](/projects/ideas/feeders-conveyors-botrail), complements wire-prep tools [bstrip](/projects/ideas/bstrip) and [CNC Wire Bender](/projects/ideas/cnc-wire-bender), and shares synchronized-axis gearing math with [Modulathe + NanoELS](/projects/ideas/modulathe-nanoels).
+- **Skill tree:** Connects to `bench-power` and `mcu-serial-pwm` on [Skill tree](/skills).

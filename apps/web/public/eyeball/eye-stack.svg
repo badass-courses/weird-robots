@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 380" width="420" height="380" role="img" aria-labelledby="eye-stack-t eye-stack-d">
+<title id="eye-stack-t">1.2   /   Side view at the axle</title>
+<desc id="eye-stack-d">Gaps enlarged. Face plate omitted.</desc>
+<style>@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="eye-stack-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="eye-stack-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="eye-stack-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="eye-stack-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="0.65" fill="#000"/><circle cx="4.5" cy="4.5" r="0.65" fill="#000"/></pattern>
+<marker id="eye-stack-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="eye-stack-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="eye-stack-slash" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M1,7 L7,1" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect x="0.0" y="0.0" width="420.0" height="380.0" fill="#fff" stroke="#000" stroke-width="0"/>
+<text x="18.0" y="27.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="15.0" font-weight="700" fill="#000" text-anchor="start">1.2   /   Side view at the axle</text>
+<line x1="18.0" y1="39.0" x2="402.0" y2="39.0" stroke="#000" stroke-width="1"/>
+<rect x="48.0" y="90.0" width="150.0" height="7.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="48.0" y="289.0" width="150.0" height="7.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="114.0" y="56.0" width="10.0" height="275.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="119.0" cy="193.0" r="90.0" fill="#fff" stroke="#000" stroke-width="2"/>
+<line x1="119.0" y1="103.0" x2="119.0" y2="283.0" stroke="#000" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M35 161Q58 193 35 225A90 90 0 0 1 35 161Z" fill="#000" stroke="#000" stroke-width="1"/>
+<rect x="107.0" y="283.0" width="24.0" height="6.0" fill="#000" stroke="#000" stroke-width="1"/>
+<path d="M124 64L221 64H237" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="243.0" y="69.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="700" fill="#000" text-anchor="start">Skewer</text>
+<path d="M198 93L221 93H237" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="243.0" y="98.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="700" fill="#000" text-anchor="start">B / top shelf</text>
+<path d="M209 193L221 193H237" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="243.0" y="198.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="700" fill="#000" text-anchor="start">Ball turns</text>
+<path d="M131 285L221 258H237" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="243.0" y="263.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="700" fill="#000" text-anchor="start">Tape collar</text>
+<path d="M198 293L221 308H237" fill="none" stroke="#000" stroke-width="1.2"/>
+<text x="243.0" y="313.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="700" fill="#000" text-anchor="start">C / bottom shelf</text>
+<text x="17.0" y="358.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="700" fill="#000" text-anchor="start">Glue the ball to the skewer only.</text>
+</svg>

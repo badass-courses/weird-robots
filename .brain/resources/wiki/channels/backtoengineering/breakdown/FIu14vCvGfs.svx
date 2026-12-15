@@ -1,0 +1,28 @@
+---
+title: "A face-following Arduino Q car: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/backtoengineering/breakdown) · [This Arduino Q car follows my face: Built from scratch!](https://www.youtube.com/watch?v=FIu14vCvGfs)
+
+Back to Engineering adapts a kit car with a printed body, a camera and face tracking on an Arduino Q.
+
+Published Aug 13, 2026 · 10:03 · 5,453 views (YouTube, Nov 27, 2026).
+
+## Build and payoff
+
+- [02:10](https://www.youtube.com/watch?v=FIu14vCvGfs&t=130s) The maker measures the kit chassis and prints several body iterations to check the fit.
+- [05:31](https://www.youtube.com/watch?v=FIu14vCvGfs&t=331s) The maker narrows the tracking task and runs it first in a notebook on the CPU.
+- [07:10](https://www.youtube.com/watch?v=FIu14vCvGfs&t=430s) The maker explains the replacement camera’s role and how a face detection passes through to a command for the wheels.
+- [07:37](https://www.youtube.com/watch?v=FIu14vCvGfs&t=457s) The maker moves into the camera’s field of view to see how the car responds.
+- [08:12](https://www.youtube.com/watch?v=FIu14vCvGfs&t=492s) The maker finds loose wheel hardware after initially looking for a software fault.
+
+## Patterns
+
+[Prove one part first](/patterns/prove-one-part). At [05:31](https://www.youtube.com/watch?v=FIu14vCvGfs&t=331s) the notebook test exercises tracking before it has to steer the car.
+
+[Test and verdict](/patterns/test-and-verdict). At [07:37](https://www.youtube.com/watch?v=FIu14vCvGfs&t=457s) the car responds to the face, but the maker keeps the erratic motion and subsequent diagnosis in the edit.
+
+## What to borrow
+
+Test the sensor and the mechanism separately. A moving robot can fail at the wheels even when the model is doing its job.

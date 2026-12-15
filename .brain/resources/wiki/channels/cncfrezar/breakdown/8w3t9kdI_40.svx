@@ -1,0 +1,25 @@
+---
+title: "Machining a large mold component"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/cncfrezar/breakdown) · [Watch the video](https://www.youtube.com/watch?v=8w3t9kdI_40)
+
+CncFrezar starts with a block that needs a hoist and mills it into a mold component with deep curved pockets and drilled features.
+
+## Build and payoff
+
+- [00:20](https://www.youtube.com/watch?v=8w3t9kdI_40&t=20s) A hoist is rigged to the block on a pallet.
+- [01:40](https://www.youtube.com/watch?v=8w3t9kdI_40&t=100s) The mill cuts across the broad top face.
+- [03:40](https://www.youtube.com/watch?v=8w3t9kdI_40&t=220s) A close-up follows the cutter along curved passes in the face.
+- [07:00](https://www.youtube.com/watch?v=8w3t9kdI_40&t=420s) The cutter works down inside a deep pocket.
+- [09:00](https://www.youtube.com/watch?v=8w3t9kdI_40&t=540s) The part goes back onto a pallet at an angle, exposing the machined side.
+- [11:16](https://www.youtube.com/watch?v=8w3t9kdI_40&t=676s) The closing shot looks down into the finished recess.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise) ([00:20](https://www.youtube.com/watch?v=8w3t9kdI_40&t=20s)). The title makes the scale of the mold component part of the promise. The hoist shot shows the block in relation to the workshop before the edit moves in close.
+
+## What to borrow
+
+Put a wide handling shot before the tight cuts. A close-up alone doesn't show how big the piece is.

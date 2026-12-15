@@ -1,0 +1,26 @@
+---
+title: "Getting a small robot to talk and move: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/willcogley/breakdown) · [Watch on YouTube: What It Took to Make This Robot Work](https://www.youtube.com/watch?v=qzNmMoFnRsY)
+
+Will Cogley adapts an existing voice assistant for Coglet and connects responses to the robot’s movements.
+
+Runtime: 10:35.
+
+## Build and payoff
+
+- [01:12](https://www.youtube.com/watch?v=qzNmMoFnRsY&t=72s) The goal is a robot that can operate without being tethered to a PC.
+- [02:23](https://www.youtube.com/watch?v=qzNmMoFnRsY&t=143s) Cogley uses an existing open-source project to connect the onboard controls to remote speech and image services.
+- [04:48](https://www.youtube.com/watch?v=qzNmMoFnRsY&t=288s) The camera does not respond in the combined system. Cogley isolates it and gets an image using a standalone script.
+- [07:10](https://www.youtube.com/watch?v=qzNmMoFnRsY&t=430s) Cogley repurposes an existing emoji signal so changes in a response’s emotion can cue movement.
+- [08:04](https://www.youtube.com/watch?v=qzNmMoFnRsY&t=484s) The result still has a limited set of expressions, and the servos still squeak.
+
+## Patterns
+
+- [Prove one part first](/patterns/prove-one-part) at [05:15](https://www.youtube.com/watch?v=qzNmMoFnRsY&t=315s): A standalone capture script verifies that the camera can return an image before Cogley looks for the integration fault.
+
+## What to borrow
+
+Cut from the full-system failure to the smallest test that distinguishes a working part from a broken connection. Show both results.

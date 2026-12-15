@@ -1,0 +1,26 @@
+---
+title: "Retesting a motor-driven car jack: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/justcuzrobotics/breakdown) · [Lifting 412,000 grams with a 35 gram motor](https://www.youtube.com/watch?v=CVgKxfFEVSY)
+
+Published Jul 24, 2026 · 3,039 views as of Nov 27, 2026 · 2:02 runtime.
+
+Just ’Cuz Robotics changes a small motor drive for a screw jack and compares how the revised setup lifts a car. The clip demonstrates a test, not a lifting-capacity rating.
+
+## Build and payoff
+
+- [00:09](https://www.youtube.com/watch?v=CVgKxfFEVSY&t=9s) The presenter calls out when the wheels leave the ground in the first lift.
+- [00:16](https://www.youtube.com/watch?v=CVgKxfFEVSY&t=16s) The presenter outlines the changes: higher battery voltage and one less gearbox stage.
+- [00:38](https://www.youtube.com/watch?v=CVgKxfFEVSY&t=38s) The presenter distinguishes the predicted speed increase from what the motor can deliver under load.
+- [00:50](https://www.youtube.com/watch?v=CVgKxfFEVSY&t=50s) A countdown starts the revised lift.
+- [01:46](https://www.youtube.com/watch?v=CVgKxfFEVSY&t=106s) The presenter reads out the measured peak power for the test.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise) · [00:50](https://www.youtube.com/watch?v=CVgKxfFEVSY&t=50s). The title promises a small motor lifting a car, and the revised lift gives the viewer a result to watch rather than a claim to take on trust.
+
+## What to borrow
+
+Keep the first run in the edit. Explain what changed before the repeat, and label a prediction as a prediction rather than reporting it as a measured speed.

@@ -1,0 +1,37 @@
+---
+title: "bstrip (mjbots wire stripper)"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Apache-2.0 high-speed automated wire cutter and stripper powered by mjbots moteus brushless FOC controllers."
+---
+
+Status: <span class="project-badge">Tier 2–3 · Harness automation</span> · Evaluating · High-speed BLDC wire cutter & stripper · Evaluated Dec 6, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/bstrip-dark.svg" width="880" height="360"><img src="/ideas/blueprints/bstrip.svg" alt="Two-panel schematic of Josh Pieper's bstrip: Panel A side path showing wire spool, moteus-driven pinch feed roller, V-blade stripper jaw, and cut wire output; Panel B Pi3Hat CAN-FD FOC torque/position loop paired with WireViz harness specs." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Josh Pieper's bstrip: Panel A side path showing wire spool, moteus-driven pinch feed roller, V-blade stripper jaw, and cut wire output; Panel B Pi3Hat CAN-FD FOC torque/position loop paired with WireViz harness specs.</figcaption></figure>
+
+Built by Josh Pieper (creator of `mjbots` and the `moteus` controller), **bstrip** turns an off-the-shelf manual V-blade wire stripper into a fast, repeatable benchtop CNC wire cutter and stripper driven by brushless FOC actuators, a Raspberry Pi, and a Pi3Hat.
+
+- **Sources (verified Dec 6, 2026):** [jpieper/bstrip](https://github.com/jpieper/bstrip) (Apache-2.0, 45 stars) with 3D-printable mechanics and control code. Pairs cleanly with harness-as-code specs from [wireviz/WireViz](https://github.com/wireviz/WireViz) (GPL-3.0, 5,365 stars, active Oct 2026).
+- **Why it is a killer shop machine:** Every multi-motor robot (from [PAROL6](/projects/parol6) to [ElectroPup](/projects/ideas/electropup)) eats hours cutting and stripping identical wire leads. Even better, `bstrip` teaches the exact `moteus` CAN-FD FOC control loop used on [mjbots quad A1](/projects/ideas/mjbots-quad-a1) in a safe, immediately useful 2-axis bench machine.
+- **Tradeoffs:** Reported BOM cost is not summarized as a single kit price; `moteus` brushless controllers and a Pi3Hat cost significantly more than an Arduino + stepper wire cutter, so it makes the most sense when you already want `moteus` FOC experience for downstream dynamic robots.
+
+## Degrees of freedom and the core physics
+
+Just **2 active [DOF](/glossary/dof)** — wire feed (`M1`) and V-blade jaw closure (`M2`) — execute a three-stage real-work manufacturing sequence:
+
+- **Length metering without slip:** Pinch roller normal force must grip slick silicone or PVC insulation cleanly without crushing stranded copper conductors.
+- **Torque- and position-controlled insulation bite:** Scoring insulation to the exact conductor diameter without nicking strands requires tight jaw position repeatability (zero [backlash](/glossary/backlash)) and torque limits — where brushless FOC shines over open-loop steppers.
+- **Retract-to-strip sequence:** Feed lead length → close blade to insulation depth → pull back to yank the insulation slug cleanly → feed cut length → full shear cut.
+
+## From cardboard to the full build
+
+1. **Manual V-blade gauge baseline:** Strip 20 leads of 22 AWG and 16 AWG silicone wire by hand with calipers to measure exact blade bite depth and pull force before automating.
+2. **1-axis feed calibration rig:** Build a single pinch-roller feed fixture and measure actual length error over 50 consecutive `100 mm` feeds to check roller slip.
+3. **2-axis `bstrip` assembly:** Print the frame, mount the manual V-blade mechanism and `moteus` actuators, and tune per-gauge cut/strip recipes from Python.
+4. **Harness-as-code pipeline:** Define robot harnesses in `WireViz` YAML and feed the generated cut list directly into `bstrip` batches.
+
+## Graph connections
+
+- **Actuator & shop siblings:** Shares the exact `moteus` CAN-FD FOC ecosystem with [mjbots quad A1 + moteus](/projects/ideas/mjbots-quad-a1), complements [CNC Wire Bender](/projects/ideas/cnc-wire-bender) and [OpenActuator CoilWinder](/projects/ideas/openactuator-coilwinder), and speeds up wiring builds like [PAROL6](/projects/parol6) and [ElectroPup](/projects/ideas/electropup).
+- **Skill tree:** Connects to `can-qdd-foc` and `plc-cell-io` on [Skill tree](/skills).

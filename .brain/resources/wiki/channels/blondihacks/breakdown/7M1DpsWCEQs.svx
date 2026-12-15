@@ -1,0 +1,26 @@
+---
+title: "Making lead screw parts for a hand shaper: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/blondihacks/breakdown) · [Watch: Let's build a shaper - Part 4](https://www.youtube.com/watch?v=7M1DpsWCEQs)
+
+Published Nov 14, 2026 · 98,536 views on Nov 27, 2026 · 1,323 seconds.
+
+Blondihacks makes bearings and a lead screw nut for a hand shaper. The episode ends with a cross-slide mock-up, not a driven slide.
+
+## Build and payoff
+
+- [00:24](https://www.youtube.com/watch?v=7M1DpsWCEQs&t=24s) Blondihacks names the goal of getting the cross-slide to move under its own power and identifies the bearings it needs first.
+- [03:01](https://www.youtube.com/watch?v=7M1DpsWCEQs&t=181s) The available space calls into question whether nuts and a socket would fit. Blondihacks considers using the handwheel itself to secure and preload the assembly.
+- [06:35](https://www.youtube.com/watch?v=7M1DpsWCEQs&t=395s) Blondihacks bores and reams a bearing to size, keeping the bore concentric.
+- [20:19](https://www.youtube.com/watch?v=7M1DpsWCEQs&t=1219s) The nut is finished first so the mating screw thread can be cut to match it.
+- [20:29](https://www.youtube.com/watch?v=7M1DpsWCEQs&t=1229s) The mock-up checks that the gib can be adjusted with the cross-slide in place. The screw is left for the next episode.
+
+## Patterns
+
+[Constraint at the cut](/patterns/constraint-at-the-cut) · [20:19](https://www.youtube.com/watch?v=7M1DpsWCEQs&t=1219s): Blondihacks makes the nut first so the screw can be cut to the fit of the actual nut.
+
+## What to borrow
+
+Give the mock-up its own verdict. The slide can move and the adjusters can be reached even though the screw still needs to be made.

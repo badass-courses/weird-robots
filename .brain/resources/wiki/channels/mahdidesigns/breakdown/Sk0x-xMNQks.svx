@@ -1,0 +1,26 @@
+---
+title: "A tendon-driven robot hand: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/mahdidesigns/breakdown) · [How I Built a $300 Robot Hand With 18 Motors](https://www.youtube.com/watch?v=Sk0x-xMNQks)
+
+Mahdi Designs builds a robotic hand and forearm with tendon-driven fingers and a rotating wrist.
+
+Published Nov 2, 2026 · 15:06 · 363,591 views (YouTube, Nov 24, 2026).
+
+## Build and payoff
+
+- [02:17](https://www.youtube.com/watch?v=Sk0x-xMNQks&t=137s) The maker introduces tendon drive. The lines run from the fingers through the palm and wrist into the forearm.
+- [06:28](https://www.youtube.com/watch?v=Sk0x-xMNQks&t=388s) The maker uses a relaxed human hand to illustrate how bending the wrist can also curl the fingers.
+- [10:36](https://www.youtube.com/watch?v=Sk0x-xMNQks&t=636s) The first printed spiral guide is too stiff. The next version uses split fingers so the guide can flex while retaining the ribbon cable.
+- [11:17](https://www.youtube.com/watch?v=Sk0x-xMNQks&t=677s) The maker identifies what the revised cable guide still cannot do: allow continuous rotation.
+- [13:06](https://www.youtube.com/watch?v=Sk0x-xMNQks&t=786s) The maker describes an early webcam control setup that maps hand movements to the robot and says the calibration still needs work.
+
+## Patterns
+
+[Mid-build rework](/patterns/mid-build-rework). At [10:36](https://www.youtube.com/watch?v=Sk0x-xMNQks&t=636s) the maker names the stiffness problem and shows the change to the spiral guide, not just the final wrist.
+
+## What to borrow
+
+Keep the rejected part in the edit. Name both what the revision fixes and the motion the revised design still cannot handle.

@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 279.4 215.9" width="279.4mm" height="215.9mm" role="img" aria-labelledby="fb-t fb-d">
+<title id="fb-t">Cardboard four-bar linkage</title>
+<desc id="fb-d">Print-scale US Letter (11×8.5 in) landscape monochrome blueprint cut sheet for a 100/30/90/70 mm crank-rocker four-bar linkage in card with brass paper fasteners, an assembled view with the coupler curve, and a spare 65 mm crank.</desc>
+<style>@page{size:letter landscape;margin:0;}@media screen and (prefers-color-scheme: dark){svg{color-scheme:dark;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#1e1e2e;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#1e1e2e;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#cdd6f4;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#cdd6f4;}text:not([fill]){fill:#cdd6f4;}}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="fb-hatch" width="2" height="2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="2" stroke="#000" stroke-width="0.25"/></pattern>
+<pattern id="fb-xhatch" width="1.6" height="1.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V1.6 M0,0 H1.6" stroke="#000" stroke-width="0.22"/></pattern>
+<pattern id="fb-grid" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M5,0 H0 V5" fill="none" stroke="#000" stroke-width="0.08"/></pattern>
+<marker id="fb-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="5" markerHeight="3.8" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="fb-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="12" markerHeight="9" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+</defs>
+<rect width="279.4" height="215.9" fill="#fff"/>
+<rect x="10.00" y="10.00" width="259.40" height="195.90" fill="none" stroke="#000" stroke-width="0.25"/>
+<rect x="13.50" y="13.50" width="252.40" height="188.90" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="34.53" y="12.47" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">1</text>
+<text x="34.53" y="204.87" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">1</text>
+<text x="76.60" y="12.47" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">2</text>
+<text x="76.60" y="204.87" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">2</text>
+<line x1="55.57" y1="10.00" x2="55.57" y2="13.50" stroke="#000" stroke-width="0.18"/>
+<line x1="55.57" y1="202.40" x2="55.57" y2="205.90" stroke="#000" stroke-width="0.18"/>
+<text x="118.67" y="12.47" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">3</text>
+<text x="118.67" y="204.87" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">3</text>
+<line x1="97.63" y1="10.00" x2="97.63" y2="13.50" stroke="#000" stroke-width="0.18"/>
+<line x1="97.63" y1="202.40" x2="97.63" y2="205.90" stroke="#000" stroke-width="0.18"/>
+<text x="160.73" y="12.47" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">4</text>
+<text x="160.73" y="204.87" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">4</text>
+<line x1="139.70" y1="10.00" x2="139.70" y2="13.50" stroke="#000" stroke-width="0.18"/>
+<line x1="139.70" y1="202.40" x2="139.70" y2="205.90" stroke="#000" stroke-width="0.18"/>
+<text x="202.80" y="12.47" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">5</text>
+<text x="202.80" y="204.87" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">5</text>
+<line x1="181.77" y1="10.00" x2="181.77" y2="13.50" stroke="#000" stroke-width="0.18"/>
+<line x1="181.77" y1="202.40" x2="181.77" y2="205.90" stroke="#000" stroke-width="0.18"/>
+<text x="244.87" y="12.47" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">6</text>
+<text x="244.87" y="204.87" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">6</text>
+<line x1="223.83" y1="10.00" x2="223.83" y2="13.50" stroke="#000" stroke-width="0.18"/>
+<line x1="223.83" y1="202.40" x2="223.83" y2="205.90" stroke="#000" stroke-width="0.18"/>
+<text x="11.75" y="37.83" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">A</text>
+<text x="267.65" y="37.83" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">A</text>
+<text x="11.75" y="85.06" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">B</text>
+<text x="267.65" y="85.06" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">B</text>
+<line x1="10.00" y1="60.73" x2="13.50" y2="60.73" stroke="#000" stroke-width="0.18"/>
+<line x1="265.90" y1="60.73" x2="269.40" y2="60.73" stroke="#000" stroke-width="0.18"/>
+<text x="11.75" y="132.28" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">C</text>
+<text x="267.65" y="132.28" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">C</text>
+<line x1="10.00" y1="107.95" x2="13.50" y2="107.95" stroke="#000" stroke-width="0.18"/>
+<line x1="265.90" y1="107.95" x2="269.40" y2="107.95" stroke="#000" stroke-width="0.18"/>
+<text x="11.75" y="179.51" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">D</text>
+<text x="267.65" y="179.51" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">D</text>
+<line x1="10.00" y1="155.18" x2="13.50" y2="155.18" stroke="#000" stroke-width="0.18"/>
+<line x1="265.90" y1="155.18" x2="269.40" y2="155.18" stroke="#000" stroke-width="0.18"/>
+<rect x="153.90" y="183.90" width="112.00" height="18.50" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<line x1="153.90" y1="193.15" x2="265.90" y2="193.15" stroke="#000" stroke-width="0.25"/>
+<line x1="209.90" y1="193.15" x2="209.90" y2="202.40" stroke="#000" stroke-width="0.25"/>
+<line x1="225.90" y1="193.15" x2="225.90" y2="202.40" stroke="#000" stroke-width="0.25"/>
+<text x="155.90" y="186.90" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="start">TITLE</text>
+<text x="155.90" y="191.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.0" font-weight="700" fill="#000" text-anchor="start">CARDBOARD FOUR-BAR LINKAGE</text>
+<text x="155.90" y="196.15" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="start">PROJECT</text>
+<text x="155.90" y="200.65" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">WEIRDROBOTS.COM · ANIMATRONIC EYEBALL</text>
+<text x="211.90" y="196.15" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="start">SCALE</text>
+<text x="211.90" y="200.65" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.55" font-weight="700" fill="#000" text-anchor="start">1:1</text>
+<text x="227.90" y="196.15" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="start">SHEET</text>
+<text x="227.90" y="200.65" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="700" fill="#000" text-anchor="start">SHEET 0A · CUT</text>
+<text x="263.90" y="186.90" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="end">PRINT AT 100% · US LETTER (11×8.5 IN)</text>
+<text x="16.50" y="20.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="5.0" font-weight="700" fill="#000" text-anchor="start">CARDBOARD FOUR-BAR LINKAGE</text>
+<text x="16.50" y="25.60" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.7" font-weight="400" fill="#000" text-anchor="start" font-style="italic">Session 1.1 · the servo-pushrod-arm loop every eye mechanism uses</text>
+<line x1="16.50" y1="28.00" x2="262.90" y2="28.00" stroke="#000" stroke-width="0.25"/>
+<line x1="154.00" y1="30.00" x2="154.00" y2="126.00" stroke="#000" stroke-width="0.18"/>
+<line x1="16.50" y1="131.50" x2="262.90" y2="131.50" stroke="#000" stroke-width="0.25"/>
+<rect x="16.50" y="30.30" width="6" height="5.4" fill="#000"/><text x="19.50" y="34.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.6" font-weight="700" fill="#fff" text-anchor="middle">1</text><text x="25.00" y="34.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.6" font-weight="700" fill="#000" text-anchor="start">CUT · 1:1 TRUE SCALE</text>
+<rect x="16.50" y="37.00" width="116.00" height="16.00" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<circle cx="24.50" cy="45.00" r="2.00" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M21.30,45.00 H27.70 M24.50,41.80 V48.20" fill="none" stroke="#000" stroke-width="0.18" />
+<circle cx="124.50" cy="45.00" r="2.00" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M121.30,45.00 H127.70 M124.50,41.80 V48.20" fill="none" stroke="#000" stroke-width="0.18" />
+<circle cx="74.50" cy="45.00" r="1.50" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M71.80,45.00 H77.20 M74.50,42.30 V47.70" fill="none" stroke="#000" stroke-width="0.18" />
+<text x="135.00" y="43.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.6" font-weight="700" fill="#000" text-anchor="start">GROUND</text>
+<text x="135.00" y="46.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">100 mm</text>
+<text x="135.00" y="49.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.25" font-weight="400" fill="#000" text-anchor="start">Ø3 ctr mark</text>
+<line x1="24.50" y1="54.00" x2="24.50" y2="57.70" stroke="#000" stroke-width="0.18"/>
+<line x1="74.50" y1="54.00" x2="74.50" y2="57.70" stroke="#000" stroke-width="0.18"/>
+<path d="M24.50,56.20 L74.50,56.20" stroke="#000" stroke-width="0.18" marker-start="url(#fb-tick)" marker-end="url(#fb-tick)"/>
+<g transform="translate(49.50,57.60) rotate(0.00)"><rect x="-1.47" y="-1.95" width="2.94" height="2.53" fill="#fff"/><text x="0.00" y="0.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="400" fill="#000" text-anchor="middle">50</text></g>
+<line x1="74.50" y1="54.00" x2="74.50" y2="57.70" stroke="#000" stroke-width="0.18"/>
+<line x1="124.50" y1="54.00" x2="124.50" y2="57.70" stroke="#000" stroke-width="0.18"/>
+<path d="M74.50,56.20 L124.50,56.20" stroke="#000" stroke-width="0.18" marker-start="url(#fb-tick)" marker-end="url(#fb-tick)"/>
+<g transform="translate(99.50,57.60) rotate(0.00)"><rect x="-1.47" y="-1.95" width="2.94" height="2.53" fill="#fff"/><text x="0.00" y="0.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="400" fill="#000" text-anchor="middle">50</text></g>
+<line x1="24.50" y1="54.00" x2="24.50" y2="61.70" stroke="#000" stroke-width="0.18"/>
+<line x1="124.50" y1="54.00" x2="124.50" y2="61.70" stroke="#000" stroke-width="0.18"/>
+<path d="M24.50,60.20 L124.50,60.20" stroke="#000" stroke-width="0.18" marker-start="url(#fb-tick)" marker-end="url(#fb-tick)"/>
+<g transform="translate(74.50,61.60) rotate(0.00)"><rect x="-2.21" y="-1.95" width="4.42" height="2.53" fill="#fff"/><text x="0.00" y="0.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="400" fill="#000" text-anchor="middle">100</text></g>
+<rect x="16.50" y="64.00" width="106.00" height="16.00" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<circle cx="24.50" cy="72.00" r="2.00" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M21.30,72.00 H27.70 M24.50,68.80 V75.20" fill="none" stroke="#000" stroke-width="0.18" />
+<circle cx="114.50" cy="72.00" r="2.00" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M111.30,72.00 H117.70 M114.50,68.80 V75.20" fill="none" stroke="#000" stroke-width="0.18" />
+<circle cx="54.50" cy="72.00" r="1.50" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M51.80,72.00 H57.20 M54.50,69.30 V74.70" fill="none" stroke="#000" stroke-width="0.18" />
+<circle cx="84.50" cy="72.00" r="1.50" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M81.80,72.00 H87.20 M84.50,69.30 V74.70" fill="none" stroke="#000" stroke-width="0.18" />
+<text x="125.00" y="70.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.6" font-weight="700" fill="#000" text-anchor="start">COUPLER</text>
+<text x="125.00" y="73.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">90 mm</text>
+<text x="125.00" y="76.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.25" font-weight="400" fill="#000" text-anchor="start">Ø3 trace holes</text>
+<line x1="24.50" y1="81.00" x2="24.50" y2="84.70" stroke="#000" stroke-width="0.18"/>
+<line x1="54.50" y1="81.00" x2="54.50" y2="84.70" stroke="#000" stroke-width="0.18"/>
+<path d="M24.50,83.20 L54.50,83.20" stroke="#000" stroke-width="0.18" marker-start="url(#fb-tick)" marker-end="url(#fb-tick)"/>
+<g transform="translate(39.50,84.60) rotate(0.00)"><rect x="-1.47" y="-1.95" width="2.94" height="2.53" fill="#fff"/><text x="0.00" y="0.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="400" fill="#000" text-anchor="middle">30</text></g>
+<line x1="54.50" y1="81.00" x2="54.50" y2="84.70" stroke="#000" stroke-width="0.18"/>
+<line x1="84.50" y1="81.00" x2="84.50" y2="84.70" stroke="#000" stroke-width="0.18"/>
+<path d="M54.50,83.20 L84.50,83.20" stroke="#000" stroke-width="0.18" marker-start="url(#fb-tick)" marker-end="url(#fb-tick)"/>
+<g transform="translate(69.50,84.60) rotate(0.00)"><rect x="-1.47" y="-1.95" width="2.94" height="2.53" fill="#fff"/><text x="0.00" y="0.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="400" fill="#000" text-anchor="middle">30</text></g>
+<line x1="84.50" y1="81.00" x2="84.50" y2="84.70" stroke="#000" stroke-width="0.18"/>
+<line x1="114.50" y1="81.00" x2="114.50" y2="84.70" stroke="#000" stroke-width="0.18"/>
+<path d="M84.50,83.20 L114.50,83.20" stroke="#000" stroke-width="0.18" marker-start="url(#fb-tick)" marker-end="url(#fb-tick)"/>
+<g transform="translate(99.50,84.60) rotate(0.00)"><rect x="-1.47" y="-1.95" width="2.94" height="2.53" fill="#fff"/><text x="0.00" y="0.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="400" fill="#000" text-anchor="middle">30</text></g>
+<line x1="24.50" y1="81.00" x2="24.50" y2="88.70" stroke="#000" stroke-width="0.18"/>
+<line x1="114.50" y1="81.00" x2="114.50" y2="88.70" stroke="#000" stroke-width="0.18"/>
+<path d="M24.50,87.20 L114.50,87.20" stroke="#000" stroke-width="0.18" marker-start="url(#fb-tick)" marker-end="url(#fb-tick)"/>
+<g transform="translate(69.50,88.60) rotate(0.00)"><rect x="-1.47" y="-1.95" width="2.94" height="2.53" fill="#fff"/><text x="0.00" y="0.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="400" fill="#000" text-anchor="middle">90</text></g>
+<text x="16.50" y="92.70" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.6" font-weight="700" fill="#000" text-anchor="start">ROCKER</text>
+<text x="28.70" y="92.70" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">· 70 mm</text>
+<rect x="16.50" y="94.50" width="86.00" height="16.00" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<circle cx="24.50" cy="102.50" r="2.00" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M21.30,102.50 H27.70 M24.50,99.30 V105.70" fill="none" stroke="#000" stroke-width="0.18" />
+<circle cx="94.50" cy="102.50" r="2.00" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M91.30,102.50 H97.70 M94.50,99.30 V105.70" fill="none" stroke="#000" stroke-width="0.18" />
+<line x1="24.50" y1="111.50" x2="24.50" y2="115.40" stroke="#000" stroke-width="0.18"/>
+<line x1="94.50" y1="111.50" x2="94.50" y2="115.40" stroke="#000" stroke-width="0.18"/>
+<path d="M24.50,113.90 L94.50,113.90" stroke="#000" stroke-width="0.18" marker-start="url(#fb-tick)" marker-end="url(#fb-tick)"/>
+<g transform="translate(59.50,115.30) rotate(0.00)"><rect x="-1.47" y="-1.95" width="2.94" height="2.53" fill="#fff"/><text x="0.00" y="0.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="400" fill="#000" text-anchor="middle">70</text></g>
+<text x="106.00" y="92.70" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.6" font-weight="700" fill="#000" text-anchor="start">CRANK</text>
+<text x="116.50" y="92.70" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">· 30 mm (input)</text>
+<rect x="106.00" y="94.50" width="46.00" height="16.00" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<circle cx="114.00" cy="102.50" r="2.00" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M110.80,102.50 H117.20 M114.00,99.30 V105.70" fill="none" stroke="#000" stroke-width="0.18" />
+<circle cx="144.00" cy="102.50" r="2.00" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M140.80,102.50 H147.20 M144.00,99.30 V105.70" fill="none" stroke="#000" stroke-width="0.18" />
+<line x1="114.00" y1="111.50" x2="114.00" y2="115.40" stroke="#000" stroke-width="0.18"/>
+<line x1="144.00" y1="111.50" x2="144.00" y2="115.40" stroke="#000" stroke-width="0.18"/>
+<path d="M114.00,113.90 L144.00,113.90" stroke="#000" stroke-width="0.18" marker-start="url(#fb-tick)" marker-end="url(#fb-tick)"/>
+<g transform="translate(129.00,115.30) rotate(0.00)"><rect x="-1.47" y="-1.95" width="2.94" height="2.53" fill="#fff"/><text x="0.00" y="0.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="400" fill="#000" text-anchor="middle">30</text></g>
+<text x="16.50" y="119.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="400" fill="#000" text-anchor="start">Label each strip before cutting. Punch the two ends only.</text>
+<text x="16.50" y="123.20" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.4" font-weight="400" fill="#000" text-anchor="start">Optional trace: use the small hole 60 mm from the crank end.</text>
+<text x="16.50" y="129.20" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="700" fill="#000" text-anchor="start">Stack: GROUND on base → CRANK &amp; ROCKER → COUPLER on top. Invert left brad (head under base) so COUPLER clears it past half-turn.</text>
+<rect x="157.50" y="30.30" width="6" height="5.4" fill="#000"/><text x="160.50" y="34.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.6" font-weight="700" fill="#fff" text-anchor="middle">2</text><text x="166.00" y="34.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.6" font-weight="700" fill="#000" text-anchor="start">ASSEMBLE · SHOWN AT 65%</text>
+<circle cx="180.50" cy="95.00" r="22.70" fill="none" stroke="#000" stroke-width="0.18" stroke-dasharray="1.6 1"/>
+<line x1="203.20" y1="95.00" x2="205.50" y2="95.00" stroke="#000" stroke-width="0.25"/>
+<line x1="200.16" y1="83.65" x2="201.72" y2="82.75" stroke="#000" stroke-width="0.18"/>
+<line x1="191.85" y1="75.34" x2="192.75" y2="73.78" stroke="#000" stroke-width="0.18"/>
+<line x1="180.50" y1="72.30" x2="180.50" y2="70.00" stroke="#000" stroke-width="0.25"/>
+<line x1="169.15" y1="75.34" x2="168.25" y2="73.78" stroke="#000" stroke-width="0.18"/>
+<line x1="160.84" y1="83.65" x2="159.28" y2="82.75" stroke="#000" stroke-width="0.18"/>
+<line x1="157.80" y1="95.00" x2="155.50" y2="95.00" stroke="#000" stroke-width="0.25"/>
+<line x1="160.84" y1="106.35" x2="159.28" y2="107.25" stroke="#000" stroke-width="0.18"/>
+<line x1="169.15" y1="114.66" x2="168.25" y2="116.22" stroke="#000" stroke-width="0.18"/>
+<line x1="180.50" y1="117.70" x2="180.50" y2="120.00" stroke="#000" stroke-width="0.25"/>
+<line x1="191.85" y1="114.66" x2="192.75" y2="116.22" stroke="#000" stroke-width="0.18"/>
+<line x1="200.16" y1="106.35" x2="201.72" y2="107.25" stroke="#000" stroke-width="0.18"/>
+<line x1="203.20" y1="94.20" x2="203.20" y2="95.80" stroke="#000" stroke-width="0.18"/>
+<line x1="175.50" y1="95.00" x2="250.50" y2="95.00" stroke="#000" stroke-width="0.25" stroke-dasharray="6 1.2 1 1.2"/>
+<rect x="173.50" y="98.00" width="79.00" height="4.00" fill="#fff" stroke="#000" stroke-width="0"/>
+<rect x="173.50" y="98.00" width="79.00" height="4.00" fill="url(#fb-hatch)" stroke="#000" stroke-width="0.4"/>
+<path d="M177.50,98.00 L178.90,96.00 H182.10 L183.50,98.00 Z" fill="#fff" stroke="#000" stroke-width="0.35" />
+<path d="M242.50,98.00 L243.90,96.00 H247.10 L248.50,98.00 Z" fill="#fff" stroke="#000" stroke-width="0.35" />
+<text x="206.50" y="107.20" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="400" fill="#000" text-anchor="start">Pin GROUND to the box base.</text>
+<text x="206.50" y="110.40" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="400" fill="#000" text-anchor="start">It never moves.</text>
+<path d="M225.07,65.13 L225.91,64.53 L226.64,63.98 L227.24,63.46 L227.71,62.97 L228.05,62.50 L228.24,62.06 L228.30,61.64 L228.22,61.24 L228.01,60.87 L227.67,60.51 L227.21,60.18 L226.64,59.88 L225.97,59.60 L225.20,59.36 L224.34,59.16 L223.40,59.00 L222.39,58.89 L221.31,58.82 L220.19,58.81 L219.01,58.85 L217.80,58.95 L216.56,59.11 L215.30,59.33 L214.03,59.61 L212.75,59.95 L211.47,60.34 L210.20,60.80 L208.94,61.32 L207.70,61.89 L206.49,62.51 L205.32,63.18 L204.18,63.90 L203.08,64.65 L202.04,65.45 L201.04,66.27 L200.10,67.12 L199.22,67.99 L198.40,68.88 L197.64,69.77 L196.95,70.67 L196.33,71.57 L195.77,72.46 L195.28,73.34 L194.86,74.20 L194.50,75.03 L194.21,75.84 L193.99,76.61 L193.83,77.35 L193.73,78.05 L193.70,78.71 L193.72,79.32 L193.81,79.88 L193.94,80.39 L194.14,80.85 L194.38,81.26 L194.67,81.61 L195.02,81.90 L195.40,82.14 L195.84,82.32 L196.31,82.43 L196.83,82.49 L197.39,82.49 L197.98,82.43 L198.62,82.30 L199.29,82.12 L199.99,81.88 L200.74,81.57 L201.51,81.21 L202.32,80.78 L203.17,80.30 L204.05,79.77 L204.96,79.18 L205.91,78.54 L206.90,77.85 L207.92,77.12 L208.97,76.35 L210.06,75.54 L211.18,74.71 L212.34,73.85 L213.52,72.98 L214.73,72.10 L215.95,71.23 L217.19,70.36 L218.42,69.51 L219.64,68.69 L220.84,67.90 L222.00,67.15 L223.10,66.43 L224.13,65.76 Z" fill="none" stroke="#000" stroke-width="0.55" stroke-dasharray="0.01 1.1" stroke-linecap="round" />
+<path d="M231.08,49.59 L244.02,97.57 L248.07,96.48 L235.14,48.49 Z" fill="#fff" stroke="#000" stroke-width="0.45" stroke-linejoin="miter"/>
+<path d="M179.47,78.29 L236.44,52.10 L234.69,48.28 L177.71,74.47 Z" fill="#fff" stroke="#000" stroke-width="0.45" stroke-linejoin="miter"/>
+<path d="M182.60,97.10 L182.60,73.40 L178.40,73.40 L178.40,97.10 Z" fill="#000" stroke="#000" stroke-width="0.45" stroke-linejoin="miter"/>
+<circle cx="215.94" cy="59.21" r="0.45" fill="#000" stroke="#000" stroke-width="0"/><path d="M215.94,59.21 L202.50,41.00 H199.50" fill="none" stroke="#000" stroke-width="0.18" /><text x="198.70" y="41.82" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="end">pencil trace (60 mm hole)</text>
+<circle cx="198.22" cy="67.36" r="0.90" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<circle cx="215.94" cy="59.21" r="1.15" fill="#fff" stroke="#000" stroke-width="0.45"/>
+<circle cx="180.50" cy="95.00" r="1.35" fill="#fff" stroke="#000" stroke-width="0.45"/><circle cx="180.50" cy="95.00" r="0.35" fill="#000" stroke="#000" stroke-width="0"/>
+<circle cx="180.50" cy="75.50" r="1.35" fill="#fff" stroke="#000" stroke-width="0.45"/><circle cx="180.50" cy="75.50" r="0.35" fill="#000" stroke="#000" stroke-width="0"/>
+<circle cx="233.65" cy="51.07" r="1.35" fill="#fff" stroke="#000" stroke-width="0.45"/><circle cx="233.65" cy="51.07" r="0.35" fill="#000" stroke="#000" stroke-width="0"/>
+<circle cx="245.50" cy="95.00" r="1.35" fill="#fff" stroke="#000" stroke-width="0.45"/><circle cx="245.50" cy="95.00" r="0.35" fill="#000" stroke="#000" stroke-width="0"/>
+<path d="M176.19,85.76 A10.2,10.2 0 0 0 170.32,95.71" stroke="#000" stroke-width="0.45" fill="none" marker-end="url(#fb-arrow)"/>
+<text x="168.70" y="89.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="700" fill="#000" text-anchor="end">turn</text>
+<text x="168.70" y="92.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="700" fill="#000" text-anchor="end">this</text>
+<circle cx="190.07" cy="69.10" r="0.45" fill="#000" stroke="#000" stroke-width="0"/><path d="M190.07,69.10 L182.00,53.50 H179.00" fill="none" stroke="#000" stroke-width="0.18" /><text x="178.20" y="54.32" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="700" fill="#000" text-anchor="end">COUPLER 90</text>
+<circle cx="178.40" cy="84.00" r="0.45" fill="#000" stroke="#000" stroke-width="0"/><path d="M178.40,84.00 L175.00,63.00 H172.00" fill="none" stroke="#000" stroke-width="0.18" /><text x="171.20" y="63.82" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="700" fill="#000" text-anchor="end">CRANK 30</text>
+<circle cx="238.26" cy="60.23" r="0.45" fill="#000" stroke="#000" stroke-width="0"/><path d="M238.26,60.23 L241.50,43.00 H244.50" fill="none" stroke="#000" stroke-width="0.18" /><text x="245.30" y="43.82" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="700" fill="#000" text-anchor="start">ROCKER 70</text>
+<text x="221.50" y="92.40" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="700" fill="#000" text-anchor="middle">GROUND 100</text>
+<circle cx="192.75" cy="116.22" r="0.45" fill="#000" stroke="#000" stroke-width="0"/><path d="M192.75,116.22 L201.50,121.80 H204.50" fill="none" stroke="#000" stroke-width="0.18" /><text x="205.30" y="122.61" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.3" font-weight="400" fill="#000" text-anchor="start">30° ticks on drawing only</text>
+<rect x="16.50" y="134.50" width="6" height="5.4" fill="#000"/><text x="19.50" y="138.70" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.6" font-weight="700" fill="#fff" text-anchor="middle">3</text><text x="25.00" y="138.70" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3.6" font-weight="700" fill="#000" text-anchor="start">GUESS BEFORE YOU CUT</text>
+<rect x="16.50" y="143.50" width="81.00" height="16.00" fill="#fff" stroke="#000" stroke-width="0.5"/>
+<circle cx="24.50" cy="151.50" r="2.00" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M21.30,151.50 H27.70 M24.50,148.30 V154.70" fill="none" stroke="#000" stroke-width="0.18" />
+<circle cx="89.50" cy="151.50" r="2.00" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M86.30,151.50 H92.70 M89.50,148.30 V154.70" fill="none" stroke="#000" stroke-width="0.18" />
+<text x="57.00" y="152.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="3" font-weight="700" fill="#000" text-anchor="middle">SWAP 65 MM</text>
+<text x="16.50" y="165.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.7" font-weight="400" fill="#000" text-anchor="start">Five strips. Start with CRANK 30.</text>
+<text x="16.50" y="170.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.7" font-weight="400" fill="#000" text-anchor="start">Save SWAP 65 for the second run.</text>
+<text x="102.50" y="143.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.7" font-weight="400" fill="#000" text-anchor="start">Mark two guesses on the mat.</text>
+<text x="102.50" y="150.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.7" font-weight="400" fill="#000" text-anchor="start">How far will ROCKER swing?</text>
+<text x="102.50" y="156.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.7" font-weight="400" fill="#000" text-anchor="start">Draw both ends of its swing.</text>
+<text x="102.50" y="163.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.7" font-weight="400" fill="#000" text-anchor="start">With SWAP 65 instead of CRANK 30,</text>
+<text x="102.50" y="169.50" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.7" font-weight="400" fill="#000" text-anchor="start">can you turn a full circle?  Y / N</text>
+<rect x="194.90" y="134.00" width="68.00" height="42.00" fill="#fff" stroke="#000" stroke-width="0.35"/>
+<text x="197.40" y="138.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.45" font-weight="700" fill="#000" text-anchor="start">KEY</text>
+<line x1="197.90" y1="142.30" x2="209.90" y2="142.30" stroke="#000" stroke-width="0.5"/>
+<text x="212.70" y="143.20" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">cut edge (1:1)</text>
+<circle cx="203.90" cy="147.50" r="1.50" fill="#fff" stroke="#000" stroke-width="0.4"/><path d="M201.20,147.50 H206.60 M203.90,144.80 V150.20" fill="none" stroke="#000" stroke-width="0.18" />
+<text x="212.70" y="148.40" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">brad Ø4 / trace Ø3</text>
+<line x1="197.90" y1="152.70" x2="209.90" y2="152.70" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+<text x="212.70" y="153.60" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">input link (crank)</text>
+<rect x="197.90" y="156.20" width="12.00" height="3.20" fill="url(#fb-hatch)" stroke="#000" stroke-width="0.4"/>
+<text x="212.70" y="158.80" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">fixed ground base</text>
+<line x1="197.90" y1="163.10" x2="209.90" y2="163.10" stroke="#000" stroke-width="0.45" stroke-dasharray="1.6 1"/>
+<text x="212.70" y="164.00" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">crank orbit</text>
+<line x1="197.90" y1="168.30" x2="209.90" y2="168.30" stroke="#000" stroke-width="0.45" stroke-dasharray="0.01 1.1" stroke-linecap="round"/>
+<text x="212.70" y="169.20" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">coupler pencil trace</text>
+<path d="M197.90,173.50 L209.90,173.50" stroke="#000" stroke-width="0.45" fill="none" marker-end="url(#fb-arrow)"/>
+<text x="212.70" y="174.40" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.35" font-weight="400" fill="#000" text-anchor="start">turn the crank</text>
+<rect x="18.00" y="191.50" width="10.00" height="2.60" fill="#000" stroke="#000" stroke-width="0.3"/>
+<rect x="28.00" y="191.50" width="10.00" height="2.60" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<rect x="38.00" y="191.50" width="10.00" height="2.60" fill="#000" stroke="#000" stroke-width="0.3"/>
+<rect x="48.00" y="191.50" width="10.00" height="2.60" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<rect x="58.00" y="191.50" width="10.00" height="2.60" fill="#000" stroke="#000" stroke-width="0.3"/>
+<rect x="68.00" y="191.50" width="10.00" height="2.60" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<rect x="78.00" y="191.50" width="10.00" height="2.60" fill="#000" stroke="#000" stroke-width="0.3"/>
+<rect x="88.00" y="191.50" width="10.00" height="2.60" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<rect x="98.00" y="191.50" width="10.00" height="2.60" fill="#000" stroke="#000" stroke-width="0.3"/>
+<rect x="108.00" y="191.50" width="10.00" height="2.60" fill="#fff" stroke="#000" stroke-width="0.3"/>
+<line x1="18.00" y1="190.60" x2="18.00" y2="191.50" stroke="#000" stroke-width="0.18"/>
+<text x="18.00" y="189.90" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">0</text>
+<line x1="38.00" y1="190.60" x2="38.00" y2="191.50" stroke="#000" stroke-width="0.18"/>
+<text x="38.00" y="189.90" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">20</text>
+<line x1="58.00" y1="190.60" x2="58.00" y2="191.50" stroke="#000" stroke-width="0.18"/>
+<text x="58.00" y="189.90" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">40</text>
+<line x1="78.00" y1="190.60" x2="78.00" y2="191.50" stroke="#000" stroke-width="0.18"/>
+<text x="78.00" y="189.90" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">60</text>
+<line x1="98.00" y1="190.60" x2="98.00" y2="191.50" stroke="#000" stroke-width="0.18"/>
+<text x="98.00" y="189.90" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">80</text>
+<line x1="118.00" y1="190.60" x2="118.00" y2="191.50" stroke="#000" stroke-width="0.18"/>
+<text x="118.00" y="189.90" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="middle">100</text>
+<text x="120.50" y="193.60" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="start">mm</text>
+<text x="18.00" y="198.70" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="2.2" font-weight="400" fill="#000" text-anchor="start">100 mm CHECK BAR · measure after printing</text>
+</svg>

@@ -1,0 +1,24 @@
+---
+title: "Teaching an SO-101 arm to pick up a sock: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/kevinwoodrobotics/breakdown) · [Watch the video](https://www.youtube.com/watch?v=Q4p03s60MQQ)
+
+Kevin Wood Robotics sets up a leader and follower arm, records demonstrations and trains the follower to put a sock in a bin.
+
+## Build and payoff
+
+- [00:15](https://www.youtube.com/watch?v=Q4p03s60MQQ&t=15s) The maker introduces the task: find the sock, pick it up and move it to the bin.
+- [09:09](https://www.youtube.com/watch?v=Q4p03s60MQQ&t=549s) Calibration starts with the joints near mid-travel; the tutorial then runs them through their ranges.
+- [11:59](https://www.youtube.com/watch?v=Q4p03s60MQQ&t=719s) The follower mirrors the maker’s movement of the leader arm.
+- [15:28](https://www.youtube.com/watch?v=Q4p03s60MQQ&t=928s) During recording, the maker varies the sock’s starting position.
+- [22:55](https://www.youtube.com/watch?v=Q4p03s60MQQ&t=1375s) A final test presents the sock uncurled, a shape the maker says was missing from training. The arm does not pick it up in that test.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise): the title names the kit, and the opening makes the lesson testable with a sock and a bin. The listed price is a title claim, not a verified total.
+
+## What to borrow
+
+Show one demonstration used for training and one test that departs from it. The contrast gives a failed pickup context.

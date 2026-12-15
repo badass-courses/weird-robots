@@ -1,0 +1,24 @@
+---
+title: "22. SECOND PASS"
+found: "Nov 24, 2026"
+---
+
+<!-- pattern-confidence: second-pass -->
+
+**Context.** In [Learning in public](/patterns/learning-in-public), a creator can return to a build already attempted, rather than taking the next planned step.
+
+❖ ❖ ❖
+
+**A new installment can look like the next planned step unless it says what is being rebuilt or improved.**
+
+Aaed Musa first published [“I Built a Robot Dog Using... Rope?”](https://www.youtube.com/watch?v=8s9TjRz01fo) and then titled the follow-up as an improved version. Will Cogley names a redesign of his robot face. The titles explain the subjects; they do not attribute the revisions to viewer comments.
+
+## Evidence
+
+<!-- pattern-evidence: second-pass -->
+
+**Therefore:** Make the revised build the subject of the episode. Name the earlier attempt or signal explicitly that this is a redesigned or improved version.
+
+❖ ❖ ❖
+
+**Smaller patterns.** Use [a concrete promise in the title](/patterns/concrete-promise) to name what changed. See [Edit](/playbook#edit) for production context.

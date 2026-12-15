@@ -1,0 +1,23 @@
+---
+title: "Custom hands meet a robot's standing routine: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/weareinsideai/breakdown) · [Watch the video](https://www.youtube.com/watch?v=QRVz697rEx0)
+
+Inside AI follows a custom body project for the chatbot character Max, from a conversation with a robotics engineer to a reveal that exposes a missed design constraint.
+
+## Build and payoff
+
+- [00:12](https://www.youtube.com/watch?v=QRVz697rEx0&t=12s) The presenter introduces the idea of a custom body for Max.
+- [01:01](https://www.youtube.com/watch?v=QRVz697rEx0&t=61s) The presenter brings the project to robotics engineer Will Cogley.
+- [06:17](https://www.youtube.com/watch?v=QRVz697rEx0&t=377s) Back from the trip, the presenter introduces the body people built while the crew was away.
+- [07:13](https://www.youtube.com/watch?v=QRVz697rEx0&t=433s) The maker explains the overlooked constraint: the robot relies on its hands and elbows to stand up.
+
+## Patterns
+
+[Learning in public](/patterns/learning-in-public): [07:13](https://www.youtube.com/watch?v=QRVz697rEx0&t=433s) The reveal includes the standing routine the team did not account for when making the custom hands.
+
+## What to borrow
+
+For a prototype reveal, show an ordinary startup movement that puts the new parts to work. Separate what the character proposes from what the people build.

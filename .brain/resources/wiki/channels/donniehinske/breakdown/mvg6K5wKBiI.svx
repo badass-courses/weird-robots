@@ -1,0 +1,25 @@
+---
+title: "Roughing an impeller without the impeller module: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/donniehinske/breakdown) · [Watch: Machining an Impeller Does NOT take that long](https://www.youtube.com/watch?v=mvg6K5wKBiI)
+
+Published Jul 10, 2026 · 115,722 views on Nov 27, 2026 · 610 seconds.
+
+Donnie Hinske walks through a CAM workflow that uses separate roughing paths and saves the impeller module for finishing.
+
+## Build and payoff
+
+- [01:54](https://www.youtube.com/watch?v=mvg6K5wKBiI&t=114s) Hinske explains why the initial roughing approach took so long: it made repeated passes across the same areas.
+- [02:28](https://www.youtube.com/watch?v=mvg6K5wKBiI&t=148s) Hinske reorients the impeller and creates a work plane for the alternative roughing approach.
+- [05:27](https://www.youtube.com/watch?v=mvg6K5wKBiI&t=327s) Stock remains in a cavity, so Hinske clears it with a separate toolpath before moving the finishing tool through that area.
+- [06:13](https://www.youtube.com/watch?v=mvg6K5wKBiI&t=373s) Hinske switches to the impeller module for finishing and later relates cycle time to the desired hub finish.
+
+## Patterns
+
+[Mid-build rework](/patterns/mid-build-rework) · [01:54](https://www.youtube.com/watch?v=mvg6K5wKBiI&t=114s): Hinske explains why roughing with the impeller module cost time and shows the replacement workflow before returning to that module for finishing.
+
+## What to borrow
+
+Pause the CAM walkthrough on the leftover stock. It makes the extra operation easier to understand than a list of toolpaths alone.

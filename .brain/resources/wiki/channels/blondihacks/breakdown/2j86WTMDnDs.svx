@@ -1,0 +1,24 @@
+---
+title: "Machining the cross-slide for a shaper"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/blondihacks/breakdown) · [Watch the video](https://www.youtube.com/watch?v=2j86WTMDnDs)
+
+Blondihacks picks up the shaper build at the cross-slide, a casting that has to slide on the base made in the prior episode.
+
+## Build and payoff
+
+- [00:27](https://www.youtube.com/watch?v=2j86WTMDnDs&t=27s) The maker recaps the base casting and shows how the cross-slide will ride on its dovetail.
+- [03:13](https://www.youtube.com/watch?v=2j86WTMDnDs&t=193s) The maker tries shims at the casting's corners to get it to stop rocking.
+- [09:18](https://www.youtube.com/watch?v=2j86WTMDnDs&t=558s) A V-block references the lower setup so the upper dovetails can be cut square to the lower ones.
+- [15:58](https://www.youtube.com/watch?v=2j86WTMDnDs&t=958s) The maker distinguishes the rough cast bosses from the more critical location of the cross-feed nut hole.
+- [26:43](https://www.youtube.com/watch?v=2j86WTMDnDs&t=1603s) The maker uses a test fit to decide when enough material has been removed to clear the dovetail.
+
+## Patterns
+
+[Numbered series](/patterns/numbered-series) ([00:27](https://www.youtube.com/watch?v=2j86WTMDnDs&t=27s)). The title marks the shaper episode as Part 3, and the recap identifies the finished base as the starting point for the cross-slide.
+
+## What to borrow
+
+At the start of a numbered episode, show how the new part meets the old one. The dovetail explains the next job better than the part number alone.

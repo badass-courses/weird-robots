@@ -1,0 +1,24 @@
+---
+title: "Milling a curved steel segment"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/cncfrezar/breakdown) · [Watch the video](https://www.youtube.com/watch?v=MxcYHmHKW40)
+
+CncFrezar cuts a curved segment out of a rectangular steel blank.
+
+## Build and payoff
+
+- [00:12](https://www.youtube.com/watch?v=MxcYHmHKW40&t=12s) The opening close-up shows the finished segment in hand.
+- [00:35](https://www.youtube.com/watch?v=MxcYHmHKW40&t=35s) The rectangular blank is clamped in the vise beneath a probe.
+- [01:55](https://www.youtube.com/watch?v=MxcYHmHKW40&t=115s) The cutter follows the curved profile while the part is still attached to the stock.
+- [04:15](https://www.youtube.com/watch?v=MxcYHmHKW40&t=255s) With the segment standing in the vise, the cutter works along its edge.
+- [05:29](https://www.youtube.com/watch?v=MxcYHmHKW40&t=329s) The closing close-up turns the segment by hand to show the curved face.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise) ([00:35](https://www.youtube.com/watch?v=MxcYHmHKW40&t=35s)). The title promises a change from rectangular stock to a curved segment. The opening previews the result and then cuts back to the clamped blank.
+
+## What to borrow
+
+If the shape is hard to read in the vise, show it in hand before the first cut and return to that view at the end.

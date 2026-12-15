@@ -1,0 +1,12 @@
+---
+title: "Pushrod"
+research: false
+---
+
+A pushrod is a stiff link — such as a drinking straw, bent steel wire, or M2 ball-link rod — that transfers push and pull motion from a rear servo horn or hand lever to an eyeball or eyelid arm.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/napkin-pushrod-dark.webp"><img src="/eyeball/napkin-pushrod-light.webp" alt="A wire stays straight under tension and bows when pushed. A shorter, stiffer rod pushes the load without bending." width="1536" height="1024" loading="lazy"></picture><figcaption>Watch the middle of the rod when you reverse direction. If it bows, some of the stroke goes into bending it.</figcaption></figure>
+
+## Why it matters on the bench
+
+Pushrods let you pack heavy servos behind a skull or chassis while keeping the moving face light and narrow enough for a human [IPD](/glossary/ipd). Stiffness and joint fit decide how clean the motion feels: a spongy rod bows under compression, sloppy wire loops add [backlash](/glossary/backlash), and a bad angle where the rod meets the [tiller](/glossary/tiller) wrecks the [transmission angle](/glossary/transmission-angle). Central to [Animatronic eyeball](/projects/eyeball) and [Will Cogley's 2017–2025 EyeMech lineage](/projects/eyeball/will-cogley-lineage).

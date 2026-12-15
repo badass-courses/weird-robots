@@ -1,0 +1,25 @@
+---
+title: "A second rope-driven robot dog: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/aaedmusa/breakdown) · [Watch the video](https://www.youtube.com/watch?v=GFLa1b1juUo)
+
+Aaed Musa and a project team rebuild Kara with a different leg layout and a narrower body. The redesign trades some simplicity in assembly for extra work on the gait.
+
+## Build and payoff
+
+- [01:17](https://www.youtube.com/watch?v=GFLa1b1juUo&t=77s) The maker names what remains to improve after the first Kara: physical design and cost.
+- [07:39](https://www.youtube.com/watch?v=GFLa1b1juUo&t=459s) The leg comparison starts with the earlier linkage and its asymmetric parts before introducing the revision.
+- [11:39](https://www.youtube.com/watch?v=GFLa1b1juUo&t=699s) The new body uses printed structural parts and a dedicated electronics box.
+- [15:54](https://www.youtube.com/watch?v=GFLa1b1juUo&t=954s) The maker explains how using identical legs made assembly easier but left the robot with a bias in its gait.
+- [16:13](https://www.youtube.com/watch?v=GFLa1b1juUo&t=973s) The team rebuilds the legs as mirrored pairs to address the bias.
+- [19:22](https://www.youtube.com/watch?v=GFLa1b1juUo&t=1162s) The closing assesses the second build against its original goals. The maker says the target cost was not met.
+
+## Patterns
+
+[Second pass](/patterns/second-pass): the title and opening frame the redesign as the subject, not just the next assembly step.
+
+## What to borrow
+
+Revisit the earlier build on screen before showing the replacement. Near the end, check the new build against the same goals that opened the episode.

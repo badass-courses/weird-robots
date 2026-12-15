@@ -1,0 +1,26 @@
+---
+title: "Making linked robot joints move independently: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/cinema-mechanics/breakdown) · [Watch on YouTube: My Robot Arm Project Has Gotten Out of Hand](https://www.youtube.com/watch?v=u7XFP5yQadI)
+
+Cinema Mechanics integrates mechanical parts, controls and electronics so linked joints can be commanded independently. It is a subsystem demonstration, not a finished robot arm.
+
+Runtime: 17:44.
+
+## Build and payoff
+
+- [00:11](https://www.youtube.com/watch?v=u7XFP5yQadI&t=11s) The maker identifies the mechanical link, then demonstrates that a control command can make the joints behave independently.
+- [08:11](https://www.youtube.com/watch?v=u7XFP5yQadI&t=491s) Cinema Mechanics shows the tool crash and attributes it to flipping the part the wrong way for the second setup.
+- [11:31](https://www.youtube.com/watch?v=u7XFP5yQadI&t=691s) The maker breaks down the jobs of the control panel, starting with power distribution.
+- [15:32](https://www.youtube.com/watch?v=u7XFP5yQadI&t=932s) The controller treats compensation for coupled movement and direct motion commands as different jobs for the same joint.
+- [16:53](https://www.youtube.com/watch?v=u7XFP5yQadI&t=1013s) The resulting gears work but run loudly and imprecisely. Replacement gears and more motors remain on the list.
+
+## Patterns
+
+- [Opening result](/patterns/opening-result) at [00:11](https://www.youtube.com/watch?v=u7XFP5yQadI&t=11s): The opening names the mechanical coupling and demonstrates the compensated motion before explaining the work behind it.
+
+## What to borrow
+
+Start with the behavior that would surprise someone who sees the linkage. Return after the test to what the controller solved and what the hardware still gets wrong.

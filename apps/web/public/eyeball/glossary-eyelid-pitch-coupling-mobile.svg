@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 654" width="420" height="654" role="img" aria-labelledby="gepm-t gepm-d">
+<title id="gepm-t">EYELID-PITCH COUPLING (0× VS +0.75×)</title>
+<desc id="gepm-d">Mobile portrait side cross-section comparison of a 30 mm eyeball pitched +20 deg upward: Panel A shows an uncoupled static eyelid (0x) where the iris collides behind the static upper lid, and Panel B shows +0.75x coupled lid tracking (+15 deg upper lid rotation) preserving a clean 0.8 mm radial gap.</desc>
+<style>svg{color-scheme:light;}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="gepm-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="gepm-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="gepm-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="gepm-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="0.75" fill="#000"/></pattern>
+<pattern id="gepm-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16,0 H0 V16" fill="none" stroke="#000" stroke-width="0.35"/></pattern>
+<marker id="gepm-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="gepm-open-arrow" viewBox="0 0 8 7" refX="7.0" refY="3.5" markerWidth="7.5" markerHeight="6.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M1,1 L7,3.5 L1,6" fill="none" stroke="#000" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/></marker>
+<marker id="gepm-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="gepm-slash" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto"><path d="M1.5,8.5 L8.5,1.5" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect width="420" height="654" fill="#fff"/>
+<rect x="8.0" y="8.0" width="404.0" height="638.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<rect x="16.0" y="16.0" width="388.0" height="622.0" fill="none" stroke="#000" stroke-width="2.1"/>
+<line x1="105.0" y1="8.0" x2="105.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="105.0" y1="638.0" x2="105.0" y2="646.0" stroke="#000" stroke-width="0.6"/>
+<line x1="210.0" y1="8.0" x2="210.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="210.0" y1="638.0" x2="210.0" y2="646.0" stroke="#000" stroke-width="0.6"/>
+<line x1="315.0" y1="8.0" x2="315.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="315.0" y1="638.0" x2="315.0" y2="646.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="228.9" x2="16.0" y2="228.9" stroke="#000" stroke-width="0.6"/>
+<line x1="404.0" y1="228.9" x2="412.0" y2="228.9" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="444.7" x2="16.0" y2="444.7" stroke="#000" stroke-width="0.6"/>
+<line x1="404.0" y1="444.7" x2="412.0" y2="444.7" stroke="#000" stroke-width="0.6"/>
+<line x1="16.0" y1="50.0" x2="404.0" y2="50.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="23.5" width="54.0" height="19.0" fill="#000"/><text x="53.0" y="37.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">GLOS 01</text>
+<text x="90.0" y="36.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#000" text-anchor="start">EYELID-PITCH COUPLING (0× VS +0.75×)</text>
+<line x1="16.0" y1="588.0" x2="404.0" y2="588.0" stroke="#000" stroke-width="1.25"/>
+<text x="210.0" y="605.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">LID_PITCH = BASE_OPEN + 0.75 × GAZE_PITCH · LOWER ~0.25×</text>
+<text x="210.0" y="620.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">KEEPS IRIS UNOCCLUDED ACROSS ±20° · 2.9 PX/MM</text>
+<line x1="16.0" y1="318.0" x2="404.0" y2="318.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="58.0" width="22.0" height="18.0" fill="#000"/><text x="37.0" y="71.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="56.0" y="71.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="start">UNCOUPLED (0× · FIXED LID)</text>
+<line x1="49.8" y1="194.0" x2="204.2" y2="194.0" stroke="#000" stroke-width="0.6" stroke-dasharray="12 4 2.5 4"/>
+<line x1="114.0" y1="129.8" x2="114.0" y2="258.2" stroke="#000" stroke-width="0.6" stroke-dasharray="12 4 2.5 4"/>
+<line x1="114.0" y1="194.0" x2="180.0" y2="218.0" stroke="#000" stroke-width="0.85" stroke-dasharray="6 4"/>
+<text x="184.0" y="222.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">-20° REF</text>
+<circle cx="114.0" cy="194.0" r="43.5" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="114.0" cy="194.0" r="38.0" fill="none" stroke="#000" stroke-width="0.6" stroke-dasharray="4 3"/>
+<path d="M157.5,192.5 A43.5,43.5 0 0 0 153.1,174.9" fill="none" stroke="#000" stroke-width="2.6"/>
+<path d="M153.1,174.9 A43.5,43.5 0 0 0 148.3,167.2" fill="none" stroke="#000" stroke-width="1.75" stroke-dasharray="4 3"/>
+<path d="M153.10,174.93 A43.50,43.50 0 0 0 148.28,167.22 L141.58,172.45 A35.00,35.00 0 0 1 145.46,178.66 Z" fill="url(#gepm-hatch45)" stroke="#000" stroke-width="0.85"/>
+<path d="M160.92,171.12 A52.20,52.20 0 0 0 81.86,152.87 L85.79,157.89 A45.82,45.82 0 0 1 155.18,173.91 Z" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M160.92,171.12 A52.20,52.20 0 0 0 81.86,152.87 L85.79,157.89 A45.82,45.82 0 0 1 155.18,173.91 Z" fill="url(#gepm-hatch135)" stroke="#000" stroke-width="1.75"/>
+<path d="M89.49,240.09 A52.20,52.20 0 0 0 160.92,216.88 L155.18,214.09 A45.82,45.82 0 0 1 92.49,234.46 Z" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M89.49,240.09 A52.20,52.20 0 0 0 160.92,216.88 L155.18,214.09 A45.82,45.82 0 0 1 92.49,234.46 Z" fill="url(#gepm-hatch135)" stroke="#000" stroke-width="1.75"/>
+<line x1="114.0" y1="194.0" x2="193.1" y2="165.2" stroke="#000" stroke-width="1.25" marker-end="url(#gepm-open-arrow)"/>
+<circle cx="114.0" cy="194.0" r="6.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="114.0" cy="194.0" r="2.2" fill="#000" stroke="none" stroke-width="0"/>
+<line x1="104.5" y1="194.0" x2="123.5" y2="194.0" stroke="#000" stroke-width="0.85"/>
+<line x1="114.0" y1="184.5" x2="114.0" y2="203.5" stroke="#000" stroke-width="0.85"/>
+<path d="M182.2,194.0 A68.2,68.2 0 0 0 178.1,170.7" fill="none" stroke="#000" stroke-width="1.25" marker-end="url(#gepm-open-arrow)"/>
+<line x1="178.7" y1="194.0" x2="185.7" y2="194.0" stroke="#000" stroke-width="0.6"/>
+<line x1="174.8" y1="171.9" x2="181.4" y2="169.5" stroke="#000" stroke-width="0.6"/>
+<text x="193.0" y="184.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">+20° GAZE</text>
+<circle cx="150.0" cy="171.5" r="2.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M150.0,171.5 L224.0,106.0 H236.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<text x="242.0" y="109.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">IRIS OCCLUDED</text>
+<text x="242.0" y="124.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">LID STAYS AT 0°</text>
+<rect x="206.0" y="246.0" width="188.0" height="24.0" fill="#fff"/>
+<rect x="206.0" y="246.0" width="26.0" height="24.0" fill="url(#gepm-hatch45)"/>
+<line x1="232.0" y1="246.0" x2="232.0" y2="270.0" stroke="#000" stroke-width="1.25"/>
+<rect x="214.0" y="253.0" width="10.0" height="10.0" fill="#fff"/>
+<line x1="215.8" y1="254.8" x2="222.2" y2="261.2" stroke="#000" stroke-width="1.75"/>
+<line x1="215.8" y1="261.2" x2="222.2" y2="254.8" stroke="#000" stroke-width="1.75"/>
+<rect x="206.0" y="246.0" width="188.0" height="24.0" fill="none" stroke="#000" stroke-width="1.75"/>
+<text x="313.0" y="261.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">COLLISION / OCCLUDED</text>
+<text x="300.0" y="294.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">MANNEQUIN STARE</text>
+<text x="114.0" y="294.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">Ø30 mm EYE</text>
+<rect x="26.0" y="328.0" width="22.0" height="18.0" fill="#000"/><text x="37.0" y="341.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="56.0" y="341.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="start">COUPLED (+0.75× · TRACKS GAZE)</text>
+<line x1="49.8" y1="464.0" x2="204.2" y2="464.0" stroke="#000" stroke-width="0.6" stroke-dasharray="12 4 2.5 4"/>
+<line x1="114.0" y1="399.8" x2="114.0" y2="528.2" stroke="#000" stroke-width="0.6" stroke-dasharray="12 4 2.5 4"/>
+<line x1="114.0" y1="464.0" x2="180.0" y2="488.0" stroke="#000" stroke-width="0.85" stroke-dasharray="6 4"/>
+<text x="184.0" y="492.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">-20° REF</text>
+<circle cx="114.0" cy="464.0" r="43.5" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="114.0" cy="464.0" r="38.0" fill="none" stroke="#000" stroke-width="0.6" stroke-dasharray="4 3"/>
+<path d="M157.5,462.5 A43.5,43.5 0 0 0 148.3,437.2" fill="none" stroke="#000" stroke-width="2.6"/>
+<path d="M160.92,441.12 A52.20,52.20 0 0 0 81.86,422.87 L85.79,427.89 A45.82,45.82 0 0 1 155.18,443.91 Z" fill="none" stroke="#000" stroke-width="0.85" stroke-dasharray="6 4"/>
+<path d="M153.40,429.75 A52.20,52.20 0 0 0 72.31,432.59 L77.41,436.42 A45.82,45.82 0 0 1 148.58,433.94 Z" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M153.40,429.75 A52.20,52.20 0 0 0 72.31,432.59 L77.41,436.42 A45.82,45.82 0 0 1 148.58,433.94 Z" fill="url(#gepm-hatch135)" stroke="#000" stroke-width="1.75"/>
+<path d="M93.60,512.05 A52.20,52.20 0 0 0 162.73,482.71 L156.78,480.42 A45.82,45.82 0 0 1 96.10,506.18 Z" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M93.60,512.05 A52.20,52.20 0 0 0 162.73,482.71 L156.78,480.42 A45.82,45.82 0 0 1 96.10,506.18 Z" fill="url(#gepm-hatch135)" stroke="#000" stroke-width="1.75"/>
+<line x1="114.0" y1="464.0" x2="193.1" y2="435.2" stroke="#000" stroke-width="1.25" marker-end="url(#gepm-open-arrow)"/>
+<circle cx="114.0" cy="464.0" r="6.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="114.0" cy="464.0" r="2.2" fill="#000" stroke="none" stroke-width="0"/>
+<line x1="104.5" y1="464.0" x2="123.5" y2="464.0" stroke="#000" stroke-width="0.85"/>
+<line x1="114.0" y1="454.5" x2="114.0" y2="473.5" stroke="#000" stroke-width="0.85"/>
+<path d="M182.2,464.0 A68.2,68.2 0 0 0 178.1,440.7" fill="none" stroke="#000" stroke-width="1.25" marker-end="url(#gepm-open-arrow)"/>
+<line x1="178.7" y1="464.0" x2="185.7" y2="464.0" stroke="#000" stroke-width="0.6"/>
+<line x1="174.8" y1="441.9" x2="181.4" y2="439.5" stroke="#000" stroke-width="0.6"/>
+<path d="M171.7,435.9 A64.2,64.2 0 0 0 162.5,421.9" fill="none" stroke="#000" stroke-width="1.25" marker-end="url(#gepm-open-arrow)"/>
+<line x1="168.6" y1="437.4" x2="174.8" y2="434.3" stroke="#000" stroke-width="0.6"/>
+<line x1="159.8" y1="424.2" x2="165.1" y2="419.6" stroke="#000" stroke-width="0.6"/>
+<text x="196.1" y="415.1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">+15° UPPER LID</text>
+<text x="196.1" y="430.1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">(0.75 × 20°)</text>
+<text x="193.0" y="454.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">+20° GAZE</text>
+<circle cx="139.0" cy="427.0" r="2.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M139.0,427.0 L218.0,372.0 H230.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<text x="236.0" y="375.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">0.8 mm RADIAL GAP</text>
+<text x="236.0" y="390.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">IRIS UNOBSTRUCTED</text>
+<text x="122.0" y="564.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">SHARED (0,0,0) PIVOT</text>
+</svg>

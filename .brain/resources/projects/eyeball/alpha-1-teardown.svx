@@ -1,0 +1,188 @@
+---
+title: "2.2 Build and tear down Will's 2017 α1.0"
+preview:
+  kind: "Weird Robots"
+  detail: "Four motors, one eye. Find the worst wobble."
+  art: "/eyeball/sketch-alpha-1-teardown-light.webp"
+---
+
+- **Yield:** [Will Cogley](/channels/willcogley)'s 2017 **EyeMech α1.0** single eye on your bench, running four `MG90S` servos through a nine-point look-around and three clean blinks. You also get a sketch with one flaw circled for 2.3.
+- **Bench time:** Plan four sittings: print, zero and assemble, calibrate and test, tear down. Printing four parts adds machine time.
+- **Sheet / CAD:** [3D Printed Animatronic Eye Mechanism on the Cheap (Instructables)](https://www.instructables.com/3D-Printed-Animatronic-Eye-Mechanism-on-the-Cheap/) (`4` single-eye STLs + 62-line `EyeMech.ino`) · Teardown worksheet: [US Letter (8.5×11)](https://weirdrobots.com/eyeball/teardown-template.svg) · [A4](https://weirdrobots.com/eyeball/teardown-template-a4.svg) · [Will Cogley lineage](/projects/eyeball/will-cogley-lineage).
+
+In 2.1 you centered one servo and played a calibrated glance. Now you build a whole eye with four servos. It looks left and right, up and down, and blinks with two lids. Then you take notes on it like a mechanic.
+
+> [!WARNING] File trap
+> Will's archived Notion page for `α1.0` accidentally attaches his 2019 dual-eye zip archive instead of the 2017 single-eye files. Pull the four `α1.0` STLs and `EyeMech.ino` from the Instructables link above so your printed parts match the single-eye videos.
+
+Three familiar movements from [Class 1](/projects/eyeball/class-1-cardboard) have to share one small frame.
+
+| Class 1 cardboard sheet | Where it lives inside Will's 2017 `α1.0` | What changes with servos |
+| --- | --- | --- |
+| `Sheet 0` [Four-bar linkage](/projects/eyeball/four-bar-linkage) | Every servo horn → bent-wire pushrod → eye or lid arm | A servo arm swings through a short arc instead of turning a full circle. |
+| `Sheet 1` [Hand-driven eye](/projects/eyeball/hand-driven-eye) | Central joint + rear yaw and pitch rods | Left/right and up/down share one center. |
+| `Sheet 2` [Blinking lid](/projects/eyeball/blinking-lid) | Upper and lower printed eyelids around the eyeball | Two servos replace the rubber band and thread. |
+
+Watch Will's original 2017 build and his 8-day postmortem if you want the history. The second thumbnail shows a pair of eyes. Build only the single eye from the first video. Use his build video for where each printed part goes. This page adds the order of checks.
+
+<video-player provider="youtube" video-id="I7IxOmThaxw" title="Will Cogley — 3D Printed Animatronic Eye Mechanism on the Cheap (EyeMech α1.0, 2017)"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=I7IxOmThaxw) · Will Cogley (2017-04-19) — original 4-servo single-eye `α1.0` build and assembly walkthrough.
+
+<video-player provider="youtube" video-id="VdHVS0dpmdQ" title="Will Cogley — EyeMech α1.0 8-Day Postmortem and Improvements (2017)"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=VdHVS0dpmdQ) · Will Cogley (2017-04-27) — eight days later, walking through what broke and what changed right after the first build.
+
+### What comes from Will and what we changed
+
+From Will's 2017 download:
+
+- The four printed parts and how they fit together.
+- `EyeMech.ino`, his Arduino sketch. Read it as a reference. You will not flash it.
+
+Our changes for this bench:
+
+- `MG90S` metal-gear servos instead of plastic-gear `SG90`s.
+- Your 2.1 Pico, `PCA9685` and separate `5.0 V` servo supply instead of Arduino power.
+- Our MicroPython files, `eyeball_zero.py` and `eye_saccades.py`, instead of `EyeMech.ino`. The numbers in them are ours, not Will's.
+- An optional printed or brass pin for the central joint if bent wire won't stay square.
+
+## Set up your bench
+
+- **Stock & parts:** The `4` printed Instructables `α1.0` STLs; `4×` matched `MG90S` servos (your 2.1 servo can be one of them); `M2` screws; stiff steel wire for the [pushrods](/glossary/pushrod), as in Will's video; `1×` optional [teardown worksheet](https://weirdrobots.com/eyeball/teardown-template.svg).
+- **Tools on the mat:** Your 2.1 Pico, `PCA9685`, `5.0 V regulated` (`≥ 4 A`) supply, `5 A` fuse, `1000 µF` cap and `SPST` kill switch; needle-nose pliers, flush cutters, safety glasses for cutting wire, `1.5 mm` hex driver, steel rule, masking tape and a pencil ([Bench kit](/projects/eyeball/bench-kit)).
+- **Firmware:** The same three files from 2.1 ([eye-firmware.zip](https://weirdrobots.com/eyeball/eye-firmware.zip)), already on the Pico.
+- **Prep check (print scale):** If using it, measure the worksheet's `100 mm` calibration bar with your steel rule. It should read `99.5–100.5 mm`.
+
+> [!DANGER] Pre-power safety gate
+>
+> - **Right STLs:** Your printed parts are the **single-eye** Instructables set, not the archived Notion dual-eye zip.
+> - **Power rail & kill switch:** The `5.0 V regulated` rail runs through the `5 A` fuse and `SPST` switch, with the `1000 µF` cap across it. The switch is **OFF**.
+> - **Hands off when it's on:** Switch **OFF** before you touch a horn, rod or lid. The only exception is seating a horn at a firmware prompt.
+
+## Build it on the bench
+
+At every stop, switch motor power OFF and unplug both supplies. To resume, check the leads, keep the switch OFF, reconnect the supplies and open the Pico shell. Import `eyeball_zero` again and check the active channels before moving anything.
+
+### 1. Point the firmware at four servos
+
+1. With motor power disconnected, plug in USB. On your computer, open `eyeball_zero.py`. Change `MODE = "stage1"` to `MODE = "alpha1"` and save.
+2. Copy it to the Pico: `mpremote cp eyeball_zero.py :`.
+3. Open `mpremote repl` (or Thonny's Shell). Press `Ctrl-D` to soft-reset so the Pico forgets the old copy.
+4. The reset also forgets your imports. Type `import eyeball_zero` again.
+5. Type `eyeball_zero.ACTIVE_CHANNELS`. It should print `(0, 1, 2, 3)`. If it prints `(0,)`, the old file is still on the Pico. Copy again.
+
+Channel map for the rest of this page: `CH0` yaw (left/right), `CH1` pitch (up/down), `CH2` upper lid, `CH3` lower lid.
+
+### 2. Zero four bare shafts
+
+Check all four servos before any go into plastic. This is the 2.1 drill, four at a time.
+
+1. Switch **OFF**. Unplug both supplies. Remove the stage 1 eye and all four horns. Match each lead to ground, power and signal on channels `0–3`. Reconnect as above.
+2. Type `eyeball_zero.center()`. Wait for the `I2C OK` line.
+3. At the first prompt, flip the kill switch **ON** and press Enter. All four bare shafts move to `1500 µs` ([zeroing](/glossary/zeroing)).
+4. Listen. Every shaft should settle quiet. Switch off immediately for buzzing, heat or strain. A stationary shaft may already be centered. Check one motor at a time if unsure.
+5. At the second prompt, **leave the horns off**. Press Enter, then switch **OFF**.
+
+**Checkpoint:** four quiet servos. Good place to stop.
+
+### 3. Dry fit with the power off
+
+Disconnect both supplies. Keep the original assembly video close for the fit and orientation of the wire joint.
+
+1. Fit the eyeball, central joint and both lids into the frame by hand. No servos yet.
+2. Move the eye left, right, up and down with a finger. Open and close each lid.
+3. If anything catches, find the contact. Sand or file a little at a time. Never force a part.
+4. Slide each servo into its pocket. If one is tight, ease the pocket a little at a time. `α1.0` was drawn for `SG90`s, so `MG90S` bodies may fit differently. Bolt the servos in. Leave the horns off.
+
+**Checkpoint:** everything moves freely by hand, and four servos sit in their pockets. Good place to stop.
+
+### 4. Link one servo at a time
+
+Reconnect with the switch OFF and check the active channels. Work from behind. Do the same five steps for each servo in turn, using `CH0` yaw, then `CH1` pitch, then `CH2` upper lid, then `CH3` lower lid.
+
+<figure class="idea-photo bench-view"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/four-links-dark.svg" width="420" height="401"><img src="/eyeball/four-links.svg" alt="CH0 moves the eye left and right, CH1 up and down, CH2 the upper lid and CH3 the lower lid. Each horn connects to its own rod." width="420" height="401" loading="lazy"></picture><figcaption>Look from behind. Label each wire before mounting its motor. These rows show connections only. Use the original assembly video for mounting positions.</figcaption></figure>
+
+1. **Feel the path first.** With the power off, hook the rod onto the eye or lid only. Move the free end by hand along the path the horn will take. It should slide without catching.
+2. **Center the shaft.** Type `eyeball_zero.center(channels=(0,))`, using this servo's channel number. At the first prompt, switch **ON** and press Enter.
+3. **Seat the horn.** At the second prompt, press the horn on so it lines up with the rod, without twisting the shaft. Press Enter, then switch **OFF**.
+4. **Connect the rod.** Hold the eye or lid at its middle position. Bend or adjust the rod so it meets the horn without pulling. Wear safety glasses when you cut wire.
+5. **Check by hand.** Check for slack at both ends. Never push against the gears. Unhook the rod for another free-motion test.
+
+Finish one linkage before starting the next. If one fights you, unhook only that rod.
+
+**Checkpoint:** four linkages connected, switch **OFF**. Stop here and do the guesses below before the first powered test of the assembled eye.
+
+## Sketch it out
+
+Write two guesses on paper or the [teardown worksheet](https://weirdrobots.com/eyeball/teardown-template.svg) before you power the whole eye:
+
+1. When the eyeball looks upward, which way should the upper lid move? About how far, compared with the eye?
+2. You've now had every joint in your fingers. Which one will wobble first?
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/sketch-alpha-1-teardown-dark.webp"><img src="/eyeball/sketch-alpha-1-teardown-light.webp" alt="A 30 mm eye looks up 20°. One question mark sits over the upper lid. Two more mark the wire loop at the servo horn and the U-joint behind the eye." width="1536" height="1024" loading="lazy"></picture><figcaption>Sketch the lid where you expect it to end up. Circle the joint you think will wiggle first.</figcaption></figure>
+
+## Calibrate, test and tear down
+
+### 5. Save the limits for all four
+
+1. Type `eyeball_zero.limits()`. Wait for `I2C OK`, then flip the switch **ON** at the first prompt and press Enter.
+2. The tool goes through `CH0` to `CH3` one at a time. Use `+` and `-` for 50 µs steps, `f+` and `f-` for 10 µs. Start with fine steps. From behind, plus should look right for yaw, up for pitch and open each lid. Use `inv` to return to center and reverse direction if needed.
+3. For yaw and pitch, save a small quiet range first. Leave clearance in every direction. Use `b` to back off toward center. Cut power immediately for binding, heat or sustained noise.
+4. For each lid, `+` means open. Stop on the open side where the lid clears the eye. Stop on the closed side where the lid reaches the middle of the eye, not past it.
+5. At each stop, type `min` if the pulse shown is below 1500 and `max` if it is above.
+6. Type `next` after each channel. After `CH3`, it saves `servo-limits.json`. These are your [software endstops](/glossary/software-endstop).
+7. Switch **OFF**.
+
+### 6. Run the bench test
+
+1. With the switch OFF type `import eye_saccades`. Keep your hands clear and the switch in reach. Switch **ON** and run `eye_saccades.gaze_grid()`. It moves immediately. Cut power for contact, hum or strain.
+2. The eye visits nine points, one row at a time: three left-center-right looks for each of down, middle and up. It ends with one blink.
+3. Watch the upper lid on the top and bottom rows. The motors release during each pause. Watch for sag.
+4. Type `eye_saccades.blink_now()` twice for blinks two and three.
+5. Listen for hum and watch both lids clear the eye throughout.
+6. Switch **OFF**.
+
+`run_demo()` plays random looks. It does not replace this test. The optional `GP15` blink button works only inside `run_demo()`.
+
+### 7. Tear it down on paper
+
+1. Unplug both supplies. Mark the worst rub or wobble on a sketch. Which part moved when it should have stayed still?
+2. Note the place and what you saw in the notebook or on paper. Circle one thing to investigate in 2.3.
+3. Optional. Use the worksheet for a longer look at the side view, the rods and the [degrees of freedom](/glossary/dof) of one chain.
+
+## Done check
+
+- **Bench test:** From rest, `gaze_grid()` runs all nine points and its blink, then two `blink_now()` blinks. No hum at any point. Neither lid rubs. The upper lid sits visibly higher on the top row than on the bottom row.
+- **Teardown handoff:** Your sketch has one flaw circled for 2.3.
+
+> [!CHECK] Debrief your guesses
+>
+> 1. The upper lid should follow the eye: up when it looks up, down when it looks down. That's [eyelid-pitch coupling](/glossary/eyelid-pitch-coupling). Our Pico file adds three-quarters of the pitch command to the upper-lid command (`0.75`). The real angle depends on your saved limits. Without the coupling, the eye stares wide open at the floor and buries the pupil looking up.
+> 2. Your answer is yours to check. Hold the servo arm still with the power off and rock the eye gently. Every loose wire loop, oversized hole and gear tooth adds a little dead wiggle ([backlash](/glossary/backlash)). They add up along the chain. Fixing the worst one can change how the whole eye feels.
+
+## If it goes sideways
+
+Switch OFF first. Disconnect both supplies before changing wiring or removing parts. Resume the checks only after clearing any jam.
+
+1. **Power rail steady at `5.0 V`?** Measure `V+` to `GND` at the `PCA9685` terminals under load and verify common `GND`.
+2. **I2C (`0x40`) and PWM signal reaching the driver?** Confirm `0x40` answers on `3.3 V` logic with servo power off.
+3. **Horn centered at `1500 µs` before mounting?** With power disconnected, unhook that rod and remove the horn. Reconnect with the switch OFF. Run `eyeball_zero.center(channels=(n,))` with `n` replaced by the channel number, then re-seat the horn at the prompt.
+4. **Linkage moves freely by hand with power off?** Flip the kill switch **OFF**, unhook the rod and move the eye or lid with your fingers.
+
+- **`NameError: name 'eyeball_zero' isn't defined`** → A soft reset forgets imports. Type `import eyeball_zero` again.
+- **`gaze_grid()` says `REFUSED`** → `servo-limits.json` holds the one-servo 2.1 limits. Check `ACTIVE_CHANNELS` shows four channels, then re-run `eyeball_zero.limits()`.
+- **Printed files look like two eyes instead of one** → You grabbed the archived Notion zip. Download the `4` single-eye STLs from Instructables.
+- **Upper lid moves the wrong way as the eye looks up** → Re-run `limits()` and type `inv` for that lid.
+- **Lids scrape or the eye stalls mid-sweep** → Clear the binding by hand first, then pull that channel's closed or outer stop in by `20–30 µs`.
+
+## Film pickup (optional)
+
+If you want a shot, set the phone at eye height before the grid test. Keep the camera position marked for 2.3.
+
+> [!SIDEQUEST] Planning your teardown upgrade?
+> Compare motor swaps in [Servo types and design decisions](/projects/eyeball/servo-types) or material, friction, heat, and insert upgrades in [Materials and manufacturing trade-offs](/projects/eyeball/materials-and-manufacturing).
+
+---
+
+[← Previous · 2.1 Your first powered servo](/projects/eyeball/first-servo) · [Next · 2.3 Fix one real flaw →](/projects/eyeball/fix-one-flaw)

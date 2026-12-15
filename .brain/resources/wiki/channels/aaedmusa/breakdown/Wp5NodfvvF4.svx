@@ -1,0 +1,26 @@
+---
+title: "Making a powered spinning top: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/aaedmusa/breakdown) · [Watch on YouTube: I Overengineered a Spinning Top](https://www.youtube.com/watch?v=Wp5NodfvvF4)
+
+Aaed Musa builds a powered top, tests how it reacts when disturbed and revises the core before making the finished shells.
+
+Runtime: 16:44.
+
+## Build and payoff
+
+- [02:53](https://www.youtube.com/watch?v=Wp5NodfvvF4&t=173s) Musa explains the principle: accelerating the internal wheel applies an opposite torque to the rest of the mechanism.
+- [08:20](https://www.youtube.com/watch?v=Wp5NodfvvF4&t=500s) The core goes into a top shell for an early powered trial.
+- [08:45](https://www.youtube.com/watch?v=Wp5NodfvvF4&t=525s) The prototype recovers in a light disturbance test, but the maker identifies vibration as a problem to fix next.
+- [13:29](https://www.youtube.com/watch?v=Wp5NodfvvF4&t=809s) Musa has aluminium shells machined for the finished designs.
+- [16:18](https://www.youtube.com/watch?v=Wp5NodfvvF4&t=978s) The closing sequence shows the finished tops in motion.
+
+## Patterns
+
+- [Prove one part first](/patterns/prove-one-part) at [08:20](https://www.youtube.com/watch?v=Wp5NodfvvF4&t=500s): Musa tests the powered core inside a trial shell and checks its response to a nudge before moving on to the finished shells.
+
+## What to borrow
+
+Check a motion claim in a rough housing first. Keep the nudge in the edit so the viewer knows what the prototype had to recover from.

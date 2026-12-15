@@ -1,0 +1,600 @@
+{
+  "zlIr3reVCDM": {
+    "channel": "sea2shed",
+    "durationSeconds": 561.412063,
+    "timestamps": ["00:00.130"],
+    "transcriptSha256": "6b53cbc48e4f79938ea2477c28f88e8409a8fac1da011373575f35df7862f6dd"
+  },
+  "lFhifZHkn7Q": {
+    "channel": "sea2shed",
+    "durationSeconds": 1232.4,
+    "timestamps": ["00:58.44", "02:07.65", "19:00.33", "19:46.6"],
+    "tagsSha256": "2989905d9a1736467b872a06d5ef55dad4f6af1e82125c495e5bac46f8511959",
+    "measuresSha256": "5b80620c287f1e4813486c50a59bb9f6d3c0094bbbd887a4b388aa768f9dd4e2"
+  },
+  "6Jzi2Pz9KOU": {
+    "channel": "sea2shed",
+    "durationSeconds": 1099.867,
+    "timestamps": ["00:03.14", "00:49.7", "02:07.14", "09:04.36", "13:10.5"],
+    "tagsSha256": "d07d16beae61e0e4adf29f72889e7efdd1b1d98ee4e19c51a19d1956d042ff32",
+    "measuresSha256": "6c9239aa9753bd9ca582d2a36085c8979f938ed206453e437a890457fdc84104"
+  },
+  "gigZ7dC3g3Q": {
+    "channel": "sea2shed",
+    "durationSeconds": 1610.067,
+    "timestamps": ["00:03.33", "16:42.44", "18:14.31", "23:54.34"],
+    "tagsSha256": "d7297cf1f453f12caec9f258f6af9d35f0dd4a6aaffb9edc74d6c3ad7d152218",
+    "measuresSha256": "78d9ff72f4422861056dbd4916dbbfc2c05cf70096d4fcbea42e8c6433f96ba8"
+  },
+  "Fj5MIi9fpq0": {
+    "channel": "robert-skinner",
+    "durationSeconds": 898.821224,
+    "timestamps": ["00:08.880"],
+    "transcriptSha256": "09c8305f7261d971b9079e2fb573ef6fd99b81b42355d625cb94f69f4e5a9101"
+  },
+  "HHRPS41m8eU": {
+    "channel": "robert-skinner",
+    "durationSeconds": 1661.433,
+    "timestamps": ["15:52.260"],
+    "transcriptSha256": "f97de684890cfa4bc81c7df3549b01e41300d7bc8209c20805b95196bb54c4ad"
+  },
+  "R29G3hUiZnU": {
+    "channel": "hyperspacepirate",
+    "durationSeconds": 1084.167,
+    "timestamps": ["15:13.130"],
+    "transcriptSha256": "0ed2e6da4535d2c1161bba4ba4219102ab6faeefadd4cd22ac0a4a5d374a03d6"
+  },
+  "wWwrWKtFH0g": {
+    "channel": "blondihacks",
+    "durationSeconds": 1804.87,
+    "timestamps": ["00:48.490"],
+    "transcriptSha256": "d1a7606f824796514e30dbe1f07280072acaf8e5a2c6b5bb1326e57989ae15f5"
+  },
+  "mKsrxO2bM0c": {
+    "channel": "robert-skinner",
+    "durationSeconds": 1205.867,
+    "timestamps": ["09:32.980"],
+    "transcriptSha256": "39f8995c175b2c84108b2fc39aa094a7b37564c1b2ecc04a3985ece492773ef6"
+  },
+  "-rKncoNMLlY": {
+    "channel": "cinema-mechanics",
+    "durationSeconds": 1858.94,
+    "timestamps": ["12:01.610", "15:56.230"],
+    "transcriptSha256": "e0c11844d15409da3a2391a143e4022ae577230209979a7fba48612f9e311a43"
+  },
+  "02vmEU2-5d4": {
+    "channel": "foodforrobots",
+    "durationSeconds": 871.723537,
+    "timestamps": ["14:11.810"],
+    "transcriptSha256": "fd97595b5187aed60bc991682911ddbbfead502f974acff41fbb516cffb515a2"
+  },
+  "DqMjxcfm4Ek": {
+    "channel": "foodforrobots",
+    "durationSeconds": 1129.813333,
+    "timestamps": ["05:46.760"],
+    "transcriptSha256": "cf1013ea9b3282cef2c34e2f0d3c1d24c75b436350117e9cc78c4fb35d50f824"
+  },
+  "RXGrTD71FMc": {
+    "channel": "foodforrobots",
+    "durationSeconds": 992.142222,
+    "timestamps": ["10:01.250"],
+    "transcriptSha256": "60c67c5738f0b511751666126b482b5118d5c56a302df435ec07249990b288e1"
+  },
+  "qKkivaZwqTo": {
+    "channel": "foodforrobots",
+    "durationSeconds": 1118.528435,
+    "timestamps": ["00:21.510"],
+    "transcriptSha256": "3006dd43f635d229d81ad79e266ba4a4496b20ee4ba864ab3691437768896aac"
+  },
+  "7HFKwWI6Jao": {
+    "channel": "builditwithbrett",
+    "durationSeconds": 876.065669,
+    "timestamps": ["00:00.070"],
+    "transcriptSha256": "1a6f2da9a2ecf7fd3597bb5db17a7240f4786bb92387bd42356712aa5f0f1a2e"
+  },
+  "DYQmduuLBaY": {
+    "channel": "builditwithbrett",
+    "durationSeconds": 921.34458,
+    "timestamps": ["00:09.620"],
+    "transcriptSha256": "5938a381d0e88f6119faf3c329a16fd932d872fe5b9f04cc18b38e31db69ef79"
+  },
+  "Y-c4muF_wUk": {
+    "channel": "builditwithbrett",
+    "durationSeconds": 814.602449,
+    "timestamps": ["00:04.970"],
+    "transcriptSha256": "8e94c5abd851331cda1a378124dc7a661676d3a64699a9844161689bc1f88b24"
+  },
+  "sXo3FI5NJ7Y": {
+    "channel": "ygk3d",
+    "durationSeconds": 720.143673,
+    "timestamps": ["04:47.970"],
+    "transcriptSha256": "9670d6b297b4d72c8314fa48b9dd49167ee6903d9087c7af47596cf46b281034"
+  },
+  "7V40uCB4gKg": {
+    "channel": "built-by-andrew",
+    "durationSeconds": 1457.307574,
+    "timestamps": ["00:20.610"],
+    "transcriptSha256": "1f02ad9d2b9c7d4be6db3350e89efbedae12f612e2a461b62e94117a0d53825d"
+  },
+  "EEfPI898X4I": {
+    "channel": "ygk3d",
+    "durationSeconds": 745.523084,
+    "timestamps": ["10:50.020"],
+    "transcriptSha256": "df0dd4fb84d534ab494e1d27401644f8d834a9940f660e6050991b237464c840"
+  },
+  "Mjdwu-Ga_rA": {
+    "channel": "ygk3d",
+    "durationSeconds": 917.373968,
+    "timestamps": ["00:00.230"],
+    "transcriptSha256": "9bb69ef0d99d6cad65b84706a9626b6cdfda1c91ecea17e4a7d4732a8d5b12c7"
+  },
+  "Vvbo2Bhx2c8": {
+    "channel": "ygk3d",
+    "durationSeconds": 1093.659864,
+    "timestamps": ["13:08.550"],
+    "transcriptSha256": "24065fbd8651f6d97bac03fe0b4db4becbbba8ce9415d220e175ffbc65719fc6"
+  },
+  "QRVz697rEx0": {
+    "channel": "weareinsideai",
+    "durationSeconds": 905.020952,
+    "timestamps": ["07:13.800"],
+    "transcriptSha256": "22be24793feed7a51db7abaf481b939927dc65708e0f77b3781558d85dd2fc43"
+  },
+  "woTy4dTiT20": {
+    "channel": "weareinsideai",
+    "durationSeconds": 983.22576,
+    "timestamps": ["13:00.580"],
+    "transcriptSha256": "0c8d587a57cb4f215f718efbbb4c0c80f11103876edbc94809beecade2484b96"
+  },
+  "dHlmdzPvn5w": {
+    "channel": "garageavenger",
+    "durationSeconds": 1586.596281,
+    "timestamps": ["20:21.800"],
+    "transcriptSha256": "a29e3b10d9d1cfc5cdcee6b756e70f89091068075eff700eedeb9f249a39be60"
+  },
+  "uinLKFMojbU": {
+    "channel": "garageavenger",
+    "durationSeconds": 1278.188844,
+    "timestamps": ["00:19.940"],
+    "transcriptSha256": "2eb7a02386cd9e41b57f1971e207435b66b712832802ca0b722afcbf7f3647eb"
+  },
+  "vVTop-gRPs4": {
+    "channel": "garageavenger",
+    "durationSeconds": 1321.14576,
+    "timestamps": ["00:05.090"],
+    "transcriptSha256": "de1061fe4742174ca307501e9f665871931216bddd4a6a4505e63879a2fa4a60"
+  },
+  "K9pjduKSsKs": {
+    "channel": "artisanmakes",
+    "durationSeconds": 1163.389388,
+    "timestamps": ["00:22.050"],
+    "transcriptSha256": "e9f8cd5932005ff24041bb1575dc89848dcf2488ee9e7a6a82ae47d44b705547"
+  },
+  "m5APAbXFgGg": {
+    "channel": "artisanmakes",
+    "durationSeconds": 1591.495692,
+    "timestamps": ["21:27.050"],
+    "transcriptSha256": "7890ad1f63c4148bf95295266c1941e849b36bd6e2dd24d352ca23109dfd5419"
+  },
+  "4lNIHBHzbn8": {
+    "channel": "hyperspacepirate",
+    "durationSeconds": 991.631383,
+    "timestamps": ["13:48.330"],
+    "transcriptSha256": "7f445575120f0b103d34b6b1bea18aacac9094dfae441e4b96a8c32776a2403c"
+  },
+  "8s9TjRz01fo": {
+    "channel": "aaedmusa",
+    "durationSeconds": 1319.682902,
+    "timestamps": ["02:13.670"],
+    "transcriptSha256": "66d01f8c2500c63476e5ec2961145b4ac5d0db3829a2f1b2959cad2c692f509a"
+  },
+  "MwIBTbumd1Q": {
+    "channel": "aaedmusa",
+    "durationSeconds": 1218.281361,
+    "timestamps": ["07:11.560"],
+    "transcriptSha256": "e3619214b79d47d07acdc886d0df8df0630f88456fcf369503e85893aff6e3bc"
+  },
+  "qnAQ9PLx_r4": {
+    "channel": "kundaniel",
+    "durationSeconds": 2371.291429,
+    "timestamps": ["24:31.700"],
+    "transcriptSha256": "065bb89d1b978b78aa2ea4d1f0ca46e278386765c0526179633d7c6a2d096e59"
+  },
+  "Va-8-qApyog": {
+    "channel": "arctosrobotics",
+    "durationSeconds": 114.288617,
+    "timestamps": ["00:08.060"],
+    "transcriptSha256": "a23b2656f38ffb3d2da8239af6265957d05ffb8e420e97f6b7e26bb47219c0ff"
+  },
+  "04pm_TBCAJw": {
+    "channel": "willcogley",
+    "durationSeconds": 750.701134,
+    "timestamps": ["00:12.650"],
+    "transcriptSha256": "17bd216df89743b77db2dc82289c3e7ce3f67d80c3e935882f444fc8f61a5150"
+  },
+  "8-jlu4yoHm0": {
+    "channel": "willcogley",
+    "durationSeconds": 987.567891,
+    "timestamps": ["00:12.260"],
+    "transcriptSha256": "2fa1c7c294f900621708e55d0bf370ebc68a86c34454c2f97be73b159a52f9d0"
+  },
+  "3BLTnMnO0fo": {
+    "channel": "cncfrezar",
+    "durationSeconds": 564.709297,
+    "timestamps": ["09:13.000"],
+    "transcriptSha256": "9a1006210dce7e2901b0a1e1d115f2a68d30277668c024f47d9a6b1d10ed5c05"
+  },
+  "8w3t9kdI_40": {
+    "channel": "cncfrezar",
+    "durationSeconds": 684.756463,
+    "timestamps": ["00:20.000"],
+    "transcriptSha256": "fc77813d33bea156865948732d6b3030eef54503ccc3d2310f66a94afb9b1db3"
+  },
+  "MxcYHmHKW40": {
+    "channel": "cncfrezar",
+    "durationSeconds": 334.320907,
+    "timestamps": ["00:35.000"],
+    "transcriptSha256": "1375efb494fbc951012cdde94e6300f171fb4d2a50ea0e1efdfa5cd359776450"
+  },
+  "c6mrcNEFBoA": {
+    "channel": "backtoengineering",
+    "durationSeconds": 525.537234,
+    "timestamps": ["07:11.910"],
+    "transcriptSha256": "9e0d60ebe1b0ce8884e7c11b64ae5461e43d647c7bdfd7f0e7b4b82f7120b8f1"
+  },
+  "xsHUk_aSL54": {
+    "channel": "donniehinske",
+    "durationSeconds": 419.445261,
+    "timestamps": ["04:04.170"],
+    "transcriptSha256": "0c13af4185a6c896861dbccc99c571cc0d1e7a2a7f46cc4aed87702698e43f4f"
+  },
+  "HYV75DvH0Sg": {
+    "channel": "broganmpratt",
+    "durationSeconds": 1051.701406,
+    "timestamps": ["03:57.090"],
+    "transcriptSha256": "f43eaefcd36650470ad672fd2749b45bfc87c6dfe9754653f8ed891597cbee67"
+  },
+  "p6YIkDhPNyo": {
+    "channel": "broganmpratt",
+    "durationSeconds": 9263.090068,
+    "timestamps": ["02:32:36.900"],
+    "transcriptSha256": "50a38ef0d02df910a4d67a5009e112381161cd6d9c07ac3bb6d8da95861869d3"
+  },
+  "XAiR2qKxufQ": {
+    "channel": "jakkuh-t",
+    "durationSeconds": 1493.646803,
+    "timestamps": ["10:35.720"],
+    "transcriptSha256": "3449cd5eb1eb4f32a36caf128fbd7d185a15462d50072ddbd4356be76c575ccd"
+  },
+  "pQ6K0opaJxs": {
+    "channel": "jakkuh-t",
+    "durationSeconds": 1945.41424,
+    "timestamps": ["00:44.160"],
+    "transcriptSha256": "17753d0a73ce83184a21d13353d5cafea5fbbff759b16e72970dd42a8af72e1c"
+  },
+  "vGg9lFf3mJU": {
+    "channel": "jakkuh-t",
+    "durationSeconds": 1659.251519,
+    "timestamps": ["20:22.980"],
+    "transcriptSha256": "583e6979a2a66723fee676a6fd0d1a23c20edcf48d1cc16d3538e3a32df616b1"
+  },
+  "9atHsWxTKTE": {
+    "channel": "cinema-mechanics",
+    "durationSeconds": 946.840091,
+    "timestamps": ["15:03.690"],
+    "transcriptSha256": "f436a5f247b50269bac83e31fab3c63d9a94925f2a409991742de11e7db5643f"
+  },
+  "v8C2_95VGf8": {
+    "channel": "cinema-mechanics",
+    "durationSeconds": 1173.931247,
+    "timestamps": ["01:05.610"],
+    "transcriptSha256": "43005daacac16d94587e33f4e2a4e31305cc4968022d932a7fccdc78ec1688c8"
+  },
+  "2j86WTMDnDs": {
+    "channel": "blondihacks",
+    "durationSeconds": 1727.077007,
+    "timestamps": ["00:27.140"],
+    "transcriptSha256": "9a41011bb27ea4ac69708f39e55259a30e5aec7116ee266d2b40d27a4963c092"
+  },
+  "5692fs_hdUg": {
+    "channel": "billy-built",
+    "durationSeconds": 669.617052,
+    "timestamps": ["09:56.290"],
+    "transcriptSha256": "f568473ff59afed4f80fc982bd5b7cde18f9c7dca57d224d9e7e25814ef79742"
+  },
+  "CX4Ng5LuyzE": {
+    "channel": "billy-built",
+    "durationSeconds": 659.214512,
+    "timestamps": ["01:22.500"],
+    "transcriptSha256": "771d3d8c40160b46cdf6e776fd06a893da61dbf5c1513a1dbad3eee16b0e94b3"
+  },
+  "eVgXmn-Zw8M": {
+    "channel": "billy-built",
+    "durationSeconds": 1006.538594,
+    "timestamps": ["08:51.110"],
+    "transcriptSha256": "bb66b976601982cc0215e6b02ff9e099ebc960bbc3e4e9937632219b76211e96"
+  },
+  "7GC7fQHaTbU": {
+    "channel": "clough42",
+    "durationSeconds": 2302.444263,
+    "timestamps": ["12:59.600"],
+    "transcriptSha256": "a2297bad50690a6d0755b411b1d8d6e396b450acde794a9dcae70bdc27caa82e"
+  },
+  "MYUE0M1qDHA": {
+    "channel": "clough42",
+    "durationSeconds": 1958.347755,
+    "timestamps": ["00:19.080"],
+    "transcriptSha256": "f13ea228242a00a666d56344fb255d67d021d2441434af85d9a1c6012fff2c92"
+  },
+  "gNaCxllfb3U": {
+    "channel": "clough42",
+    "durationSeconds": 1756.14839,
+    "timestamps": ["00:48.010"],
+    "transcriptSha256": "8a3414126c11a33d870fd8981a8b10860d2d566c5c1ec6847c52c435f2c55baf"
+  },
+  "CSyM0F-BEJQ": {
+    "channel": "justcuzrobotics",
+    "durationSeconds": 2325.269478,
+    "timestamps": ["14:29.860"],
+    "transcriptSha256": "fb5eea3cefec4b0f0936b4da48d0d181b9b842fac542ccf4525b6f55a618654c"
+  },
+  "YDP_lxaOSOI": {
+    "channel": "justcuzrobotics",
+    "durationSeconds": 2119.81932,
+    "timestamps": ["03:54.820"],
+    "transcriptSha256": "5a1ce00d1ddc74ce69f16c190d89ee8999e47da18678e600472dd48ea614640c"
+  },
+  "v_e7W72rzpQ": {
+    "channel": "justcuzrobotics",
+    "durationSeconds": 1092.243447,
+    "timestamps": ["09:25.320"],
+    "transcriptSha256": "56a9d85af30d73fcbecb737f92cfd22a08b328152acbdccaa1839f9febfbb71e"
+  },
+  "JWfScPF1mx0": {
+    "channel": "rewildingjude",
+    "durationSeconds": 1828.339229,
+    "timestamps": ["06:39.240"],
+    "transcriptSha256": "2d870fc8bb916de072e102a3bb831b06dce5ef8eca668c2c05b24b19ea33ffff"
+  },
+  "YD3eD-aIpxs": {
+    "channel": "rewildingjude",
+    "durationSeconds": 1802.657959,
+    "timestamps": ["20:33.540"],
+    "transcriptSha256": "d303490b94515738a0c8e44331862905941c6ad69a84dfe6e096ea6a737804cd"
+  },
+  "ZYS61KYASNc": {
+    "channel": "rewildingjude",
+    "durationSeconds": 1613.345669,
+    "timestamps": ["00:40.450"],
+    "transcriptSha256": "18f6a97b4244b715c1e94509bab18f4b15d3ee7bd37b8f369cacc769d26d60ad"
+  },
+  "bdYPB0vwHgo": {
+    "channel": "practicalmachinist",
+    "durationSeconds": 1053.860862,
+    "timestamps": ["04:15.460"],
+    "transcriptSha256": "38e4a4613d1499f755d68c7d3b78db7d338ad6b7e214df5c5cba7d9dfffd9a02"
+  },
+  "jMAkZnMfjHw": {
+    "channel": "practicalmachinist",
+    "durationSeconds": 2808.476735,
+    "timestamps": ["26:03.120"],
+    "transcriptSha256": "6e9001ba11f84746cd7c8d0e6c14c62d33f551118dc630c97860c50df68e8b22"
+  },
+  "w_K4MTd79xI": {
+    "channel": "practicalmachinist",
+    "durationSeconds": 936.623311,
+    "timestamps": ["04:51.590"],
+    "transcriptSha256": "a0479dcd4fe1f196940cb968b3b6d9bae3f2ae05787ec15fc454fd2a806f2b9a"
+  },
+  "CIqzeBxkRws": {
+    "channel": "mahdidesigns",
+    "durationSeconds": 1999.307755,
+    "timestamps": ["27:56.260"],
+    "transcriptSha256": "60c3ab88860db6b6deb76f181117bc959956f5b2c9cf0ad2d2af991fe82f9a3d"
+  },
+  "FMaKahsPS-Y": {
+    "channel": "mahdidesigns",
+    "durationSeconds": 618.045533,
+    "timestamps": ["06:28.230"],
+    "transcriptSha256": "1e28049c6a546240a9bdcd34a67e9b7e6b561cef6e1a8a61e743fabc6b0f4c3f"
+  },
+  "35T9oz1o83g": {
+    "channel": "robert-skinner",
+    "durationSeconds": 1694.82449,
+    "timestamps": ["16:23.170"],
+    "transcriptSha256": "7999bc4326ea2a75617369887d312cd671b7d7173106e41e370eb630127c4a63"
+  },
+  "koIkKOsSxHE": {
+    "channel": "jakkuh-t",
+    "durationSeconds": 1425.690933,
+    "timestamps": ["00:22.150"],
+    "transcriptSha256": "cf91b7a17386333ee2f5e73f59dfbb971ec4d628000d6659fcaa44d84278f218"
+  },
+  "4d0LndkPgo0": {
+    "channel": "kundaniel",
+    "durationSeconds": 702.612608,
+    "timestamps": ["00:49.320"],
+    "transcriptSha256": "591b812a3b1e41305d0b21b370ebc359d0db38cdfc97de8eadcef49253f2d030"
+  },
+  "V4SgnH8SAJE": {
+    "channel": "kevinwoodrobotics",
+    "durationSeconds": 883.565714,
+    "timestamps": ["00:08.230"],
+    "transcriptSha256": "a2cad732a0b7eaf4cf8e9c362c7663abe3665142881ba287c3efb9f0898e2de8"
+  },
+  "FIu14vCvGfs": {
+    "channel": "backtoengineering",
+    "durationSeconds": 603.440181,
+    "timestamps": ["00:00.100"],
+    "transcriptSha256": "41b4ddb4a7aecb3a2d914ee10fde50a73785c5a6bc470ea7bc9f74f1cabc871d"
+  },
+  "PGmtILyQTPY": {
+    "channel": "builditwithbrett",
+    "durationSeconds": 1510.52771,
+    "timestamps": ["00:11.490"],
+    "transcriptSha256": "c35ece5a7c911230295c40b17fd937d163c90bf8bce2a1c97ece03211c7afb64"
+  },
+  "qyuTvNGIMHA": {
+    "channel": "builditwithbrett",
+    "durationSeconds": 1029.921088,
+    "timestamps": ["00:00.260"],
+    "transcriptSha256": "16ce34d6d71ae29855be38ebb768fd6ff8e316738d0bcb1a536a5f2ec2b4f617"
+  },
+  "5r9cEZqyCss": {
+    "channel": "nikodembartnik",
+    "durationSeconds": 1405.875374,
+    "timestamps": ["00:40.490"],
+    "transcriptSha256": "ec1c27a507795bf5b36e551785982612839df86db47c1319835c226ac2ce03dd"
+  },
+  "GG4YWPU0DLM": {
+    "channel": "nikodembartnik",
+    "durationSeconds": 911.638639,
+    "timestamps": ["00:14.600"],
+    "transcriptSha256": "72ac536d970e62da8de9ba54314c80d9dd323b0a3deac81939bea52a3293e28c"
+  },
+  "Wgk6xYWpq4g": {
+    "channel": "nikodembartnik",
+    "durationSeconds": 1023.140862,
+    "timestamps": ["00:43.970"],
+    "transcriptSha256": "2b38007e6d9b32beba94968d1e2ec57649b5486cc741367897d0139aa51db51a"
+  },
+  "YDRVZvzxAHs": {
+    "channel": "nikodembartnik",
+    "durationSeconds": 797.350023,
+    "timestamps": ["00:24.970"],
+    "transcriptSha256": "fd6ce6ed28d897650dc4b1ef12d7193001fb7ec4af3d39d102143d850b440c95"
+  },
+  "iTp4RlU8nI0": {
+    "channel": "donniehinske",
+    "durationSeconds": 551.404263,
+    "timestamps": ["00:00.260"],
+    "transcriptSha256": "0dfa89072e85bd1d30aebeb1aac6fb89be924276e83701b605ecb9d906b7198c"
+  },
+  "mvg6K5wKBiI": {
+    "channel": "donniehinske",
+    "durationSeconds": 610.127528,
+    "timestamps": ["01:54.820"],
+    "transcriptSha256": "ad81726a46c027799463a47db62bf57527039e8b27df3e6c5c3eae1d798d84a2"
+  },
+  "5CVnrzNm310": {
+    "channel": "hyperspacepirate",
+    "durationSeconds": 951.739501,
+    "timestamps": ["00:14.500"],
+    "transcriptSha256": "ec81f12c15f88d83c92e3443568dd78d744694f094484d1cf5144442ccfde018"
+  },
+  "UXNcivV8JNw": {
+    "channel": "hyperspacepirate",
+    "durationSeconds": 902.977596,
+    "timestamps": ["14:30.690"],
+    "transcriptSha256": "fc6f0a18cea3084644c27f9a1266dd38aa55bde61cbe3a2678d722d068077b8f"
+  },
+  "jRKbjT8AoJw": {
+    "channel": "hyperspacepirate",
+    "durationSeconds": 1319.055964,
+    "timestamps": ["00:14.120"],
+    "transcriptSha256": "a7a7ad0df982deca60e39fccb9ae168cb54086d6fc3ecb81f8b090f2aeecc1ab"
+  },
+  "d0mIhD5rKgs": {
+    "channel": "blondihacks",
+    "durationSeconds": 1508.461134,
+    "timestamps": ["24:23.430"],
+    "transcriptSha256": "1f2e757a2fcbab0da7dd836c8802de0de936a196009bbbac9de1b1817ea5cb36"
+  },
+  "uvIzgc6E34Y": {
+    "channel": "blondihacks",
+    "durationSeconds": 1584.413605,
+    "timestamps": ["00:09.670"],
+    "transcriptSha256": "1300cdaa11a8fbd18be48f6b0e4d534a7c7c9f0fa7f40e794770d784ed8d7269"
+  },
+  "FiZia5N63fo": {
+    "channel": "practicalmachinist",
+    "durationSeconds": 1411.750023,
+    "timestamps": ["03:41.890"],
+    "transcriptSha256": "c9df546bdb613a27228cdfc59c24000b755632078667a7d1aaabd7f5b794458e"
+  },
+  "V6R2bU3YVd0": {
+    "channel": "artisanmakes",
+    "durationSeconds": 1072.297506,
+    "timestamps": ["01:59.460"],
+    "transcriptSha256": "29c216710ebdddbc37bbab1a648df28a96ebb2b48dd89e9120255e6dfc54bd0e"
+  },
+  "fdKDWPPCN_s": {
+    "channel": "artisanmakes",
+    "durationSeconds": 1089.503492,
+    "timestamps": ["00:47.170"],
+    "transcriptSha256": "521b0f441f29274ad93dd31535ea0324665828f611d979191aeb3e8ce733fb05"
+  },
+  "io7zmi1v6jE": {
+    "channel": "artisanmakes",
+    "durationSeconds": 1150.107574,
+    "timestamps": ["15:20.290"],
+    "transcriptSha256": "de6f35f02c7d5a2c30bef7874c7408836d1b8a8d48d1441321eaad67ed98949a"
+  },
+  "ZEo7z1pC35Y": {
+    "channel": "billy-built",
+    "durationSeconds": 1182.151111,
+    "timestamps": ["00:23.050"],
+    "transcriptSha256": "7d96c9841ed8bd5bda65a9bc4fdc420e5a51976661e5fcab007b88fd6229a960"
+  },
+  "rAjDJnn-diA": {
+    "channel": "billy-built",
+    "durationSeconds": 1450.271927,
+    "timestamps": ["15:04.070"],
+    "transcriptSha256": "6417bf2d659deb946cd1e7228ebe275e7a0613fa4a95adbc67a904572b9c5a1d"
+  },
+  "CVgKxfFEVSY": {
+    "channel": "justcuzrobotics",
+    "durationSeconds": 122.090522,
+    "timestamps": ["00:50"]
+  },
+  "6Pot7iETIn8": {
+    "channel": "garageavenger",
+    "durationSeconds": 2299.356009,
+    "timestamps": ["37:59"]
+  },
+  "M54L30OjoZI": {
+    "channel": "garageavenger",
+    "durationSeconds": 1363.940136,
+    "timestamps": ["22:09"]
+  },
+  "fVToF62CuCA": {
+    "channel": "garageavenger",
+    "durationSeconds": 1690.319819,
+    "timestamps": ["00:54"]
+  },
+  "ExU4M4oZrh0": {
+    "channel": "arctosrobotics",
+    "durationSeconds": 338.17542,
+    "timestamps": ["05:00"]
+  },
+  "vQm3ozkqkGo": {
+    "channel": "arctosrobotics",
+    "durationSeconds": 294.011066,
+    "timestamps": ["04:35"]
+  },
+  "0e8YX_Mg6U4": {
+    "channel": "rewildingjude",
+    "durationSeconds": 1694.56907,
+    "timestamps": ["00:14"]
+  },
+  "CsND0PscrNg": {
+    "channel": "rewildingjude",
+    "durationSeconds": 1536.301859,
+    "timestamps": ["25:14"]
+  },
+  "KfUNAjM3G6U": {
+    "channel": "rewildingjude",
+    "durationSeconds": 1705.970068,
+    "timestamps": ["00:20"]
+  },
+  "1AP1kKv-ns8": {
+    "channel": "clough42",
+    "durationSeconds": 1901.667846,
+    "timestamps": ["24:41"]
+  },
+  "N2hF4Bx8YAk": {
+    "channel": "clough42",
+    "durationSeconds": 2162.636916,
+    "timestamps": ["20:44"]
+  }
+}

@@ -1,0 +1,25 @@
+---
+title: "An emergency mill spindle repair: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/artisanmakes/breakdown) · [Watch: Seized Milling Machine Spindle Emergency Repair](https://www.youtube.com/watch?v=V6R2bU3YVd0)
+
+Published Nov 21, 2026 · 88,508 views on Nov 27, 2026 · 1,072 seconds.
+
+Artisan Makes strips a stalled mill, replaces bearings and checks whether the machine can cut again.
+
+## Build and payoff
+
+- [02:42](https://www.youtube.com/watch?v=V6R2bU3YVd0&t=162s) The maker frees the spindle, then explains why the top of the mill needs to come apart to remove the spindle and quill.
+- [09:22](https://www.youtube.com/watch?v=V6R2bU3YVd0&t=562s) One bearing still feels rough enough to justify replacement even though the failure is not obvious on sight.
+- [10:54](https://www.youtube.com/watch?v=V6R2bU3YVd0&t=654s) The maker finds a kit with bearings of the required size and uses it to get the machine running again.
+- [16:27](https://www.youtube.com/watch?v=V6R2bU3YVd0&t=987s) The maker measures runout on the outside of the spindle, then checks noise and makes a test cut in steel. Preload adjustment remains open.
+
+## Patterns
+
+[Test and verdict](/patterns/test-and-verdict) · [16:27](https://www.youtube.com/watch?v=V6R2bU3YVd0&t=987s): Artisan Makes checks the rebuilt spindle with an indicator and a cut, while leaving preload adjustment for later.
+
+## What to borrow
+
+For an emergency fix, report what gets the machine back to work and what remains to be checked. The sound and the test cut answer different questions from the indicator.

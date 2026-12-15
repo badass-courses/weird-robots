@@ -1,0 +1,38 @@
+---
+title: "Class 2: First powered single eye (Will's 2017 α1.0)"
+---
+
+I can make the [cardboard eye](/projects/eyeball/hand-driven-eye) glance with my hand. Can I get a motor to repeat that glance closely enough to play with the pause?
+
+**[Start with just the two boards](/projects/eyeball/first-servo)**. Leave the motor supply unplugged. Finding the second board from the computer is enough for one sitting.
+
+## Three builds, several sittings
+
+- **2.1 [Repeat a glance](/projects/eyeball/first-servo).** Find the driver board, then center one bare motor shaft. Last, add the printed eye. Mark how far it turns quietly in each direction.
+- **2.2 [Put the movements together](/projects/eyeball/alpha-1-teardown).** Build [Will Cogley](/channels/willcogley)'s single eye. Check each movement by hand before connecting its motor. Try nine looks and three blinks. Find one thing worth changing.
+- **2.3 [Change one part](/projects/eyeball/fix-one-flaw).** Pick the measurement and the fix. Run the same test again. Keep the old part if it worked better. Once the rig moves freely, try the same look with two different pauses.
+
+## What stays on the bench
+
+The Pico runs MicroPython. The driver turns its requests into pulses for the motors. The separate motor supply does the heavy lifting. The switch cuts motor power while the computer stays connected.
+
+A motor only knows which way to turn its shaft. It can't see the plastic in the way. Start by [centering the bare shaft](/glossary/zeroing), then attach the arm and find the quiet range on the assembled rig. Repeat those checks when the fit changes.
+
+[Parts by build](/projects/eyeball/bench-kit) · [Pico files](https://weirdrobots.com/eyeball/eye-firmware.zip)
+
+## Reference pages
+
+Keep exact measurements and design history out of the build steps until you need them:
+
+- [Stage 1 CAD specs and SolidCraft reference](/projects/eyeball/cad-specs) — exact **Stage 1 v3** millimeter specs, the parametric `eyeball-demo.json` block, part weights, and MuJoCo export notes.
+- [Will Cogley's 2017–2025 EyeMech lineage](/projects/eyeball/will-cogley-lineage) — how `α1.0` evolved through dual eyes and snap-fits into `ε3.1`/`ε3.2`.
+
+## What breaks after Class 2
+
+Put a second `α1.0` next to the first one at human `63 mm` [interpupillary distance (IPD)](/glossary/ipd), though, and the servo bays collide and screws multiply. That packaging wall is where [Classes 3–5](/projects/eyeball/sketches-and-ideas) pick up.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/sketch-ipd-collision-dark.webp"><img src="/eyeball/sketch-ipd-collision-light.webp" alt="Top view of two 30 mm α1.0 eyes with their centers 63 mm apart. Crosshatching marks where the two rear servo bays overlap." width="1536" height="1024" loading="lazy"></picture><figcaption>Set the eyes 63 mm apart and trace the outline of each servo bay. The hatched area is the space both rigs need.</figcaption></figure>
+
+---
+
+[← Previous · 1.3 Blinking lid](/projects/eyeball/blinking-lid) · [Start Session 2.1: Your first powered servo →](/projects/eyeball/first-servo)

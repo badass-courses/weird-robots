@@ -1,0 +1,25 @@
+---
+title: "Capturing and storing a small amount of atmospheric carbon: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/hyperspacepirate/breakdown) · [Watch: Capturing and Mineralizing Atmospheric CO2 In My Garage](https://www.youtube.com/watch?v=7usi1Il5qCI)
+
+Published Nov 21, 2026 · 329,864 views on Nov 27, 2026 · 1,281 seconds.
+
+Hyperspace Pirate builds a bench-scale carbon capture experiment and tries to store the captured carbon in powdered rock.
+
+## Build and payoff
+
+- [00:15](https://www.youtube.com/watch?v=7usi1Il5qCI&t=15s) The opening separates the two jobs: capture carbon dioxide from air and try to store it in mineral form.
+- [13:42](https://www.youtube.com/watch?v=7usi1Il5qCI&t=822s) The maker reports reaching the handoff from capture to a collected gas sample.
+- [19:05](https://www.youtube.com/watch?v=7usi1Il5qCI&t=1145s) The maker compares the dry sample's starting and ending masses and reports a gain of 4.3 grams as the basis of the capture estimate.
+- [19:52](https://www.youtube.com/watch?v=7usi1Il5qCI&t=1192s) The closing names slow contact between gas and liquid as a shortcoming rather than treating the small run as proof of scale.
+
+## Patterns
+
+[Test and verdict](/patterns/test-and-verdict) · [19:05](https://www.youtube.com/watch?v=7usi1Il5qCI&t=1145s): Hyperspace Pirate compares dry masses to support a small reported capture result without demonstrating a scalable process.
+
+## What to borrow
+
+Give the before and after readings, then state the inference separately. A mass difference and a direct measurement of stored carbon are not the same thing.

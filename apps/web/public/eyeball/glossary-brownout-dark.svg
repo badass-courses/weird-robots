@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="880" height="320" role="img" aria-labelledby="gbrn-t gbrn-d">
+<title id="gbrn-t">GLOSSARY · SERVO BROWNOUT — RAIL SAG VS ISOLATED POWER</title>
+<desc id="gbrn-d">Two-panel electrical schematic and voltage waveform comparison: Panel A shows a shared USB 5 V rail sagging below the ~3.0-4.3 V MCU brownout threshold during a 2-4 A 4-servo blink burst, causing an MCU reset; Panel B shows an isolated 5.0 V &gt;= 4 A servo supply with a 1000 uF bulk capacitor holding ripple under 0.2 V while MCU 3.3 V logic stays flat over common GND.</desc>
+<style>svg{color-scheme:dark;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#1e1e2e;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#1e1e2e;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#cdd6f4;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#cdd6f4;}text:not([fill]){fill:#cdd6f4;}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="gbrn-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="gbrn-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="gbrn-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="gbrn-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="0.75" fill="#000"/></pattern>
+<pattern id="gbrn-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16,0 H0 V16" fill="none" stroke="#000" stroke-width="0.35"/></pattern>
+<marker id="gbrn-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="gbrn-open-arrow" viewBox="0 0 8 7" refX="7.0" refY="3.5" markerWidth="7.5" markerHeight="6.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M1,1 L7,3.5 L1,6" fill="none" stroke="#000" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/></marker>
+<marker id="gbrn-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="gbrn-slash" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto"><path d="M1.5,8.5 L8.5,1.5" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect width="880" height="320" fill="#fff"/>
+<rect x="8.0" y="8.0" width="864.0" height="304.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<rect x="16.0" y="16.0" width="848.0" height="288.0" fill="none" stroke="#000" stroke-width="2.1"/>
+<line x1="220.0" y1="8.0" x2="220.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="220.0" y1="304.0" x2="220.0" y2="312.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="8.0" x2="440.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="304.0" x2="440.0" y2="312.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="8.0" x2="660.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="304.0" x2="660.0" y2="312.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="112.0" x2="16.0" y2="112.0" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="112.0" x2="872.0" y2="112.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="217.6" x2="16.0" y2="217.6" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="217.6" x2="872.0" y2="217.6" stroke="#000" stroke-width="0.6"/>
+<line x1="16.0" y1="50.0" x2="864.0" y2="50.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="23.5" width="54.0" height="19.0" fill="#000"/><text x="53.0" y="37.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">GLOS 06</text>
+<text x="90.0" y="36.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#000" text-anchor="start">GLOSSARY · SERVO BROWNOUT — RAIL SAG VS ISOLATED POWER</text>
+<text x="854.0" y="36.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="end">WAVEFORM + SCHEMATIC · NOT TO SCALE</text>
+<line x1="16.0" y1="268.0" x2="864.0" y2="268.0" stroke="#000" stroke-width="1.25"/>
+<text x="440.0" y="285.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">4 × MG90S BLINK BURST = 2–4 A · KEEP SERVO V+ OFF USB · PLACE 1000 µF CAP AT PCA9685 V+</text>
+<line x1="440.0" y1="50.0" x2="440.0" y2="268.0" stroke="#000" stroke-width="1.25"/>
+<rect x="28.0" y="56.0" width="22.0" height="18.0" fill="#000"/><text x="39.0" y="69.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="58.0" y="68.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">SHARED USB 5 V (RESETS MCU)</text>
+<rect x="34.0" y="82.0" width="74.0" height="26.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="71.0" y="98.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">USB 5 V</text>
+<line x1="108.0" y1="96.0" x2="314.0" y2="96.0" stroke="#000" stroke-width="2.6"/>
+<circle cx="204.0" cy="96.0" r="3.0" fill="#000" stroke="none" stroke-width="0"/>
+<line x1="204.0" y1="96.0" x2="204.0" y2="108.0" stroke="#000" stroke-width="1.25"/>
+<rect x="166.0" y="108.0" width="76.0" height="20.0" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<text x="204.0" y="121.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">MCU 3.3 V</text>
+<rect x="314.0" y="82.0" width="108.0" height="26.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="368.0" y="98.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">4× SERVOS</text>
+<text x="262.0" y="90.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">2–4 A SPIKE</text>
+<line x1="70.0" y1="236.0" x2="70.0" y2="138.0" stroke="#000" stroke-width="1.25" marker-end="url(#gbrn-open-arrow)"/>
+<line x1="70.0" y1="236.0" x2="424.0" y2="236.0" stroke="#000" stroke-width="1.25" marker-end="url(#gbrn-open-arrow)"/>
+<line x1="66.0" y1="154.0" x2="70.0" y2="154.0" stroke="#000" stroke-width="0.85"/>
+<text x="64.0" y="157.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">5.0 V</text>
+<line x1="66.0" y1="185.2" x2="70.0" y2="185.2" stroke="#000" stroke-width="0.85"/>
+<text x="64.0" y="188.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="end">3.8 V</text>
+<line x1="66.0" y1="219.0" x2="70.0" y2="219.0" stroke="#000" stroke-width="0.85"/>
+<text x="64.0" y="222.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="end">2.5 V</text>
+<line x1="70.0" y1="185.2" x2="414.0" y2="185.2" stroke="#000" stroke-width="1.25" stroke-dasharray="6 4"/>
+<text x="269.5" y="179.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">BROWNOUT (~3.0–4.3 V)</text>
+<path d="M145.8,185.2 L152.6,215.1 L173.2,217.7 L207.6,208.6 L235.1,185.2 Z" fill="url(#gbrn-hatch45)" stroke="none" stroke-width="0.85"/>
+<path d="M70.0,154.0 L138.8,154.0 L152.6,215.1 L173.2,217.7 L207.6,208.6 L235.1,185.2 L262.6,154.0 L414.0,154.0" fill="none" stroke="#000" stroke-width="2.6"/>
+<rect x="262.0" y="202.0" width="162.0" height="23.0" fill="#fff"/>
+<rect x="262.0" y="202.0" width="26.0" height="23.0" fill="url(#gbrn-hatch45)"/>
+<line x1="288.0" y1="202.0" x2="288.0" y2="225.0" stroke="#000" stroke-width="1.25"/>
+<rect x="270.0" y="208.5" width="10.0" height="10.0" fill="#fff"/>
+<line x1="271.8" y1="210.3" x2="278.2" y2="216.7" stroke="#000" stroke-width="1.75"/>
+<line x1="271.8" y1="216.7" x2="278.2" y2="210.3" stroke="#000" stroke-width="1.75"/>
+<rect x="262.0" y="202.0" width="162.0" height="23.0" fill="none" stroke="#000" stroke-width="1.75"/>
+<text x="356.0" y="216.7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">MCU RESET · FAULT</text>
+<text x="180.1" y="255.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">BLINK BURST SAGS SHARED RAIL</text>
+<text x="414.0" y="255.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">TIME (ms)</text>
+<rect x="452.0" y="56.0" width="22.0" height="18.0" fill="#000"/><text x="463.0" y="69.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="482.0" y="68.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">ISOLATED 5.0 V ≥ 4 A + 1000 µF CAP</text>
+<rect x="456.0" y="82.0" width="52.0" height="24.0" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<text x="482.0" y="97.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">USB</text>
+<line x1="508.0" y1="94.0" x2="524.0" y2="94.0" stroke="#000" stroke-width="1.25"/>
+<rect x="524.0" y="82.0" width="54.0" height="24.0" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<text x="551.0" y="97.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">MCU</text>
+<rect x="600.0" y="82.0" width="78.0" height="24.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="639.0" y="97.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">5V ≥ 4A</text>
+<line x1="678.0" y1="94.0" x2="786.0" y2="94.0" stroke="#000" stroke-width="2.6"/>
+<rect x="786.0" y="82.0" width="68.0" height="24.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="820.0" y="97.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">PCA9685</text>
+<line x1="551.0" y1="106.0" x2="551.0" y2="122.0" stroke="#000" stroke-width="0.85" stroke-dasharray="4 3"/>
+<line x1="551.0" y1="122.0" x2="820.0" y2="122.0" stroke="#000" stroke-width="1.25" stroke-dasharray="4 3"/>
+<line x1="820.0" y1="106.0" x2="820.0" y2="122.0" stroke="#000" stroke-width="0.85" stroke-dasharray="4 3"/>
+<circle cx="551.0" cy="122.0" r="2.5" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="820.0" cy="122.0" r="2.5" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="716.0" cy="94.0" r="2.6" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="716.0" cy="122.0" r="2.6" fill="#000" stroke="none" stroke-width="0"/>
+<line x1="716.0" y1="94.0" x2="716.0" y2="104.0" stroke="#000" stroke-width="1.75"/>
+<line x1="708.0" y1="104.0" x2="724.0" y2="104.0" stroke="#000" stroke-width="2.6"/>
+<path d="M708.0,113.0 Q716.0,108.0 724.0,113.0" fill="none" stroke="#000" stroke-width="1.75"/>
+<line x1="716.0" y1="111.0" x2="716.0" y2="122.0" stroke="#000" stroke-width="1.75"/>
+<text x="704.0" y="103.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">+</text>
+<text x="728.0" y="112.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">1000µF</text>
+<text x="644.0" y="134.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">COMMON GND ONLY</text>
+<line x1="494.0" y1="236.0" x2="494.0" y2="138.0" stroke="#000" stroke-width="1.25" marker-end="url(#gbrn-open-arrow)"/>
+<line x1="494.0" y1="236.0" x2="848.0" y2="236.0" stroke="#000" stroke-width="1.25" marker-end="url(#gbrn-open-arrow)"/>
+<line x1="490.0" y1="154.0" x2="494.0" y2="154.0" stroke="#000" stroke-width="0.85"/>
+<text x="488.0" y="157.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">5.0 V</text>
+<line x1="490.0" y1="185.2" x2="494.0" y2="185.2" stroke="#000" stroke-width="0.85"/>
+<text x="488.0" y="188.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="end">3.8 V</text>
+<line x1="490.0" y1="198.2" x2="494.0" y2="198.2" stroke="#000" stroke-width="0.85"/>
+<text x="488.0" y="201.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">3.3 V</text>
+<line x1="494.0" y1="185.2" x2="838.0" y2="185.2" stroke="#000" stroke-width="0.6" stroke-dasharray="6 4"/>
+<path d="M494.0,154.0 L562.8,154.0 L580.0,158.7 L614.4,157.6 L652.2,154.0 L838.0,154.0" fill="none" stroke="#000" stroke-width="2.6"/>
+<text x="604.1" y="172.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">&lt; 0.2 V RIPPLE (4 A BURST)</text>
+<text x="755.4" y="147.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">SERVO 5.0 V</text>
+<line x1="494.0" y1="198.2" x2="838.0" y2="198.2" stroke="#000" stroke-width="1.75"/>
+<text x="686.6" y="214.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">MCU 3.3 V LOGIC · ROCK FLAT</text>
+<text x="604.1" y="255.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">BULK CAP ABSORBS TRANSIENT</text>
+<text x="838.0" y="255.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">TIME (ms)</text>
+</svg>

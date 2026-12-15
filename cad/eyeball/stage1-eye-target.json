@@ -1,0 +1,166 @@
+{
+  "commands": [
+    {
+      "command": "parameters.change",
+      "params": { "name": "eye_od", "expression": "30 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "iris_d", "expression": "14 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "iris_depth", "expression": "2.2 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "flat_cut_z", "expression": "-9.0 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "horn_span", "expression": "18.0 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "horn_wid", "expression": "6.2 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "horn_depth", "expression": "2.6 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "driver_bore_d", "expression": "5.6 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "shaft_screw_d", "expression": "2.6 mm" }
+    },
+    {
+      "command": "parameters.change",
+      "params": { "name": "m2_pilot_d", "expression": "1.8 mm" }
+    },
+
+    {
+      "command": "solid.sphere",
+      "params": {
+        "center": [0, 0, 0],
+        "diameter": "eye_od",
+        "body_name": "Stage1_Eyeball_Target"
+      }
+    },
+
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, 0, "flat_cut_z - 15 mm"],
+        "length": 40,
+        "width": 40,
+        "height": 30,
+        "operation": "cut",
+        "targets": ["Stage1_Eyeball_Target"]
+      }
+    },
+
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0, 0, "flat_cut_z + horn_depth + 4.5 mm"],
+        "axis": "Z",
+        "diameter": 20.0,
+        "height": 7.0,
+        "operation": "cut",
+        "targets": ["Stage1_Eyeball_Target"]
+      }
+    },
+    {
+      "command": "solid.cone",
+      "params": {
+        "base": [0, 0, "flat_cut_z + horn_depth + 11.4 mm"],
+        "axis": "Z",
+        "diameter": 20.0,
+        "top_diameter": "driver_bore_d",
+        "height": 7.3,
+        "operation": "cut",
+        "targets": ["Stage1_Eyeball_Target"]
+      }
+    },
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0, 0, "flat_cut_z + horn_depth + 4.0 mm"],
+        "axis": "Z",
+        "diameter": "driver_bore_d",
+        "height": 20.0,
+        "operation": "cut",
+        "targets": ["Stage1_Eyeball_Target"]
+      }
+    },
+
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0, "eye_od / 2 - iris_depth", 0],
+        "axis": "Y",
+        "diameter": "iris_d",
+        "height": 6,
+        "operation": "cut",
+        "targets": ["Stage1_Eyeball_Target"]
+      }
+    },
+
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0, 0, "flat_cut_z - 0.5 mm"],
+        "axis": "Z",
+        "diameter": 7.8,
+        "height": "horn_depth + 0.5 mm",
+        "operation": "cut",
+        "targets": ["Stage1_Eyeball_Target"]
+      }
+    },
+    {
+      "command": "solid.box",
+      "params": {
+        "center": [0, 0, "flat_cut_z + horn_depth / 2 - 0.2 mm"],
+        "length": "horn_span",
+        "width": "horn_wid",
+        "height": "horn_depth + 0.4 mm",
+        "operation": "cut",
+        "targets": ["Stage1_Eyeball_Target"]
+      }
+    },
+
+    {
+      "command": "solid.cylinder",
+      "params": {
+        "base": [0, 0, "flat_cut_z + horn_depth - 0.5 mm"],
+        "axis": "Z",
+        "diameter": "shaft_screw_d",
+        "height": 6.0,
+        "operation": "cut",
+        "targets": ["Stage1_Eyeball_Target"]
+      }
+    },
+
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [-6.5, 0, "flat_cut_z + horn_depth"],
+        "diameter": "m2_pilot_d",
+        "depth": "3.5 mm",
+        "targets": ["Stage1_Eyeball_Target"]
+      }
+    },
+    {
+      "command": "solid.hole",
+      "params": {
+        "position": [6.5, 0, "flat_cut_z + horn_depth"],
+        "diameter": "m2_pilot_d",
+        "depth": "3.5 mm",
+        "targets": ["Stage1_Eyeball_Target"]
+      }
+    }
+  ]
+}

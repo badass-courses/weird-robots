@@ -1,0 +1,134 @@
+---
+title: "Will Cogley's 2017–2025 EyeMech lineage"
+---
+
+Part of [Animatronic eyeball](/projects/eyeball) · Builds: [Class 1: Cardboard](/projects/eyeball/class-1-cardboard) · [Class 2: Will's 2017 α1.0](/projects/eyeball/class-2-alpha-1) · [Sketches and ideas](/projects/eyeball/sketches-and-ideas) · Creator profile: [Will Cogley](/channels/willcogley)
+
+[Will Cogley](/channels/willcogley) spent eight years iterating on the exact same engineering problem: packing realistic, expressive human eyes into a compact, buildable mechanism. Reading his 2017–2025 `EyeMech` line as one continuous log shows why every constraint in this course exists — and sets **EyeMech ε3.1 / ε3.2** as our final boss.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/sketch-eyemech-lineage-dark.webp"><img src="/eyeball/sketch-eyemech-lineage-light.webp" alt="Will Cogley’s 2017 α1.0 has one eye and a wide plate with 14 M2 screws. The 2025 ε3.1 fits two eyes 63 mm apart with stacked pushrods and snap-fit pivots." width="1536" height="1024" loading="lazy"></picture><figcaption>Follow the rods back from each eye. Eight years in, the mechanism fits behind a pair of eyes and snaps together without screws.</figcaption></figure>
+
+## The final boss: EyeMech ε3.1 / ε3.2
+
+<video-player provider="youtube" video-id="bAvuMn8QTo4" title="The Most Realistic Animatronic Eyes I've Ever Built (EyeMech ε3.1 / ε3.2)"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=bAvuMn8QTo4) · Will Cogley — print-in-place captive cone pivots, compact dual-eye packaging, RP2040 `β1.2` control, clay-scanned handheld puppeteer controller, and realistic eyes.
+
+## Chronological engineering log (2017–2025)
+
+Each generation removes one bottleneck exposed by the generation before it:
+
+| Era | Revision | What changed | Problem it solved (or exposed) |
+| --- | --- | --- | --- |
+| 2017 | **EyeMech α1.0** | 4-servo single eye on bent-wire [pushrods](/glossary/pushrod) + 62-line `EyeMech.ino` with 2-line `map()` [eyelid-pitch coupling](/glossary/eyelid-pitch-coupling) | Proved a cheap desktop eye with coupled eyelids works; exposed loose wire play, U-joint assembly fiddle, and flat iris look ([Session 2.2 build](/projects/eyeball/alpha-1-teardown)) |
+| 2019 | **Universal Eye Casting Kit** | 3D-printed eyeball cores, hand-painted recessed irises, scleral veining, silicone molds, and clear resin corneas | Solved the flat ping-pong-ball problem by creating real refraction, parallax, and a wet catchlight |
+| 2019 | **EyeMech γ1.0** | First compact dual-eye rig packing two coupled eyes together | Solved stereo [IPD](/glossary/ipd) packaging so two eyes move in sync instead of colliding |
+| 2019 | **EyeMech δ1.0 + Simple Controller** | Cleaner dual-eye rear-pushrod geometry paired with an Arduino + PCA9685 joystick/blink box | Became the classic maker baseline (`Ftt9e8xnKE4`) that thousands of builders reproduced |
+| 2019 | **EyeMech δ1.0-M** | Machined-metal experimental rebuild of the dual-eye linkage | Honest failure worth studying: CNC metal added cost, friction, and weight without beating well-toleranced printed linkages for micro-servo loads |
+| 2024 | **EyeMech ε2.0** | Zero-fastener snap-fit FDM mechanism (`uzPisRAmo2s`) | Eliminated M2 screw tedium by engineering compliant snap-fits and tight print-in-place tolerances |
+| 2025 | **EyeMech ε3.1 / ε3.2** | Print-in-place captive cone pivots, RP2040 (`β1.2`) board / Raspberry Pi Pico support, clay-scanned handheld puppeteer controller (`bAvuMn8QTo4`) | Our Class 5 final boss: fast to print, clean to assemble, responsive to puppet, and visually convincing up close |
+| 2025+ | **What comes next (ε3.4, vision & noise)** | Onboard compact vision (Grove Vision AI / small flexible-cable eye camera) and quieter servo and motor-shaft testing | Moves gaze tracking off a laptop and tackles micro-servo noise. See our breakdowns of [This Robot Watches You](/channels/willcogley/breakdown/nam-GKPh5O4) and [I'm tired of noisy servos.](/channels/willcogley/breakdown/G8TKJH7o5Fs) |
+
+## Open-source vs. commercial boundaries
+
+We link and build strictly from Will Cogley's public, open-licensed releases and credit his paid work plainly without mirroring it:
+
+- **Public and open-source (used in these workshops):**
+  - [`will-cogley/EyeMech_Epsilon` on GitHub](https://github.com/will-cogley/EyeMech_Epsilon) — licensed **CC BY-NC-SA 4.0** (non-commercial, share-alike with attribution).
+  - Canonical 2017 single-eye STLs and `EyeMech.ino` on [Instructables](https://www.instructables.com/3D-Printed-Animatronic-Eye-Mechanism-on-the-Cheap/).
+  - Public YouTube build logs, assembly walkthroughs, and public Notion documentation.
+- **Commercial / supporter-only (credit only, never mirrored here):**
+  - Supporter CAD drops and early releases on [Will Cogley's Patreon](https://www.patreon.com/willcogley).
+  - Commercial pre-made WJP eyeballs, hardware kits, and custom RP2040 PCBAs at [NMRobotics](https://nmrobots.com/).
+
+## Watch list
+
+### Mechanism architecture and tolerances
+
+<video-player provider="youtube" video-id="Ftt9e8xnKE4" title="How to Build a Simple 3D Printed Arduino Animatronic Eye Mechanism"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=Ftt9e8xnKE4) · Will Cogley — classic compact rear-pushrod dual-eye mechanism (`δ1.0`) with Arduino, PCA9685, and micro servos.
+
+<video-player provider="youtube" video-id="uzPisRAmo2s" title="Designing a 3D Printed Animatronic Eye Mechanism With ZERO Fasteners"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=uzPisRAmo2s) · Will Cogley — design-iteration breakdown of snap-fit clearances (`ε2.0`) and eliminating M2 fastener tedium.
+
+<video-player provider="youtube" video-id="3a2vmJmOzxY" title="How to Build a Realistic Animatronic Eye – 3D Printed, 4 Servo Design"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=3a2vmJmOzxY) · Paul’s Bots — single-eye 4-servo architecture matching our single-eye build stages directly.
+
+- Assembly and Pico firmware companions: [NMRobotics — EyeMech ε3.2 Assembly Guide](https://www.youtube.com/watch?v=Zd2bmkWOz4w) and [Kevin McAleer — You have to build this eyemech](https://www.youtube.com/watch?v=XpKnyTx_1mQ) (Raspberry Pi Pico setup).
+
+### Optical depth, iris painting, and resin corneas
+
+<video-player provider="youtube" video-id="RqZRKUbA_p0" title="How to Make Realistic Eyes Using 3D Printing for Animatronic Eye Mechanisms"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=RqZRKUbA_p0) · Will Cogley — recessed iris painting, scleral veining, silicone molding, and clear resin cornea casting.
+
+- Alternative finish pass: [Leshen Ben Workshop — How I made realistic eyes for animatronic](https://www.youtube.com/watch?v=Xv9EB4UKaGQ).
+
+### Vision gaze tracking and quiet hardware
+
+<video-player provider="youtube" video-id="Z2EtGsqiuIQ" title="Build a Gesture-Controlled Animatronic Eye with Arduino, Python & MediaPipe"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=Z2EtGsqiuIQ) · DIY TechRush — Python + MediaPipe/OpenCV target coordinates streamed over serial to physical eye servos.
+
+- Internal Weird Robots breakdowns on Will Cogley's recent eye/vision experiments: [Moving face tracking off the laptop](/channels/willcogley/breakdown/nam-GKPh5O4) (`nam-GKPh5O4`) and [Comparing servos for animatronics](/channels/willcogley/breakdown/G8TKJH7o5Fs) (`G8TKJH7o5Fs`).
+
+### Maker craft and mechanism primers
+
+Two Will Cogley primers worth watching before modeling your own linkages in [Session 2.3](/projects/eyeball/fix-one-flaw):
+
+- [How to Get Started with Animatronics](https://www.youtube.com/watch?v=8VzQshnrvN0) · Will Cogley — plain-spoken starter path into linkages, micro servos, and test rigs.
+- [4 Keys to Make Your 3D Printed Mechanisms Work First Time](https://www.youtube.com/watch?v=d1T_bfpBC5o) · Will Cogley — practical FDM clearance, print-orientation, and test-coupon rules.
+
+## Sources
+
+1. [The Most Realistic Animatronic Eyes I've Ever Built](https://www.youtube.com/watch?v=bAvuMn8QTo4)
+   Will Cogley on YouTube. EyeMech ε3.1 / ε3.2 print-in-place mechanism, RP2040 controller, and realistic eyes. Verified 2026-11-28.
+
+2. [3D Printed Animatronic Eye Mechanism on the Cheap (Video)](https://www.youtube.com/watch?v=I7IxOmThaxw)
+   Will Cogley on YouTube (2017-04-19). Original single-eye 4-servo `α1.0` build. Verified 2026-11-28.
+
+3. [EyeMech α1.0 8-Day Postmortem](https://www.youtube.com/watch?v=VdHVS0dpmdQ)
+   Will Cogley on YouTube (2017-04-27). Follow-up breakdown of early `α1.0` issues and fixes. Verified 2026-11-28.
+
+4. [3D Printed Animatronic Eye Mechanism on the Cheap (Instructables)](https://www.instructables.com/3D-Printed-Animatronic-Eye-Mechanism-on-the-Cheap/)
+   Will Cogley on Instructables. Canonical 2017 `α1.0` 4-STL set and 62-line `EyeMech.ino` with 2-line `map()` eyelid-pitch coupling. Verified 2026-11-28.
+
+5. [will-cogley/EyeMech_Epsilon](https://github.com/will-cogley/EyeMech_Epsilon)
+   Will Cogley on GitHub. Open-source `EyeMech` Epsilon repository under CC BY-NC-SA 4.0. Verified 2026-11-28.
+
+6. [How to Build a Simple 3D Printed Arduino Animatronic Eye Mechanism](https://www.youtube.com/watch?v=Ftt9e8xnKE4)
+   Will Cogley on YouTube. Rear-pushrod animatronic eye mechanism (`δ1.0`) and PCA9685 wiring. Verified 2026-11-27.
+
+7. [Designing a 3D Printed Animatronic Eye Mechanism With ZERO Fasteners](https://www.youtube.com/watch?v=uzPisRAmo2s)
+   Will Cogley on YouTube. Snap-fit/print-in-place mechanism iteration (`ε2.0`) and tolerance lessons. Verified 2026-11-27.
+
+8. [How to Build a Realistic Animatronic Eye – 3D Printed, 4 Servo Design](https://www.youtube.com/watch?v=3a2vmJmOzxY)
+   Paul’s Bots on YouTube. Single-eye 4-servo layout and linkage design. Verified 2026-11-27.
+
+9. [How to Make Realistic Eyes Using 3D Printing for Animatronic Eye Mechanisms](https://www.youtube.com/watch?v=RqZRKUbA_p0)
+   Will Cogley on YouTube. 3D-printed cores, iris painting, veining, and clear resin cornea casting. Verified 2026-11-27.
+
+10. [EyeMech ε3.2 Assembly Guide](https://www.youtube.com/watch?v=Zd2bmkWOz4w)
+    NMRobotics on YouTube. Assembly walkthrough for the `ε3.2` eye mechanism. Verified 2026-11-27.
+
+11. [How I made realistic eyes for animatronic](https://www.youtube.com/watch?v=Xv9EB4UKaGQ)
+    Leshen Ben Workshop on YouTube. Silicone mold and clear resin eye fabrication. Verified 2026-11-27.
+
+12. [You have to build this eyemech](https://www.youtube.com/watch?v=XpKnyTx_1mQ)
+    Kevin McAleer on YouTube. EyeMech build and Raspberry Pi Pico setup. Verified 2026-11-27.
+
+13. [Build a Gesture-Controlled Animatronic Eye with Arduino, Python & MediaPipe](https://www.youtube.com/watch?v=Z2EtGsqiuIQ)
+    DIY TechRush on YouTube. Closed-loop Python vision tracking driving physical eye servos. Verified 2026-11-27.
+
+14. [How to Get Started with Animatronics](https://www.youtube.com/watch?v=8VzQshnrvN0)
+    Will Cogley on YouTube. Starter guide to animatronic linkages and test benches. Verified 2026-11-28.
+
+15. [4 Keys to Make Your 3D Printed Mechanisms Work First Time](https://www.youtube.com/watch?v=d1T_bfpBC5o)
+    Will Cogley on YouTube. Practical FDM mechanism clearance and design rules. Verified 2026-11-28.
+
+---
+
+[← Animatronic eyeball](/projects/eyeball) · [Class 2: First powered single eye](/projects/eyeball/class-2-alpha-1) · [Sketches and ideas](/projects/eyeball/sketches-and-ideas)

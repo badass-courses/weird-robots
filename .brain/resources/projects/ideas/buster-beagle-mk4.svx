@@ -1,0 +1,33 @@
+---
+title: "Buster Beagle 3D MK4"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "DIY pneumatic automated desktop injection molder with 304 stainless heated barrel, PID temperature control, and Arduino cycle sequencing."
+---
+
+Status: <span class="project-badge">Tier 3 · Shop machine</span> · Shortlisted · 304 stainless barrel + aluminum extrusion + pneumatics · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/buster-beagle-mk4-dark.svg" width="880" height="360"><img src="/ideas/blueprints/buster-beagle-mk4.svg" alt="Two-panel schematic of Buster Beagle 3D MK4: Panel A vertical cross-section showing pneumatic cylinder, 304 stainless heated barrel, brass plunger, and clamped two-part mold; Panel B automated Arduino cycle." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Buster Beagle 3D MK4: Panel A vertical cross-section showing pneumatic cylinder, 304 stainless heated barrel, brass plunger, and clamped two-part mold; Panel B automated Arduino cycle.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/buster-beagle.jpg" alt="Buster Beagle 3D MK4 fully automatic desktop injection molding machine" width="960" height="540" loading="lazy"><figcaption>Buster Beagle 3D MK4 automated injection molder (frame: Buster Beagle 3D)</figcaption></figure>
+
+<video-player provider="youtube" video-id="S4sWyfVj5go" title="Buster Beagle 3D MK4 Injection Molding Machine | Full Automatic"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=S4sWyfVj5go) · Buster Beagle 3D MK4 full automatic demo (17:38)
+
+A DIY benchtop **pneumatic automated injection molding machine** that upgrades manual lever molders with an Arduino-controlled injection/clamp cycle, custom PCB, stainless heated chamber, and pneumatic vise so a small shop can run repeatable thermoplastic parts unattended.
+
+- **Sources:** [BusterBeagle3D/MK4_Automation](https://github.com/BusterBeagle3D/MK4_Automation) (CC0-1.0, pushed Jun 29, 2026, includes `MK4-PCB-Board` files) and [busterbeagle3d.com](https://www.busterbeagle3d.com/).
+- **Specs & stack:** **304 stainless steel** heated chamber (**3 cu. in.** standard, expandable to **5 cu. in.**) with removable threaded nozzle and brass plunger, band heaters up to **300 °C**, pneumatic cylinders (SC63 ~600–700 lbf or SC100 up to ~1,500 lbf), SSR + PID temperature control, and Arduino cycle sequencing.
+- **Why it stands out:** Bridges the gap between slow 3D printing and real manufacturing — mill an aluminum two-part mold on [Milo v1.5](/projects/ideas/milo-v15) (or print high-temp resin prototype molds), shoot dozens of identical PP/HDPE/ABS parts per hour, and learn draft angles, venting, gating, and cycle automation.
+- **Tradeoffs:** Needs a shop air compressor, careful thermal/pressure safety guarding, and mold design discipline — plus BOM/STLs live across GitHub, Google Drive, and the storefront rather than one self-contained repo.
+
+## Degrees of freedom and bench progression
+
+Injection molding replaces slow layer-by-layer printing with high-pressure melt flow inside a rigid two-part cavity — governed by draft angles, runner/gate sizing, air venting, and clamping force (`600–1,500 lbf`). Before shooting hot thermoplastic, cast a room-temperature silicone part in a 3D-printed two-part mold (see [Soft Robotics Toolkit](/projects/ideas/soft-robotics-toolkit)) to internalize parting lines, alignment pins, and trapped-air vents safely.
+
+## Graph connections
+
+- **Shop & molding siblings:** Pair aluminum molds milled on [Millennium Machines Milo v1.5](/projects/ideas/milo-v15) with pneumatic control concepts from [Programmable Air](/projects/ideas/programmable-air) and [Materials and manufacturing trade-offs](/projects/eyeball/materials-and-manufacturing).
+- **Skill tree:** Anchors `injection-molding` on [Skill tree](/skills).

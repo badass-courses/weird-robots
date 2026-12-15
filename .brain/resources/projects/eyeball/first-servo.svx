@@ -1,0 +1,301 @@
+---
+title: "2.1 Your first powered servo"
+preview:
+  kind: "Weird Robots"
+  detail: "From a bare shaft to one powered glance."
+  art: "/art/servo.webp"
+---
+
+- **Yield:** An eye that glances left and right and comes back to center, driven by one small motor.
+
+I want to play the same glance twice. A servo is a motor I can ask to turn to a position. The little arm on its shaft is called a horn.
+
+**Three sittings.** Start with the boards. Leave the printer for the third sitting.
+
+1. [Find the driver board](#boards) with USB power alone.
+2. [Center a bare shaft](#shaft) on its own supply.
+3. [Mount the eye and try a glance](#glance) with the limits you set.
+
+Coming back? Begin with the switch OFF and both supplies unplugged. Check all connections before reconnecting.
+
+## Sketch it out
+
+Jot two quick answers on scrap paper before you wire anything:
+
+1. If I put the arm on at a random angle, what could it hit on the way to center?
+2. What could happen to the computer board if four motors suddenly pulled power from its USB cable? Guess only. Never try it.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/sketch-first-servo-dark.webp"><img src="/eyeball/sketch-first-servo-light.webp" alt="An MG90S horn sits off its shaft beside a 1500 µs center mark. A second sketch marked DO NOT WIRE THIS shows four servos sharing the Pico’s USB power." width="1536" height="1024" loading="lazy"></picture><figcaption>Guess what an off-center horn will do on the first command. Then imagine all four motors drawing 2–4 A together during a blink. What happens to the Pico? Keep that second test on paper.</figcaption></figure>
+
+## Set up your bench
+
+Lay out only what the next sitting needs. Check the [bench kit](/projects/eyeball/bench-kit) before buying.
+
+- **Sitting 1 · boards:** `1×` Raspberry Pi Pico (`RP2040` or `Pico 2`) with header pins soldered on (the `H` and `WH` versions come that way); `1×` Adafruit 815 `PCA9685` servo driver [breakout](/glossary/breakout) with its header pins and screw terminal soldered on; a breadboard and four jumper wires; a micro-USB **data** cable (a charge-only cable never shows the board); a computer with Python, or Thonny.
+- **Sitting 2 adds · motor power:** `1×` `MG90S` metal-gear micro servo (a matched 4-pack, about $12–$20, covers Session `2.2`); a regulated `5.0 V` supply rated `≥ 4 A` with a screw-terminal adapter; an inline `5 A` fuse holder and fuse; an on/off rocker switch (your kill switch, `SPST`); a `1000 µF 16 V` electrolytic capacitor; red and black `20–22 AWG` wire; a multimeter; a small flat screwdriver; masking tape.
+- **Sitting 3 adds · stand and eye:** printed `stage1-servo-mount.3mf` and `stage1-eye-target.3mf` (PLA or PETG, flat side down, no supports); `2×` `M2×6 mm` screws and a driver that fits them (`1.5 mm` hex for socket heads); the horn bag that came with the servo; a protractor. Optional: a phone that films slow motion. Exact sizes are in [Stage 1 CAD specs](/projects/eyeball/cad-specs).
+
+## Build it on the bench
+
+<h3 id="boards">Sitting 1 · Meet the boards (no motor power)</h3>
+
+**Goal:** the computer finds the driver board at address `64` (written `0x40` in hex). The 5 V motor supply stays unplugged and off the mat for this whole sitting.
+
+If you use Thonny, select MicroPython for the Pico. Use either Thonny or the terminal at a time. Close the other before connecting.
+
+1. **Put MicroPython on the Pico.** Hold the white `BOOTSEL` button. Keep holding while you plug the USB cable into your computer. Let go when a drive appears (`RPI-RP2`, or `RP2350` on a Pico 2).
+2. **Drag the matching `.uf2` file onto that drive:** [Pico](https://micropython.org/download/RPI_PICO/) · [Pico W](https://micropython.org/download/RPI_PICO_W/) · [Pico 2](https://micropython.org/download/RPI_PICO2/). The drive vanishes as the board restarts. That means it worked. No drive at all? Swap the cable first.
+3. **Unplug USB.** Always wire with the board unpowered.
+4. **Run four wires from the Pico to the driver's 6-pin logic header:**
+
+| Pico pin | Driver logic pin |
+| --- | --- |
+| `3V3(OUT)` · pin 36 | `VCC` |
+| `GND` · pin 38 | `GND` |
+| `GP4` · pin 6 | `SDA` |
+| `GP5` · pin 7 | `SCL` |
+
+> [!WARNING] Leave two logic pins empty
+> Find the logic header pin marked `V+`. From sitting 2 on it carries motor power, so one slipped jumper there can kill the Pico. Leave `V+` and `OE` empty. The board already holds `OE` low for you.
+
+5. **Check before you plug in.** Count four wires. Confirm nothing touches `V+` or `OE`. Then plug the USB cable back in.
+6. **Choose how to copy files.** In Thonny, skip the install and use Save As after unzipping. For a terminal, install the copy tool on your computer. If `pip` refuses with "externally managed", run `pipx install mpremote` instead.
+
+```bash
+pip install mpremote
+```
+
+7. **Get the code.** Download and unzip [eye-firmware.zip](https://weirdrobots.com/eyeball/eye-firmware.zip). Open a terminal in the unzipped folder. Copy each file to the Pico, one command at a time:
+
+```bash
+mpremote cp pca9685.py :
+```
+
+```bash
+mpremote cp eyeball_zero.py :
+```
+
+```bash
+mpremote cp eye_saccades.py :
+```
+
+8. **List the Pico's files.** Expect to see all three names. In Thonny, open each file and use **Save as → Raspberry Pi Pico** instead of the copy commands.
+
+```bash
+mpremote ls
+```
+
+9. **Open the Pico's prompt** (the REPL). You should see `>>>`. Thonny users can type into Thonny's Shell instead.
+
+```bash
+mpremote repl
+```
+
+10. **Ask who is on the wires.** Enter these commands. Type each line at the prompt.
+
+```python
+from machine import I2C, Pin
+scl, sda = Pin(5), Pin(4)
+i2c = I2C(0, scl=scl, sda=sda)
+i2c.scan()
+```
+
+11. **Read the answer.** You want `64` in the list. You may also see `112`. That is the same board's broadcast address, and it's harmless. An empty list `[]` means a logic wire is loose or on the wrong pin.
+12. **Confirm the code is set up for one motor.** Importing this file only loads it. Nothing moves.
+
+```python
+import eyeball_zero
+eyeball_zero.MODE
+```
+
+13. **Expect `'stage1'`.** That means channel 0 only.
+
+**Stop point 1.** Press `Ctrl-]` to leave the REPL. Unplug USB. Note "64 found" in your bench log. Start sitting 2 with both supplies disconnected.
+
+<h3 id="shaft">Sitting 2 · Center one bare shaft</h3>
+
+**Goal:** one motor with nothing on its shaft turns to center and goes quiet. Centering before you attach anything is called [zeroing](/glossary/zeroing). It works like setting a rig's rest pose before you parent geometry to it.
+
+This sitting adds a supply strong enough to stall a motor and heat a wire. Use insulated connections and a switch rated for the supply current at 5 V DC. Work only on the low-voltage side of a finished supply.
+
+> [!NOTE] What tells the motor where to go?
+> The driver sends a short [pulse](/glossary/pwm-pulse-width) 50 times a second. A `1500 µs` pulse asks for center. Measure the angle on your own rig. A pulse width alone cannot tell you the angle.
+
+**Know what you'll see before you switch on:**
+
+| You notice | What it means | Do this |
+| --- | --- | --- |
+| A twitch or short turn, then quiet | Normal. It found center. | Carry on. |
+| No movement at all | Possibly already centered | Check power and signal before fitting a horn. |
+| A sustained buzz | The motor is fighting something | Switch **OFF**. |
+| Warm motor, hot wire or a smell | Stall or short | Switch **OFF**, then unplug both supplies. |
+| The REPL drops or the Pico restarts | Possible [brownout](/glossary/brownout) or loose USB cable | Switch **OFF**. Check the two supplies are separate. |
+
+> [!DANGER] Pre-power safety gate
+>
+> - **Isolated `5.0 V` rail:** motor power never touches Pico `3V3` or USB `5 V`. The two sides share **GND only**, through the driver board.
+> - **Logic header `V+` & `OE`:** both still empty.
+> - **Capacitor polarity:** the striped leg goes to `GND`. A reversed electrolytic capacitor can burst.
+> - **Kill switch OFF:** the inline `SPST` switch stays **OFF** until the code asks for it.
+> - **Servo horn OFF:** the plastic arm stays in its bag. Only the bare toothed shaft is exposed.
+
+**Wire motor power** with the supply unplugged from the wall and the USB cable unplugged.
+
+<figure class="idea-photo bench-view"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/one-servo-dark.svg" width="420" height="512"><img src="/eyeball/one-servo.svg" alt="Pico 3V3 OUT to VCC, GP4 to SDA, GP5 to SCL, GND to GND. Regulated five volts through the fuse and switch to the positive screw terminal. Supply negative to GND. One motor on channel zero." width="420" height="512" loading="lazy"></picture><figcaption>Match the printed pin names. This drawing shows connections, not the order of the pins. The capacitor stripe faces GND.</figcaption></figure>
+
+1. **Red path:** supply `+` → `5 A` fuse → kill switch → driver screw terminal `V+`.
+2. **Black path:** supply `−` → driver screw terminal `GND`. Tug each wire in the terminal. It shouldn't move.
+3. **Capacitor:** fit it across `V+` and `GND` at the driver, striped leg to `GND`. Use the marked capacitor pads or a secure insulated terminal block. Check for exposed leads that could touch.
+4. **Servo into channel 0.** Match the servo pinout to the board labels. For the usual MG90S lead, brown goes to GND, red to V+ and orange to PWM. Check your motor before connecting.
+5. **Make the shaft visible.** Tape the servo body to the mat. Stick a small paper-tape flag on the bare shaft so you can see it turn.
+6. **Meter check, power still off.** With black lead in COM and red in V/Ω, set continuity mode. Pico `GND` to supply `−` should beep. The driver's `V+` and `GND` terminals should **not** beep, apart from a short chirp while the capacitor charges from the meter. A steady beep there means a short. Find it before going on.
+7. **Plug the supply in, switch OFF.** Set the meter to DC volts. Keep the black probe on GND. Touch the red probe to the supply side of the switch. Expect about `5.0 V`. The screw terminals should read `0 V`.
+8. **Plug in USB and open the REPL.** Use `mpremote repl` or Thonny's Shell. Don't use Thonny's green Run button or `mpremote run`. Run starts the full calibration, and `mpremote run` can't take your Enter presses.
+
+```python
+import eyeball_zero
+eyeball_zero.center()
+```
+
+9. **First prompt.** The Pico prints `1. I2C OK: PCA9685 found at 0x40` and asks you to flip the kill switch. Switch ON. The terminals should read about `5 V`. Press Enter and watch the flag. Check what you see against the table above.
+10. **Second prompt.** It says `CH0(yaw) centered at 1500 us`. Leave the horn off today. Press Enter. The pulses stop. The gears can still resist movement. That is normal.
+11. **Switch OFF.** Wait until the terminals read near `0 V`. The capacitor holds charge for a moment.
+
+If anything looks wrong at a prompt, switch OFF first, then press `Ctrl-C`. `Ctrl-C` stops the code and stops the pulses. The kill switch is still your real stop.
+
+**Stop point 2.** Leave the REPL with `Ctrl-]`. Unplug USB, then the supply. Leave the wiring and the servo plugged in. Keep the horn off.
+
+> [!TIP] Resume check (start of sitting 3, and after any stop)
+> Supply unplugged, switch OFF, USB unplugged. Look over the four logic wires and the empty `V+` pin. Plug the supply in and confirm `0 V` at the terminals with the switch off. Then plug in USB, open the REPL and run `import eyeball_zero` again.
+
+<h3 id="glance">Sitting 3 · First mounted glance</h3>
+
+[Stage 1 3D CAD viewer](https://eyeball-stage1-cad.wzrrd.sh/) · [stage1-servo-mount.3mf](https://weirdrobots.com/eyeball/stage1-servo-mount.3mf) · [stage1-eye-target.3mf](https://weirdrobots.com/eyeball/stage1-eye-target.3mf) · [stage1-assembly.step](https://weirdrobots.com/eyeball/stage1-assembly.step) (exact Stage 1 v3 millimeters in [Stage 1 CAD specs](/projects/eyeball/cad-specs)).
+
+Check the switch is OFF and both supplies are unplugged. **Goal:** the motor sits bolted in the stand with the eye on. Its saved limits let it glance left and right without strain.
+
+1. **Keep both supplies unplugged.** Remove the tape flag. Unplug the servo lead from channel 0 so you can route it.
+2. **Seat the servo.** Slide it straight down into the stand's upright pocket. Let the wire drop into the side channel. Make sure no wire is pinched under the mounting ears.
+3. **Screw down the ears** with two `M2×6 mm` screws. Stop when the heads touch. The plastic strips easily.
+4. **Stop the stand hopping.** Tape or clamp it to the mat. The base has four `M3` holes if you'd rather bolt it to a board.
+5. **Plug the servo back into channel 0:** brown to `GND`, red to `V+`, orange to `PWM`.
+6. **Center again with the horn off.** The shaft may have been nudged since sitting 2. Plug in the supply and USB with the switch OFF, open the REPL and run:
+
+```python
+import eyeball_zero
+eyeball_zero.center()
+```
+
+7. **First prompt:** switch ON, press Enter.
+8. **Second prompt:** press the straight two-arm horn onto the shaft, square across the servo body. Push straight down without twisting. Press Enter, then switch OFF.
+9. **Fit the eye with power off.** Lower the eye so the horn drops into the slot underneath, iris facing the stand's center mark. Drive the servo's small horn screw down through the top access hole. Use the correct retaining screw for your shaft. Check that the target cannot lift off the horn or rotate separately. Stop if either part is loose or the holes do not line up. The [CAD viewer](https://eyeball-stage1-cad.wzrrd.sh/) shows how the parts stack.
+10. **Hand check.** With the switch still OFF, check the gaps around the eye without forcing the gears. Nothing should scrape the stand.
+
+**Set [software endstops](/glossary/software-endstop).** These are saved limits, like the joint limits on a character rig, so the code never asks for more travel than the hardware allows. Stand behind the eye so its right is your right. Look down over the shaft. Put the center of a protractor over the shaft and line up zero with the forward center mark.
+
+| Type | What it does |
+| --- | --- |
+| `+` or `-` | Step `50 µs` |
+| `f+` or `f-` | Step `10 µs` |
+| `b` | Back off `25 µs` toward center |
+| `inv` | Swap which way `+` turns, and return to center |
+| `max` or `min` | Record the stop on this side |
+| `next` | Save `servo-limits.json` and finish |
+
+11. **Start jogging.** Run the command below. Switch ON at the prompt and press Enter. The eye goes to center.
+
+```python
+eyeball_zero.limits()
+```
+
+12. **Check direction.** Type `+` once. The eye should turn right. If it turns left, type `inv`.
+13. **Find the right stop.** Keep typing `+`. Switch to `f+` near `30°`. Stop at `35°` or at the first hum, rub or strain, whichever comes first. Use `b` to back off before contact. Cut power immediately for binding, heat or sustained noise. Type `max`.
+14. **Find the left stop.** Type `-` until the eye passes back through center. Repeat on the left, then type `min`. Check that one saved value is below 1500 and one is above.
+15. **Save.** Type `next`. Expect `Saved servo-limits.json (stage1, channels=[0])`. The code requests center and releases the motor. Switch OFF.
+16. **Hold each stop.** Switch ON **before** you run the next lines, because this check doesn't wait for a prompt. The eye holds left, center, right, then center, three seconds each, with the motor powered. Listen at each hold. A hum can mean a limit is too far. Switch OFF and redo steps 11–15 with a smaller range.
+
+```python
+import eye_saccades
+eye_saccades.hold_stops()
+```
+
+17. **Make it glance.** With the switch still ON, run the demo. The eye snaps between its stops in quick [saccades](/glossary/saccade). It goes limp during each pause on purpose, which keeps it quiet. Switch OFF when it finishes.
+
+```python
+eye_saccades.run_demo()
+```
+
+**Optional timing test.** After quiet holds and a clean demo, try the two glances below. Keep hands clear. Enter one line at a time. Switch ON just for each call, then OFF. Only the pause changes. Which one looks like the hand-driven eye from 1.2?
+
+```python
+eye_saccades.beat(0)
+eye_saccades.beat(600)
+```
+
+**Stop point 3.** Switch OFF, leave the REPL and unplug USB, then the supply. The limits stay saved on the Pico.
+
+## Done check
+
+- **Bench test:** Use the `hold_stops()` and `run_demo()` results from sitting 3. Check left, center and right against the stand's center mark. Record the measured travel each way and any reset or noise. If you fall short of `35°` either way, switch off and look at the fit before widening the limits. Never force extra travel to pass.
+
+> [!CHECK] Debrief your guesses
+>
+> 1. A shaft at an unknown angle can swing the arm into the frame as it centers. With the arm off, nothing is in the way.
+> 2. A sudden motor load can pull down USB voltage and reset the controller. That's a [brownout](/glossary/brownout). The separate supply carries motor current. Shared GND gives both boards the same reference for the signal.
+
+## If it goes sideways
+
+Switch OFF first. Then run these four checks in order:
+
+1. **Power rail steady at `5.0 V`?** Measure `V+` to `GND` at the driver terminals with the switch on. Then unplug both supplies before checking the fuse and ground continuity.
+2. **Driver answering?** With motor power off, run the scan from sitting 1 and look for `64`.
+3. **Shaft centered before the horn went on?** Unplug everything and remove the horn. Reconnect, run `eyeball_zero.center()` and refit the horn at the second prompt.
+4. **Room to turn?** With both supplies unplugged, check for pinched wires or tight plastic. Never force the gears.
+
+- **`PCA9685 not found at 0x40` or `OSError: [Errno 5] EIO`** → A logic wire is loose, `VCC` is on the wrong Pico pin, or `GND` is missing. Fix it with motor power off.
+- **`mpremote` can't connect** → Another program holds the port. Close Thonny or any other open REPL.
+- **`REFUSED: servo-limits.json missing or corrupt`** → Run `eyeball_zero.limits()` and save with `next`.
+- **Calibration started without the first prompt you expected** → Thonny's Run button or `mpremote run` started it. Switch OFF, press `Ctrl-C` and use the REPL steps.
+- **Board reboots whenever the eye snaps** → Confirm `V+` comes from the dedicated `5.0 V regulated` (`≥ 4 A`) supply, never USB `5 V`. Check the `1000 µF` capacitor's placement and polarity.
+- **Servo hums or warms while holding still** → Redo the limits `20–30 µs` short of the hum, or let the code release the motor during long holds.
+
+## Optional extras
+
+<details>
+<summary>Four-motor wiring reference (for Session 2.2)</summary>
+
+This diagram shows the full four-motor eye from Session `2.2`. **For this lesson, plug only one motor, into channel 0.** The power path, fuse, switch, capacitor and logic wires match what you built here.
+
+<figure class="idea-photo"><picture class="ink"><source media="screen and (prefers-color-scheme: dark) and (max-width: 639.98px)" srcset="/eyeball/bench-wiring-mobile-dark.svg" width="420" height="856"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/bench-wiring-dark.svg" width="880" height="340"><source media="screen and (max-width: 639.98px)" srcset="/eyeball/bench-wiring-mobile.svg" width="420" height="856"><img src="/eyeball/bench-wiring.svg" alt="Electrical wiring schematic connecting Host PC via USB to Raspberry Pi Pico (RP2040, GP4 SDA and GP5 SCL), I2C to Adafruit PCA9685 PWM driver, dedicated 5.0 V regulated 4 A bench power supply with 1000 uF capacitor and common ground, and four MG90S servos" width="880" height="340" loading="lazy"></picture><figcaption>Four-motor reference for Session 2.2: servo power stays isolated on PCA9685 V+ from a 5.0 V regulated rail, sharing only ground with 3.3 V Pico logic (GP4 SDA / GP5 SCL). In Session 2.1, connect channel 0 only.</figcaption></figure>
+
+</details>
+
+<details>
+<summary>Time one glance (slow-motion video)</summary>
+
+If you recorded the demo, look at one snap from above. Count the frames from the first movement to the stop and divide by the recording frame rate. Which frames would you hold longer?
+
+</details>
+
+<details>
+<summary>Full firmware and safety reference</summary>
+
+[bench-safety-and-firmware.md](https://weirdrobots.com/.well-known/agent-skills/eyeball-build/references/bench-safety-and-firmware.md) has the complete `pca9685.py`, `eyeball_zero.py` and `eye_saccades.py` source plus a troubleshooting table. You can also download [pca9685.py](https://weirdrobots.com/eyeball/pca9685.py), [eyeball_zero.py](https://weirdrobots.com/eyeball/eyeball_zero.py) and [eye_saccades.py](https://weirdrobots.com/eyeball/eye_saccades.py) one at a time.
+
+</details>
+
+## Hand off to 2.2
+
+Leave the power rail wired. Session `2.2` uses it for four motors. There you'll set `MODE = "alpha1"` in `eyeball_zero.py`, copy it back to the Pico and center four bare shafts the same way. Saving four limits will replace the one-motor file. To keep a copy, connect USB only, exit the REPL and run this in a fresh folder on your computer. Then unplug USB.
+
+```bash
+mpremote cp :servo-limits.json .
+```
+
+> [!SIDEQUEST] Go deeper after your first powered snap
+> - [Servo types and design decisions](/projects/eyeball/servo-types) — compare `MG90S` servos against brushless micros, serial-bus servos, piezo drives, spherical voice coils, remote tendons, and small steppers.
+> - [Electronics, power, and custom PCBs](/projects/eyeball/electronics-and-pcb) — explore local buck regulators, `INA219` stall sensing, MOSFET vs. `SPST` kill switches, and custom `KiCad` boards.
+
+---
+
+[← Class 2: First powered single eye](/projects/eyeball/class-2-alpha-1) · [Next · 2.2 Build and tear down Will's 2017 α1.0 →](/projects/eyeball/alpha-1-teardown)

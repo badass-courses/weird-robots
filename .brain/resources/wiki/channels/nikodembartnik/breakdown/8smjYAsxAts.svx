@@ -1,0 +1,24 @@
+---
+title: "Six robotics projects, from line following to simulation: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/nikodembartnik/breakdown) · [Watch the video](https://www.youtube.com/watch?v=8smjYAsxAts)
+
+Nikodem Bartnik presents a progression of projects. The early examples reuse a small wheeled chassis; the last examples introduce learned control and simulation.
+
+## Build and payoff
+
+- [00:34](https://www.youtube.com/watch?v=8smjYAsxAts&t=34s) The progression starts with a line follower and its line sensor.
+- [01:48](https://www.youtube.com/watch?v=8smjYAsxAts&t=108s) The same chassis, controller and motor driver become an obstacle-avoiding robot with an ultrasonic sensor.
+- [05:11](https://www.youtube.com/watch?v=8smjYAsxAts&t=311s) A ball-tracking example uses the position of red pixels to follow a target.
+- [06:37](https://www.youtube.com/watch?v=8smjYAsxAts&t=397s) For a cardboard track, the maker collects lidar readings while driving manually, then trains a classifier.
+- [08:20](https://www.youtube.com/watch?v=8smjYAsxAts&t=500s) The final example moves into simulation, where a walking controller can be tested without running it on physical hardware.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise): the title counts the projects, and the edit orders them by what the viewer needs to learn rather than presenting them as one build.
+
+## What to borrow
+
+Reuse the same chassis for consecutive examples. That makes the changed sensor and behaviour easier to spot.

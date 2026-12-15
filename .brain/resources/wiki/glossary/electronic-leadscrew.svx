@@ -1,0 +1,12 @@
+---
+title: "Electronic leadscrew"
+research: false
+---
+
+An electronic leadscrew (ELS) replaces the mechanical change gears between a lathe spindle and its carriage leadscrew with a rotary spindle encoder, a microcontroller, and a closed-loop stepper or servo drive locked in software to a chosen feed or thread pitch ratio.
+
+## Why it matters on the bench
+
+Cutting metric and imperial threads on a small manual metal lathe normally means unbolting and meshing greasy gear stacks for every pitch change. An electronic leadscrew reads live spindle angle in real time and steps the carriage in lockstep — giving instant pitch selection, electronic carriage stops, and clean taper or feed ratios without touching a wrench.
+
+See open-source implementations in [Modulathe + NanoELS](/projects/ideas/modulathe-nanoels) (`kachurovskiy/nanoels` on ESP32 and `clough42/electronic-leadscrew` on TI C2000), and compare leadscrew positioning trade-offs with [backlash](/glossary/backlash) and [Millennium Machines Milo v1.5](/projects/ideas/milo-v15).

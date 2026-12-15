@@ -1,0 +1,25 @@
+---
+title: "From intake to balancing in a turbo shop: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/billy-built/breakdown) · [Watch: Behind the Scenes at Boost Lab: What Makes a Turbocharger Reliable?](https://www.youtube.com/watch?v=rAjDJnn-diA)
+
+Published May 9, 2026 · 2,088 views on Nov 27, 2026 · 1,450 seconds.
+
+Billy Built tours Boost Lab and asks its owner to explain the stages of a turbocharger rebuild. The tour follows the workflow rather than documenting one unit from start to finish.
+
+## Build and payoff
+
+- [02:44](https://www.youtube.com/watch?v=rAjDJnn-diA&t=164s) The shop owner explains how intake notes and photos feed job tracking.
+- [04:53](https://www.youtube.com/watch?v=rAjDJnn-diA&t=293s) At the teardown bench, the owner describes disassembling and inspecting a received unit and sharing photos with the customer.
+- [15:04](https://www.youtube.com/watch?v=rAjDJnn-diA&t=904s) The tour reaches the high-speed balancer. The shop describes why a unit first goes through a lower-speed balance check.
+- [17:22](https://www.youtube.com/watch?v=rAjDJnn-diA&t=1042s) Billy Built asks how two machining approaches differ. The shop explains the faster cutting approach for a wheel.
+
+## Patterns
+
+[Shop-floor question](/patterns/industry-voice) · [15:04](https://www.youtube.com/watch?v=rAjDJnn-diA&t=904s): The shop shows the high-speed balancer and explains the order of the two balancing checks in its own process.
+
+## What to borrow
+
+Use one job as the thread through a shop tour. At each stop, ask what arrives, what gets checked and what can move on.

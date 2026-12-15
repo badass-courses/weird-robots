@@ -1,0 +1,33 @@
+---
+title: "Berkeley Humanoid Lite"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Open-source sub-$5,000 humanoid robot with custom 3D-printed cycloidal gearboxes and Isaac Lab / MuJoCo sim-to-real RL."
+---
+
+Status: <span class="project-badge">Tier 4 · Multi-month</span> · Evaluating · Metal + 3D-printed hybrid · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/berkeley-humanoid-lite-dark.svg" width="880" height="360"><img src="/ideas/blueprints/berkeley-humanoid-lite.svg" alt="Two-panel schematic of Berkeley Humanoid Lite: Panel A full-body bipedal humanoid + dual-arm kinematic skeleton; Panel B eccentric cycloidal disk reducer cross-section." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Berkeley Humanoid Lite: Panel A full-body bipedal humanoid + dual-arm kinematic skeleton; Panel B eccentric cycloidal disk reducer cross-section.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/berkeley-humanoid-lite.jpg" alt="Berkeley Humanoid Lite open-source humanoid robot" width="960" height="540" loading="lazy"><figcaption>Berkeley Humanoid Lite (photo: Hybrid Robotics)</figcaption></figure>
+
+<video-player provider="youtube" video-id="dIdJGkMDFl4" title="Berkeley Humanoid Lite: An Open source, Accessible, and Customizable 3D printed Humanoid Robot"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=dIdJGkMDFl4) · Hybrid Robotics official demo (2:40)
+
+An open-source, sub-$5,000 humanoid platform combining modular custom gearboxes, off-the-shelf structural hardware, Onshape CAD, and an Isaac Lab / MuJoCo sim-to-real stack for whole-body locomotion and teleoperated manipulation.
+
+- **Sources:** [HybridRobotics/Berkeley-Humanoid-Lite](https://github.com/HybridRobotics/Berkeley-Humanoid-Lite) (MIT code + CC-BY-SA-4.0 hardware, 2,043 stars, pushed Mar 10, 2026), [arXiv:2504.17249](https://arxiv.org/abs/2504.17249), and [docs](https://berkeley-humanoid-lite.gitbook.io/berkeley-humanoid-lite-docs).
+- **Cost & stack:** Target BOM **under $5,000**; full URDF/MJCF/USD export from Onshape, Isaac Lab policy training, sim2sim verification, and real-world low-level deployment code.
+- **Why it stands out:** Full bipedal humanoid + upper-body manipulation with real academic sim-to-real recipes, and strong headline hook ([concrete promise](/patterns/concrete-promise): “sub-$5,000 open-source humanoid”).
+- **Tradeoffs:** High actuator/gearbox build count and wear on printed cycloidal gearboxes under repeated falls (newer community branches are moving toward commercial RobStride actuators).
+
+## Degrees of freedom and bench progression
+
+Whole-body bipedal balance plus dual-arm manipulation stacks dozens of coupled [DOF](/glossary/dof) where gearbox [backlash](/glossary/backlash) and impact durability decide whether a policy survives real falls. Start in Isaac Lab / MuJoCo (`sim2sim`) and build a single printed cycloidal reducer on the bench first to measure efficiency, backlash, and shock-load wear before multiplying across a full humanoid.
+
+## Graph connections
+
+- **Biped & gearbox siblings:** Scales directly up from [Open Duck Mini v2](/projects/ideas/open-duck-mini) and shares QDD/cycloidal trade-offs with [OpenArm](/projects/ideas/openarm) and [Steppers vs. brushless FOC](/projects/parol6/steppers-vs-foc).
+- **Skill tree:** Anchors `sim-to-real-rl` on [Skill tree](/skills).

@@ -1,0 +1,12 @@
+---
+title: "DOF"
+research: false
+---
+
+DOF stands for degrees of freedom: the number of independent moves a mechanism can make, calculated for planar pin-and-slider linkages with Grübler’s equation `M = 3(n - 1) - 2j1 - j2`.
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/napkin-dof-dark.webp"><img src="/eyeball/napkin-dof-light.webp" alt="Four arrows mark independent movements of one eye. It can look left and right, look up and down, and move the upper and lower lids separately." width="1536" height="1024" loading="lazy"></picture><figcaption>This eye uses one motor for each of its four degrees of freedom.</figcaption></figure>
+
+## Why it matters on the bench
+
+Counting DOF tells you how many actuators a mechanism actually needs before you cut cardboard or print a bracket. A [crank-rocker](/glossary/crank-rocker) or [parallelogram linkage](/glossary/parallelogram-linkage) has 1 DOF — one input fixes the entire pose. On an animatronic eyeball, yaw, pitch, and lid blink add independent axes, and combining a [concentric pivot](/glossary/concentric-pivot) with [eyelid-pitch coupling](/glossary/eyelid-pitch-coupling) lets a compact 4-servo rig look alive without over-constraining the linkage. Tracked on the teardown sheet in [Animatronic eyeball](/projects/eyeball).

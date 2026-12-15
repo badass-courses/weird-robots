@@ -1,0 +1,26 @@
+---
+title: "CNC mill part 3: spindle bridge and trial fit: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/sea2shed/breakdown) · [Watch on YouTube: Building My Own CNC Mill – BT30 ATC Spindle & Servo Install | Part 3](https://www.youtube.com/watch?v=gigZ7dC3g3Q)
+
+Sea 2 Shed builds the spindle bridge and tries the spindle and motor in place, exposing a clearance problem before power-up.
+
+Runtime: 26:50. Views: 15,817 (Nov 24, 2026).
+
+## Build and payoff
+
+- [00:03](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=3s) The episode starts with the bridge in CAD and explains how a change of spindle affected the design.
+- [02:57](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=177s) The bridge starts with laser-cut pieces from a local supplier that Sea 2 Shed credits on camera.
+- [19:17](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=1157s) The spindle arrives and Sea 2 Shed identifies the hardware before trying it in the machine.
+- [23:54](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=1434s) The trial fit shows the drag-chain mount protruding into space needed for belt tension adjustment.
+- [26:31](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=1591s) Sea 2 Shed leaves a chip tray and electrical work for later. The trial fit is not a powered cut.
+
+## Patterns
+
+- [Model before metal](/patterns/model-before-metal) at [00:03](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=3s): Sea 2 Shed starts with the spindle bridge CAD and explains how the selected spindle changes what the bridge must accommodate.
+
+## What to borrow
+
+Let the dry fit be a payoff in its own right. Show which clearance it exposes and which jobs a first powered run still depends on.

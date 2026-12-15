@@ -1,0 +1,94 @@
+---
+title: "Sea 2 Shed: CNC mill breakdown"
+found: "Nov 24, 2026"
+---
+
+[Sea 2 Shed channel profile](/channels/sea2shed) · [YouTube channel](https://www.youtube.com/@Sea2Shed)
+
+## Channel card
+
+- **Subscribers:** 2.89K on Nov 23, 2026.
+- **Growth:** +1.13K in September and +740 in October ([vidIQ](https://vidiq.com/youtube-stats/channel/@Sea2Shed/), Nov 23 research).
+- **Format:** CNC mill built from scratch, plus shop tooling.
+
+## Channel tags
+
+<!-- channel-patterns: sea2shed -->
+
+[Comments to build](/patterns/comments-to-build) remains unverified in the reviewed episodes. Episode evidence does not establish that the whole channel uses a pattern.
+
+## Reviewed videos
+
+- [CNC mill: base and column](/channels/sea2shed/breakdown/lFhifZHkn7Q)
+- [CNC mill: faces, stand and motion parts](/channels/sea2shed/breakdown/6Jzi2Pz9KOU)
+- [CNC mill: spindle bridge and trial fit](/channels/sea2shed/breakdown/gigZ7dC3g3Q)
+- [Welding fixture table](/channels/sea2shed/breakdown/zlIr3reVCDM)
+- [Clamps for the fixture table](/channels/sea2shed/breakdown/O98NKlREbVI)
+
+## CNC mill build
+
+The three releases are 28 days apart. Views are from the Nov 24, 2026 watch-page read, not the earlier [watch list](/watch) snapshot.
+
+| Part | Published | Length | Views | Video tags |
+| --- | --- | --- | --- | --- |
+| [1](https://www.youtube.com/watch?v=lFhifZHkn7Q) | Sep 12, 2026 | 20:32 | 71,001 | <!-- video-patterns: lFhifZHkn7Q --> |
+| [2](https://www.youtube.com/watch?v=6Jzi2Pz9KOU) | Oct 10, 2026 | 18:20 | 62,283 | <!-- video-patterns: 6Jzi2Pz9KOU --> |
+| [3](https://www.youtube.com/watch?v=gigZ7dC3g3Q) | Nov 7, 2026 | 26:50 | 15,817 | <!-- video-patterns: gigZ7dC3g3Q --> |
+
+## Chapter outlines
+
+These labels are from the public watch pages. They are not a shot-by-shot account or a transcript. Part 2 has no chapters in the saved metadata.
+
+### Part 1
+
+- [0:00](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=0s) Project introduction
+- [1:41](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=101s) Material preparation
+- [3:23](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=203s) Base fabrication
+- [5:52](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=352s) Machining the base
+- [8:51](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=531s) Welding and shop updates
+- [11:02](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=662s) Column base construction
+- [14:09](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=849s) Drilling column features
+- [16:18](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=978s) Column assembly and outlook
+
+### Part 3
+
+- [0:00](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=0s) Spindle bridge design
+- [2:57](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=177s) Fabricating the bridge
+- [5:38](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=338s) Drag chains and mounts
+- [8:54](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=534s) Bellows and base cladding
+- [10:38](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=638s) Cladding and aesthetics
+- [14:41](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=881s) Precision machining setup
+- [17:11](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=1031s) Machining the bridge
+- [19:00](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=1140s) Spindle unboxing and prep
+- [21:58](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=1318s) Assembly and final checks
+
+## Other sampled shop upload
+
+[I Built A Mobile Gantry Crane For My Workshop](https://www.youtube.com/watch?v=1VyM_gBoatw) was published Nov 21, 2026. It runs 15:56 and had 7,363 views on Nov 24, 2026. No description chapters were recorded. See the [mobile gantry crane breakdown](/channels/sea2shed/breakdown/1VyM_gBoatw).
+
+## Episode breakdowns
+
+The Nov 24, 2026 review uses images and our transcription of the audio, not official captions. The first-stake times mark speech. Runtime shares are estimates from visual samples taken at the midpoints of 10-second bins and weighted by bin length. Cut rates divide detected boundaries by decoded minutes; median and 90th-percentile shot lengths come from the same detector. These are estimates, not a manual count of edits. Effects separation, vocal style, repetition and voice share were not measured.
+
+### Part 1: From CAD to base and column
+
+- **First stake:** [14.18 seconds](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=14s). The maker is unsure he can pull off the whole build; he narrows the task to welding and machining the base components.
+- **Runtime shares:** 39.76% hands-on, 52.743% explanation and 7.498% other, from 124 samples.
+- **Pacing:** 147 detected shots; 7.108 cuts/min; median 1.8 seconds, 90th percentile 12.62 seconds.
+- **Payoff:** [The base and upright column are visible](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=1087s). He leaves the stand, faces and rails for the next episode. He [asks about cutting-edge hardening](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=127s) and later [asks about shimming versus epoxy](https://www.youtube.com/watch?v=lFhifZHkn7Q&t=733s).
+
+### Part 2: Faces, stand and motion parts
+
+- **First promise:** [17.67 seconds](https://www.youtube.com/watch?v=6Jzi2Pz9KOU&t=17s). The opening recalls the previous episode and gets to the faces it left unfinished. A [snapped tap](https://www.youtube.com/watch?v=6Jzi2Pz9KOU&t=49s) changes the order of work.
+- **Runtime shares:** 46.369% hands-on, 44.551% explanation and 9.08% other, from 110 samples.
+- **Pacing:** 153 detected shots; 8.292 cuts/min; median 2.2 seconds, 90th percentile 12.4 seconds.
+- **Payoff:** [The bearing blocks line up](https://www.youtube.com/watch?v=6Jzi2Pz9KOU&t=891s), but powered motion is not shown. The maker leaves the spindle bridge and X plate for the next episode. He [weighs a threaded-rod suggestion from viewers](https://www.youtube.com/watch?v=6Jzi2Pz9KOU&t=790s) but does not install a rod on camera.
+
+### Part 3: Spindle arrival and trial fit
+
+- **First promise:** [3.33 seconds](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=3s). The maker opens on the promised bridge in CAD. Hole placement waits for the spindle to arrive.
+- **Runtime shares:** 27.949% hands-on, 66.457% explanation and 5.594% other, from 162 samples.
+- **Pacing:** 239 detected shots; 8.869 cuts/min; median 1.566 seconds, 90th percentile 10.927 seconds.
+- **Payoff:** [The shipment arrives](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=1142s), and [a trial fit](https://www.youtube.com/watch?v=gigZ7dC3g3Q&t=1414s) exposes a conflict with a drag-chain mount. A powered spindle or first cut is not shown.
+
+See also: [Series arc with stakes](/patterns/series-arc), the [pattern library](/patterns) and [who uses which pattern](/patterns/by-creator).

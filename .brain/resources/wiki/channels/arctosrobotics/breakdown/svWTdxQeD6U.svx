@@ -1,0 +1,24 @@
+---
+title: "An animated walkthrough of the Arctos arm assembly: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/arctosrobotics/breakdown) · [Watch the video](https://www.youtube.com/watch?v=svWTdxQeD6U)
+
+Arctos Robotics walks through the arm using assembly animations. The episode shows where the parts fit and points to a separate step-by-step manual.
+
+## Build and payoff
+
+- [00:10](https://www.youtube.com/watch?v=svWTdxQeD6U&t=10s) The animation starts with printed components shown apart before placing them in the assembly.
+- [01:05](https://www.youtube.com/watch?v=svWTdxQeD6U&t=65s) The animation calls out a small part at the base before the next assembly closes over it.
+- [02:22](https://www.youtube.com/watch?v=svWTdxQeD6U&t=142s) The narration introduces the printed cycloidal gearboxes as the animation shows the parts coming together.
+- [02:48](https://www.youtube.com/watch?v=svWTdxQeD6U&t=168s) The walkthrough distinguishes the planetary gearboxes in the wrist from the earlier gearboxes.
+- [05:43](https://www.youtube.com/watch?v=svWTdxQeD6U&t=343s) The maker points to the interactive assembly manual for the full sequence.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise): the title names a particular build and format. The walkthrough shows the assembly in animation, not a complete bench build.
+
+## What to borrow
+
+Use an exploded view for the pieces that will be hidden in the finished joint. Tell viewers where to find the detailed steps if the video is an overview.

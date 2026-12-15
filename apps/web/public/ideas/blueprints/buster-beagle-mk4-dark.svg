@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-labelledby="ibbb-t ibbb-d">
+<title id="ibbb-t">BUSTER BEAGLE 3D MK4 · PNEUMATIC INJECTION MOLDER</title>
+<desc id="ibbb-d">Two-panel schematic of Buster Beagle 3D MK4: Panel A vertical cross-section showing pneumatic cylinder, 304 stainless heated barrel, brass plunger, and clamped two-part mold; Panel B automated Arduino cycle.</desc>
+<style>svg{color-scheme:dark;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#1e1e2e;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#1e1e2e;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#cdd6f4;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#cdd6f4;}text:not([fill]){fill:#cdd6f4;}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="ibbb-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="ibbb-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="ibbb-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="ibbb-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="0.75" fill="#000"/></pattern>
+<pattern id="ibbb-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16,0 H0 V16" fill="none" stroke="#000" stroke-width="0.35"/></pattern>
+<marker id="ibbb-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="ibbb-open-arrow" viewBox="0 0 8 7" refX="7.0" refY="3.5" markerWidth="7.5" markerHeight="6.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M1,1 L7,3.5 L1,6" fill="none" stroke="#000" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/></marker>
+<marker id="ibbb-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="ibbb-slash" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto"><path d="M1.5,8.5 L8.5,1.5" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect width="880" height="360" fill="#fff"/>
+<rect x="8.0" y="8.0" width="864.0" height="344.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<rect x="16.0" y="16.0" width="848.0" height="328.0" fill="none" stroke="#000" stroke-width="2.1"/>
+<line x1="220.0" y1="8.0" x2="220.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="220.0" y1="344.0" x2="220.0" y2="352.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="8.0" x2="440.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="344.0" x2="440.0" y2="352.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="8.0" x2="660.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="344.0" x2="660.0" y2="352.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="126.0" x2="16.0" y2="126.0" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="126.0" x2="872.0" y2="126.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="244.8" x2="16.0" y2="244.8" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="244.8" x2="872.0" y2="244.8" stroke="#000" stroke-width="0.6"/>
+<line x1="16.0" y1="50.0" x2="864.0" y2="50.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="23.5" width="54.0" height="19.0" fill="#000"/><text x="53.0" y="37.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">IDEA 28</text>
+<text x="90.0" y="36.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#000" text-anchor="start">BUSTER BEAGLE 3D MK4 · PNEUMATIC INJECTION MOLDER</text>
+<text x="854.0" y="36.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="end">300°C BARREL + 600-1500 lbf · CC0-1.0</text>
+<line x1="16.0" y1="308.0" x2="864.0" y2="308.0" stroke="#000" stroke-width="1.25"/>
+<text x="440.0" y="325.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">3-5 cu.in. 304 STAINLESS BARREL · SC63/SC100 PNEUMATIC RAM · PID SSR HEAT + ARDUINO AUTOMATION</text>
+<line x1="454.0" y1="64.0" x2="454.0" y2="310.0" stroke="#000" stroke-width="0.85" stroke-dasharray="6 4"/>
+<rect x="34.0" y="70.0" width="24.0" height="15.0" fill="#000" stroke="#000" stroke-width="0.85"/>
+<text x="46.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="66.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">SECTION · PNEUMATIC RAM &amp; TWO-PART MOLD</text>
+<line x1="94.0" y1="272.0" x2="374.0" y2="272.0" stroke="#000" stroke-width="1.75"/>
+<rect x="94.0" y="272.0" width="280.0" height="8.0" fill="#fff"/>
+<rect x="94.0" y="272.0" width="280.0" height="8.0" fill="url(#ibbb-hatch45)" stroke="#000" stroke-width="0.6"/>
+<rect x="200.0" y="100.0" width="68.0" height="42.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="234.0" y="119.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">AIR RAM</text>
+<text x="234.0" y="132.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">SC63 / SC100</text>
+<rect x="226.0" y="142.0" width="16.0" height="42.0" fill="#000" stroke="#000" stroke-width="1.75"/>
+<rect x="210.0" y="166.0" width="48.0" height="56.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="202.0" y="174.0" width="8.0" height="40.0" fill="#fff"/>
+<rect x="202.0" y="174.0" width="8.0" height="40.0" fill="url(#ibbb-hatch45)" stroke="#000" stroke-width="0.85"/>
+<rect x="258.0" y="174.0" width="8.0" height="40.0" fill="#fff"/>
+<rect x="258.0" y="174.0" width="8.0" height="40.0" fill="url(#ibbb-hatch45)" stroke="#000" stroke-width="0.85"/>
+<text x="276.0" y="198.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">300°C BANDS</text>
+<rect x="170.0" y="228.0" width="62.0" height="44.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="236.0" y="228.0" width="62.0" height="44.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="216.0" y="240.0" width="36.0" height="20.0" fill="#fff"/>
+<rect x="216.0" y="240.0" width="36.0" height="20.0" fill="url(#ibbb-hatch135)" stroke="#000" stroke-width="1.25"/>
+<line x1="120.0" y1="250.0" x2="166.0" y2="250.0" stroke="#000" stroke-width="2.6" marker-end="url(#ibbb-open-arrow)"/>
+<line x1="348.0" y1="250.0" x2="302.0" y2="250.0" stroke="#000" stroke-width="2.6" marker-end="url(#ibbb-open-arrow)"/>
+<text x="138.0" y="238.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">CLAMP</text>
+<text x="330.0" y="238.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">VISE</text>
+<text x="234.0" y="294.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">MILL ALUMINUM MOLDS ON MILO v1.5 (IDEA 24)</text>
+<rect x="474.0" y="70.0" width="24.0" height="15.0" fill="#000" stroke="#000" stroke-width="0.85"/>
+<text x="486.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="506.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">UNATTENDED ARDUINO MOLDING CYCLE</text>
+<rect x="492.0" y="114.0" width="152.0" height="48.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="568.0" y="136.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">1. CLAMP MOLD</text>
+<text x="568.0" y="149.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">PNEUMATIC VISE</text>
+<rect x="686.0" y="114.0" width="154.0" height="48.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="763.0" y="136.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">2. INJECT MELT</text>
+<text x="763.0" y="149.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">600-1,500 lbf RAM</text>
+<rect x="492.0" y="198.0" width="152.0" height="48.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="568.0" y="220.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">3. PACK &amp; COOL</text>
+<text x="568.0" y="233.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">SOLIDIFY IN CAVITY</text>
+<rect x="686.0" y="198.0" width="154.0" height="48.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="763.0" y="220.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">4. EJECT PART</text>
+<text x="763.0" y="233.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">REPEAT LOOP</text>
+<line x1="644.0" y1="138.0" x2="686.0" y2="138.0" stroke="#000" stroke-width="2.6" marker-end="url(#ibbb-open-arrow)"/>
+<line x1="763.0" y1="162.0" x2="568.0" y2="198.0" stroke="#000" stroke-width="1.25" marker-end="url(#ibbb-open-arrow)"/>
+<line x1="644.0" y1="222.0" x2="686.0" y2="222.0" stroke="#000" stroke-width="2.6" marker-end="url(#ibbb-open-arrow)"/>
+<text x="666.0" y="282.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">REQUIRES SHOP AIR · DRAFT ANGLES &amp; VENTING</text>
+</svg>

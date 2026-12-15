@@ -1,0 +1,25 @@
+---
+title: "Printing multiple colours with fewer swaps: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/ygk3d/breakdown) · [Watch on YouTube: This New Method Cuts Color 3D Printing Time In Half!](https://www.youtube.com/watch?v=B5cvfSPWjlU)
+
+YGK3D demonstrates a slicer method that uses layer geometry to reveal selected colours without switching repeatedly within the same layer.
+
+Runtime: 14:04.
+
+## Build and payoff
+
+- [00:08](https://www.youtube.com/watch?v=B5cvfSPWjlU&t=8s) The opening presents physical examples and makes the number of tool changes per layer the point of comparison.
+- [02:59](https://www.youtube.com/watch?v=B5cvfSPWjlU&t=179s) The maker walks through using overhangs to expose selected colours on the same model rather than printing all its colours on every layer.
+- [07:12](https://www.youtube.com/watch?v=B5cvfSPWjlU&t=432s) The explanation distinguishes shifting a perimeter path from varying extrusion width to expose the intended colour.
+- [11:40](https://www.youtube.com/watch?v=B5cvfSPWjlU&t=700s) Shallow curves do not give the overhang enough room to hide unwanted colours. The method does not suit every shape.
+
+## Patterns
+
+- [Explain the principle before the part](/patterns/explain-the-principle) at [07:12](https://www.youtube.com/watch?v=B5cvfSPWjlU&t=432s): YGK3D explains path offsets and line-width changes in terms of which colour each layer hides or reveals.
+
+## What to borrow
+
+When a method saves time, show the geometry that makes it possible and the shape on which it stops helping. Keep the comparison tied to the example.

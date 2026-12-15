@@ -1,0 +1,26 @@
+---
+title: "A geodesic sphere in CAD: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/mahdidesigns/breakdown) · [How to Model ANY Geodesic Sphere in CAD](https://www.youtube.com/watch?v=klhheQ4UTlY)
+
+Mahdi Designs constructs a geodesic sphere by subdividing an icosahedron and projecting the resulting points onto a sphere.
+
+Published Mar 13, 2025 · 12:50 · 3,866 views (YouTube, Nov 27, 2026).
+
+## Build and payoff
+
+- [00:44](https://www.youtube.com/watch?v=klhheQ4UTlY&t=44s) The maker introduces subdivision frequency and explains why the points are projected outward after subdividing.
+- [04:31](https://www.youtube.com/watch?v=klhheQ4UTlY&t=271s) The maker has a wireframe for the base polyhedron and fills it with flat surfaces.
+- [05:46](https://www.youtube.com/watch?v=klhheQ4UTlY&t=346s) The maker lays out the subdivision on a face before projecting it.
+- [08:29](https://www.youtube.com/watch?v=klhheQ4UTlY&t=509s) The maker joins the projected endpoints to form the triangles on the sphere.
+- [11:39](https://www.youtube.com/watch?v=klhheQ4UTlY&t=699s) The repeated surface pattern produces the finished model.
+
+## Patterns
+
+[Explain the principle before the part](/patterns/explain-the-principle). At [00:44](https://www.youtube.com/watch?v=klhheQ4UTlY&t=44s) the maker separates the flat subdivision from the projection onto the sphere before doing either operation in the model.
+
+## What to borrow
+
+Finish one repeatable section before showing the whole array. Explain the local geometry before the repetition fills the screen.

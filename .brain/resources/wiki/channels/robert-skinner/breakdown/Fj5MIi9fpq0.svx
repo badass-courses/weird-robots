@@ -1,0 +1,27 @@
+---
+title: "Printing a custom keyboard: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/robert-skinner/breakdown) · [Watch on YouTube: I 3D Printed the Perfect Keyboard](https://www.youtube.com/watch?v=Fj5MIi9fpq0)
+
+Robert Skinner makes custom keycaps and housing for a keyboard that fits the desk setup.
+
+Runtime: 14:59.
+
+## Build and payoff
+
+- [00:08](https://www.youtube.com/watch?v=Fj5MIi9fpq0&t=8s) The keyboard extends an earlier run of work on the desk, PC case and workspace.
+- [06:04](https://www.youtube.com/watch?v=Fj5MIi9fpq0&t=364s) A trial with a flat viewing surface scatters the light in a way the maker does not want. Skinner keeps comparing samples instead of committing to the full set.
+- [11:25](https://www.youtube.com/watch?v=Fj5MIi9fpq0&t=685s) With the keycaps finished, the build moves on to the surrounding parts.
+- [13:51](https://www.youtube.com/watch?v=Fj5MIi9fpq0&t=831s) Skinner revises the edge profile to cover the bottom acrylic and drops the plan to light that edge.
+- [14:36](https://www.youtube.com/watch?v=Fj5MIi9fpq0&t=876s) The closing shots show the assembled keyboard. The light between the keys is still visible; that is distinct from the abandoned edge lighting.
+
+## Patterns
+
+- [A thread between builds](/patterns/bench-thread) at [00:00](https://www.youtube.com/watch?v=Fj5MIi9fpq0&t=0s): Skinner places the keyboard alongside the earlier case, chair and desk as a separate part of the same workspace project.
+- [Episode milestone](/patterns/one-milestone-per-episode) at [00:08](https://www.youtube.com/watch?v=Fj5MIi9fpq0&t=8s): Skinner gives the desk series one job for this episode: build the keyboard. The closing shots return to that job with the assembled result.
+
+## What to borrow
+
+Make the optical test part of the film. If a material needs to pass light evenly, a single sample can show the problem long before a full set of parts is printed.

@@ -1,0 +1,35 @@
+---
+title: "PAROL6 build wiki 🦾"
+---
+
+Joel's public build wiki for [PAROL6](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm), the open-source six-axis desktop robot arm from Source Robotics. It holds the build's milestones, explainers, video pages, sources and glossary, from the first safe power-on to an arm that plays a Eurorack skiff. [`VISION.md`](https://github.com/joelhooks/PAROL6/blob/dfbbe6059b69fc204619c7264e6320ea537d2ab7/VISION.md) says why; [`AGENTS.md`](https://github.com/joelhooks/PAROL6/blob/dfbbe6059b69fc204619c7264e6320ea537d2ab7/AGENTS.md) is the law for changing it.
+
+The wiki pages live in `.brain/resources/lore/` as `.svx` files. The site renders them as reader pages with search, a glossary, backlinks and a content graph. Every build fact links to the [official PAROL6 manual](https://docs.source-robotics.com/PAROL-docs/1.1/). PAROL6's hardware is CERN-OHL-S-2.0 and its firmware GPL-3.0; this repository links their files and does not copy them.
+
+The site is built from the [rat-stack](https://github.com/joelhooks/rat-stack) template: Effect, XState, Foldkit and Alchemy behind a fence of type checks, lint rules and commit hooks. [`PROVENANCE.md`](https://github.com/joelhooks/PAROL6/blob/dfbbe6059b69fc204619c7264e6320ea537d2ab7/PROVENANCE.md) credits it.
+
+## Run it locally
+
+Run these commands in the [PAROL6 source repository](https://github.com/joelhooks/PAROL6/tree/dfbbe6059b69fc204619c7264e6320ea537d2ab7).
+
+```sh
+nvm use
+pnpm install
+pnpm dev
+```
+
+`pnpm dev` regenerates the content and serves the reader through portless at a named `.localhost` URL; `portless list` shows it. Node `24.18.0` and pnpm `11.3.0` are required.
+
+## Check it
+
+```sh
+pnpm check
+pnpm test
+pnpm build
+```
+
+`pnpm check` runs the public-safety guard (`pnpm public-safety`) first. It fails on private patterns in tracked files: email addresses, street addresses, tailnet names, local home paths, private agent paths, and order or tracking numbers. The pattern list lives in `scripts/public-safety-patterns.ts`.
+
+## Add a wiki page
+
+Write `.brain/resources/lore/<slug>.svx` with `title`, a one-sentence `description`, `group`, `terms` and `sources` in its frontmatter. Each linked source needs `url`, `title`, `publisher`, `note` and `accessed`. Glossary definitions live in `glossaryDefinitions` in `apps/site/scripts/content-lib.ts`. After a commit that changes pages, run `pnpm git-snapshot` and commit `.brain/data/git-snapshot.json`.

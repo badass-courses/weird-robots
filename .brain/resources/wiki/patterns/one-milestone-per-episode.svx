@@ -1,0 +1,24 @@
+---
+title: "20. ONE MILESTONE PER EPISODE"
+found: "Nov 24, 2026"
+---
+
+<!-- pattern-confidence: one-milestone-per-episode -->
+
+**Context.** A [long numbered series](/patterns/numbered-series) gives the whole project an order. An installment still needs a subject of its own.
+
+❖ ❖ ❖
+
+**A part number tells viewers where an episode fits, but not what happens in it.**
+
+Blondihacks names different locomotive jobs in adjacent episodes. Build it with Brett distinguishes lifting the barn from installing siding. Sea 2 Shed’s Part 1 centers on turning the design into a base and column, and Part 3 centers on the spindle bridge and trial fit. Part 2 shows several separate jobs, so this is not a tag for Part 2 or the whole channel.
+
+## Evidence
+
+<!-- pattern-evidence: one-milestone-per-episode -->
+
+**Therefore:** Give an installment one named job or milestone. Put it in the title alongside the project name and part number.
+
+❖ ❖ ❖
+
+**Smaller patterns.** Use [a concrete promise in the title](/patterns/concrete-promise) to name the task plainly. See [Formats](/playbook#formats) for production context.

@@ -1,0 +1,26 @@
+---
+title: "SolidWorks assembly mates in motion: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/mahdidesigns/breakdown) · [ALL SolidWorks Assembly Mates - Examples](https://www.youtube.com/watch?v=2eJ9DNAepl4)
+
+Mahdi Designs assembles small CAD examples to demonstrate different ways of constraining parts.
+
+Published May 12, 2025 · 19:48 · 1,924 views (YouTube, Nov 27, 2026).
+
+## Build and payoff
+
+- [01:10](https://www.youtube.com/watch?v=2eJ9DNAepl4&t=70s) The maker uses a coincident mate on planes, then shows that edges and points can also be made coincident.
+- [10:03](https://www.youtube.com/watch?v=2eJ9DNAepl4&t=603s) The maker introduces the limit distance mate and uses it to bound the travel of a moving part.
+- [12:56](https://www.youtube.com/watch?v=2eJ9DNAepl4&t=776s) The maker selects the cam surface to set up a cam mate.
+- [15:28](https://www.youtube.com/watch?v=2eJ9DNAepl4&t=928s) The maker uses gears with different tooth counts to illustrate linked rotation.
+- [19:31](https://www.youtube.com/watch?v=2eJ9DNAepl4&t=1171s) The maker compares the dedicated universal-joint mate with the longer manual setup.
+
+## Patterns
+
+[Explain the principle before the part](/patterns/explain-the-principle). At [01:10](https://www.youtube.com/watch?v=2eJ9DNAepl4&t=70s) simple parts make clear what a coincident mate removes from the assembly before the video moves on to more complex mechanisms.
+
+## What to borrow
+
+Change one constraint at a time and move the part after each change. The viewer can see what is still free to move.

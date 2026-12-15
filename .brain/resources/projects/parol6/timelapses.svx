@@ -1,0 +1,163 @@
+---
+title: "Print timelapses"
+---
+
+Every printed part of the arm comes off a print plate, and each plate gets a timelapse here. Each timelapse is the X1C printer's own camera recording, sped up. An entry lists the part files on the plate, the material and settings, the layer count and the print time. It also links the milestones the parts belong to.
+
+A plate still on the printer reads **Printing, timelapse coming** until its video is up.
+
+The parts are [PETG](/projects/parol6/m2-one-joint); the official [Printing](https://docs.source-robotics.com/PAROL-docs/1.1/build/printing/) page explains why. The [milestone videos](/projects/parol6/videos) are separate: they explain each step to camera.
+
+<h2 id="timelapse-test-print">Test print</h2>
+
+<video-player provider="mux" video-id="fM5TQin8YXc97zMP97dbtYuQgTg4UuMaYvEVnf02bm00w" title="Test print" poster-time="34"></video-player>
+
+[Watch the timelapse (MP4)](https://stream.mux.com/fM5TQin8YXc97zMP97dbtYuQgTg4UuMaYvEVnf02bm00w/highest.mp4). [Poster](https://image.mux.com/fM5TQin8YXc97zMP97dbtYuQgTg4UuMaYvEVnf02bm00w/thumbnail.jpg?time=34).
+
+- **Parts:** none, printed before any PAROL6 parts.
+- **Material:** Orange PETG HF.
+- **Layers:** 219.
+- **Print time:** 41 min.
+- **Milestones:** none.
+
+<h2 id="timelapse-plate0-wrist-estop">Plate 0: wrist and E-stop box</h2>
+
+<video-player provider="mux" video-id="4PjMu43fI1m6ilwcDuNhux51tH01yngp8OVMRjYXxjLg" title="Plate 0: wrist and E-stop box" poster-time="66"></video-player>
+
+[Watch the timelapse (MP4)](https://stream.mux.com/4PjMu43fI1m6ilwcDuNhux51tH01yngp8OVMRjYXxjLg/highest.mp4). [Poster](https://image.mux.com/4PjMu43fI1m6ilwcDuNhux51tH01yngp8OVMRjYXxjLg/thumbnail.jpg?time=66).
+
+- **Parts:** `WRIST/wrist`, `ESTOP/ESTOP_BOTTOM`, `ESTOP/ESTOP_TOP` (the M2 wrist part and the M1 E-stop box).
+- **Material:** Orange PETG HF, 40% infill, tree supports.
+- **Layers:** 405.
+- **Print time:** about 3.5 h.
+- **Milestones:** [M1. Bench it](/projects/parol6/m1-bench-it), [M2. One joint](/projects/parol6/m2-one-joint).
+- **Note:** The first attempt stopped at bed levelling because of a PETG clump on the nozzle. The retry ran clean.
+
+<h2 id="timelapse-plate1-forearm-j5">Plate 1: J5 forearm part and lids</h2>
+
+<video-player provider="mux" video-id="F3BAdoGsjOohnz8VzE00Wt0001Obhv81qxzoOu6SVINJQ4" title="Plate 1: J5 forearm part and lids" poster-time="84"></video-player>
+
+[Watch the timelapse (MP4)](https://stream.mux.com/F3BAdoGsjOohnz8VzE00Wt0001Obhv81qxzoOu6SVINJQ4/highest.mp4). [Poster](https://image.mux.com/F3BAdoGsjOohnz8VzE00Wt0001Obhv81qxzoOu6SVINJQ4/thumbnail.jpg?time=84).
+
+- **Parts:** `FOREARM/J5_part`, `J5_belt_lid`, `J5_electronics_lid` (the first M3 forearm parts).
+- **Material:** Orange PETG HF, 30% infill, tree supports.
+- **Layers:** 498.
+- **Print time:** about 4 h 40 min.
+- **Milestones:** [M3. The whole arm](/projects/parol6/m3-whole-arm).
+
+<h2 id="timelapse-plate3-pulleys">Plate 3: pulleys</h2>
+
+<video-player provider="mux" video-id="muQU00ZF4dioGp8N5haLPaaDEKyxJDhOoMtrk8rhfZ2A" title="Plate 3: pulleys" poster-time="60"></video-player>
+
+[Watch the timelapse (MP4)](https://stream.mux.com/muQU00ZF4dioGp8N5haLPaaDEKyxJDhOoMtrk8rhfZ2A/highest.mp4). [Poster](https://image.mux.com/muQU00ZF4dioGp8N5haLPaaDEKyxJDhOoMtrk8rhfZ2A/thumbnail.jpg?time=60).
+
+- **Parts:** `UPPER_ARM/42_pulley`, `FOREARM/HTD3_48_J5_pulley`, `FOREARM/J4_output_pulley` (pulleys; the 42 pulley is a belt-fit test).
+- **Material:** Orange PETG HF, 70% infill.
+- **Layers:** 302.
+- **Print time:** about 3 h.
+- **Milestones:** [M3. The whole arm](/projects/parol6/m3-whole-arm).
+
+<h2 id="timelapse-plate4-elbow-upperarm">Plate 4: elbow and upper arm</h2>
+
+<video-player provider="mux" video-id="PGk5YUUAN4FNbFSVbnePE7HAiC2gD01TqvvACcvueIbk" title="Plate 4: elbow and upper arm" poster-time="63"></video-player>
+
+[Watch the timelapse (MP4)](https://stream.mux.com/PGk5YUUAN4FNbFSVbnePE7HAiC2gD01TqvvACcvueIbk/highest.mp4). [Poster](https://image.mux.com/PGk5YUUAN4FNbFSVbnePE7HAiC2gD01TqvvACcvueIbk/thumbnail.jpg?time=63).
+
+- **Parts:** `ELBOW/Elbow_part`, `UPPER_ARM/Upper_arm`, `ELBOW/Elbow_lid_1`, `UPPER_ARM/Upper_arm_wires_cover` (the elbow and upper arm).
+- **Material:** Orange PETG HF, 30% infill.
+- **Layers:** 323.
+- **Print time:** about 9 h 45 min.
+- **Milestones:** [M3. The whole arm](/projects/parol6/m3-whole-arm).
+
+<h2 id="timelapse-plate5-covers">Plate 5: upper-arm and elbow covers</h2>
+
+<video-player provider="mux" video-id="ZvCRGvZz2ZErTc168d02TKlaeLkRzDI02Kbso01OM011NP00" title="Plate 5: upper-arm and elbow covers" poster-time="56"></video-player>
+
+[Watch the timelapse (MP4)](https://stream.mux.com/ZvCRGvZz2ZErTc168d02TKlaeLkRzDI02Kbso01OM011NP00/highest.mp4). [Poster](https://image.mux.com/ZvCRGvZz2ZErTc168d02TKlaeLkRzDI02Kbso01OM011NP00/thumbnail.jpg?time=56).
+
+- **Parts:** `UPPER_ARM/Upper_arm_cover`, `UPPER_ARM/J2_cover`, `UPPER_ARM/J2_bearing_backplate`, `ELBOW/J4_bearing_backplate`, `ELBOW/Elbow_lid_2`, `UPPER_ARM/J3_limit_switch_cover` (the upper-arm and elbow covers and backplates).
+- **Material:** Orange PETG HF, 30% infill.
+- **Layers:** 83.
+- **Print time:** about 1 h 50 min.
+- **Milestones:** [M3. The whole arm](/projects/parol6/m3-whole-arm).
+
+<h2 id="timelapse-plate6-high-infill">Plate 6: shafts, pulley and limiter</h2>
+
+<video-player provider="mux" video-id="Tb4SZH7wQ01etsfukEzN6UXleQnEgs3ifVycimTJb31c" title="Plate 6: shafts, pulley and limiter" poster-time="56"></video-player>
+
+[Watch the timelapse (MP4)](https://stream.mux.com/Tb4SZH7wQ01etsfukEzN6UXleQnEgs3ifVycimTJb31c/highest.mp4). [Poster](https://image.mux.com/Tb4SZH7wQ01etsfukEzN6UXleQnEgs3ifVycimTJb31c/thumbnail.jpg?time=56).
+
+- **Parts:** `UPPER_ARM/J2_shaft`, `SHOULDER/J1_rotation_shaft`, `UPPER_ARM/38_pulley_J3`, `ELBOW/J4_limiter` (the high-infill shafts, the J3 pulley and the J4 limiter).
+- **Material:** Orange PETG HF, 70% infill.
+- **Layers:** 239.
+- **Print time:** about 3 h 16 min.
+- **Milestones:** [M3. The whole arm](/projects/parol6/m3-whole-arm).
+
+<h2 id="timelapse-plate7-turret">Plate 7: the J1 turret</h2>
+
+<video-player provider="mux" video-id="3t01cq8aC5zxNoAOH7xi00Sk5K1tLzKG7fwisZyiyqt6I" title="Plate 7: the J1 turret" poster-time="74"></video-player>
+
+[Watch the timelapse (MP4)](https://stream.mux.com/3t01cq8aC5zxNoAOH7xi00Sk5K1tLzKG7fwisZyiyqt6I/highest.mp4). [Poster](https://image.mux.com/3t01cq8aC5zxNoAOH7xi00Sk5K1tLzKG7fwisZyiyqt6I/thumbnail.jpg?time=74).
+
+- **Parts:** `SHOULDER/J1_turret_rework_blocker` (the J1 turret, the biggest part of the arm).
+- **Material:** Orange PETG HF, 45% infill, tree supports.
+- **Layers:** 375.
+- **Print time:** about 6 h 13 min.
+- **Milestones:** [M3. The whole arm](/projects/parol6/m3-whole-arm).
+
+<h2 id="timelapse-plate8-shoulder">Plate 8: shoulder parts</h2>
+
+<video-player provider="mux" video-id="p00c8k4gsSjS1bkHknye5iWM5VIlLCNg400OeLMBkTOZA" title="Plate 8: shoulder parts" poster-time="58"></video-player>
+
+[Watch the timelapse (MP4)](https://stream.mux.com/p00c8k4gsSjS1bkHknye5iWM5VIlLCNg400OeLMBkTOZA/highest.mp4). [Poster](https://image.mux.com/p00c8k4gsSjS1bkHknye5iWM5VIlLCNg400OeLMBkTOZA/thumbnail.jpg?time=58).
+
+- **Parts:** `SHOULDER/J1_turret_motor_holder`, `SHOULDER/J1_backplate`, `SHOULDER/J1_belt_cover_rework`, `SHOULDER/J1_wires_cover_rework`, `SHOULDER/J2_limit_switch_cover` (the shoulder's motor holder, backplate, covers and J2 limit-switch cover).
+- **Material:** Orange PETG HF, 80% infill.
+- **Layers:** 100.
+- **Print time:** about 3 h 40 min.
+- **Milestones:** [M3. The whole arm](/projects/parol6/m3-whole-arm).
+
+<h2 id="timelapse-plate9a-electronics">Plate 9a: electronics case</h2>
+
+<video-player provider="mux" video-id="kMG4OW1xvuGLmv3afYg8Urv702LPsLthAVHY5g9y00J4U" title="Plate 9a: electronics case" poster-time="58"></video-player>
+
+[Watch the timelapse (MP4)](https://stream.mux.com/kMG4OW1xvuGLmv3afYg8Urv702LPsLthAVHY5g9y00J4U/highest.mp4). [Poster](https://image.mux.com/kMG4OW1xvuGLmv3afYg8Urv702LPsLthAVHY5g9y00J4U/thumbnail.jpg?time=58).
+
+- **Parts:** `BASE/Electronics_case_v1_1`, `BASE/fan_cover`, `BASE/J1_bottom_lid`, `SHOULDER/J2_stopper_block` (the electronics case, its fan cover, the J1 bottom lid and the J2 stopper block).
+- **Material:** Orange PETG HF, 50% infill.
+- **Layers:** 299.
+- **Print time:** about 4 h 26 min.
+- **Milestones:** [M3. The whole arm](/projects/parol6/m3-whole-arm).
+
+<h2 id="timelapse-plate9b-base">Plate 9b: main base</h2>
+
+<video-player provider="mux" video-id="GHdFn1P848FUL1J1sP5LIg5uVOrhAEghWtkg025cUZ1Y" title="Plate 9b: main base" poster-time="57"></video-player>
+
+[Watch the timelapse (MP4)](https://stream.mux.com/GHdFn1P848FUL1J1sP5LIg5uVOrhAEghWtkg025cUZ1Y/highest.mp4). [Poster](https://image.mux.com/GHdFn1P848FUL1J1sP5LIg5uVOrhAEghWtkg025cUZ1Y/thumbnail.jpg?time=57).
+
+- **Parts:** `BASE/main_base_blocker` (the main base, the last printed arm part).
+- **Material:** Orange PETG HF, 50% infill.
+- **Layers:** 352.
+- **Print time:** about 7 h 33 min.
+- **Milestones:** [M3. The whole arm](/projects/parol6/m3-whole-arm).
+
+<h2 id="timelapse-plate9c-lid">Plate 9c: electronics lid</h2>
+
+<video-player provider="mux" video-id="MkDCG0078ZIDo9E4n6MUKYFrt4eNobpHNCe7orTAjRT8" title="Plate 9c: electronics lid" poster-time="55"></video-player>
+
+[Watch the timelapse (MP4)](https://stream.mux.com/MkDCG0078ZIDo9E4n6MUKYFrt4eNobpHNCe7orTAjRT8/highest.mp4). [Poster](https://image.mux.com/MkDCG0078ZIDo9E4n6MUKYFrt4eNobpHNCe7orTAjRT8/thumbnail.jpg?time=55).
+
+- **Parts:** `BASE/lid_electronics` (the lid for the electronics case).
+- **Material:** Orange PETG HF, 50% infill.
+- **Layers:** 52.
+- **Print time:** about 1 h 6 min.
+- **Milestones:** [M3. The whole arm](/projects/parol6/m3-whole-arm).
+
+## Terms
+
+- **print plate**: the set of parts printed together in one print job.
+
+## Sources
+
+1. [Printing, PAROL6 docs 1.1](https://docs.source-robotics.com/PAROL-docs/1.1/build/printing/)
+   Source Robotics. Why PETG, and fitting bearing seats. Accessed 2026-11-07.

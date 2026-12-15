@@ -1,0 +1,26 @@
+---
+title: "Redesigning an animatronic face: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/willcogley/breakdown) · [Watch on YouTube: I had to redesign my robot face from scratch.](https://www.youtube.com/watch?v=04pm_TBCAJw)
+
+Will Cogley redesigns an earlier animatronic head around different servos and a new skin, leaving speech-driven control for later.
+
+Runtime: 12:31. Views: 115,824 (Nov 24, 2026).
+
+## Build and payoff
+
+- [00:12](https://www.youtube.com/watch?v=04pm_TBCAJw&t=12s) Cogley sets out to build a pro version of the head rather than work within the earlier build’s hardware choices.
+- [02:37](https://www.youtube.com/watch?v=04pm_TBCAJw&t=157s) The old plug-in feature modules worked mechanically but made the wiring difficult, so electronics are the first job.
+- [04:58](https://www.youtube.com/watch?v=04pm_TBCAJw&t=298s) Cogley switches to another sculptor’s mesh as the basis for the silicone skin and credits the sculpt next to the decision.
+- [10:28](https://www.youtube.com/watch?v=04pm_TBCAJw&t=628s) Cogley proposes combining tested facial poses rather than asking a future model to control each servo individually. The model is still to be developed at the end.
+
+## Patterns
+
+- [Redesign episode](/patterns/second-pass) at [00:12](https://www.youtube.com/watch?v=04pm_TBCAJw&t=12s): Cogley introduces a pro redesign of the head and explains which limits of the earlier build it drops.
+- [Credit the source on camera](/patterns/credit-the-source) at [04:58](https://www.youtube.com/watch?v=04pm_TBCAJw&t=298s): Cogley names the sculptor whose mesh becomes the basis for the new skin.
+
+## What to borrow
+
+Before presenting the new mechanism, name one thing that worked in the previous version and one that did not. That makes the redesign legible as a choice rather than a fresh start for its own sake.

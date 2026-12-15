@@ -1,0 +1,12 @@
+---
+title: "Strain-limiting layer"
+research: false
+---
+
+A strain-limiting layer is a flexible but inextensible sheet — such as paper, woven fabric, or thin fiberglass — bonded to one face of a stretchy soft actuator.
+
+## Why it matters on the bench
+
+Rubber wants to balloon evenly in every direction when pressurized. Bonding a strain-limiting layer to one side locks that face at a fixed length, forcing the expanding chambers on the opposite side to curl cleanly around it — the pneumatic cousin of a bimetallic strip.
+
+You can prove the physics in thirty seconds by taping a strip of cardstock along one side of a long balloon before inflating it. It is the core geometric trick behind molded PneuNets fingers in the [Soft Robotics Toolkit](/projects/ideas/soft-robotics-toolkit) and inflatable demos driven by [Programmable Air](/projects/ideas/programmable-air).

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 401" width="420" height="401" role="img" aria-labelledby="four-links-t four-links-d">
+<title id="four-links-t">2.2   /   Which rod moves what?</title>
+<desc id="four-links-d">Functional map. Rows do not specify mounting locations or horn angles.</desc>
+<style>svg{color-scheme:dark;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#1e1e2e;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#1e1e2e;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#cdd6f4;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#cdd6f4;}text:not([fill]){fill:#cdd6f4;}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="four-links-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="four-links-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="four-links-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="four-links-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="0.65" fill="#000"/><circle cx="4.5" cy="4.5" r="0.65" fill="#000"/></pattern>
+<marker id="four-links-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="four-links-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="four-links-slash" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M1,7 L7,1" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect x="0.0" y="0.0" width="420.0" height="401.0" fill="#fff" stroke="#000" stroke-width="0"/>
+<text x="18.0" y="27.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="15.0" font-weight="700" fill="#000" text-anchor="start">2.2   /   Which rod moves what?</text>
+<line x1="18.0" y1="39.0" x2="402.0" y2="39.0" stroke="#000" stroke-width="1"/>
+<text x="18.0" y="67.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="700" fill="#000" text-anchor="start">Channel</text>
+<text x="402.0" y="67.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="700" fill="#000" text-anchor="end">Movement</text>
+<text x="18.0" y="101.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="700" fill="#000" text-anchor="start">CH0</text>
+<text x="18.0" y="118.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="13.0" font-weight="400" fill="#000" text-anchor="start">Yaw</text>
+<rect x="104.0" y="85.0" width="31.0" height="36.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="119.0" cy="103.0" r="7.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<line x1="119.0" y1="103.0" x2="144.0" y2="91.0" stroke="#000" stroke-width="4"/>
+<line x1="144.0" y1="91.0" x2="235.0" y2="109.0" stroke="#000" stroke-width="2"/>
+<line x1="235.0" y1="109.0" x2="249.0" y2="92.0" stroke="#000" stroke-width="4"/>
+<circle cx="144.0" cy="91.0" r="4.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="235.0" cy="109.0" r="4.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="249.0" cy="92.0" r="5.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="402.0" y="107.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="700" fill="#000" text-anchor="end">Left / right</text>
+<text x="18.0" y="162.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="700" fill="#000" text-anchor="start">CH1</text>
+<text x="18.0" y="179.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="13.0" font-weight="400" fill="#000" text-anchor="start">Pitch</text>
+<rect x="104.0" y="146.0" width="31.0" height="36.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="119.0" cy="164.0" r="7.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<line x1="119.0" y1="164.0" x2="144.0" y2="152.0" stroke="#000" stroke-width="4"/>
+<line x1="144.0" y1="152.0" x2="235.0" y2="170.0" stroke="#000" stroke-width="2"/>
+<line x1="235.0" y1="170.0" x2="249.0" y2="153.0" stroke="#000" stroke-width="4"/>
+<circle cx="144.0" cy="152.0" r="4.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="235.0" cy="170.0" r="4.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="249.0" cy="153.0" r="5.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="402.0" y="168.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="700" fill="#000" text-anchor="end">Up / down</text>
+<text x="18.0" y="223.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="700" fill="#000" text-anchor="start">CH2</text>
+<text x="18.0" y="240.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="13.0" font-weight="400" fill="#000" text-anchor="start">Upper lid</text>
+<rect x="104.0" y="207.0" width="31.0" height="36.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="119.0" cy="225.0" r="7.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<line x1="119.0" y1="225.0" x2="144.0" y2="213.0" stroke="#000" stroke-width="4"/>
+<line x1="144.0" y1="213.0" x2="235.0" y2="231.0" stroke="#000" stroke-width="2"/>
+<line x1="235.0" y1="231.0" x2="249.0" y2="214.0" stroke="#000" stroke-width="4"/>
+<circle cx="144.0" cy="213.0" r="4.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="235.0" cy="231.0" r="4.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="249.0" cy="214.0" r="5.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="402.0" y="229.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="700" fill="#000" text-anchor="end">Top edge</text>
+<text x="18.0" y="284.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="700" fill="#000" text-anchor="start">CH3</text>
+<text x="18.0" y="301.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="13.0" font-weight="400" fill="#000" text-anchor="start">Lower lid</text>
+<rect x="104.0" y="268.0" width="31.0" height="36.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="119.0" cy="286.0" r="7.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<line x1="119.0" y1="286.0" x2="144.0" y2="274.0" stroke="#000" stroke-width="4"/>
+<line x1="144.0" y1="274.0" x2="235.0" y2="292.0" stroke="#000" stroke-width="2"/>
+<line x1="235.0" y1="292.0" x2="249.0" y2="275.0" stroke="#000" stroke-width="4"/>
+<circle cx="144.0" cy="274.0" r="4.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="235.0" cy="292.0" r="4.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="249.0" cy="275.0" r="5.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="402.0" y="290.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="700" fill="#000" text-anchor="end">Bottom edge</text>
+<line x1="18.0" y1="327.0" x2="402.0" y2="327.0" stroke="#000" stroke-width="1"/>
+<text x="210.0" y="354.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="700" fill="#000" text-anchor="middle">Motor arm → rod → moving part</text>
+<text x="210.0" y="381.0" font-family="'JetBrains Mono', 'DejaVu Sans Mono', ui-monospace, monospace" font-size="14.0" font-weight="400" fill="#000" text-anchor="middle">Trace each path from the back.</text>
+</svg>

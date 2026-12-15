@@ -1,0 +1,33 @@
+---
+title: "Open Duck Mini v2"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "42 cm BDX-inspired 3D-printed bipedal droid (<$400 BOM) running MuJoCo-trained ONNX walking policies on a Pi Zero 2 W."
+---
+
+Status: <span class="project-badge">Tier 2 · Multi-weekend</span> · Shortlisted · 3D-printed · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/open-duck-mini-dark.svg" width="880" height="360"><img src="/ideas/blueprints/open-duck-mini.svg" alt="Two-panel schematic of Open Duck Mini v2: Panel A 42 cm BDX-inspired biped side elevation with inverted-pendulum CoM arc and serial-bus legs; Panel B MuJoCo Playground RL training to ONNX runtime pipeline." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Open Duck Mini v2: Panel A 42 cm BDX-inspired biped side elevation with inverted-pendulum CoM arc and serial-bus legs; Panel B MuJoCo Playground RL training to ONNX runtime pipeline.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/open-duck-mini.jpg" alt="Open Duck Mini v2 3D-printed bipedal robot" width="473" height="720" loading="lazy"><figcaption>Open Duck Mini v2 (photo: apirrone/Open_Duck_Mini)</figcaption></figure>
+
+<video-player provider="youtube" video-id="uZwMqvsVOQE" title="Apérobot 0xA4 - Open Duck Mini V2"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=uZwMqvsVOQE) · Open Duck Mini v2 talk & demo (42:59)
+
+A 42 cm tall, 3D-printed bipedal droid inspired by Disney’s BDX, running sim-to-real reinforcement-learning walking policies (ONNX) onboard a Raspberry Pi Zero 2 W.
+
+- **Sources:** [apirrone/Open_Duck_Mini](https://github.com/apirrone/Open_Duck_Mini) (Apache-2.0, 4,795 stars, 626 forks, last push Jan 31, 2026), [Open_Duck_Mini_Runtime](https://github.com/apirrone/Open_Duck_Mini_Runtime), [Open_Duck_Playground](https://github.com/apirrone/Open_Duck_Playground) (MuJoCo Playground RL training), and the community [Tnkr build guide](https://tnkr.ai/explore/docs/open-duck-mini/open-duck-mini-v2#home).
+- **Cost & stack:** Target full BOM reported **under $400**. Sponsored by Hugging Face and Pollen Robotics; uses serial bus servos, Onshape CAD, and pre-trained ONNX policies you can test in MuJoCo before ordering parts.
+- **Why it stands out:** Real sim-to-real RL walking on an expressive character robot — a huge visual step beyond LUT-driven walkers like Mochi, and a natural fit for [AI and hardware](/patterns/ai-and-hardware) plus [learning in public](/patterns/learning-in-public).
+- **Tradeoffs:** The repo openly describes itself as a working research hub with undocumented scripts and an incomplete native assembly guide (relying on Discord and community guides like Tnkr), and expression peripherals (eye LEDs, camera, speaker, mic) were still trailing the mechanical walking core.
+
+## Degrees of freedom and bench progression
+
+A dynamic biped balances an inverted pendulum on two small feet — every footstep trades center-of-mass fall for forward catch. Run the pre-trained ONNX policy inside `Open_Duck_Playground` (MuJoCo) first to watch joint torques, IMU tilt, and contact schedules fail safely on screen, then prove one serial-bus leg assembly on a suspended test stand before standing the full 42 cm droid on its own feet.
+
+## Graph connections
+
+- **Walker siblings:** Bridges small servo walkers ([RookiDroid Mochi](/projects/ideas/rookidroid-mochi)) and heavier BLDC walkers ([ElectroPup](/projects/ideas/electropup), [Berkeley Humanoid Lite](/projects/ideas/berkeley-humanoid-lite)).
+- **Skill tree & character craft:** Anchors `sim-to-real-rl` on [Skill tree](/skills) and pairs with [Reachy Mini](/projects/ideas/reachy-mini), [Steam Deck as a robot controller](/steam-deck) for outdoor RL gait velocity testing, and [Will Cogley](/channels/willcogley).

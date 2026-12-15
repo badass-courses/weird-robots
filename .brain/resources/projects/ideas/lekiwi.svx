@@ -1,0 +1,33 @@
+---
+title: "LeKiwi"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Low-cost 3D-printed 3-wheel holonomic mobile manipulator ($482–$499 BOM) carrying SO-ARM101 for Hugging Face LeRobot."
+---
+
+Status: <span class="project-badge">Tier 2 · Multi-weekend</span> · Evaluating · 3D-printed · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/lekiwi-dark.svg" width="880" height="360"><img src="/ideas/blueprints/lekiwi.svg" alt="Two-panel schematic of LeKiwi: Panel A top plan of 3 omni wheels spaced 120 deg apart for holonomic x/y/yaw motion; Panel B side elevation of stacked 20 mm plates, SO-ARM101, Pi 5, and workspace + wrist cameras." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of LeKiwi: Panel A top plan of 3 omni wheels spaced 120 deg apart for holonomic x/y/yaw motion; Panel B side elevation of stacked 20 mm plates, SO-ARM101, Pi 5, and workspace + wrist cameras.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/lekiwi.jpg" alt="LeKiwi 3-wheel holonomic mobile manipulator with SO-ARM101" width="960" height="720" loading="lazy"><figcaption>LeKiwi mobile manipulator (photo: SIGRobotics-UIUC/LeKiwi)</figcaption></figure>
+
+<video-player provider="youtube" video-id="lJ6PH--el54" title="LeKiwi: 3D-Printed Mobile Manipulator Robot"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=lJ6PH--el54) · Full build, teleoperation & policy walkthrough (55:37)
+
+A low-cost, 3D-printed 3-wheel omni-drive mobile base carrying an [SO-ARM101](https://github.com/TheRobotStudio/SO-ARM100) arm (8,227 stars, Apache-2.0), a Raspberry Pi 5, and workspace + wrist RGB cameras, built natively for Hugging Face LeRobot.
+
+- **Sources:** [SIGRobotics-UIUC/LeKiwi](https://github.com/SIGRobotics-UIUC/LeKiwi) (Apache-2.0, 1,526 stars, 170 forks, last push Aug 5, 2026), [BOM](https://github.com/SIGRobotics-UIUC/LeKiwi/blob/main/BOM.md), and [LeRobot LeKiwi docs](https://huggingface.co/docs/lerobot/lekiwi).
+- **Cost & options:** Documented US BOM is **$482** (12V Li-ion, heavier lift) or **$499** (5V 65W power bank, easier assembly); base-only is **$248–$251.50** (or **$184** wired). Standardized 20 mm-grid stacked plates simplify adding sensors or compute.
+- **Why it stands out:** Turns table-bound imitation learning into a roaming house/shop manipulator without a multi-thousand-dollar base, directly matching the LeRobot/SO-101 wave seen on [Back to Engineering](/channels/backtoengineering) and [Brogan M. Pratt](/channels/broganmpratt).
+- **Tradeoffs:** Omni wheels need smooth indoor floors (no thresholds or shop debris), and full autonomy depends on streaming to a host laptop or GPU box for policy inference.
+
+## Degrees of freedom and bench progression
+
+Three omni wheels spaced 120° apart give a full **3 planar [DOF](/glossary/dof)** (`x`, `y`, and yaw rotation simultaneously, unlike differential-drive robots such as [Zooids](/projects/ideas/zooids)), topped by a 6-DOF `SO-ARM101` arm. Sketch the three 120° wheel-force vectors on cardboard first to see how inverse kinematics mixes forward, strafe, and spin speeds, then prove the base alone (`$184–$251.50`) before stacking cameras, arm, and LeRobot imitation policies.
+
+## Graph connections
+
+- **Mobile & arm siblings:** Bridges stationary desktop arms ([PAROL6](/projects/parol6), [reBot-DevArm B601](/projects/ideas/rebot-devarm)) into roaming manipulation; directly mirrors the LeRobot wave on [Back to Engineering](/channels/backtoengineering) and [Brogan M. Pratt](/channels/broganmpratt).
+- **Skill tree & field control:** Anchors `imitation-learning` on [Skill tree](/skills), and pairs cleanly with a [Steam Deck](/steam-deck) for handheld holonomic base driving and dataset start/stop triggers.

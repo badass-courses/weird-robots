@@ -1,0 +1,25 @@
+---
+title: "From fruit to a refrigerant experiment: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/hyperspacepirate/breakdown) · [Watch: Turning Fruits Into Refrigerant](https://www.youtube.com/watch?v=5CVnrzNm310)
+
+Published Jul 31, 2026 · 138,000 views on Nov 27, 2026 · 952 seconds.
+
+Hyperspace Pirate investigates whether fruit can serve as a starting point for refrigerants used in low-temperature cooling.
+
+## Build and payoff
+
+- [00:14](https://www.youtube.com/watch?v=5CVnrzNm310&t=14s) The maker sets the goal: make refrigerant for a cooling project from fruit.
+- [06:20](https://www.youtube.com/watch?v=5CVnrzNm310&t=380s) One container ruptures during fermentation. The maker describes an obstruction as the suspected cause, not a confirmed diagnosis.
+- [12:55](https://www.youtube.com/watch?v=5CVnrzNm310&t=775s) The maker reports that a later intermediate is contaminated and that there is enough only for a demonstration.
+- [15:12](https://www.youtube.com/watch?v=5CVnrzNm310&t=912s) The closing distinguishes the two low-temperature targets from a possible future project to make a refrigerant for the warmer stage.
+
+## Patterns
+
+[A concrete promise](/patterns/concrete-promise) · [00:14](https://www.youtube.com/watch?v=5CVnrzNm310&t=14s): Hyperspace Pirate names the unusual input and the intended cooling application before showing the experiment.
+
+## What to borrow
+
+When the intermediate is poor, say which narrower demonstration you can still do. The viewer can then tell the reduced goal from the original one.

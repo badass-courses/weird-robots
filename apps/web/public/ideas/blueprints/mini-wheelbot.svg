@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-labelledby="ibmw-t ibmw-d">
+<title id="ibmw-t">MINI-WHEELBOT · JUMPING REACTION-WHEEL UNICYCLE</title>
+<desc id="ibmw-d">Two-panel schematic of Mini-Wheelbot: Panel A orthogonal pitch ground-wheel vs roll reaction-wheel axes; Panel B flat-to-upright braking-impulse stand-up trajectory enabling unattended RL resets.</desc>
+<style>svg{color-scheme:light;}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="ibmw-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="ibmw-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="ibmw-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="ibmw-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="0.75" fill="#000"/></pattern>
+<pattern id="ibmw-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16,0 H0 V16" fill="none" stroke="#000" stroke-width="0.35"/></pattern>
+<marker id="ibmw-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="ibmw-open-arrow" viewBox="0 0 8 7" refX="7.0" refY="3.5" markerWidth="7.5" markerHeight="6.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M1,1 L7,3.5 L1,6" fill="none" stroke="#000" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/></marker>
+<marker id="ibmw-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="ibmw-slash" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto"><path d="M1.5,8.5 L8.5,1.5" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect width="880" height="360" fill="#fff"/>
+<rect x="8.0" y="8.0" width="864.0" height="344.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<rect x="16.0" y="16.0" width="848.0" height="328.0" fill="none" stroke="#000" stroke-width="2.1"/>
+<line x1="220.0" y1="8.0" x2="220.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="220.0" y1="344.0" x2="220.0" y2="352.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="8.0" x2="440.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="344.0" x2="440.0" y2="352.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="8.0" x2="660.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="344.0" x2="660.0" y2="352.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="126.0" x2="16.0" y2="126.0" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="126.0" x2="872.0" y2="126.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="244.8" x2="16.0" y2="244.8" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="244.8" x2="872.0" y2="244.8" stroke="#000" stroke-width="0.6"/>
+<line x1="16.0" y1="50.0" x2="864.0" y2="50.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="23.5" width="54.0" height="19.0" fill="#000"/><text x="53.0" y="37.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">IDEA 22</text>
+<text x="90.0" y="36.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#000" text-anchor="start">MINI-WHEELBOT · JUMPING REACTION-WHEEL UNICYCLE</text>
+<text x="854.0" y="36.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="end">2 MOTORS -&gt; 3D BALANCE + FLIP</text>
+<line x1="16.0" y1="308.0" x2="864.0" y2="308.0" stroke="#000" stroke-width="1.25"/>
+<text x="440.0" y="325.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">ICRA 2025 (arXiv:2502.04582) · STM32 + BUILDROOT LINUX + uMOTOR BLDC · CASADI / ACADOS / JAX MPC</text>
+<line x1="444.0" y1="64.0" x2="444.0" y2="310.0" stroke="#000" stroke-width="0.85" stroke-dasharray="6 4"/>
+<rect x="34.0" y="70.0" width="24.0" height="15.0" fill="#000" stroke="#000" stroke-width="0.85"/>
+<text x="46.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="66.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">ORTHOGONAL AXES · PITCH VS ROLL</text>
+<line x1="68.0" y1="270.0" x2="228.0" y2="270.0" stroke="#000" stroke-width="1.75"/>
+<rect x="68.0" y="270.0" width="160.0" height="8.0" fill="#fff"/>
+<rect x="68.0" y="270.0" width="160.0" height="8.0" fill="url(#ibmw-hatch45)" stroke="#000" stroke-width="0.6"/>
+<circle cx="148.0" cy="240.0" r="30.0" fill="#fff" stroke="#000" stroke-width="2.6"/>
+<circle cx="148.0" cy="240.0" r="12.0" fill="#fff" stroke="#000" stroke-width="0.85"/>
+<rect x="126.0" y="136.0" width="44.0" height="78.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="148.0" y="178.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">BODY</text>
+<line x1="106.0" y1="256.0" x2="190.0" y2="256.0" stroke="#000" stroke-width="1.25" marker-end="url(#ibmw-open-arrow)"/>
+<text x="148.0" y="118.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">PITCH: DRIVE WHEEL</text>
+<line x1="262.0" y1="270.0" x2="422.0" y2="270.0" stroke="#000" stroke-width="1.75"/>
+<rect x="262.0" y="270.0" width="160.0" height="8.0" fill="#fff"/>
+<rect x="262.0" y="270.0" width="160.0" height="8.0" fill="url(#ibmw-hatch45)" stroke="#000" stroke-width="0.6"/>
+<rect x="333.0" y="210.0" width="18.0" height="60.0" fill="#fff" stroke="#000" stroke-width="2.6"/>
+<rect x="320.0" y="136.0" width="44.0" height="78.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="342.0" cy="174.0" r="36.0" fill="#fff" stroke="#000" stroke-width="2.6"/>
+<circle cx="342.0" cy="174.0" r="12.0" fill="#fff" stroke="#000" stroke-width="0.85"/>
+<path d="M381.8,151.0 A46.0,46.0 0 0 0 302.2,151.0" fill="none" stroke="#000" stroke-width="1.25" marker-start="url(#ibmw-open-arrow)" marker-end="url(#ibmw-open-arrow)"/>
+<text x="342.0" y="118.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">ROLL: FLYWHEEL</text>
+<text x="242.0" y="296.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">ZERO CASTERS · ZERO STEERING SERVO</text>
+<rect x="468.0" y="70.0" width="24.0" height="15.0" fill="#000" stroke="#000" stroke-width="0.85"/>
+<text x="480.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="500.0" y="80.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">SELF-RIGHTING JUMP · AUTO RL RESET</text>
+<line x1="480.0" y1="268.0" x2="844.0" y2="268.0" stroke="#000" stroke-width="1.75"/>
+<rect x="480.0" y="268.0" width="364.0" height="8.0" fill="#fff"/>
+<rect x="480.0" y="268.0" width="364.0" height="8.0" fill="url(#ibmw-hatch45)" stroke="#000" stroke-width="0.6"/>
+<rect x="496.0" y="238.0" width="86.0" height="28.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="554.0" cy="252.0" r="11.0" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<text x="539.0" y="228.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">1. FLAT</text>
+<path d="M638,268 L690,210 L710,228 L658,268 Z" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<path d="M717.7,235.8 A86.0,86.0 0 0 0 650.0,182.8" fill="none" stroke="#000" stroke-width="1.25" marker-end="url(#ibmw-open-arrow)"/>
+<text x="650.0" y="160.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">2. BRAKE IMPULSE</text>
+<circle cx="792.0" cy="244.0" r="24.0" fill="#fff" stroke="#000" stroke-width="2.6"/>
+<rect x="774.0" y="166.0" width="36.0" height="60.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="792.0" cy="196.0" r="24.0" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<text x="792.0" y="148.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">3. UPRIGHT</text>
+<text x="662.0" y="296.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">STANDS UP FROM ANY ORIENTATION WITHOUT HANDS</text>
+</svg>

@@ -1,0 +1,24 @@
+---
+title: "Getting the mini rally car ready to drive: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/garageavenger/breakdown) · [Watch the video](https://www.youtube.com/watch?v=uinLKFMojbU)
+
+Garage Avenger moves the miniature rally car from a fitted body shell toward a finished, driveable car.
+
+## Build and payoff
+
+- [00:19](https://www.youtube.com/watch?v=uinLKFMojbU&t=19s) The recap shows what changed since the last episode: the shell has been glued together and fitted to the chassis.
+- [02:57](https://www.youtube.com/watch?v=uinLKFMojbU&t=177s) The next fabrication job is the cage.
+- [04:24](https://www.youtube.com/watch?v=uinLKFMojbU&t=264s) The maker explicitly distinguishes the cage from competition-approved equipment.
+- [12:08](https://www.youtube.com/watch?v=uinLKFMojbU&t=728s) The maker explains why the body panels get paint before vinyl.
+- [14:49](https://www.youtube.com/watch?v=uinLKFMojbU&t=889s) The maker frames the go-kart track as a test for the rally project.
+
+## Patterns
+
+[Series arc](/patterns/series-arc): [00:19](https://www.youtube.com/watch?v=uinLKFMojbU&t=19s) The episode resumes from the body fitting and uses the next fabrication and finishing jobs to move the same car toward its track test.
+
+## What to borrow
+
+Recap at the seam between episodes: show the part that was finished last time and the exact job that part makes possible now.

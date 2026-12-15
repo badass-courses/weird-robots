@@ -1,0 +1,68 @@
+---
+title: "30. COMMENTS TO BUILD"
+found: "Nov 24, 2026"
+---
+
+<!-- pattern-confidence: comments-to-build -->
+
+**Context.** Within a [series arc with stakes](/patterns/series-arc), a comment from one episode could shape the next. The creator credits the viewer and shows what changed in the build.
+
+## What would confirm it
+
+Find an episode that identifies a comment from the previous installment. Record the video, the timestamp of the attribution, a short verbatim quote and the change it prompted. Examples from two distinct creators would move this beyond a hypothesis. A recurring closing segment would help viewers find the exchange. A general request for comments does not establish the pattern.
+
+## Sea 2 Shed: the seed, not a confirmed example
+
+**No verified example in Parts 1–3.** Joel pointed to Part 1. The [Sea 2 Shed breakdown](/channels/sea2shed/breakdown) records an [audience question](/patterns/ask-the-audience-mid-build) and an [on-camera reply](/patterns/answer-the-comments-on-camera), but not a change shown and credited to a viewer. In Part 2, the maker [weighs a threaded-rod suggestion](https://www.youtube.com/watch?v=6Jzi2Pz9KOU&t=790s); the rod is not shown installed by the end of Part 3. His decision about the epoxy joint is separate and not attributed to commenters. The review used our transcription and the images on screen. On Nov 24, 2026, the caption request returned HTTP 429; official captions and prior-episode comments were not checked.
+
+<p><a href="/channels/sea2shed">Sea 2 Shed</a>: <a href="https://www.youtube.com/watch?v=lFhifZHkn7Q">Building a CNC Milling Machine From Scratch | Part 1</a> (description)</p>
+
+<blockquote><p>This is the first video in the build series, with plenty more machining and fabrication work to come.</p></blockquote>
+
+<p><a href="/channels/sea2shed">Sea 2 Shed</a>: <a href="https://www.youtube.com/watch?v=6Jzi2Pz9KOU">Building My Own CNC Milling Machine – Part 2</a> (description)</p>
+
+<blockquote><p>I get all the critical mounting faces machined, install the linear guides and ball screws, and build a mobile stand on castor wheels.</p></blockquote>
+
+<p><a href="/channels/sea2shed">Sea 2 Shed</a>: <a href="https://www.youtube.com/watch?v=gigZ7dC3g3Q">Building My Own CNC Mill – BT30 ATC Spindle &amp; Servo Install | Part 3</a> (description)</p>
+
+<blockquote><p>I build the spindle bridge and X-axis plate, start skinning the frame and mount the coolant tank.</p></blockquote>
+
+## Partial leads
+
+### Hyperspace Pirate
+
+[In the cryocooler build](/channels/hyperspacepirate/breakdown/9-Bq0iL6F8w), the maker [credits a viewer for the regenerator material](https://www.youtube.com/watch?v=9-Bq0iL6F8w&t=437s), and the material is visible in the assembly before it closes. This is a close lead, not a strict example: the maker does not identify the suggestion as a comment on the preceding episode. Finding that comment would confirm the missing step.
+
+### Back to Engineering
+
+The first description asks for advice. The follow-up labels a weak-rotor response at 1:50. The chapter does not identify a previous commenter or establish what changed because of their advice.
+
+<p><a href="/channels/backtoengineering">Back to Engineering</a>: <a href="https://www.youtube.com/watch?v=c6mrcNEFBoA">From 0 to building a robot arm with Arduino</a> (description)</p>
+
+<blockquote><p>If you have more suggestions please let me know in the comments - I will answer and try to incorporate all the advice</p></blockquote>
+
+<p><a href="/channels/backtoengineering">Back to Engineering</a>: <a href="https://www.youtube.com/watch?v=xB-Buinw3lE&amp;t=110s">Robot Arm Control: Arduino Servo Motor Programming</a> (description chapter at 01:50)</p>
+
+<blockquote><p>Responding to rotor being too weak</p></blockquote>
+
+### RotarySMP
+
+The viewer-suggestions chapter is about mill troubleshooting. The numbered mini-lathe retrofit is a different project.
+
+<p>RotarySMP: <a href="https://www.youtube.com/watch?v=bQjXjSV99G8&amp;t=293s">My mill threw following errors. Did your advice help troubleshoot it? || RotarySMP</a> (description chapter at 04:53)</p>
+
+<blockquote><p>Viewer suggestions.</p></blockquote>
+
+### BenDixey
+
+The flight follow-up says comments helped choose a name. It had 89,888 views on Nov 24, 2026, about 3.29× the displayed 27.3K subscribers. [vidIQ](https://vidiq.com/youtube-stats/channel/@Ben-Dixey/) reported +2.5K in September, +100 in October and +700 over 28 days. A repeated response segment in the numbered build was not verified.
+
+<p>BenDixey: <a href="https://www.youtube.com/watch?v=mQ2rJJ9RXoE">My Homemade Ekranoplan Flies!!! My thoughts on the maiden Flight, the good, the bad and more.</a> (description)</p>
+
+<blockquote><p>In this video I address some comments from the last video and I choose a name from all the great suggestions.</p></blockquote>
+
+### Numbered build mailbag
+
+**Separate hypothesis:** [a numbered build mailbag](/patterns/numbered-build-mailbag). A build series sets aside a numbered Q&A episode rather than folding viewer replies into the regular installments. Look for a format that repeats and connects questions to earlier episodes. Neo7CNC's [FAQ #1](https://www.youtube.com/watch?v=V9-F38n2yYs) and [FAQ #2](https://www.youtube.com/watch?v=d30J6ObFjEE) are for the same CNC build. Badger Workshop's [Q&A](https://www.youtube.com/watch?v=KLxm0Bwek8Y) is Part 9 of its workshop build.
+
+See also: [Formats](/playbook#formats) in the YouTube playbook.

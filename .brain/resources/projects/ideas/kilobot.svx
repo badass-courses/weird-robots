@@ -1,0 +1,61 @@
+---
+title: "Kilobot"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Harvard’s $14 vibration-driven swarm robot — zero wheels, local infrared ranging, and emergent 1,024-robot self-assembly."
+---
+
+Status: <span class="project-badge">Tier 2 · Batch micro-PCB</span> · Evaluating · 33 mm PCB + 2 coin vibration motors + 3 wire legs · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/kilobot-dark.svg" width="880" height="360"><img src="/ideas/blueprints/kilobot.svg" alt="Two-panel schematic of Harvard Kilobot: Panel A side view of 33 mm PCB on 3 rigid wire legs with 2 coin vibration motors and downward IR bounce cone off the table; Panel B decentralized 1,024-robot self-assembly." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Harvard Kilobot: Panel A side view of 33 mm PCB on 3 rigid wire legs with 2 coin vibration motors and downward IR bounce cone off the table; Panel B decentralized 1,024-robot self-assembly.</figcaption></figure>
+
+<video-player provider="youtube" video-id="xK54Bu9HFRw" title="Programmable self-assembly in a thousand-robot swarm"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=xK54Bu9HFRw) · Harvard University 1,024-robot swarm demo (2:03) · Also see [Taming the Swarm — Radhika Nagpal (ICRA)](https://www.youtube.com/watch?v=lg-XVYw2eyQ) (31:29)
+
+Kilobot is the Harvard Self-Organizing Systems Research Group’s landmark open-hardware swarm robot — famous for assembling **1,024 coin-sized robots** into stars, wrenches, and letters using only local neighbor messages and zero central coordinator. At **~$14–$15 in parts** and zero moving gears or wheels, it strips robotics down to the barest physical minimum so scale itself becomes the teacher.
+
+## Degrees of freedom and the core physics
+
+A Kilobot stands on **3 rigid wire-pin legs** and carries **2 miniature coin/pager vibration motors** mounted in quadrature. It has **zero wheels, zero axles, and zero gears**, moving across a smooth tabletop purely through [stick-slip](/glossary/stick-slip) locomotion — an [underactuated](/glossary/underactuated) 2-input planar drive across 3 surface [DOF](/glossary/dof) (`x`, `y`, `θ`).
+
+Four radical engineering choices make thousand-robot scale possible:
+
+- **Vibration replaces mechanical drivetrains.** Spinning the left vibration motor rocks the rigid wire tripod so the bot pivots one way; spinning the right motor pivots the other; spinning both slides it forward. Every gearbox, tire, and encoder disappears.
+- **Reflected infrared does both comms and ranging.** Each robot fires an infrared LED downward at the glossy table surface; nearby robots catch the bounce with a photodiode to exchange short messages and estimate distance to neighbors from signal strength — with zero GPS and zero overhead tracking camera.
+- **Batch operations beat per-robot plugs.** You cannot plug a USB cable into 1,000 robots or flip 1,000 power switches. An **overhead infrared controller (OHC)** flashes new firmware, wakes, sleeps, and resets the entire swarm simultaneously in one broadcast.
+- **Algorithms absorb sloppy hardware.** No two coin vibration motors push with identical thrust, so each Kilobot stores quick calibration values and relies on local feedback algorithms (edge-following, hop-count gradients, localized trilateration) that tolerate drift and stuck neighbors.
+
+## From cardboard to the full build
+
+Before panelizing 20 PCBs or building an overhead IR programmer, this proposed bench ladder lets you feel stick-slip physics and decentralized algorithms on a kitchen table:
+
+1. **Five-minute bristlebot / wire-tripod experiment:** Tape one cheap coin vibration motor and coin cell onto a bottle cap or stiff cardstock disk supported by three bent paperclip legs. Watch how shifting a small blob of clay (center of mass) or tilting one wire leg by 5° flips the motion from spinning in circles to crawling straight.
+2. **2-motor differential vibration puck:** Glue two coin motors side by side on a `~40 mm` cardboard/perfboard disk with three stiff wire pins and switch them by hand (or with two transistors from a bench microcontroller). Measure straightness, minimum turn PWM, and how dramatically table texture changes speed.
+3. **Downward IR bounce test:** Place two breadboard `ATmega328P` (or `Pico`) nodes `3–10 cm` apart over a white whiteboard or glossy poster board. Measure reflected IR photodiode voltage versus spacing to see why surface gloss and ambient room light matter so much.
+4. **3-to-5-bot local algorithm proof:** Build a tiny fleet of 5 simple vibration bots (using the open Kilobot design or a modern `RP2040` / `ATmega328P` remix), calibrate each bot’s straight/turn values, and run a local gradient or edge-following rule with zero central computer.
+5. **Batch fabrication and broadcast flashing:** Scale to 10–25 bots using pick-and-place or stencil reflow (`Opulo LumenPnP` territory!) and add an overhead broadcast programmer so iterating swarm code takes seconds instead of an hour.
+
+## Foundational disciplines and AI leverage
+
+- **Mechanical:** Stick-slip friction dynamics, center-of-mass symmetry, tripod leg stiffness, and surface-material interaction.
+- **Electrical and manufacturing:** Ultra-low-BOM design (`<$15` parts), PCB panelization, batch reflow soldering, Li-ion coin-cell charging jigs, and optical IR transceiver circuits.
+- **Distributed algorithms:** Decentralized consensus, hop-count gradients, local trilateration without global coordinates, and fault tolerance when 10% of robots stall.
+- **Where AI helps vs. where the bench wins:** LLMs shine at writing clean 2D physics/swarm simulators (testing a 100-bot self-assembly algorithm in a browser before flashing hardware) and proving distributed state machines. Only a real smooth tabletop shows how dust, tiny leg bends, and motor-to-motor variance break pristine simulated assumptions.
+
+## Reference design, specs, and sources
+
+Checked Dec 6, 2026 from the Harvard Self-Organizing Systems Research Group (Michael Rubenstein, Christian Ahler, Alejandro Cornejo, and Radhika Nagpal; [Harvard SSR Kilobots](https://ssr.seas.harvard.edu/kilobots), [kilobotics.com](http://www.kilobotics.com/), and Rubenstein et al. *Science* 2014) and [acornejo/kilolib](https://github.com/acornejo/kilolib) (18 stars, 18 forks, last push Jun 20, 2019; **no license file** in `kilolib`).
+
+- **Dimensions & locomotion:** **33 mm** diameter, **3 rigid wire-pin legs**, **2 miniature coin/pager vibration motors**.
+- **Compute, sensing & UI:** `ATmega328P` 8-bit AVR microcontroller, downward-facing IR transmitter/receiver (neighbor comms + distance estimation), ambient light phototransistor, RGB LED.
+- **Power & swarm ops:** Rechargeable Li-ion coin cell (**3–12 h** runtime depending on motion vs. idle); overhead infrared controller (`OHC`) for batch programming, wake/sleep, and reset.
+- **Reported cost:** Under **$14–$15** in parts per robot (~5 min assembly reported by Harvard); pre-built commercial kits have historically been sold by K-Team.
+- **Tradeoffs:** Very slow compared to wheeled robots, strictly limited to flat, smooth, clean surfaces, and the upstream `kilolib` repository has not been updated since 2019 (with no license file attached to that library repo). The real challenge is not building one — it is fabricating, charging, and calibrating a group of 10+ reliably.
+
+## Graph connections
+
+- **Centralized swarm sibling:** Contrast Kilobot’s zero-camera decentralized IR ranging against [Zooids](/projects/ideas/zooids)’ 3,000 Hz overhead projector and fast wheeled drive.
+- **Vibration & batch-manufacturing links:** Shares vibration physics with [Vibratory bowl feeders](/projects/ideas/feeders-conveyors-botrail), batch PCB assembly with [Opulo LumenPnP v4](/projects/ideas/lumenpnp), and [stick-slip](/glossary/stick-slip) actuation concepts with [Parametric learning](/parametric-learning).
+- **Maker patterns:** Turning a $14 coin-motor puck into emergent group behavior fits [hard limit](/patterns/hard-limit), [concrete promise](/patterns/concrete-promise), and [explain the principle](/patterns/explain-the-principle) — compare the engineering clarity of [Food For Robots](/channels/foodforrobots) and [Back to Engineering](/channels/backtoengineering).

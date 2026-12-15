@@ -1,0 +1,26 @@
+---
+title: "An illuminated rear center panel for a Nissan 300ZX: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/billy-built/breakdown) · [Watch: I Made My 300ZX Center Panel LIGHT UP!](https://www.youtube.com/watch?v=ZEo7z1pC35Y)
+
+Published Oct 11, 2026 · 4,997 views on Nov 27, 2026 · 1,182 seconds.
+
+Billy Built modifies a 300ZX rear center panel to take an illumination kit, then checks the light on the bench and on the car.
+
+## Build and payoff
+
+- [00:23](https://www.youtube.com/watch?v=ZEo7z1pC35Y&t=23s) Billy Built introduces the illuminated center panel and the kit that will go into it.
+- [03:01](https://www.youtube.com/watch?v=ZEo7z1pC35Y&t=181s) The center panel is turned over and the maker locates the fasteners that need attention before the panel can come apart.
+- [08:18](https://www.youtube.com/watch?v=ZEo7z1pC35Y&t=498s) Billy Built uses masking tape to hold the light in the chosen position while working on the panel.
+- [10:08](https://www.youtube.com/watch?v=ZEo7z1pC35Y&t=608s) A separate bench check lights the kit before it goes on the car.
+- [18:05](https://www.youtube.com/watch?v=ZEo7z1pC35Y&t=1085s) Billy Built reacts to the lit panel after connecting it at the rear of the car.
+
+## Patterns
+
+[Prove one part first](/patterns/prove-one-part) · [10:08](https://www.youtube.com/watch?v=ZEo7z1pC35Y&t=608s): Billy Built powers the light separately before finishing the car installation so a bad kit would not first show up after assembly.
+
+## What to borrow
+
+Test anything you are about to close up. Keep a shot of the bench check so viewers can see where the installation risk was reduced.

@@ -1,0 +1,26 @@
+---
+title: "Printing a working display and keypad enclosure: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/clough42/breakdown) · [My Thoughts on the Bambu Lab H3C After Using it for a Real Project](https://www.youtube.com/watch?v=N2hF4Bx8YAk)
+
+Published Nov 3, 2026 · 547,177 views as of Nov 27, 2026 · 36:03 runtime.
+
+Clough42 uses an electronics enclosure with illuminated segments and flexible keys as the practical test for a Bambu Lab H3C review.
+
+## Build and payoff
+
+- [01:53](https://www.youtube.com/watch?v=N2hF4Bx8YAk&t=113s) The presenter identifies flexible contacts and separate support materials among the things the print needs to do.
+- [02:23](https://www.youtube.com/watch?v=N2hF4Bx8YAk&t=143s) Clough42 distinguishes the printer’s ability to feed the materials from the harder problem of making the materials work together.
+- [02:59](https://www.youtube.com/watch?v=N2hF4Bx8YAk&t=179s) White printed diffusion material sits at the bottom of the light channels.
+- [15:20](https://www.youtube.com/watch?v=N2hF4Bx8YAk&t=920s) Clough42 reports that ordinary PLA worked as a removable support for the soft TPU used in the test.
+- [20:44](https://www.youtube.com/watch?v=N2hF4Bx8YAk&t=1244s) The close look at the keys centers on the required tactile feel and the consistency of the printed diffusion layers.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise) · [20:44](https://www.youtube.com/watch?v=N2hF4Bx8YAk&t=1244s). The review uses the real enclosure promised in the title to judge the printed buttons and diffusion rather than relying on a generic sample print.
+
+## What to borrow
+
+Choose a part you actually need and say how you will judge it. A key needs to feel right and a diffuser needs to look consistent, even when both printed without an error.

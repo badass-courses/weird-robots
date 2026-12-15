@@ -1,0 +1,12 @@
+---
+title: "Crank-rocker"
+research: false
+---
+
+A crank-rocker is a four-bar linkage where the shortest link (the crank) spins a full 360° while the output link (the rocker) swings back and forth between two fixed stops — which works only when the link lengths satisfy `S + L ≤ P + Q` (shortest plus longest no greater than the other two links combined, the [Grashof condition](/glossary/grashof-condition)).
+
+<figure class="idea-photo napkin-sketch"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/napkin-crank-rocker-dark.webp"><img src="/eyeball/napkin-crank-rocker-light.webp" alt="A 30 mm crank and a 70 mm rocker pivot 100 mm apart. A 90 mm coupler connects their free ends. The crank traces a circle and the rocker traces an arc." width="1536" height="1024" loading="lazy"></picture><figcaption>One full turn of the crank swings the rocker out and back.</figcaption></figure>
+
+## Why it matters on the bench
+
+It is the workhorse mechanism for turning continuous rotary motion into clean, repeatable oscillation without gears or firmware reversal. To spin cleanly without locking, the linkage has to stay inside that Grashof limit, keep a healthy [transmission angle](/glossary/transmission-angle) across the whole turn, and carry enough inertia to glide past each [dead point](/glossary/dead-point). Compare it with a [parallelogram linkage](/glossary/parallelogram-linkage), which copies rotation instead of converting it to a swing. Built on Sheet 0 in [Class 1: Cardboard and paper mechanics](/projects/eyeball/class-1-cardboard).

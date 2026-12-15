@@ -1,0 +1,53 @@
+---
+title: "Source Robotics Differential Robot Wrist"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "MIT-licensed 3D-printed 2-DOF differential bevel-gear wrist driven by two gimbal motors and CAN BLDC drivers from the PAROL6 team."
+---
+
+Status: <span class="project-badge">Tier 1–2 · Mechanism build</span> · Evaluating · 11 printed parts + 2 gimbal motors + belts · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/differential-wrist-dark.svg" width="880" height="360"><img src="/ideas/blueprints/differential-wrist.svg" alt="Two-panel schematic of Source Robotics Differential Robot Wrist: Panel A coaxial bevel-gear differential driven by two base gimbal motors over HTD 3M belts; Panel B 2x2 velocity-mixing rules for pitch and roll." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Source Robotics Differential Robot Wrist: Panel A coaxial bevel-gear differential driven by two base gimbal motors over HTD 3M belts; Panel B 2x2 velocity-mixing rules for pitch and roll.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/differential-wrist.jpg" alt="Source Robotics 3D-printed differential robot wrist mechanism with printed bevel gears and belts" width="573" height="444" loading="lazy"><figcaption>3D-printed differential robot wrist (photo: Source-Robotics/Differential-robot-wrist, MIT)</figcaption></figure>
+
+Source Robotics’ Differential Robot Wrist is an open-source (**MIT**), 3D-printed 2-axis robot wrist mechanism from the same team behind [PAROL6](/projects/parol6), driven by two gimbal motors and timing belts turning a set of printed bevel gears. With only **11 printed parts** and two motors on a single CAN bus, it is a compact benchtop masterclass in how real humanoid and industrial wrists move motor weight off the end-effector.
+
+## Degrees of freedom and the core physics
+
+The wrist delivers **2 coupled [DOF](/glossary/dof)** (pitch and roll at the output flange) from **2 base-mounted motors** through a classic [differential mechanism](/glossary/differential-mechanism):
+
+- **Same direction = pitch; opposite direction = roll.** Two outer bevel gears sit coaxially on the pitch axis, each belted to its own stationary gimbal motor. When both motors spin in the same direction, the center spider bevel gear orbits without spinning on its own shaft (pure wrist pitch). When they spin in opposite directions, the center bevel spins in place (pure wrist roll).
+- **Both motors share the hard work.** Any combined pitch-and-roll move blends the two motor velocities linearly (`θ_pitch = (θ_1 + θ_2) / 2`, `θ_roll = (θ_1 - θ_2) / 2`). Lifting a heavy payload in pure pitch splits torque 50/50 across both motors instead of overloading one tiny wrist actuator.
+- **Belt tension and bevel mesh decide backlash.** Because bevel gears only run smoothly at one exact mounting distance, printing clearances, bearing seats, and `HTD 3M` belt tension immediately expose whether your wrist feels crisp or sloppy ([backlash](/glossary/backlash)).
+
+## From cardboard to the full build
+
+This mechanism is small enough to understand completely in one weekend — starting with zero motors so you feel differential coupling in your fingers first:
+
+1. **Two-finger cardboard differential sketch:** Cut a flat T-bracket carrying a spinning cardboard disk (the output roll flange) hinged between two side cardboard paddles. Rotate both paddles together to see pure pitch, then push one up and one down to trace how opposing inputs spin the center disk.
+2. **Hand-turned printed bevel core:** Print just the three mating bevel gears and carrier housing (no motors or belts yet) and spin the two side gears with your thumbs. Measure tooth mesh clearance and adjust printer horizontal expansion until the bevels roll smoothly with minimal [backlash](/glossary/backlash).
+3. **Single-motor CAN BLDC bench check:** Bring up one `GBM5208-75` gimbal motor with its `6 × 2.5 mm` diametrical magnet and `Spectral Micro BLDC` driver over `CANvas` USB-to-CAN. Verify closed-loop position control and [zeroing](/glossary/zeroing) on the bench before strapping on a belt.
+4. **Full 2-DOF belted wrist & matrix mixing:** Mount both `HTD 3M` (`342 mm`) timing belts, write the 2×2 mixing matrix in Python to command independent pitch and roll angles, and test repeatability under a small hanging weight.
+
+## Foundational disciplines and AI leverage
+
+- **Mechanical:** Bevel-gear cone geometry and shimming, `HTD 3M` timing-belt center-distance tensioning, bearing preload, and compact cable routing through a moving wrist.
+- **Electrical and actuators:** Gimbal BLDC motors (`GBM5208-75`) paired with compact CAN FOC drivers (`Spectral Micro BLDC`) and diametrical magnetic encoders on a single shared CAN bus.
+- **Kinematics:** Linear 2×2 velocity/torque coupling matrices (`J_diff`) and software endstops so combined pitch + roll never collides with frame stops.
+- **Where AI helps vs. where the bench wins:** LLMs and parametric CAD (`SolidCraft` / gear generators) make it fast to verify gear ratios, write the 2×2 Python differential controller, and test software limits. Only turning printed bevel teeth by hand reveals elephant’s-foot binding, belt slip, and axial thrust flexing the housing.
+
+## Reference design, specs, and sources
+
+Checked Dec 6, 2026 from [Source-Robotics/Differential-robot-wrist](https://github.com/Source-Robotics/Differential-robot-wrist) (**MIT**, 374 stars, 51 forks, last push Nov 5, 2026) and [Spectral BLDC documentation](https://docs.source-robotics.com/Spectral-BLDC-docs/).
+
+- **Core hardware:** `2 × GBM5208-75` gimbal motors, `2 × Spectral Micro BLDC` drivers on one CAN bus (`CANvas` USB-to-CAN adapter), `6 × 2.5 mm` diametrical neodymium encoder magnets, `2 × HTD 3M` (`342 mm`) timing belts, **11 printed parts** (STLs + Excel BOM + assembly photos in the repo).
+- **Reported cost:** Not recorded as a single total in the README (itemized in `BOM/Differential bom update.xlsx`).
+- **Tradeoffs:** The repo explicitly notes this is an **early-stage test fixture** built around Source Robotics’ `Spectral Micro` drivers — great for learning differential bevel mechanics and CAN gimbal FOC, though integrating it onto a full arm requires custom wrist-adapter plates and payload sizing.
+
+## Graph connections
+
+- **Same lineage as PAROL6:** Designed by the same Source Robotics crew behind [PAROL6](/projects/parol6), and an obvious upgrade/study companion alongside [Amazing Hand](/projects/ideas/amazing-hand) and [Aero Hand Open](/projects/ideas/aero-hand-open).
+- **Transmission & FOC links:** Connects directly to [Linkages, tendons, and transmission](/projects/eyeball/linkages-and-transmission), [Steppers vs. brushless FOC](/projects/parol6/steppers-vs-foc), [reBot-DevArm B601](/projects/ideas/rebot-devarm), and `gearboxes-mechanisms` / `can-qdd-foc` on [Skill tree](/skills).
+- **Maker patterns:** Building one compact 11-part sub-mechanism before designing a whole arm is textbook [prove one part](/patterns/prove-one-part), [explain the principle](/patterns/explain-the-principle), and [side by side](/patterns/side-by-side) — compare [Cinema Mechanics](/channels/cinema-mechanics) and [Aaed Musa](/channels/aaedmusa).

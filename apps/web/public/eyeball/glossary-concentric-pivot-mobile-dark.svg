@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 654" width="420" height="654" role="img" aria-labelledby="gcnm-t gcnm-d">
+<title id="gcnm-t">CONCENTRIC PIVOT · SHARED VS OFFSET</title>
+<desc id="gcnm-d">Mobile portrait two-panel side elevation of the 40 mm eyeball (R20) and R23..R25 eyelid shell: Panel A shows coaxial shared origin (0,0) maintaining a constant +3.0 mm radial gap across the full 65 deg blink sweep; Panel B shows a -5.0 mm aft pivot offset causing the clearance to balloon to +8.0 mm while the front rim dives -2.0 mm into the ball.</desc>
+<style>svg{color-scheme:dark;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#1e1e2e;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#1e1e2e;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#cdd6f4;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#cdd6f4;}text:not([fill]){fill:#cdd6f4;}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="gcnm-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="gcnm-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="gcnm-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="gcnm-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="0.75" fill="#000"/></pattern>
+<pattern id="gcnm-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16,0 H0 V16" fill="none" stroke="#000" stroke-width="0.35"/></pattern>
+<marker id="gcnm-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="gcnm-open-arrow" viewBox="0 0 8 7" refX="7.0" refY="3.5" markerWidth="7.5" markerHeight="6.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M1,1 L7,3.5 L1,6" fill="none" stroke="#000" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/></marker>
+<marker id="gcnm-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="gcnm-slash" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto"><path d="M1.5,8.5 L8.5,1.5" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect width="420" height="654" fill="#fff"/>
+<rect x="8.0" y="8.0" width="404.0" height="638.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<rect x="16.0" y="16.0" width="388.0" height="622.0" fill="none" stroke="#000" stroke-width="2.1"/>
+<line x1="105.0" y1="8.0" x2="105.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="105.0" y1="638.0" x2="105.0" y2="646.0" stroke="#000" stroke-width="0.6"/>
+<line x1="210.0" y1="8.0" x2="210.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="210.0" y1="638.0" x2="210.0" y2="646.0" stroke="#000" stroke-width="0.6"/>
+<line x1="315.0" y1="8.0" x2="315.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="315.0" y1="638.0" x2="315.0" y2="646.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="228.9" x2="16.0" y2="228.9" stroke="#000" stroke-width="0.6"/>
+<line x1="404.0" y1="228.9" x2="412.0" y2="228.9" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="444.7" x2="16.0" y2="444.7" stroke="#000" stroke-width="0.6"/>
+<line x1="404.0" y1="444.7" x2="412.0" y2="444.7" stroke="#000" stroke-width="0.6"/>
+<line x1="16.0" y1="50.0" x2="404.0" y2="50.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="23.5" width="54.0" height="19.0" fill="#000"/><text x="53.0" y="37.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">GLOS 04</text>
+<text x="90.0" y="36.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#000" text-anchor="start">CONCENTRIC PIVOT · SHARED VS OFFSET</text>
+<line x1="16.0" y1="588.0" x2="404.0" y2="588.0" stroke="#000" stroke-width="1.25"/>
+<text x="210.0" y="605.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">CONCENTRIC RADII KEEP GAP CONSTANT AT EVERY ANGLE</text>
+<text x="210.0" y="620.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">EVEN 5 MM OFFSET RUINS A 3 MM CLEARANCE · 2.2 PX/MM</text>
+<line x1="16.0" y1="318.0" x2="404.0" y2="318.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="58.0" width="22.0" height="18.0" fill="#000"/><text x="37.0" y="71.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="56.0" y="71.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="start">SHARED ORIGIN (0, 0) · EVEN GAP</text>
+<line x1="63.0" y1="188.0" x2="211.0" y2="188.0" stroke="#000" stroke-width="0.6" stroke-dasharray="12 4 2.5 4"/>
+<line x1="132.0" y1="119.0" x2="132.0" y2="255.0" stroke="#000" stroke-width="0.6" stroke-dasharray="12 4 2.5 4"/>
+<circle cx="132.0" cy="188.0" r="44.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<path d="M174.5,199.4 A44.0,44.0 0 0 0 174.5,176.6" fill="none" stroke="#000" stroke-width="2.6"/>
+<path d="M175.92,221.10 A55.00,55.00 0 0 0 132.00,133.00 L132.00,137.40 A50.60,50.60 0 0 1 172.41,218.45 Z" fill="none" stroke="#000" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M180.56,162.18 A55.00,55.00 0 0 0 82.15,164.76 L86.14,166.62 A50.60,50.60 0 0 1 176.68,164.24 Z" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="132.0" cy="188.0" r="6.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="132.0" cy="188.0" r="2.2" fill="#000" stroke="none" stroke-width="0"/>
+<line x1="122.5" y1="188.0" x2="141.5" y2="188.0" stroke="#000" stroke-width="0.85"/>
+<line x1="132.0" y1="178.5" x2="132.0" y2="197.5" stroke="#000" stroke-width="0.85"/>
+<path d="M185.5,228.3 A67.0,67.0 0 0 0 191.2,156.5" fill="none" stroke="#000" stroke-width="1.25" marker-start="url(#gcnm-open-arrow)" marker-end="url(#gcnm-open-arrow)"/>
+<line x1="182.7" y1="226.2" x2="188.3" y2="230.4" stroke="#000" stroke-width="0.6"/>
+<line x1="188.1" y1="158.2" x2="194.2" y2="154.9" stroke="#000" stroke-width="0.6"/>
+<text x="207.0" y="202.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">65°</text>
+<text x="207.0" y="216.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">BLINK</text>
+<circle cx="132.0" cy="140.7" r="2.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M132.0,140.7 L218.0,106.0 H230.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<text x="236.0" y="109.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">+3.0 mm GAP</text>
+<text x="236.0" y="124.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">CONSTANT EVERYWHERE</text>
+<circle cx="175.2" cy="207.2" r="2.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M175.2,207.2 L218.0,246.0 H230.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<text x="236.0" y="249.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">+3.0 mm FRONT GAP</text>
+<text x="236.0" y="264.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">CLEARS FULL SWEEP</text>
+<text x="88.0" y="118.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="end">R23..R25</text>
+<text x="96.0" y="254.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="end">Ø40 (R20)</text>
+<text x="210.0" y="300.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">BALL CENTER &amp; LID SKEWER COAXIAL</text>
+<rect x="26.0" y="328.0" width="22.0" height="18.0" fill="#000"/><text x="37.0" y="341.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="56.0" y="341.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="start">OFFSET PIVOT (-5.0 mm AFT)</text>
+<line x1="98.0" y1="456.0" x2="248.0" y2="456.0" stroke="#000" stroke-width="0.6" stroke-dasharray="12 4 2.5 4"/>
+<line x1="178.0" y1="389.0" x2="178.0" y2="521.0" stroke="#000" stroke-width="0.6" stroke-dasharray="12 4 2.5 4"/>
+<line x1="167.0" y1="436.0" x2="167.0" y2="484.0" stroke="#000" stroke-width="0.85" stroke-dasharray="4 3"/>
+<circle cx="178.0" cy="456.0" r="44.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<path d="M200.9,418.4 A44.0,44.0 0 0 1 200.9,493.6 A50.6,50.6 0 0 0 200.9,418.4 Z" fill="url(#gcnm-hatch45)" stroke="#000" stroke-width="0.85"/>
+<path d="M204.51,496.22 A55.00,55.00 0 0 0 139.50,408.37 L141.70,412.18 A50.60,50.60 0 0 1 201.51,493.01 Z" fill="none" stroke="#000" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M219.31,439.00 A55.00,55.00 0 0 0 112.21,460.79 L116.59,460.41 A50.60,50.60 0 0 1 215.12,440.36 Z" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="178.0" cy="456.0" r="4.5" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<circle cx="178.0" cy="456.0" r="1.8" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="167.0" cy="456.0" r="4.5" fill="#000" stroke="#000" stroke-width="1.75"/>
+<circle cx="167.0" cy="456.0" r="1.6" fill="#fff" stroke="none" stroke-width="0"/>
+<line x1="167.0" y1="464.0" x2="167.0" y2="519.0" stroke="#000" stroke-width="0.6"/>
+<line x1="178.0" y1="464.0" x2="178.0" y2="519.0" stroke="#000" stroke-width="0.6"/>
+<line x1="157.0" y1="514.0" x2="167.0" y2="514.0" stroke="#000" stroke-width="0.85" marker-end="url(#gcnm-tick)"/>
+<line x1="188.0" y1="514.0" x2="178.0" y2="514.0" stroke="#000" stroke-width="0.85" marker-end="url(#gcnm-tick)"/>
+<line x1="167.0" y1="514.0" x2="178.0" y2="514.0" stroke="#000" stroke-width="0.85"/>
+<text x="172.5" y="529.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">-5.0 mm</text>
+<line x1="116.4" y1="460.0" x2="116.4" y2="480.0" stroke="#000" stroke-width="0.6"/>
+<line x1="134.0" y1="460.0" x2="134.0" y2="480.0" stroke="#000" stroke-width="0.6"/>
+<line x1="116.4" y1="475.0" x2="134.0" y2="475.0" stroke="#000" stroke-width="0.85" marker-start="url(#gcnm-tick)" marker-end="url(#gcnm-tick)"/>
+<circle cx="125.2" cy="452.0" r="2.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M125.2,452.0 L106.0,376.0 H98.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<text x="92.0" y="379.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="end">+8.0 mm GAP</text>
+<text x="92.0" y="393.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="end">BALLOONS</text>
+<line x1="213.6" y1="452.0" x2="221.6" y2="460.0" stroke="#000" stroke-width="2.6"/>
+<line x1="213.6" y1="460.0" x2="221.6" y2="452.0" stroke="#000" stroke-width="2.6"/>
+<circle cx="219.6" cy="452.0" r="2.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M219.6,452.0 L246.0,374.0 H256.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<text x="262.0" y="377.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">-2.0 mm COLLISION</text>
+<text x="262.0" y="392.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">RIM DIVES IN</text>
+<rect x="240.0" y="502.0" width="152.0" height="24.0" fill="#fff"/>
+<rect x="240.0" y="502.0" width="26.0" height="24.0" fill="url(#gcnm-hatch45)"/>
+<line x1="266.0" y1="502.0" x2="266.0" y2="526.0" stroke="#000" stroke-width="1.25"/>
+<rect x="248.0" y="509.0" width="10.0" height="10.0" fill="#fff"/>
+<line x1="249.8" y1="510.8" x2="256.2" y2="517.2" stroke="#000" stroke-width="1.75"/>
+<line x1="249.8" y1="517.2" x2="256.2" y2="510.8" stroke="#000" stroke-width="1.75"/>
+<rect x="240.0" y="502.0" width="152.0" height="24.0" fill="none" stroke="#000" stroke-width="1.75"/>
+<text x="329.0" y="517.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">SCRAPE · FAULT</text>
+<text x="210.0" y="566.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">PIVOT SHIFTED 5 mm BACK → FRONT SCRAPES</text>
+</svg>

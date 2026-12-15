@@ -1,0 +1,64 @@
+---
+title: "OpenFish-Edu"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Compliant soft-tail robotic fish driven by one fast DC motor — turning 1 active DOF into a smooth swimming wave."
+---
+
+Status: <span class="project-badge">Tier 2 · Multi-weekend</span> · Evaluating · 3D-printed PLA ribs + silicone tail · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/openfish-edu-dark.svg" width="880" height="360"><img src="/ideas/blueprints/openfish-edu.svg" alt="Two-panel schematic of OpenFish-Edu: Panel A side profile showing rigid PLA head, 12 V gearmotor, gearbox, articulated ribs, and molded silicone tail; Panel B top-down traveling wave phase lag generating forward thrust." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of OpenFish-Edu: Panel A side profile showing rigid PLA head, 12 V gearmotor, gearbox, articulated ribs, and molded silicone tail; Panel B top-down traveling wave phase lag generating forward thrust.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/openfish-edu.jpg" alt="OpenFish biomimetic soft robotic fish preview" width="734" height="355" loading="lazy"><figcaption>OpenFish compliant robotic fish (photo: Van den Berg et al. / HKUST-ISD-Soft-Robotics-Lab/OpenFish-Edu, CC-BY-4.0)</figcaption></figure>
+
+<video-player provider="youtube" video-id="tvL4VXgySOI" title="Biomimetic Design of a Soft Robotic Fish for High-Speed Locomotion"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=tvL4VXgySOI) · Rob Scharff / OpenFish paper demo (1:49)
+
+OpenFish-Edu is HKUST’s course-ready simplification of OpenFish — a biomimetic soft robotic fish originally published in *HardwareX* (2022) that hits **0.85 m/s** using one high-speed DC gearmotor instead of slow pneumatic pumps. It bridges two gaps on the [Idea board](/projects/ideas) at once: it swims freely underwater, and its propulsion depends on a compliant soft tail.
+
+## Degrees of freedom and the core physics
+
+OpenFish is a textbook lesson in [underactuated](/glossary/underactuated) compliant design: **1 active rotational [DOF](/glossary/dof)** (a continuous DC motor spinning a gearbox and linkage) drives an **infinite-DOF passive elastic tail**.
+
+Instead of chaining six waterproof servos down a spine, the designers let water drag and elastic stiffness create the swimming wave for free:
+
+- **Thunniform swimming separates thrust from flex.** Fast open-ocean fish like tuna keep the front body stiff and whip the rear third of the body and caudal fin. OpenFish splits the body into an active front-tail drive and a passive compliant rear fin.
+- **Water drag shapes the traveling wave.** When the motor oscillates the active segment rapidly, water pushes back against the flexible rear tail, lagging it slightly in phase. That phase lag turns simple side-to-side flapping into forward thrust rather than churning in place.
+- **Gearmotors beat pneumatics for beat frequency.** Soft pneumatic robots bend slowly because air takes time to flow through narrow tubes. A 12 V DC gearmotor converts continuous spin into high-frequency oscillation with [pushrods](/glossary/pushrod) and braided cables.
+- **Neutral buoyancy keeps thrust horizontal.** Adhesive ballast weights balance internal air volume so the [center of buoyancy](/glossary/center-of-buoyancy) keeps the fish upright and level rather than porpoising to the surface.
+
+## From cardboard to the full build
+
+Before casting silicone skins or sealing a gearbox for water, this proposed ladder isolates the linkage, compliance, and buoyancy physics on a dry bench and a dishpan:
+
+1. **Dishpan stiff-vs.-flexible fin test:** Tape a stiff cardstock paddle to a wooden dowel and sweep it side to side in a tub of water, then swap in a thin acetate or plastic report-cover sheet taped behind the stiff edge. Feel immediately how a passive trailing flex produces clean forward push instead of sideways splash.
+2. **2D cardboard crank-rocker tail:** Build a flat [crank-rocker](/glossary/crank-rocker) linkage out of cereal-box card (the same core geometry from [Four-bar linkage](/projects/eyeball/four-bar-linkage)) that turns continuous finger rotation into symmetric left-right tail oscillation. Check [transmission angle](/glossary/transmission-angle) so the crank never binds at [dead point](/glossary/dead-point).
+3. **Dry-bench motor and compliant rib stack:** Print the internal PLA ribs and gearbox mount, couple one 12 V gearmotor, and sweep beat frequency on the bench. Watch how rib spacing and cable tension change tail amplitude without a drop of water.
+4. **Silicone skin casting and empty dunk test:** Cast the outer silicone skin, install nitrile rubber seals, and submerge the empty hull in a tub with a paper towel inside before risking electronics.
+5. **Trimmed pool swim:** Add adhesive ballast weights until the fish hovers level just below the surface, then test speed and steering authority across tail-stiffness variations.
+
+## Foundational disciplines and AI leverage
+
+- **Mechanical:** Rotary-to-oscillatory crank linkages, gear meshing (`M0.5` spur gears), cable-driven ribs, and compliant stiffness tuning.
+- **Materials and fabrication:** Hybrid rigid-soft assembly (FDM PLA skeleton + molded silicone skin), nitrile waterproofing seals, and buoyancy trimming.
+- **Hydrodynamics and control:** Oscillation frequency vs. fin stiffness (Strouhal-style tuning), drag minimization, and steering asymmetry.
+- **Where AI helps vs. where the bench wins:** LLMs and parametric CAD tools (`SolidCraft` or FreeCAD scripts) can rapidly sweep rib thickness, crank throw, and gear ratios. Only dropping two different silicone shore hardnesses into a tub of water tells you which tail snaps cleanly and which one folds flat under drag.
+
+## Reference design, specs, and sources
+
+Checked Dec 6, 2026 from [HKUST-ISD-Soft-Robotics-Lab/OpenFish-Edu](https://github.com/HKUST-ISD-Soft-Robotics-Lab/OpenFish-Edu) (dual-licensed **MIT** code + **CC-BY-4.0** hardware/docs, 14 stars, 4 forks, last push Oct 9, 2025; built for HKUST `ISDN2400 Physical Prototyping`) and the baseline *HardwareX* OpenFish paper and OSF archive ([osf.io/gsnc2](https://osf.io/gsnc2/), Van den Berg, Scharff, Rusák, & Wu, 2022, DOI `10.17605/OSF.IO/GSNC2`).
+
+- **Baseline OpenFish performance & cost (*HardwareX* 2022):** Top swimming speed **0.85 m/s** (~27% faster than prior free-swimming soft robotic fish reported in the paper); reported hardware cost **~€160.32** excluding 3D printing time.
+- **Drive train (baseline spec):** 12 V 9.7:1 high-power metal gearmotor (`25D×48L mm`), Huco `2L` gearbox (`323.31.2`), `20T` `M0.5` driving gear + two `50T` Delrin spur gears, pushrod connectors, steel-braided fishing line linkages.
+- **Body & sealing:** Rigid FDM **PLA** head and internal ribs (`top_head`, `bottom_head`, `firstrib`–`lastrib`), molded flexible silicone skin (`skin-1.STL`), nitrile rubber seals, and adhesive trim weights.
+- **What `OpenFish-Edu` changes:** Revises the fish case for direct gearbox installation and modifies the gearbox for more reliable transmission; ships SolidWorks, Parasolid, and fabrication files. Separate Edu-only BOM cost: Not recorded in the GitHub repo.
+- **Tradeoffs:** The GitHub repo is lean (no step-by-step markdown build log — you pull detailed instructions from the *HardwareX* paper and OSF files), and sourcing the exact Huco gearbox + Delrin gear set may push a scratch builder to redesign the drivetrain around printable or standard hobby gears.
+
+## Graph connections
+
+- **Water siblings:** Contrast biomimetic flapping propulsion against ducted bilge-pump thrusters in [Aqua Bots ROV hull](/projects/ideas/aquabots-rov-hull) and [TinkerSub KB-1](/projects/ideas/tinkersub-kb1).
+- **Soft-robotics siblings:** Compare motor-driven elastic compliance here against air-driven silicone chambers in [Soft Robotics Toolkit](/projects/ideas/soft-robotics-toolkit) and [Programmable Air](/projects/ideas/programmable-air).
+- **Active curriculum links:** Reuses [Four-bar linkage](/projects/eyeball/four-bar-linkage) crank geometry, [Linkages, tendons, and transmission](/projects/eyeball/linkages-and-transmission), and [Materials and manufacturing trade-offs](/projects/eyeball/materials-and-manufacturing).
+- **Maker patterns:** Testing three tail stiffnesses in a clear tank is pure [side by side](/patterns/side-by-side), [explain the principle](/patterns/explain-the-principle), and [take it outside](/patterns/take-it-outside) — compare the novel-mechanism curiosity of [Aaed Musa](/channels/aaedmusa) and [Cinema Mechanics](/channels/cinema-mechanics).

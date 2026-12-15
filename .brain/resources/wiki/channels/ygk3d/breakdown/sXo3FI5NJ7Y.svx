@@ -1,0 +1,25 @@
+---
+title: "Building a dashboard for a printer fleet: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/ygk3d/breakdown) · [Watch on YouTube: I hate subscriptions so I built this instead](https://www.youtube.com/watch?v=sXo3FI5NJ7Y)
+
+YGK3D presents Watchtower, a tool the makers built to monitor printers, send jobs and manage the next print.
+
+Runtime: 12:01.
+
+## Build and payoff
+
+- [00:04](https://www.youtube.com/watch?v=sXo3FI5NJ7Y&t=4s) The makers set the scope: a single place to monitor and control their printers.
+- [02:12](https://www.youtube.com/watch?v=sXo3FI5NJ7Y&t=132s) A camera wall puts live feeds from the printers in one view.
+- [04:47](https://www.youtube.com/watch?v=sXo3FI5NJ7Y&t=287s) YGK3D explains how to find a printer’s local files or upload to a shared library. Jobs for interchangeable printers can route to the first available one.
+- [07:27](https://www.youtube.com/watch?v=sXo3FI5NJ7Y&t=447s) The walkthrough turns from the queue to print ejection, and later recommends a test ejection before relying on the feature.
+
+## Patterns
+
+- [Product on the bench](/patterns/product) at [04:47](https://www.youtube.com/watch?v=sXo3FI5NJ7Y&t=287s): The maker describes how the tool they built turns a file-selection step into a job assigned to the first available compatible printer.
+
+## What to borrow
+
+Walk through a job in the order a user would do it. A camera wall, queue and ejection feature make more sense as parts of that workflow than as three unrelated features.

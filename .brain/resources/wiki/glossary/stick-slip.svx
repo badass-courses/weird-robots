@@ -1,0 +1,12 @@
+---
+title: "Stick-slip"
+research: false
+---
+
+Stick-slip locomotion turns repeated tiny vibrations or rapid impulses into steady forward or turning motion by exploiting the gap between static and sliding friction.
+
+## Why it matters on the bench
+
+During one part of a vibration cycle, a rigid leg pushes hard enough to break static friction and slip forward; during the return stroke, the leg stays lightly loaded or catches in place. That lets a robot move across a smooth table with zero wheels, axles, or gears, trading speed and terrain tolerance for tiny size and low cost.
+
+On Weird Robots, stick-slip shows up at two opposite scales: sub-$15 coin-motor swarms like [Kilobot](/projects/ideas/kilobot) and gearless piezo drives compared in [Parametric learning](/parametric-learning) and [Servo types and design decisions](/projects/eyeball/servo-types).

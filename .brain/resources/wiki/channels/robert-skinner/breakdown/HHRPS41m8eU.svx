@@ -1,0 +1,24 @@
+---
+title: "Moving PC panels: video breakdown"
+found: "Nov 25, 2026"
+---
+
+[Channel breakdown](/channels/robert-skinner/breakdown) · [Watch the video](https://www.youtube.com/watch?v=HHRPS41m8eU)
+
+The maker modifies a PC case so different moving panels can fit onto its front.
+
+## Build and payoff
+
+- [02:13](https://www.youtube.com/watch?v=HHRPS41m8eU&t=133s) Skinner works around the case panel by panel, starting by cutting plywood.
+- [09:44](https://www.youtube.com/watch?v=HHRPS41m8eU&t=584s) Skinner mentions epoxy as an alternative to the custom attachment. This is not an epoxy application.
+- [14:02](https://www.youtube.com/watch?v=HHRPS41m8eU&t=842s) The maker drills through the case to attach the final gear from the front.
+- [15:43](https://www.youtube.com/watch?v=HHRPS41m8eU&t=943s) Skinner tries tracing paper behind the acrylic to preview a frosted surface.
+- [15:52](https://www.youtube.com/watch?v=HHRPS41m8eU&t=952s) The maker leaves the permanent finish open in case someone in the comments has a better idea.
+
+## Patterns
+
+The temporary test makes [Ask the audience mid-build](/patterns/ask-the-audience-mid-build) specific: the audience can weigh in on the finish before the builder makes it permanent. The episode does not show a viewer reply or a change made because of one.
+
+## What to borrow
+
+Show the temporary version before asking for help. Name the decision that remains open rather than asking for comments in general.

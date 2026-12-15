@@ -1,0 +1,26 @@
+---
+title: "Building a sample machining quote from a drawing: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/practicalmachinist/breakdown) · [Watch: This ONE Quoting Mistake Could Cost Your Machine Shop THOUSANDS | Ep.164](https://www.youtube.com/watch?v=FiZia5N63fo)
+
+Published Nov 11, 2026 · 18,146 views on Nov 27, 2026 · 1,412 seconds.
+
+Ian Sandusky walks through a digital quoting tool using sample parts prepared for the demo instead of customer drawings.
+
+## Build and payoff
+
+- [03:41](https://www.youtube.com/watch?v=FiZia5N63fo&t=221s) Sandusky opens a request for quote and introduces a sample fixture block with a pocket and holes.
+- [06:32](https://www.youtube.com/watch?v=FiZia5N63fo&t=392s) The first analysis shows the part envelope. Sandusky later notes that the unit cost depends on the machines entered for the shop.
+- [09:51](https://www.youtube.com/watch?v=FiZia5N63fo&t=591s) Sandusky separates a machining note about internal corners from an actual obstacle to making the part.
+- [10:04](https://www.youtube.com/watch?v=FiZia5N63fo&t=604s) The costing screen breaks down where the quote pulls its money figures from.
+- [21:30](https://www.youtube.com/watch?v=FiZia5N63fo&t=1290s) A second example shows a manufacturability issue and a suggested change the shop could take back to the customer.
+
+## Patterns
+
+[Shop-floor question](/patterns/industry-voice) · [03:41](https://www.youtube.com/watch?v=FiZia5N63fo&t=221s): A machine shop practitioner walks through estimating from sample part drawings and discusses how to interpret the tool's output.
+
+## What to borrow
+
+Build the example around a sample you can share. Once a flag appears, classify it as a note, a pricing input or a change the customer needs to see.

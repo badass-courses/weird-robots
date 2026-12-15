@@ -1,0 +1,39 @@
+---
+title: "Related references"
+found: "Nov 26, 2026"
+preview:
+  kind: "Maker research"
+  detail: "Videos about making things and the work of filming them."
+---
+
+Videos outside the small-maker [channel cohort](/channels) and [ranked watch list](/watch), kept alongside the [maker wiki](/maker) as reference on creator craft, algorithmic pressure, and building a dedicated studio for video.
+
+## The Price of Making Art on YouTube
+
+<video-player provider="youtube" video-id="IeNjttIZtzo" title="The Price of Making Art on YouTube"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=IeNjttIZtzo)
+
+[Colin and Samir](https://www.youtube.com/@ColinandSamir) (1.64M subscribers on Nov 26, 2026) · Published Nov 25, 2026 · 1:19:01 · 40,342 views on Nov 26, 2026
+
+An interview with filmmaker Max Joseph, who edited Casey Neistat’s 2012 Nike FuelBand video *Make It Count*, about making ambitious work on YouTube without letting recommendation feeds flatten your range.
+
+- **Algorithmic typecasting:** Recommendation systems amplify Hollywood-style pigeonholing: after a hit, the obvious move is repeating slight variations on a low-lift schedule. That works when a creator loves the framework itself (the way Neistat built a sandbox he could explore daily), but squeezes slower, experimental filmmakers.
+- **Time over budget:** Joseph argues you need time, not money, to make something great. *Make It Count* was shot on a DSLR with minimal planning and a modest budget, relying on real experience and editing craft rather than commercial production overhead.
+- **Artist vs. media schedule:** The closing conversation separates making art from running an ad-backed publishing calendar, citing artist Brandon Wade taking a simple day job to protect his work and Neistat’s note that Joseph’s 37-minute bookstore video reached 6M views without treating projects as stepping stones.
+- **Related patterns:** [Few videos, high craft](/patterns/few-videos), [a series arc with stakes](/patterns/series-arc), and [learning in public](/patterns/learning-in-public).
+
+## I've Been Keeping This A Secret
+
+<video-player provider="youtube" video-id="-Cd_JmKG1SM" title="I've Been Keeping This A Secret"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=-Cd_JmKG1SM)
+
+[Marques Brownlee](https://www.youtube.com/@mkbhd) (21.5M subscribers on Nov 26, 2026) · Published Nov 25, 2026 · 17:30 · 3,326,354 views on Nov 26, 2026
+
+An empty-building tour of a two-story, roughly 30,000-square-foot video studio recorded in secret a year before publication.
+
+- **Two-part reveal structure:** Filming the empty shell a year early lets the main channel jump straight to the finished studio in the next upload, while behind-the-scenes construction and move-in episodes live on The Studio channel.
+- **Built for the workflow, not resale:** Brownlee notes that most advice warned against pouring savings into a single-purpose build instead of keeping it sellable to the next buyer, and explains why he ignored resale value to build rooms tailored to production.
+- **Four-quadrant studio layout:** Each quadrant matches the footprint of his old studio: downstairs utilities, storage, shipping, and a visitor lounge; team kitchen, gym, locker rooms, and a double-height robot room with a planned cyc wall and set-building workshop; an upstairs production floor with three set rooms, a prop/gear room, a larger Waveform podcast studio, central camera vault, dedicated top-down room, and two sound-treated editing rooms with double-thick doors and windows; plus an open bullpen with glass-walled testing and meeting rooms and a glass cutout looking down into the noisy robot room.
+- **Related patterns and channels:** Scales the dream-shop build from [a series arc with stakes](/patterns/series-arc) and [a concrete promise in the title](/patterns/concrete-promise) alongside [Built by Andrew](/channels/built-by-andrew), [Rewilding Jude](/channels/rewildingjude), [Billy Built](/channels/billy-built), [Build it with Brett](/channels/builditwithbrett), and [jakkuh](/channels/jakkuh-t).

@@ -1,0 +1,25 @@
+---
+title: "A dependency graph for learning robotics: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/backtoengineering/breakdown) · [From video games to the ultimate robotics learnign path: The Physical AI Tech Tree](https://www.youtube.com/watch?v=YtBc-INowog)
+
+Back to Engineering prototypes a robotics learning map that uses game-style prerequisites to connect topics and projects.
+
+Published Sep 3, 2026 · 1:35 · 3,350 views (YouTube, Nov 27, 2026).
+
+## Build and payoff
+
+- [00:03](https://www.youtube.com/watch?v=YtBc-INowog&t=3s) The maker names game tech trees as the reference for navigating a large field.
+- [00:15](https://www.youtube.com/watch?v=YtBc-INowog&t=15s) The first prototypes use documentation tools rather than starting with a finished graph interface.
+- [00:42](https://www.youtube.com/watch?v=YtBc-INowog&t=42s) The maker explains how graph nodes make prerequisites visible between topics.
+- [01:09](https://www.youtube.com/watch?v=YtBc-INowog&t=69s) The maker shows the intended path from a topic node to documentation, videos and projects, and describes release as still ahead.
+
+## Patterns
+
+[A concrete promise](/patterns/concrete-promise). The title offers a robotics learning path inspired by games. At [01:09](https://www.youtube.com/watch?v=YtBc-INowog&t=69s) the maker explains how a node leads to learning material and projects, without claiming the prototype has launched.
+
+## What to borrow
+
+Demonstrate one path through the map instead of listing every node. Keep prototype footage separate from claims about what readers can use today.

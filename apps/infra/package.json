@@ -1,0 +1,21 @@
+{
+  "name": "@rat-stack/infra",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "effect-tsrs diagnostics --project tsconfig.json --strict --type-check",
+    "plan": "alchemy plan --stage production",
+    "deploy": "bash scripts/deploy.sh"
+  },
+  "dependencies": {
+    "@alchemy.run/cloudflare": "2.0.0-beta.87",
+    "alchemy": "2.0.0-beta.87",
+    "alchemy-fatedb": "github:joelhooks/alchemy-fatedb#7f2aa9cad2e5c0f5b271fd7b1fd1987226c94d36",
+    "effect": "4.1.4"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "7.0.2"
+  }
+}

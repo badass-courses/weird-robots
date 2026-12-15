@@ -1,0 +1,1395 @@
+{
+  "levels": [
+    {
+      "level": 0,
+      "label": "Start",
+      "hint": "Zero prerequisites"
+    },
+    {
+      "level": 1,
+      "label": "Weekend",
+      "hint": "Fast hardware wins"
+    },
+    {
+      "level": 2,
+      "label": "Multi-weekend",
+      "hint": "Motion, vision & cells"
+    },
+    {
+      "level": 3,
+      "label": "Shop & metal",
+      "hint": "Machining & closed-loop"
+    },
+    {
+      "level": 4,
+      "label": "Deep / flagship",
+      "hint": "Hard metal & full-stack"
+    }
+  ],
+  "branches": [
+    {
+      "id": "bench",
+      "label": "Bench & electronics"
+    },
+    {
+      "id": "fab",
+      "label": "CAD, printing & metal"
+    },
+    {
+      "id": "motion",
+      "label": "Kinematics & control"
+    },
+    {
+      "id": "ai",
+      "label": "Vision, sim & AI"
+    },
+    {
+      "id": "factory",
+      "label": "Micro-factory & cells"
+    },
+    {
+      "id": "video",
+      "label": "Video & production"
+    }
+  ],
+  "spaces": [
+    {
+      "id": "desk",
+      "label": "Desk / home studio",
+      "shortLabel": "Desk",
+      "footprint": "50\u2013150 sq ft",
+      "utilities": "Standard 120 V outlet, quiet, low-mess",
+      "equipment": "FDM 3D printer, soldering station, multimeter, 24 V bench PSU, calipers, large-format Epson inkjet, pen plotter / card bench, local PC/GPU, always-ready desk camera & mic",
+      "story": "Tight overhead + macro bench shots and fast weekend payoffs \u2014 relatable builds anyone with one desk can follow today."
+    },
+    {
+      "id": "garage",
+      "label": "Garage / dedicated shop",
+      "shortLabel": "Garage",
+      "footprint": "400\u2013800 sq ft",
+      "utilities": "Dedicated 120 V / 240 V 20 A circuits, shop air compressor, fume/chip extraction, wet mess tolerance",
+      "equipment": "Benchtop CNC mill (Milo), wire EDM tank, pneumatic injection molder, SMT pick-and-place + reflow bench, fixed A/B shop cameras",
+      "story": "Chips flying, sparks, pneumatics, and multi-episode shop-upgrade arcs \u2014 real manufacturing without warehouse overhead."
+    },
+    {
+      "id": "flex",
+      "label": "Flex / studio-factory",
+      "shortLabel": "Flex 6k",
+      "footprint": "3,000\u20136,000 sq ft",
+      "utilities": "240 V / 3-phase drops, hard-plumbed air, fume hoods, open test floor, permanent overhead studio lighting",
+      "equipment": "Multi-station automated assembly lines, fenced robot cells, standardized bimanual AI bays, metal quadruped test floor, dedicated A/B filming bays",
+      "story": "Zero-setup rolling cameras beside live stations, wide establishing shots of a real micro-factory floor, and the meta-arc of turning an empty shell into a studio-factory."
+    }
+  ],
+  "skills": [
+    {
+      "id": "bench-power",
+      "title": "Bench power, metering & E-stop",
+      "branch": "bench",
+      "level": 0,
+      "status": "in-progress",
+      "space": "desk",
+      "requires": [],
+      "equipment": "24 V bench supply, multimeter, soldering iron, normally-closed E-stop switch",
+      "story": "High-clarity safety cold open \u2014 turns intimidating 24 V wiring into a crisp, repeatable bench ritual.",
+      "proof": "Meter 24 V polarity, verify a normally-closed E-stop reports open and a switched mains strip cuts power, solder a GX16 plug cleanly, and spin one stepper safely.",
+      "patterns": [
+        {
+          "slug": "one-milestone-per-episode",
+          "label": "One milestone per episode",
+          "href": "/patterns/one-milestone-per-episode"
+        },
+        {
+          "slug": "learning-in-public",
+          "label": "Learning in public",
+          "href": "/patterns/learning-in-public"
+        }
+      ],
+      "projects": [
+        {
+          "label": "PAROL6 M1: Bench it",
+          "href": "/projects/parol6/m1-bench-it"
+        },
+        {
+          "label": "PAROL6 learning map",
+          "href": "/projects/parol6/learning-map"
+        },
+        {
+          "label": "Eyeball 2.1: First powered servo",
+          "href": "/projects/eyeball/first-servo"
+        },
+        {
+          "label": "OpenActuator CoilWinder",
+          "href": "/projects/ideas/openactuator-coilwinder"
+        }
+      ],
+      "sideQuests": [
+        {
+          "label": "Side quest: Electronics, power, and custom PCBs",
+          "href": "/projects/eyeball/electronics-and-pcb"
+        }
+      ]
+    },
+    {
+      "id": "print-tolerances",
+      "title": "3D print clearances & inserts",
+      "branch": "fab",
+      "level": 0,
+      "status": "in-progress",
+      "space": "desk",
+      "requires": [],
+      "equipment": "Enclosed FDM printer, digital calipers, brass heat-set insert press",
+      "story": "Macro pass/fail test shots \u2014 press-fits, bearing seats, and tolerance gauges viewers immediately understand.",
+      "proof": "Dial in printer clearance gauge, press-fit a bearing seat without cracking, and sink straight M3 heat-set brass inserts.",
+      "patterns": [
+        {
+          "slug": "second-pass",
+          "label": "Second pass",
+          "href": "/patterns/second-pass"
+        },
+        {
+          "slug": "learning-in-public",
+          "label": "Learning in public",
+          "href": "/patterns/learning-in-public"
+        }
+      ],
+      "projects": [
+        {
+          "label": "PAROL6 print QC",
+          "href": "/projects/parol6/print-qc"
+        },
+        {
+          "label": "PAROL6 M2: One joint",
+          "href": "/projects/parol6/m2-one-joint"
+        },
+        {
+          "label": "Eyeball: Stage 1 CAD specs",
+          "href": "/projects/eyeball/cad-specs"
+        },
+        {
+          "label": "Eyeball 2.3: Fix one real flaw",
+          "href": "/projects/eyeball/fix-one-flaw"
+        },
+        {
+          "label": "Aqua Bots ROV hull",
+          "href": "/projects/ideas/aquabots-rov-hull"
+        },
+        {
+          "label": "TinkerSub KB-1",
+          "href": "/projects/ideas/tinkersub-kb1"
+        },
+        {
+          "label": "MOSS (litter rover)",
+          "href": "/projects/ideas/moss-rover"
+        }
+      ],
+      "sideQuests": [
+        {
+          "label": "Side quest: Materials and manufacturing trade-offs",
+          "href": "/projects/eyeball/materials-and-manufacturing"
+        }
+      ]
+    },
+    {
+      "id": "sim-agent-loops",
+      "title": "MuJoCo sim & host agent loops",
+      "branch": "ai",
+      "level": 0,
+      "status": "ready",
+      "space": "desk",
+      "requires": [],
+      "equipment": "Workstation or laptop GPU, MuJoCo, Python SDK",
+      "story": "Zero-cost 'sim before metal' hook \u2014 show the virtual robot failing and recovering before printing a single part.",
+      "proof": "Load a robot URDF or MJCF in MuJoCo, stream poses from Python or an agent loop, and verify joint limits before touching hardware.",
+      "patterns": [
+        {
+          "slug": "ai-and-hardware",
+          "label": "AI and hardware",
+          "href": "/patterns/ai-and-hardware"
+        },
+        {
+          "slug": "learning-in-public",
+          "label": "Learning in public",
+          "href": "/patterns/learning-in-public"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Reachy Mini",
+          "href": "/projects/ideas/reachy-mini"
+        },
+        {
+          "label": "PAROL6 learning map",
+          "href": "/projects/parol6/learning-map"
+        },
+        {
+          "label": "Crazyflie",
+          "href": "/projects/ideas/crazyflie"
+        },
+        {
+          "label": "Aqua Bots ROV hull",
+          "href": "/projects/ideas/aquabots-rov-hull"
+        },
+        {
+          "label": "Jumper (22-DoF crab)",
+          "href": "/projects/ideas/jumper-crab"
+        }
+      ]
+    },
+    {
+      "id": "always-ready-rig",
+      "title": "Always-ready desk rig & packaging",
+      "branch": "video",
+      "level": 0,
+      "status": "in-progress",
+      "space": "desk",
+      "requires": [],
+      "equipment": "Fixed desk A-cam + overhead arm, key light, boom mic, one-switch power strip",
+      "story": "Eliminate setup drag ('a massive neg on wanting to film') and lock the stretch title, squint-test thumbnail, and 15 s intro before hitting record.",
+      "proof": "Start recording within 60 seconds with zero rig teardown, with title, thumbnail concept, and spoken 15\u201320 s intro locked first.",
+      "patterns": [
+        {
+          "slug": "concrete-promise",
+          "label": "Concrete promise in the title",
+          "href": "/patterns/concrete-promise"
+        },
+        {
+          "slug": "packaging",
+          "label": "Playbook: packaging",
+          "href": "/playbook#packaging"
+        }
+      ],
+      "projects": [
+        {
+          "label": "YouTube playbook",
+          "href": "/playbook"
+        },
+        {
+          "label": "PAROL6 video M1",
+          "href": "/projects/parol6/video-m1"
+        }
+      ]
+    },
+    {
+      "id": "cardboard-kinematics",
+      "title": "Cardboard linkages, DOF & passive physics",
+      "branch": "motion",
+      "level": 0,
+      "status": "in-progress",
+      "space": "desk",
+      "requires": [],
+      "equipment": "Cereal-box card, brass brads, wooden skewers, balloons, neodymium magnets, dishpan",
+      "story": "Prove degrees of freedom, buoyancy, strain limiters, and magnetic peel in twenty minutes with paper before touching CAD or wiring.",
+      "proof": "Cut and move a 1-DOF cardboard mechanism, test a passive buoyancy or strain-limiting rig by hand, and log guess vs. measurement on one teardown sheet.",
+      "patterns": [
+        {
+          "slug": "smaller-machine-first",
+          "label": "Smaller machine first",
+          "href": "/patterns/smaller-machine-first"
+        },
+        {
+          "slug": "explain-the-principle",
+          "label": "Explain the principle",
+          "href": "/patterns/explain-the-principle"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Eyeball Class 1: Cardboard linkages",
+          "href": "/projects/eyeball/class-1-cardboard"
+        },
+        {
+          "label": "OpenFish-Edu",
+          "href": "/projects/ideas/openfish-edu"
+        },
+        {
+          "label": "Aqua Bots ROV hull",
+          "href": "/projects/ideas/aquabots-rov-hull"
+        },
+        {
+          "label": "Soft Robotics Toolkit (PneuNets)",
+          "href": "/projects/ideas/soft-robotics-toolkit"
+        },
+        {
+          "label": "Dtto",
+          "href": "/projects/ideas/dtto"
+        },
+        {
+          "label": "Reaction-wheel pendulum & cube",
+          "href": "/projects/ideas/reaction-wheel-cube"
+        },
+        {
+          "label": "Differential Robot Wrist",
+          "href": "/projects/ideas/differential-wrist"
+        }
+      ]
+    },
+    {
+      "id": "mcu-serial-pwm",
+      "title": "MCUs, PWM & serial bus servos",
+      "branch": "bench",
+      "level": 1,
+      "status": "ready",
+      "space": "desk",
+      "requires": ["bench-power"],
+      "equipment": "ESP32 or Waveshare serial bus adapter, micro/bus servos, USB cables",
+      "story": "Fast weekend payoff ('building an 18-servo walker in 48 hours') on a clean single-desk camera setup.",
+      "proof": "Flash an ESP32 or serial bus adapter, calibrate joint zero offsets to flash, and drive multi-servo poses live from a host script.",
+      "patterns": [
+        {
+          "slug": "concrete-promise",
+          "label": "Concrete promise in the title",
+          "href": "/patterns/concrete-promise"
+        },
+        {
+          "slug": "one-milestone-per-episode",
+          "label": "One milestone per episode",
+          "href": "/patterns/one-milestone-per-episode"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Amazing Hand",
+          "href": "/projects/ideas/amazing-hand"
+        },
+        {
+          "label": "RookiDroid Mochi",
+          "href": "/projects/ideas/rookidroid-mochi"
+        },
+        {
+          "label": "Eyeball 2.1: First powered servo",
+          "href": "/projects/eyeball/first-servo"
+        },
+        {
+          "label": "Eyeball 2.2: Will's 2017 \u03b11.0",
+          "href": "/projects/eyeball/alpha-1-teardown"
+        },
+        {
+          "label": "ESP-Drone",
+          "href": "/projects/ideas/esp-drone"
+        },
+        {
+          "label": "Programmable Air",
+          "href": "/projects/ideas/programmable-air"
+        },
+        {
+          "label": "Dtto",
+          "href": "/projects/ideas/dtto"
+        }
+      ],
+      "sideQuests": [
+        {
+          "label": "Side quest: Servo types and design decisions",
+          "href": "/projects/eyeball/servo-types"
+        },
+        {
+          "label": "Side quest: Electronics, power, and custom PCBs",
+          "href": "/projects/eyeball/electronics-and-pcb"
+        }
+      ]
+    },
+    {
+      "id": "gearboxes-mechanisms",
+      "title": "Reducers, tendons & backlash",
+      "branch": "fab",
+      "level": 1,
+      "status": "in-progress",
+      "space": "desk",
+      "requires": ["print-tolerances", "cardboard-kinematics"],
+      "equipment": "FDM printer, planetary/cycloidal hardware, bearings, dial or angle gauge",
+      "story": "Satisfying mechanical teardown and backlash test \u2014 concrete millimeter/degree numbers drive viewer trust.",
+      "proof": "Assemble a planetary gearbox or tendon finger, measure repeatable backlash under load, and re-tension without slip.",
+      "patterns": [
+        {
+          "slug": "one-milestone-per-episode",
+          "label": "One milestone per episode",
+          "href": "/patterns/one-milestone-per-episode"
+        },
+        {
+          "slug": "second-pass",
+          "label": "Second pass",
+          "href": "/patterns/second-pass"
+        }
+      ],
+      "projects": [
+        {
+          "label": "PAROL6 M2: One joint",
+          "href": "/projects/parol6/m2-one-joint"
+        },
+        {
+          "label": "Aero Hand Open",
+          "href": "/projects/ideas/aero-hand-open"
+        },
+        {
+          "label": "Animatronic eyeball",
+          "href": "/projects/eyeball"
+        },
+        {
+          "label": "Eyeball Class 1: Cardboard linkages",
+          "href": "/projects/eyeball/class-1-cardboard"
+        },
+        {
+          "label": "OpenFish-Edu",
+          "href": "/projects/ideas/openfish-edu"
+        },
+        {
+          "label": "Dtto",
+          "href": "/projects/ideas/dtto"
+        },
+        {
+          "label": "Differential Robot Wrist",
+          "href": "/projects/ideas/differential-wrist"
+        },
+        {
+          "label": "CNC Wire Bender",
+          "href": "/projects/ideas/cnc-wire-bender"
+        }
+      ],
+      "sideQuests": [
+        {
+          "label": "Side quest: Linkages, tendons, and transmission",
+          "href": "/projects/eyeball/linkages-and-transmission"
+        }
+      ]
+    },
+    {
+      "id": "servo-streaming",
+      "title": "Multi-DOF gaits & pose streaming",
+      "branch": "motion",
+      "level": 1,
+      "status": "ready",
+      "space": "desk",
+      "requires": ["bench-power", "print-tolerances", "cardboard-kinematics"],
+      "equipment": "Host laptop over Wi-Fi/USB, desktop mat, overhead camera",
+      "story": "Live AI-to-hardware motion in a tight desk frame \u2014 immediate visual payoff without heavy machinery.",
+      "proof": "Stream 50 Hz multi-joint gait trajectories over Wi-Fi UDP or serial bus with slew limiting and a deadman failsafe.",
+      "patterns": [
+        {
+          "slug": "concrete-promise",
+          "label": "Concrete promise in the title",
+          "href": "/patterns/concrete-promise"
+        },
+        {
+          "slug": "ai-and-hardware",
+          "label": "AI and hardware",
+          "href": "/patterns/ai-and-hardware"
+        }
+      ],
+      "projects": [
+        {
+          "label": "RookiDroid Mochi",
+          "href": "/projects/ideas/rookidroid-mochi"
+        },
+        {
+          "label": "Amazing Hand",
+          "href": "/projects/ideas/amazing-hand"
+        },
+        {
+          "label": "Animatronic eyeball",
+          "href": "/projects/eyeball"
+        },
+        {
+          "label": "Eyeball Class 2: Powered single eye",
+          "href": "/projects/eyeball/class-2-alpha-1"
+        },
+        {
+          "label": "Crazyflie",
+          "href": "/projects/ideas/crazyflie"
+        },
+        {
+          "label": "ESP-Drone",
+          "href": "/projects/ideas/esp-drone"
+        },
+        {
+          "label": "Dtto",
+          "href": "/projects/ideas/dtto"
+        },
+        {
+          "label": "Jumper (22-DoF crab)",
+          "href": "/projects/ideas/jumper-crab"
+        },
+        {
+          "label": "MOSS (litter rover)",
+          "href": "/projects/ideas/moss-rover"
+        }
+      ],
+      "sideQuests": [
+        {
+          "label": "Side quest: Servo types and design decisions",
+          "href": "/projects/eyeball/servo-types"
+        }
+      ]
+    },
+    {
+      "id": "camera-vision",
+      "title": "Camera calibration & OpenCV",
+      "branch": "ai",
+      "level": 1,
+      "status": "ready",
+      "space": "desk",
+      "requires": ["sim-agent-loops"],
+      "equipment": "USB or global-shutter camera, printed checkerboard target, desk ring light",
+      "story": "Split-screen CV overlay beside the physical robot hitting exact millimeter targets.",
+      "proof": "Calibrate lens intrinsics, locate fiducials or part centroids in OpenCV, and map pixel coordinates into robot-base millimeters.",
+      "patterns": [
+        {
+          "slug": "ai-and-hardware",
+          "label": "AI and hardware",
+          "href": "/patterns/ai-and-hardware"
+        },
+        {
+          "slug": "one-milestone-per-episode",
+          "label": "One milestone per episode",
+          "href": "/patterns/one-milestone-per-episode"
+        }
+      ],
+      "projects": [
+        {
+          "label": "PAROL6 M5: Touch the skiff",
+          "href": "/projects/parol6/m5-touch-the-skiff"
+        },
+        {
+          "label": "Opulo LumenPnP v4",
+          "href": "/projects/ideas/lumenpnp"
+        },
+        {
+          "label": "Animatronic eyeball",
+          "href": "/projects/eyeball"
+        },
+        {
+          "label": "Zooids (SwarmUI)",
+          "href": "/projects/ideas/zooids"
+        },
+        {
+          "label": "MOSS (litter rover)",
+          "href": "/projects/ideas/moss-rover"
+        }
+      ]
+    },
+    {
+      "id": "feeders-conveyors",
+      "title": "Vibratory feeders & mini belts",
+      "branch": "factory",
+      "level": 1,
+      "status": "ready",
+      "space": "desk",
+      "requires": ["print-tolerances", "bench-power"],
+      "equipment": "Printed bowl feeder, electromagnet + Arduino driver, 2020 mini conveyor",
+      "story": "Hypnotic B-roll \u2014 chaotic fasteners orienting themselves single-file onto a desktop belt.",
+      "proof": "Orient loose fasteners with a 3D-printed vibratory bowl feeder and deliver them consistently to a pickup nest on a mini conveyor.",
+      "patterns": [
+        {
+          "slug": "concrete-promise",
+          "label": "Concrete promise in the title",
+          "href": "/patterns/concrete-promise"
+        },
+        {
+          "slug": "few-videos",
+          "label": "Few videos, high craft",
+          "href": "/patterns/few-videos"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Feeders, conveyors & Botrail",
+          "href": "/projects/ideas/feeders-conveyors-botrail"
+        },
+        {
+          "label": "Kilobot",
+          "href": "/projects/ideas/kilobot"
+        }
+      ]
+    },
+    {
+      "id": "milestone-beats",
+      "title": "One milestone & 1/3/6-min beats",
+      "branch": "video",
+      "level": 1,
+      "status": "ready",
+      "space": "desk",
+      "requires": ["always-ready-rig"],
+      "equipment": "Desk rig, screen capture, retention graph in YouTube Studio",
+      "story": "Structure each build episode around one physical pass/fail gate \u2014 landing real proof inside 3 minutes, re-engaging at 1/3/6 min, and cutting cleanly inside the final payoff.",
+      "proof": "Ship an 8+ min build episode with a clear first payoff by 3:00, no separate outro speech, and review the first 6 minutes of retention.",
+      "patterns": [
+        {
+          "slug": "one-milestone-per-episode",
+          "label": "One milestone per episode",
+          "href": "/patterns/one-milestone-per-episode"
+        },
+        {
+          "slug": "timed-beats",
+          "label": "Playbook: timed beats",
+          "href": "/playbook#beats"
+        }
+      ],
+      "projects": [
+        {
+          "label": "PAROL6 M1: Bench it",
+          "href": "/projects/parol6/m1-bench-it"
+        },
+        {
+          "label": "YouTube playbook: beats",
+          "href": "/playbook#beats"
+        }
+      ]
+    },
+    {
+      "id": "sheet-metal-fab",
+      "title": "Ordered sheet-metal & bolted frames",
+      "branch": "fab",
+      "level": 2,
+      "status": "planned",
+      "space": "desk",
+      "requires": ["gearboxes-mechanisms"],
+      "equipment": "CAD flat-pattern tools + online fab (SendCutSend/Meviy), metric taps, torque wrench",
+      "story": "Unlock real metal stiffness from a spare-room desk \u2014 unbox laser-cut steel/aluminum and bolt it together on camera.",
+      "proof": "Prep STEP/DXF flat patterns with bend allowances, order laser-cut and bent metal plates, and assemble a rigid metal link.",
+      "patterns": [
+        {
+          "slug": "concrete-promise",
+          "label": "Concrete promise in the title",
+          "href": "/patterns/concrete-promise"
+        },
+        {
+          "slug": "second-pass",
+          "label": "Second pass",
+          "href": "/patterns/second-pass"
+        }
+      ],
+      "projects": [
+        {
+          "label": "reBot-DevArm B601",
+          "href": "/projects/ideas/rebot-devarm"
+        },
+        {
+          "label": "MEVIUS2",
+          "href": "/projects/ideas/mevius2"
+        }
+      ]
+    },
+    {
+      "id": "kinematics-frames",
+      "title": "FK/IK, homing & TCP frames",
+      "branch": "motion",
+      "level": 2,
+      "status": "in-progress",
+      "space": "desk",
+      "requires": ["gearboxes-mechanisms", "mcu-serial-pwm"],
+      "equipment": "PAROL6 on bolted tabletop plate, printed pick-and-place fixture",
+      "story": "Clean milestone stakes ('20 repeatable picks in a row') with a live pass/fail counter.",
+      "proof": "Home all 6 axes, verify forward and inverse kinematics against physical pose, and complete 20 repeatable pick-and-place cycles.",
+      "patterns": [
+        {
+          "slug": "one-milestone-per-episode",
+          "label": "One milestone per episode",
+          "href": "/patterns/one-milestone-per-episode"
+        },
+        {
+          "slug": "series-arc",
+          "label": "Series arc with stakes",
+          "href": "/patterns/series-arc"
+        }
+      ],
+      "projects": [
+        {
+          "label": "PAROL6 M3: Whole arm",
+          "href": "/projects/parol6/m3-whole-arm"
+        },
+        {
+          "label": "PAROL6 M4: Pick and place",
+          "href": "/projects/parol6/m4-pick-and-place"
+        },
+        {
+          "label": "Eyeball 1.1: Four-bar linkage",
+          "href": "/projects/eyeball/four-bar-linkage"
+        },
+        {
+          "label": "TinkerSub KB-1",
+          "href": "/projects/ideas/tinkersub-kb1"
+        },
+        {
+          "label": "Zooids (SwarmUI)",
+          "href": "/projects/ideas/zooids"
+        },
+        {
+          "label": "OpenSCARA & Vision Delta",
+          "href": "/projects/ideas/openscara-delta"
+        }
+      ],
+      "sideQuests": [
+        {
+          "label": "Side quest: Linkages, tendons, and transmission",
+          "href": "/projects/eyeball/linkages-and-transmission"
+        },
+        {
+          "label": "Side quest: Open-loop steppers vs. closed-loop FOC and QDD",
+          "href": "/projects/parol6/steppers-vs-foc"
+        }
+      ]
+    },
+    {
+      "id": "imitation-learning",
+      "title": "Teleop datasets & LeRobot policies",
+      "branch": "ai",
+      "level": 2,
+      "status": "in-progress",
+      "space": "desk",
+      "requires": ["sim-agent-loops", "servo-streaming"],
+      "equipment": "Leader/follower arms or LeKiwi, wrist + overhead cameras, local GPU",
+      "story": "Classic learning-in-public arc: record demos, train policy, watch failure modes, re-record, beat scripted baseline.",
+      "proof": "Record clean teleoperation episodes, train an ACT or SmolVLA policy, score it against scripted baselines, and re-record failure modes.",
+      "patterns": [
+        {
+          "slug": "ai-and-hardware",
+          "label": "AI and hardware",
+          "href": "/patterns/ai-and-hardware"
+        },
+        {
+          "slug": "learning-in-public",
+          "label": "Learning in public",
+          "href": "/patterns/learning-in-public"
+        },
+        {
+          "slug": "second-pass",
+          "label": "Second pass",
+          "href": "/patterns/second-pass"
+        }
+      ],
+      "projects": [
+        {
+          "label": "PAROL6 LeRobot plan",
+          "href": "/projects/parol6/lerobot"
+        },
+        {
+          "label": "LeKiwi",
+          "href": "/projects/ideas/lekiwi"
+        },
+        {
+          "label": "AlohaMini2",
+          "href": "/projects/ideas/alohamini"
+        },
+        {
+          "label": "MOSS (litter rover)",
+          "href": "/projects/ideas/moss-rover"
+        }
+      ],
+      "sideQuests": [
+        {
+          "label": "Side quest: Open-loop steppers vs. closed-loop FOC and QDD",
+          "href": "/projects/parol6/steppers-vs-foc"
+        }
+      ]
+    },
+    {
+      "id": "plc-cell-io",
+      "title": "Cell-as-code, sensors & PLC I/O",
+      "branch": "factory",
+      "level": 2,
+      "status": "ready",
+      "space": "desk",
+      "requires": ["feeders-conveyors", "sim-agent-loops"],
+      "equipment": "Laptop (Botrail), optical beam-break sensors, 24 V relay/PLC breakout",
+      "story": "Digital twin running side-by-side with a real desktop belt and arm on the same timeline.",
+      "proof": "Simulate a multi-station conveyor cell with beam sensors deterministically in code, then wire physical start, stop, and ready interlocks.",
+      "patterns": [
+        {
+          "slug": "series-arc",
+          "label": "Series arc with stakes",
+          "href": "/patterns/series-arc"
+        },
+        {
+          "slug": "one-milestone-per-episode",
+          "label": "One milestone per episode",
+          "href": "/patterns/one-milestone-per-episode"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Feeders, conveyors & Botrail",
+          "href": "/projects/ideas/feeders-conveyors-botrail"
+        },
+        {
+          "label": "Annin Robotics AR4",
+          "href": "/projects/ideas/annin-ar4"
+        },
+        {
+          "label": "Open Industry Project + OpenPLC",
+          "href": "/projects/ideas/open-industry-plc"
+        }
+      ]
+    },
+    {
+      "id": "series-audience-loop",
+      "title": "Series arcs, second pass & comments",
+      "branch": "video",
+      "level": 2,
+      "status": "ready",
+      "space": "desk",
+      "requires": ["milestone-beats", "gearboxes-mechanisms"],
+      "equipment": "Shared episode tracker, unlisted community seeding, comment triage log",
+      "story": "Turn a multi-week build into a recurring series viewers come back for \u2014 keep real failures in the cut and answer viewer fixes on camera in the next part.",
+      "proof": "Run a 3+ episode numbered arc where at least one failure-to-fix second pass and one audience comment visibly shape the next build step.",
+      "patterns": [
+        {
+          "slug": "series-arc",
+          "label": "Series arc with stakes",
+          "href": "/patterns/series-arc"
+        },
+        {
+          "slug": "ask-the-audience-mid-build",
+          "label": "Ask the audience mid-build",
+          "href": "/patterns/ask-the-audience-mid-build"
+        },
+        {
+          "slug": "answer-the-comments-on-camera",
+          "label": "Answer comments on camera",
+          "href": "/patterns/answer-the-comments-on-camera"
+        }
+      ],
+      "projects": [
+        {
+          "label": "PAROL6 video plan",
+          "href": "/projects/parol6/videos"
+        },
+        {
+          "label": "Sea 2 Shed breakdown",
+          "href": "/channels/sea2shed/breakdown"
+        }
+      ]
+    },
+    {
+      "id": "fluidics-and-sealing",
+      "title": "Soft pneumatics, vacuum & waterproofing",
+      "branch": "bench",
+      "level": 2,
+      "status": "planned",
+      "space": "desk",
+      "requires": ["mcu-serial-pwm", "print-tolerances"],
+      "equipment": "Ecoflex 00-30 silicone, printed 2-part molds, 12 V mini air pumps, solenoid valves, pressure sensor, O-rings & vacuum test pump",
+      "story": "Bridge molded silicone fingers, vacuum jamming grippers, and leak-tested underwater hulls where air and water expose sloppy seals immediately.",
+      "proof": "Cast and inflate a leak-free PneuNet finger on a pressure sensor, or pass an empty-hull vacuum and dunk leak test before installing electronics.",
+      "patterns": [
+        {
+          "slug": "prove-one-part",
+          "label": "Prove one part",
+          "href": "/patterns/prove-one-part"
+        },
+        {
+          "slug": "test-and-verdict",
+          "label": "Test and verdict",
+          "href": "/patterns/test-and-verdict"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Soft Robotics Toolkit (PneuNets)",
+          "href": "/projects/ideas/soft-robotics-toolkit"
+        },
+        {
+          "label": "Programmable Air",
+          "href": "/projects/ideas/programmable-air"
+        },
+        {
+          "label": "OpenFish-Edu",
+          "href": "/projects/ideas/openfish-edu"
+        },
+        {
+          "label": "Aqua Bots ROV hull",
+          "href": "/projects/ideas/aquabots-rov-hull"
+        },
+        {
+          "label": "TinkerSub KB-1",
+          "href": "/projects/ideas/tinkersub-kb1"
+        },
+        {
+          "label": "PyLabRobot + Opentrons / SideKick",
+          "href": "/projects/ideas/pylabrobot-opentrons"
+        }
+      ]
+    },
+    {
+      "id": "smt-pick-and-place",
+      "title": "Desktop SMT pick-and-place & PCBA",
+      "branch": "bench",
+      "level": 3,
+      "status": "planned",
+      "space": "garage",
+      "requires": ["mcu-serial-pwm", "camera-vision", "feeders-conveyors"],
+      "equipment": "8 ft dedicated electronics bench, LumenPnP + feeder racks, stencil jig, reflow oven, fume extraction",
+      "story": "In-house board manufacturing reveal \u2014 watching a benchtop machine populate your own custom robot controller.",
+      "proof": "Calibrate dual vision cameras and tape feeders in OpenPnP, place 0402 and fine-pitch ICs, and reflow a working custom board.",
+      "patterns": [
+        {
+          "slug": "series-arc",
+          "label": "Series arc with stakes",
+          "href": "/patterns/series-arc"
+        },
+        {
+          "slug": "product",
+          "label": "Channel that feeds a product",
+          "href": "/patterns/product"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Opulo LumenPnP v4 + OpenPnP",
+          "href": "/projects/ideas/lumenpnp"
+        },
+        {
+          "label": "Kilobot",
+          "href": "/projects/ideas/kilobot"
+        },
+        {
+          "label": "Zooids (SwarmUI)",
+          "href": "/projects/ideas/zooids"
+        },
+        {
+          "label": "AutoProber & PROBoter (flying probe)",
+          "href": "/projects/ideas/autoprober"
+        }
+      ],
+      "sideQuests": [
+        {
+          "label": "Side quest: Servo types and design decisions",
+          "href": "/projects/eyeball/servo-types"
+        },
+        {
+          "label": "Side quest: Electronics, power, and custom PCBs",
+          "href": "/projects/eyeball/electronics-and-pcb"
+        }
+      ]
+    },
+    {
+      "id": "cnc-aluminum",
+      "title": "Benchtop CNC milling & CAM",
+      "branch": "fab",
+      "level": 3,
+      "status": "planned",
+      "space": "garage",
+      "requires": ["bench-power", "gearboxes-mechanisms"],
+      "equipment": "Milo v1.5 in enclosure, 20 A circuit, shop vac / mist coolant, vise, edge finder, endmills",
+      "story": "'Building the machine that builds the machines' \u2014 chips flying and holding \u00b10.05 mm aluminum parts.",
+      "proof": "Tram a benchtop mill, probe work offsets, run 2.5D CAM, and hold a \u00b10.05 mm bearing pocket or mold cavity in 6061 aluminum.",
+      "patterns": [
+        {
+          "slug": "numbered-series",
+          "label": "Long numbered series",
+          "href": "/patterns/numbered-series"
+        },
+        {
+          "slug": "series-arc",
+          "label": "Series arc with stakes",
+          "href": "/patterns/series-arc"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Millennium Machines Milo v1.5",
+          "href": "/projects/ideas/milo-v15"
+        },
+        {
+          "label": "Modulathe + NanoELS (turning)",
+          "href": "/projects/ideas/modulathe-nanoels"
+        },
+        {
+          "label": "PrintNC (steel-frame CNC)",
+          "href": "/projects/ideas/printnc"
+        },
+        {
+          "label": "Maslow 4 (4x8 cable CNC)",
+          "href": "/projects/ideas/maslow-4"
+        }
+      ],
+      "sideQuests": [
+        {
+          "label": "Side quest: Materials and manufacturing trade-offs",
+          "href": "/projects/eyeball/materials-and-manufacturing"
+        }
+      ]
+    },
+    {
+      "id": "can-qdd-foc",
+      "title": "CAN-bus brushless QDD & FOC",
+      "branch": "motion",
+      "level": 3,
+      "status": "planned",
+      "space": "garage",
+      "requires": ["kinematics-frames", "sheet-metal-fab"],
+      "equipment": "Bolted heavy workbench, high-current DC supply, USB-CAN adapters, Damiao/RobStride actuators",
+      "story": "Noticeable leap in speed, silence, and torque \u2014 the episode where hobby servos give way to real metal actuators.",
+      "proof": "Bring up a CAN-bus brushless QDD actuator chain with tuned position, velocity, and torque limits without oscillation.",
+      "patterns": [
+        {
+          "slug": "concrete-promise",
+          "label": "Concrete promise in the title",
+          "href": "/patterns/concrete-promise"
+        },
+        {
+          "slug": "ai-and-hardware",
+          "label": "AI and hardware",
+          "href": "/patterns/ai-and-hardware"
+        }
+      ],
+      "projects": [
+        {
+          "label": "reBot-DevArm B601",
+          "href": "/projects/ideas/rebot-devarm"
+        },
+        {
+          "label": "OpenArm",
+          "href": "/projects/ideas/openarm"
+        },
+        {
+          "label": "ElectroPup",
+          "href": "/projects/ideas/electropup"
+        },
+        {
+          "label": "Reaction-wheel pendulum & cube",
+          "href": "/projects/ideas/reaction-wheel-cube"
+        },
+        {
+          "label": "Differential Robot Wrist",
+          "href": "/projects/ideas/differential-wrist"
+        },
+        {
+          "label": "Mini-Wheelbot",
+          "href": "/projects/ideas/mini-wheelbot"
+        },
+        {
+          "label": "bstrip (mjbots wire stripper)",
+          "href": "/projects/ideas/bstrip"
+        }
+      ],
+      "sideQuests": [
+        {
+          "label": "Side quest: Servo types and design decisions",
+          "href": "/projects/eyeball/servo-types"
+        },
+        {
+          "label": "Side quest: Open-loop steppers vs. closed-loop FOC and QDD",
+          "href": "/projects/parol6/steppers-vs-foc"
+        }
+      ]
+    },
+    {
+      "id": "sim-to-real-rl",
+      "title": "Sim-to-real RL locomotion",
+      "branch": "ai",
+      "level": 3,
+      "status": "planned",
+      "space": "desk",
+      "requires": ["imitation-learning", "gearboxes-mechanisms"],
+      "equipment": "Local training GPU, MuJoCo Playground / Isaac Lab, clear floor mat for first steps",
+      "story": "First untethered steps on real ground after 1,000 simulated falls \u2014 huge emotional payoff in a compact space.",
+      "proof": "Train a domain-randomized walking policy in MuJoCo Playground or Isaac Lab, export ONNX, and walk steadily on real hardware.",
+      "patterns": [
+        {
+          "slug": "ai-and-hardware",
+          "label": "AI and hardware",
+          "href": "/patterns/ai-and-hardware"
+        },
+        {
+          "slug": "learning-in-public",
+          "label": "Learning in public",
+          "href": "/patterns/learning-in-public"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Open Duck Mini v2",
+          "href": "/projects/ideas/open-duck-mini"
+        },
+        {
+          "label": "Berkeley Humanoid Lite",
+          "href": "/projects/ideas/berkeley-humanoid-lite"
+        },
+        {
+          "label": "Mini-Wheelbot",
+          "href": "/projects/ideas/mini-wheelbot"
+        },
+        {
+          "label": "Jumper (22-DoF crab)",
+          "href": "/projects/ideas/jumper-crab"
+        }
+      ]
+    },
+    {
+      "id": "industrial-cell-arms",
+      "title": "Closed-loop tending & toolchangers",
+      "branch": "factory",
+      "level": 3,
+      "status": "planned",
+      "space": "flex",
+      "requires": ["kinematics-frames", "plc-cell-io", "sheet-metal-fab"],
+      "equipment": "Dedicated multi-station cell table, plumbed shop air for grippers, AR4 + Jubilee + conveyor, permanent overhead lighting",
+      "story": "Wide establishing shot of a real multi-station mini assembly line running unattended while cameras stay rigged.",
+      "proof": "Run repeatable multi-station tending or automatic kinematic tool swaps using encoder feedback, Modbus I/O, and pneumatic grippers.",
+      "patterns": [
+        {
+          "slug": "series-arc",
+          "label": "Series arc with stakes",
+          "href": "/patterns/series-arc"
+        },
+        {
+          "slug": "few-videos",
+          "label": "Few videos, high craft",
+          "href": "/patterns/few-videos"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Annin Robotics AR4",
+          "href": "/projects/ideas/annin-ar4"
+        },
+        {
+          "label": "Jubilee3D",
+          "href": "/projects/ideas/jubilee3d"
+        }
+      ]
+    },
+    {
+      "id": "multi-cam-shop-edit",
+      "title": "Multi-cam shop rigs & editor loop",
+      "branch": "video",
+      "level": 3,
+      "status": "planned",
+      "space": "garage",
+      "requires": ["series-audience-loop", "sheet-metal-fab"],
+      "equipment": "Fixed A-cam + 45\u00b0 B-cam + macro chip cam, shotgun mic, raw camera files, editor handoff checklist",
+      "story": "Record spoken notes straight to the editor in raw footage, calibrate taste on V1 across 3 edit passes, and keep noisy machining cuts digestible.",
+      "proof": "Deliver multi-angle shop footage with spoken editor cues, complete a 3-pass cut (structure \u2192 flow \u2192 polish), and repackage one flatlined evergreen video.",
+      "patterns": [
+        {
+          "slug": "numbered-series",
+          "label": "Long numbered series",
+          "href": "/patterns/numbered-series"
+        },
+        {
+          "slug": "playbook-edit",
+          "label": "Playbook: 3-pass edit",
+          "href": "/playbook#edit"
+        },
+        {
+          "slug": "playbook-measure",
+          "label": "Playbook: measure & repackage",
+          "href": "/playbook#measure"
+        }
+      ],
+      "projects": [
+        {
+          "label": "YouTube playbook: edit",
+          "href": "/playbook#edit"
+        },
+        {
+          "label": "Millennium Machines Milo v1.5",
+          "href": "/projects/ideas/milo-v15"
+        }
+      ],
+      "sideQuests": [
+        {
+          "label": "Side quest: Servo types and design decisions",
+          "href": "/projects/eyeball/servo-types"
+        }
+      ]
+    },
+    {
+      "id": "wire-edm",
+      "title": "4-axis wire EDM & hard metals",
+      "branch": "fab",
+      "level": 4,
+      "status": "planned",
+      "space": "garage",
+      "requires": ["cnc-aluminum", "mcu-serial-pwm"],
+      "equipment": "Wet-tolerant bench, deionized water filtration/resin loop, brass wire spools, Powercore EDM PSU",
+      "story": "Rare maker craft \u2014 slicing hardened tool steel underwater with hair-thin wire sparks.",
+      "proof": "Tune dielectric conductivity, spark pulse timing, and wire tension to cut a hardened steel gear or flexure profile cleanly.",
+      "patterns": [
+        {
+          "slug": "few-videos",
+          "label": "Few videos, high craft",
+          "href": "/patterns/few-videos"
+        },
+        {
+          "slug": "concrete-promise",
+          "label": "Concrete promise in the title",
+          "href": "/patterns/concrete-promise"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Betta-Wire V1.0 + Powercore",
+          "href": "/projects/ideas/betta-wire"
+        }
+      ]
+    },
+    {
+      "id": "dynamic-legged-foc",
+      "title": "Custom FOC & dynamic locomotion",
+      "branch": "motion",
+      "level": 4,
+      "status": "planned",
+      "space": "flex",
+      "requires": ["can-qdd-foc", "sim-to-real-rl", "cnc-aluminum"],
+      "equipment": "Open test floor, overhead safety gantry/tether, welding & metal fab bay, high-power LiPo charging station",
+      "story": "Flagship warehouse-floor series \u2014 full-metal quadrupeds walking, jumping, and surviving real impacts on a dedicated floor.",
+      "proof": "Deploy high-rate CAN-FD torque control and LiDAR/IMU state estimation on a full-metal quadruped or jumping leg under real impacts.",
+      "patterns": [
+        {
+          "slug": "series-arc",
+          "label": "Series arc with stakes",
+          "href": "/patterns/series-arc"
+        },
+        {
+          "slug": "few-videos",
+          "label": "Few videos, high craft",
+          "href": "/patterns/few-videos"
+        },
+        {
+          "slug": "ai-and-hardware",
+          "label": "AI and hardware",
+          "href": "/patterns/ai-and-hardware"
+        }
+      ],
+      "projects": [
+        {
+          "label": "MEVIUS2",
+          "href": "/projects/ideas/mevius2"
+        },
+        {
+          "label": "mjbots quad A1 + moteus (CNC/carbon)",
+          "href": "/projects/ideas/mjbots-quad-a1"
+        },
+        {
+          "label": "Mini-Wheelbot",
+          "href": "/projects/ideas/mini-wheelbot"
+        }
+      ],
+      "sideQuests": [
+        {
+          "label": "Side quest: Open-loop steppers vs. closed-loop FOC and QDD",
+          "href": "/projects/parol6/steppers-vs-foc"
+        }
+      ]
+    },
+    {
+      "id": "contact-manipulation",
+      "title": "Compliant contact & bimanual AI",
+      "branch": "ai",
+      "level": 4,
+      "status": "planned",
+      "space": "flex",
+      "requires": ["can-qdd-foc", "imitation-learning"],
+      "equipment": "Standardized OpenArm Cell frame, permanent studio lighting & multi-cam array, bimanual rigid mount",
+      "story": "Always-lit physical-AI evaluation bay \u2014 repeatable benchmarks and two-arm real-world tasks with zero camera teardown.",
+      "proof": "Execute contact-rich insertion or bimanual handoffs with torque compliance instead of stalling rigid position loops.",
+      "patterns": [
+        {
+          "slug": "ai-and-hardware",
+          "label": "AI and hardware",
+          "href": "/patterns/ai-and-hardware"
+        },
+        {
+          "slug": "series-arc",
+          "label": "Series arc with stakes",
+          "href": "/patterns/series-arc"
+        }
+      ],
+      "projects": [
+        {
+          "label": "OpenArm",
+          "href": "/projects/ideas/openarm"
+        },
+        {
+          "label": "PAROL6 M6: Patch a cable",
+          "href": "/projects/parol6/m6-patch-a-cable"
+        },
+        {
+          "label": "AlohaMini2",
+          "href": "/projects/ideas/alohamini"
+        }
+      ],
+      "sideQuests": [
+        {
+          "label": "Side quest: Open-loop steppers vs. closed-loop FOC and QDD",
+          "href": "/projects/parol6/steppers-vs-foc"
+        }
+      ]
+    },
+    {
+      "id": "injection-molding",
+      "title": "Automated desktop injection molding",
+      "branch": "factory",
+      "level": 4,
+      "status": "planned",
+      "space": "garage",
+      "requires": ["cnc-aluminum", "plc-cell-io"],
+      "equipment": "Quiet shop air compressor, fume hood/venting, 300 \u00b0C heated stainless barrel, Milo-milled aluminum molds",
+      "story": "Full-circle manufacturing episode: mill an aluminum mold, bolt it in, and watch finished parts pop out every 45 seconds.",
+      "proof": "Mill a vented two-part aluminum mold with draft angles and run 10 repeatable thermoplastic shots on an automated pneumatic cycle.",
+      "patterns": [
+        {
+          "slug": "concrete-promise",
+          "label": "Concrete promise in the title",
+          "href": "/patterns/concrete-promise"
+        },
+        {
+          "slug": "product",
+          "label": "Channel that feeds a product",
+          "href": "/patterns/product"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Buster Beagle 3D MK4",
+          "href": "/projects/ideas/buster-beagle-mk4"
+        }
+      ],
+      "sideQuests": [
+        {
+          "label": "Side quest: Materials and manufacturing trade-offs",
+          "href": "/projects/eyeball/materials-and-manufacturing"
+        }
+      ]
+    },
+    {
+      "id": "studio-factory-formats",
+      "title": "Studio-factory bays & repeatable formats",
+      "branch": "video",
+      "level": 4,
+      "status": "planned",
+      "space": "flex",
+      "requires": ["multi-cam-shop-edit", "industrial-cell-arms"],
+      "equipment": "Permanent overhead lighting grid, dedicated A/B filming bays beside live cells, portrait thumbnail library, shared study list",
+      "story": "Turn the 6,000 sq ft build-out itself into a flagship meta-series while running repeatable monthly formats with 30-second roll time.",
+      "proof": "Maintain permanent always-lit bays beside active shop cells and ship at least two repeatable monthly formats without resetting rigs.",
+      "patterns": [
+        {
+          "slug": "few-videos",
+          "label": "Few videos, high craft",
+          "href": "/patterns/few-videos"
+        },
+        {
+          "slug": "product",
+          "label": "Channel that feeds a product",
+          "href": "/patterns/product"
+        },
+        {
+          "slug": "playbook-formats",
+          "label": "Playbook: repeatable formats",
+          "href": "/playbook#formats"
+        }
+      ],
+      "projects": [
+        {
+          "label": "Related references (MKBHD studio tour)",
+          "href": "/references"
+        },
+        {
+          "label": "YouTube playbook: formats",
+          "href": "/playbook#formats"
+        }
+      ]
+    }
+  ]
+}

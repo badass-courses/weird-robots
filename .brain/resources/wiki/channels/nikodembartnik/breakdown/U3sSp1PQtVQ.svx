@@ -1,0 +1,24 @@
+---
+title: "Putting ChatGPT on a roaming robot: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/nikodembartnik/breakdown) · [Watch the video](https://www.youtube.com/watch?v=U3sSp1PQtVQ)
+
+Nikodem Bartnik equips a wheeled robot with a camera and uses ChatGPT to interpret scenes and direct movement. The video tests what that setup can do rather than establishing reliable navigation.
+
+## Build and payoff
+
+- [00:03](https://www.youtube.com/watch?v=U3sSp1PQtVQ&t=3s) The maker proposes sending camera images to ChatGPT and using the replies to direct the robot.
+- [01:10](https://www.youtube.com/watch?v=U3sSp1PQtVQ&t=70s) The maker describes keyboard control as a separate step, before the model directs the robot.
+- [08:30](https://www.youtube.com/watch?v=U3sSp1PQtVQ&t=510s) The robot describes the clear floor ahead and suggests moving forward.
+- [09:43](https://www.youtube.com/watch?v=U3sSp1PQtVQ&t=583s) The maker gives the robot a narrower goal: find a model rocket.
+- [11:35](https://www.youtube.com/watch?v=U3sSp1PQtVQ&t=695s) After an uneven search, the maker tries giving the robot a clue on paper.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise): the title names the combination and the activity. The rocket search gives the viewer a smaller test than the broad opening premise.
+
+## What to borrow
+
+Give an exploration demo an object the viewer can recognise. Show how the attempt changes when you add one clue.

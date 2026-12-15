@@ -1,0 +1,25 @@
+---
+title: "From a still image to a camera walkthrough: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/kevinwoodrobotics/breakdown) · [Atlas World Labs Tutorial: Turn ANY Image into a 3D World for Physical AI &amp; Robot Training](https://www.youtube.com/watch?v=V4SgnH8SAJE)
+
+Kevin Wood Robotics uses World Labs’ Atlas to generate a scene from one image and render a custom camera path through it.
+
+Published Nov 13, 2026 · 14:44 · 16,831 views (YouTube, Nov 27, 2026).
+
+## Build and payoff
+
+- [04:11](https://www.youtube.com/watch?v=V4SgnH8SAJE&t=251s) The maker selects the single-image input and starts rendering additional views.
+- [07:41](https://www.youtube.com/watch?v=V4SgnH8SAJE&t=461s) The maker checks the generated views for blind spots before planning a camera move.
+- [08:54](https://www.youtube.com/watch?v=V4SgnH8SAJE&t=534s) A view that looks clear from its camera preset becomes visibly pixelated when zoomed in, the maker reports.
+- [11:13](https://www.youtube.com/watch?v=V4SgnH8SAJE&t=673s) The maker replaces the default camera path with custom keyframes, then previews and renders it.
+
+## Patterns
+
+[A concrete promise](/patterns/concrete-promise). At [00:08](https://www.youtube.com/watch?v=V4SgnH8SAJE&t=8s) the maker promises a walkthrough from one image. By [11:44](https://www.youtube.com/watch?v=V4SgnH8SAJE&t=704s) the camera path is being rendered. This shows one example, not that every input will work.
+
+## What to borrow
+
+Inspect the views a camera path will use before rendering it. Keep a bad angle in the video to show what extra coverage does and does not fix.

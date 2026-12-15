@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="880" height="320" role="img" aria-labelledby="gsac-t gsac-d">
+<title id="gsac-t">GLOSSARY · SACCADE VS LINEAR SWEEP (GAZE ANGLE VS TIME)</title>
+<desc id="gsac-d">Two-panel oscilloscope plot comparing gaze angle vs time (0 to 1000 ms): Panel A shows a slow 400 ms robotic constant-velocity linear sweep and sine reference, Panel B shows a human 50 ms ballistic saccade (~400 deg/s), dead-flat 800 ms fixation hold (PWM detach/silent), and a ~120 ms coupled blink pulse overlay.</desc>
+<style>svg{color-scheme:light;}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="gsac-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="gsac-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="gsac-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="gsac-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="0.75" fill="#000"/></pattern>
+<pattern id="gsac-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16,0 H0 V16" fill="none" stroke="#000" stroke-width="0.35"/></pattern>
+<marker id="gsac-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="gsac-open-arrow" viewBox="0 0 8 7" refX="7.0" refY="3.5" markerWidth="7.5" markerHeight="6.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M1,1 L7,3.5 L1,6" fill="none" stroke="#000" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/></marker>
+<marker id="gsac-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="gsac-slash" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto"><path d="M1.5,8.5 L8.5,1.5" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect width="880" height="320" fill="#fff"/>
+<rect x="8.0" y="8.0" width="864.0" height="304.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<rect x="16.0" y="16.0" width="848.0" height="288.0" fill="none" stroke="#000" stroke-width="2.1"/>
+<line x1="220.0" y1="8.0" x2="220.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="220.0" y1="304.0" x2="220.0" y2="312.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="8.0" x2="440.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="304.0" x2="440.0" y2="312.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="8.0" x2="660.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="304.0" x2="660.0" y2="312.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="112.0" x2="16.0" y2="112.0" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="112.0" x2="872.0" y2="112.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="217.6" x2="16.0" y2="217.6" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="217.6" x2="872.0" y2="217.6" stroke="#000" stroke-width="0.6"/>
+<line x1="16.0" y1="50.0" x2="864.0" y2="50.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="23.5" width="54.0" height="19.0" fill="#000"/><text x="53.0" y="37.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">GLOS 05</text>
+<text x="90.0" y="36.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#000" text-anchor="start">GLOSSARY · SACCADE VS LINEAR SWEEP (GAZE ANGLE VS TIME)</text>
+<text x="854.0" y="36.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="end">WAVEFORM · NOT TO SCALE</text>
+<line x1="16.0" y1="268.0" x2="864.0" y2="268.0" stroke="#000" stroke-width="1.25"/>
+<text x="440.0" y="285.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">SACCADE: 30–80 MS AT 300–500°/S · FIXATION: DEAD STILL · BLINK: ~100–150 MS</text>
+<line x1="440.0" y1="50.0" x2="440.0" y2="268.0" stroke="#000" stroke-width="1.25"/>
+<rect x="28.0" y="58.0" width="22.0" height="18.0" fill="#000"/><text x="39.0" y="71.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="58.0" y="70.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">ROBOTIC LINEAR / SINE SWEEP</text>
+<line x1="72.0" y1="118.0" x2="412.0" y2="118.0" stroke="#000" stroke-width="0.6" stroke-dasharray="4 3"/>
+<line x1="72.0" y1="186.0" x2="412.0" y2="186.0" stroke="#000" stroke-width="0.6" stroke-dasharray="4 3"/>
+<line x1="72.0" y1="228.0" x2="72.0" y2="90.0" stroke="#000" stroke-width="1.25" marker-end="url(#gsac-open-arrow)"/>
+<line x1="72.0" y1="228.0" x2="422.0" y2="228.0" stroke="#000" stroke-width="1.25" marker-end="url(#gsac-open-arrow)"/>
+<line x1="68.0" y1="118.0" x2="72.0" y2="118.0" stroke="#000" stroke-width="0.85"/>
+<text x="65.0" y="121.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">+20°</text>
+<line x1="68.0" y1="186.0" x2="72.0" y2="186.0" stroke="#000" stroke-width="0.85"/>
+<text x="65.0" y="189.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">0°</text>
+<text x="68.0" y="86.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">GAZE (°)</text>
+<line x1="72.0" y1="228.0" x2="72.0" y2="232.0" stroke="#000" stroke-width="0.85"/>
+<text x="72.0" y="244.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">0</text>
+<line x1="140.0" y1="228.0" x2="140.0" y2="232.0" stroke="#000" stroke-width="0.85"/>
+<text x="140.0" y="244.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">200</text>
+<line x1="208.0" y1="228.0" x2="208.0" y2="232.0" stroke="#000" stroke-width="0.85"/>
+<text x="208.0" y="244.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">400</text>
+<line x1="276.0" y1="228.0" x2="276.0" y2="232.0" stroke="#000" stroke-width="0.85"/>
+<text x="276.0" y="244.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">600</text>
+<line x1="344.0" y1="228.0" x2="344.0" y2="232.0" stroke="#000" stroke-width="0.85"/>
+<text x="344.0" y="244.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">800</text>
+<line x1="412.0" y1="228.0" x2="412.0" y2="232.0" stroke="#000" stroke-width="0.85"/>
+<text x="412.0" y="244.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">1000</text>
+<text x="412.0" y="258.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">TIME (ms)</text>
+<path d="M106.0,186.0 L109.4,185.9 L112.8,185.6 L116.2,185.1 L119.6,184.3 L123.0,183.4 L126.4,182.3 L129.8,181.0 L133.2,179.5 L136.6,177.9 L140.0,176.0 L143.4,174.1 L146.8,172.0 L150.2,169.8 L153.6,167.4 L157.0,165.0 L160.4,162.5 L163.8,159.9 L167.2,157.3 L170.6,154.7 L174.0,152.0 L177.4,149.3 L180.8,146.7 L184.2,144.1 L187.6,141.5 L191.0,139.0 L194.4,136.6 L197.8,134.2 L201.2,132.0 L204.6,129.9 L208.0,128.0 L211.4,126.1 L214.8,124.5 L218.2,123.0 L221.6,121.7 L225.0,120.6 L228.4,119.7 L231.8,118.9 L235.2,118.4 L238.6,118.1 L242.0,118.0" fill="none" stroke="#000" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M72.0,186.0 L106.0,186.0 L242.0,118.0 L412.0,118.0" fill="none" stroke="#000" stroke-width="2.6"/>
+<line x1="106.0" y1="194.0" x2="106.0" y2="218.0" stroke="#000" stroke-width="0.6"/>
+<line x1="242.0" y1="194.0" x2="242.0" y2="218.0" stroke="#000" stroke-width="0.6"/>
+<line x1="106.0" y1="212.0" x2="242.0" y2="212.0" stroke="#000" stroke-width="0.85" marker-start="url(#gsac-tick)" marker-end="url(#gsac-tick)"/>
+<text x="174.0" y="206.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">400 ms RAMP</text>
+<circle cx="157.0" cy="160.5" r="2.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M157.0,160.5 L146.8,102.0 H156.8" fill="none" stroke="#000" stroke-width="0.85"/>
+<text x="162.8" y="105.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">50°/s LINEAR</text>
+<text x="172.3" y="174.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">SINE REF</text>
+<rect x="253.9" y="144.0" width="152.0" height="36.0" fill="#fff" stroke="#000" stroke-width="0.85"/>
+<text x="329.9" y="159.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">CONSTANT VELOCITY</text>
+<text x="329.9" y="173.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">READS AS &quot;ROBOT&quot;</text>
+<rect x="452.0" y="58.0" width="22.0" height="18.0" fill="#000"/><text x="463.0" y="71.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="482.0" y="70.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">HUMAN BALLISTIC SACCADE + FIXATION + BLINK</text>
+<line x1="496.0" y1="118.0" x2="836.0" y2="118.0" stroke="#000" stroke-width="0.6" stroke-dasharray="4 3"/>
+<line x1="496.0" y1="186.0" x2="836.0" y2="186.0" stroke="#000" stroke-width="0.6" stroke-dasharray="4 3"/>
+<line x1="496.0" y1="228.0" x2="496.0" y2="90.0" stroke="#000" stroke-width="1.25" marker-end="url(#gsac-open-arrow)"/>
+<line x1="496.0" y1="228.0" x2="846.0" y2="228.0" stroke="#000" stroke-width="1.25" marker-end="url(#gsac-open-arrow)"/>
+<line x1="492.0" y1="118.0" x2="496.0" y2="118.0" stroke="#000" stroke-width="0.85"/>
+<text x="489.0" y="121.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">+20°</text>
+<line x1="492.0" y1="186.0" x2="496.0" y2="186.0" stroke="#000" stroke-width="0.85"/>
+<text x="489.0" y="189.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">0°</text>
+<text x="492.0" y="86.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">GAZE (°)</text>
+<line x1="496.0" y1="228.0" x2="496.0" y2="232.0" stroke="#000" stroke-width="0.85"/>
+<text x="496.0" y="244.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">0</text>
+<line x1="564.0" y1="228.0" x2="564.0" y2="232.0" stroke="#000" stroke-width="0.85"/>
+<text x="564.0" y="244.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">200</text>
+<line x1="632.0" y1="228.0" x2="632.0" y2="232.0" stroke="#000" stroke-width="0.85"/>
+<text x="632.0" y="244.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">400</text>
+<line x1="700.0" y1="228.0" x2="700.0" y2="232.0" stroke="#000" stroke-width="0.85"/>
+<text x="700.0" y="244.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">600</text>
+<line x1="768.0" y1="228.0" x2="768.0" y2="232.0" stroke="#000" stroke-width="0.85"/>
+<text x="768.0" y="244.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">800</text>
+<line x1="836.0" y1="228.0" x2="836.0" y2="232.0" stroke="#000" stroke-width="0.85"/>
+<text x="836.0" y="244.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">1000</text>
+<text x="836.0" y="258.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="end">TIME (ms)</text>
+<path d="M526.6,186.0 L528.3,190.1 L530.0,194.0 L531.7,197.7 L533.4,201.0 L535.1,203.7 L536.8,205.8 L538.5,207.3 L540.2,207.9 L541.9,208.0 L543.6,207.7 L545.3,207.3 L547.0,206.6 L548.7,205.7 L550.4,204.6 L552.1,203.3 L553.8,201.9 L555.5,200.3 L557.2,198.5 L558.9,196.6 L560.6,194.6 L562.3,192.5 L564.0,190.4 L565.7,188.2 L567.4,186.0 L526.6,186.0 Z" fill="url(#gsac-stipple)" stroke="none" stroke-width="0.85"/>
+<path d="M526.6,186.0 L528.3,190.1 L530.0,194.0 L531.7,197.7 L533.4,201.0 L535.1,203.7 L536.8,205.8 L538.5,207.3 L540.2,207.9 L541.9,208.0 L543.6,207.7 L545.3,207.3 L547.0,206.6 L548.7,205.7 L550.4,204.6 L552.1,203.3 L553.8,201.9 L555.5,200.3 L557.2,198.5 L558.9,196.6 L560.6,194.6 L562.3,192.5 L564.0,190.4 L565.7,188.2 L567.4,186.0" fill="none" stroke="#000" stroke-width="1.25" stroke-dasharray="6 4"/>
+<path d="M496.0,186.0 L530.0,186.0 L530.9,185.5 L531.7,184.1 L532.5,181.9 L533.4,178.9 L534.2,175.4 L535.1,171.3 L536.0,166.8 L536.8,162.1 L537.6,157.1 L538.5,152.0 L539.4,146.9 L540.2,141.9 L541.0,137.2 L541.9,132.7 L542.8,128.6 L543.6,125.1 L544.5,122.1 L545.3,119.9 L546.1,118.5 L547.0,118.0 L819.0,118.0 L836.0,118.0" fill="none" stroke="#000" stroke-width="2.6"/>
+<line x1="530.0" y1="108.0" x2="530.0" y2="186.0" stroke="#000" stroke-width="0.6" stroke-dasharray="4 3"/>
+<circle cx="538.5" cy="152.0" r="2.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M538.5,152.0 L575.9,152.0 H585.9" fill="none" stroke="#000" stroke-width="0.85"/>
+<text x="591.9" y="155.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="start">50 ms SACCADE</text>
+<text x="591.9" y="169.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">~400°/s BALLISTIC</text>
+<line x1="547.0" y1="112.0" x2="547.0" y2="97.0" stroke="#000" stroke-width="0.6"/>
+<line x1="819.0" y1="112.0" x2="819.0" y2="97.0" stroke="#000" stroke-width="0.6"/>
+<line x1="547.0" y1="103.0" x2="819.0" y2="103.0" stroke="#000" stroke-width="0.85" marker-start="url(#gsac-tick)" marker-end="url(#gsac-tick)"/>
+<rect x="636.1" y="97.2" width="93.7" height="11.2" fill="#fff"/>
+<text x="683.0" y="106.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">800 ms FIXATION</text>
+<text x="706.8" y="136.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">PWM DETACH / SILENT</text>
+<circle cx="548.7" cy="200.0" r="2.3" fill="#000" stroke="none" stroke-width="0"/>
+<path d="M548.7,200.0 L603.1,198.0 H613.1" fill="none" stroke="#000" stroke-width="0.85"/>
+<text x="619.1" y="201.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">~120 ms COUPLED BLINK</text>
+<text x="619.1" y="214.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">MASKS LARGE JUMP</text>
+</svg>

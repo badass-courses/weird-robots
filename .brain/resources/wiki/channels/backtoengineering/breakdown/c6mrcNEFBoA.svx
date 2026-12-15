@@ -1,0 +1,24 @@
+---
+title: "Prototyping an Arduino arm with cardboard"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/backtoengineering/breakdown) · [Watch the video](https://www.youtube.com/watch?v=c6mrcNEFBoA)
+
+Back to Engineering tests basic Arduino inputs and servo control before joining the servos into a cardboard arm. The result moves, but the cardboard bends.
+
+## Build and payoff
+
+- [00:30](https://www.youtube.com/watch?v=c6mrcNEFBoA&t=30s) The maker frames [physical AI](/glossary/physical-ai) as a longer-term goal, then starts with Arduino basics.
+- [03:00](https://www.youtube.com/watch?v=c6mrcNEFBoA&t=180s) The maker introduces a push button after the LED example.
+- [04:22](https://www.youtube.com/watch?v=c6mrcNEFBoA&t=262s) The maker introduces a potentiometer to set the servo position.
+- [06:03](https://www.youtube.com/watch?v=c6mrcNEFBoA&t=363s) The maker moves from the wired servos to a physical structure for the arm.
+- [07:11](https://www.youtube.com/watch?v=c6mrcNEFBoA&t=431s) The maker points out the bend in the cardboard and discusses trying other materials in a later episode.
+
+## Patterns
+
+[Learning in public](/patterns/learning-in-public) ([07:11](https://www.youtube.com/watch?v=c6mrcNEFBoA&t=431s)). The maker keeps the bend in the demonstration and names the cardboard as a limit of the prototype.
+
+## What to borrow
+
+Separate the first test of the controls from the first test of the structure. When the arm bends, say what worked before naming what has to change.

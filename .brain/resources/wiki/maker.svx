@@ -1,0 +1,22 @@
+---
+title: "Small, growing YouTube makers"
+preview:
+  kind: "Maker research"
+  detail: "How people film a build, explain a decision and find an audience."
+---
+
+A <picture class="ink notebook-spot"><source media="screen and (prefers-color-scheme: dark)" srcset="/art/camera-dark.webp"><img src="/art/camera-light.webp" width="1536" height="1024" alt="A ballpoint sketch of a camera crouched on three short legs, with a fuzzy microphone on top."></picture>research wiki about YouTube creators building workshops, CNC machines, robots and AI hardware. Browse [channels](/channels), compare [patterns](/patterns), check [related references](/references), or read [how the research was done](/method). See the [research fields](/fields) and [glossary](/glossary).
+
+[YouTube playbook for technical creators](/playbook)
+
+## Watch these first
+
+Open the [ranked watch list](/watch) for individual picks and YouTube playlists.
+
+1. [Rewilding Jude](/channels/rewildingjude) (265K subs). "I'm building myself a workshop. With no experience" became a running series with a deadline: finish before winter. Every episode pulls 250K–440K views. The channel grew from 145K to 265K subs in a year, including +24K in September alone.
+2. [Sea 2 Shed](/channels/sea2shed) (2.89K subs). He is building his own CNC mill from scratch, with a BT30 ATC spindle and servos. Two episodes hit 62K and 70K views, more than 20× his subscriber count.
+3. [Dr. Kun Dániel](/channels/kundaniel) (62.1K subs). "DIY AI Lockpicking Robot: ESP32 + Claude AI" reached 2M views, 32× his subs. He gained 16.8K subs in 28 days and has gone from 33K to 62K in a year. He's a workshop generalist who found a [breakout](/glossary/breakout) with an AI + hardware hook.
+4. [Back to Engineering](/channels/backtoengineering) (54.5K subs). Yulia is learning robotics and [physical AI](/glossary/physical-ai) in public: SO-101 arms, a "robotics skill tree" and a free course with Seeed. She grew from 11.3K to 54.5K in a year, about 5×, with +7.5K in October. She spent three hours calibrating the arm on camera.
+5. [Food For Robots](/channels/foodforrobots) (14.9K subs). Only 9 videos, yet they pull 426K, 244K and 240K views, on walking robots and actuators. He went from 5.2K to 14.9K in a year.
+
+**Above the size range:** [jakkuh](/channels/jakkuh-t) (806K). His Tech Farm series follows a workshop build in a barn. “I forced Claude to mow my lawn” hit 912K views in 3 days. The channel went from 241K to 806K in about 13 months.

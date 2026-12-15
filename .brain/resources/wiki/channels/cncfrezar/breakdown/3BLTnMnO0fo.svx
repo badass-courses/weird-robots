@@ -1,0 +1,24 @@
+---
+title: "Machining a mold part with a stepped bore"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/cncfrezar/breakdown) · [Watch the video](https://www.youtube.com/watch?v=3BLTnMnO0fo)
+
+CncFrezar machines a mold component with a large stepped opening, recesses around its inner rim and holes around the face.
+
+## Build and payoff
+
+- [00:45](https://www.youtube.com/watch?v=3BLTnMnO0fo&t=45s) A lifting magnet positions the block on the mill table.
+- [01:30](https://www.youtube.com/watch?v=3BLTnMnO0fo&t=90s) The cutter passes along the outside of the block.
+- [04:40](https://www.youtube.com/watch?v=3BLTnMnO0fo&t=280s) The cutter works inside the stepped opening.
+- [05:20](https://www.youtube.com/watch?v=3BLTnMnO0fo&t=320s) A close-up shows the recesses cut into the inner rim.
+- [09:13](https://www.youtube.com/watch?v=3BLTnMnO0fo&t=553s) A close-up shows the machined face, bore and surrounding holes together.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise) ([09:13](https://www.youtube.com/watch?v=3BLTnMnO0fo&t=553s)). The title promises one mold part from start to finish. The closing close-up shows the stepped opening and surrounding holes that came out of the machining sequence.
+
+## What to borrow
+
+After a close-up of the cutter, hold on the same feature with the cutter out of the way so the viewer can see what that pass left behind.

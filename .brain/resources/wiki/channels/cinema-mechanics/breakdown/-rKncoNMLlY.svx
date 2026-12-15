@@ -1,0 +1,22 @@
+---
+title: "Cycloidal drive remake: video breakdown"
+found: "Nov 25, 2026"
+---
+
+[Channel breakdown](/channels/cinema-mechanics/breakdown) · [Watch the video](https://www.youtube.com/watch?v=-rKncoNMLlY)
+
+The maker revisits a prior cycloidal gearbox design and takes viewers through machining the replacement parts.
+
+## Build and payoff
+
+- [03:20](https://www.youtube.com/watch?v=-rKncoNMLlY&t=200s) The maker center-drills the blank, then repeats the procedure on the opposite side.
+- [12:01](https://www.youtube.com/watch?v=-rKncoNMLlY&t=721s) The maker stops trying to recover alignment, starts over and leaves the outline cut until the end.
+- [15:56](https://www.youtube.com/watch?v=-rKncoNMLlY&t=956s) The maker flips the part for the second setup and calls out another mistake before continuing.
+
+## Patterns
+
+The restart is both a [second pass](/patterns/second-pass) and [learning in public](/patterns/learning-in-public): the maker keeps the restart in the edit and explains what changes on the retry. The analysis does not report an edit rate because the detector split many intervals very finely and no manual count was made.
+
+## What to borrow
+
+Keep the failed setup in the story long enough to explain the next decision. Tell viewers what changes on the retry and what gets completed afterward.

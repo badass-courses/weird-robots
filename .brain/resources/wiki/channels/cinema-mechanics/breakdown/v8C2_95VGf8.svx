@@ -1,0 +1,24 @@
+---
+title: "Redesigning a camera jib that balances itself"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/cinema-mechanics/breakdown) · [Watch the video](https://www.youtube.com/watch?v=v8C2_95VGf8)
+
+Cinema Mechanics rebuilds a camera jib with a moving counterweight. The new version adjusts balance as the camera carriage moves, but the maker still sees drift when a move starts or stops.
+
+## Build and payoff
+
+- [01:05](https://www.youtube.com/watch?v=v8C2_95VGf8&t=65s) The maker traces the earlier design's balance problem to the center of mass being offset from the pivot.
+- [01:41](https://www.youtube.com/watch?v=v8C2_95VGf8&t=101s) The maker introduces new spacers and jigs for widening the rails while keeping them aligned.
+- [11:54](https://www.youtube.com/watch?v=v8C2_95VGf8&t=714s) The pivot side plates go on, and the maker turns to the electronics before testing.
+- [17:05](https://www.youtube.com/watch?v=v8C2_95VGf8&t=1025s) The maker explains how calibration records counterweight positions for different angles and carriage positions.
+- [17:53](https://www.youtube.com/watch?v=v8C2_95VGf8&t=1073s) The maker slides the camera carriage to demonstrate the counterweight response, then calls out the remaining drift.
+
+## Patterns
+
+[Second pass](/patterns/second-pass) ([01:05](https://www.youtube.com/watch?v=v8C2_95VGf8&t=65s)). The maker identifies the first design's offset center of mass and makes correcting the balance problem the subject of this rebuild.
+
+## What to borrow
+
+Show which weakness justified the rebuild, then name the condition the new version still doesn't handle. Keep the price premise separate from that demonstration.

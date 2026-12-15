@@ -1,0 +1,37 @@
+---
+title: "Open Industry Project + OpenPLC"
+found: "Dec 6, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Zero-hardware Day-1 browser 3D factory cell simulator (Modbus TCP / OPC UA) paired with IEC 61131-3 OpenPLC."
+---
+
+Status: <span class="project-badge">Tier 1 · Virtual cell / PLC</span> · Evaluating · Zero-hardware Day-1 factory sim + open PLC · Evaluated Dec 6, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/open-industry-plc-dark.svg" width="880" height="360"><img src="/ideas/blueprints/open-industry-plc.svg" alt="Two-panel schematic of Open Industry Project and OpenPLC: Panel A 3-station conveyor cell with photoeye sensors, diverter gate, and E-stop interlock; Panel B deterministic PLC scan loop talking Modbus TCP and OPC UA to a browser 3D digital twin." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Open Industry Project and OpenPLC: Panel A 3-station conveyor cell with photoeye sensors, diverter gate, and E-stop interlock; Panel B deterministic PLC scan loop talking Modbus TCP and OPC UA to a browser 3D digital twin.</figcaption></figure>
+
+Pairing **Open Industry Project** (a browser-based 3D industrial automation simulator built on TypeScript, Three.js, and Jolt physics) with **OpenPLC v3** (the leading open-source IEC 61131-3 PLC runtime and editor) gives you a zero-hardware Day-1 entry point into real factory automation — the assembly-line equivalent of [Reachy Mini](/projects/ideas/reachy-mini)’s MuJoCo sandbox.
+
+- **Sources (verified Dec 6, 2026):** [Open-Industry-Project/Open-Industry-Project](https://github.com/Open-Industry-Project/Open-Industry-Project) (MIT, 260 stars, active Dec 5, 2026) and [thiagoralves/OpenPLC_v3](https://github.com/thiagoralves/OpenPLC_v3) (GPL-3.0, 1,589 stars, active Apr 2026). For real-time industrial Ethernet fieldbus step-ups, see [OpenEtherCATsociety/SOEM](https://github.com/OpenEtherCATsociety/SOEM) (2,159 stars).
+- **Cost & space:** `$0` in the browser and on Linux/Raspberry Pi; scales directly onto real 24 V relays, photoeyes, and Modbus TCP I/O modules when you wire a physical bench cell.
+- **Why it belongs at Tier 1:** Real factory automation runs on deterministic PLC scan cycles, hardware interlocks, and fault-recovery state machines — not fragile Python `sleep()` scripts. Virtual commissioning lets you test jams, double-feeds, and E-stop recovery before wiring a single 24 V solenoid.
+
+## Degrees of freedom and the core physics
+
+Instead of high-[DOF](/glossary/dof) joint kinematics, a conveyor cell trades motion complexity for **deterministic I/O timing**:
+
+- **The scan-cycle contract:** Every millisecond, a PLC reads all physical/simulated inputs (photoeyes, limit switches, normally-closed E-stop), evaluates pure Ladder Logic or Structured Text, and writes all outputs (belt motors, diverter solenoids, stack lights) atomically.
+- **Interlocks prevent crashes:** Station B never fires a diverter or press until Station A’s presence sensor clears and the clamp-locked switch closes — enforcing safety in logic and hardware.
+- **Standard industrial protocols:** Open Industry Project speaks **Modbus TCP**, **OPC UA**, and **EtherNet/IP**, so the exact OpenPLC program you debug in the browser drives real benchtop I/O later.
+
+## From cardboard to the full build
+
+1. **Zero-hardware browser twin:** Spin up a 3-station conveyor with photoeye + reject diverter in Open Industry Project and write a basic start/stop/latch + E-stop interlock in OpenPLC.
+2. **Fault-injection drill:** Deliberately block the photoeye (simulating a part jam) and verify your PLC halts upstream feed, lights a fault indicator, and recovers cleanly on reset.
+3. **Deterministic CI cell-as-code:** Pair with [Feeders, conveyors & Botrail](/projects/ideas/feeders-conveyors-botrail) to regression-test timing sequences in headless sim before hardware bring-up.
+4. **Physical 24 V bench cell:** Flash OpenPLC onto a Raspberry Pi or Linux host talking Modbus TCP to a 24 V relay/input module driving a real mini conveyor and [Annin Robotics AR4](/projects/ideas/annin-ar4) tending handshake.
+
+## Graph connections
+
+- **Factory cell siblings:** Pairs with [Feeders, conveyors & Botrail](/projects/ideas/feeders-conveyors-botrail) for physical chutes/belts, [OpenSCARA & Vision Delta](/projects/ideas/openscara-delta) for moving-belt pickers, and [Annin Robotics AR4](/projects/ideas/annin-ar4) for Modbus PLC machine tending.
+- **Skill tree:** Connects to `plc-cell-io` and `feeders-conveyors` on [Skill tree](/skills).

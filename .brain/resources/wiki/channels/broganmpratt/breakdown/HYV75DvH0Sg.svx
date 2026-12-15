@@ -1,0 +1,24 @@
+---
+title: "Testing a robot-to-robot handoff with ACT and SmolVLA"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/broganmpratt/breakdown) · [Watch the video](https://www.youtube.com/watch?v=HYV75DvH0Sg)
+
+Brogan M. Pratt sets up a two-arm test: pick up safety glasses, hand them across in midair and put them in a box. The video compares ACT and SmolVLA on that setup, not on robotics tasks in general.
+
+## Build and payoff
+
+- [03:57](https://www.youtube.com/watch?v=HYV75DvH0Sg&t=237s) Pratt introduces the glasses and the midair transfer.
+- [08:34](https://www.youtube.com/watch?v=HYV75DvH0Sg&t=514s) Pratt restates the transfer while setting up the example task.
+- [11:48](https://www.youtube.com/watch?v=HYV75DvH0Sg&t=708s) The ACT run starts from the original position and misses the first pickup.
+- [13:13](https://www.youtube.com/watch?v=HYV75DvH0Sg&t=793s) Pratt reports that ACT does better near the original setup and calls out a miss when the positions are off.
+- [14:41](https://www.youtube.com/watch?v=HYV75DvH0Sg&t=881s) Pratt tests SmolVLA and describes repeated trouble getting it to pick up the glasses.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise) ([03:57](https://www.youtube.com/watch?v=HYV75DvH0Sg&t=237s)). The title asks whether the arms can hand something off. The video defines a pass as pickup, midair transfer and placement in a box.
+
+## What to borrow
+
+State what counts as a pass before running either model. If the pickup fails, report that separately from a failed handoff.

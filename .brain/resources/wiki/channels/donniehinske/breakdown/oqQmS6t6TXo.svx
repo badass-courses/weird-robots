@@ -1,0 +1,25 @@
+---
+title: "The spindle handoff in a hex-machining demo: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/donniehinske/breakdown) · [Watch: The BEST way to fix this problem](https://www.youtube.com/watch?v=oqQmS6t6TXo)
+
+Published Jun 10, 2026 · 23,190 views on Nov 27, 2026 · 348 seconds.
+
+Donnie Hinske demonstrates a machining sequence intended to avoid burrs at the back of a hex. The demonstration distinguishes the brass footage from the reported titanium run.
+
+## Build and payoff
+
+- [00:35](https://www.youtube.com/watch?v=oqQmS6t6TXo&t=35s) Hinske says the titanium run worked and explains that brass will make the machining easier to see in the video.
+- [00:52](https://www.youtube.com/watch?v=oqQmS6t6TXo&t=52s) The walkthrough starts with the blend point, where the work passes from one spindle's operations to the other's.
+- [01:19](https://www.youtube.com/watch?v=oqQmS6t6TXo&t=79s) Hinske uses different colors to distinguish the two spindles' operations and locates the finished flat in that sequence.
+- [03:30](https://www.youtube.com/watch?v=oqQmS6t6TXo&t=210s) Hinske relates the back face in the toolpath to its dimension on the print.
+
+## Patterns
+
+[Constraint at the cut](/patterns/constraint-at-the-cut) · [00:52](https://www.youtube.com/watch?v=oqQmS6t6TXo&t=52s): Hinske identifies the spindle handoff as the decision that governs where the operations meet.
+
+## What to borrow
+
+Keep the print and the handoff visible in the explanation. Mark which material the viewer is seeing when it is not the one used for a separate reported result.

@@ -1,0 +1,12 @@
+---
+title: "Brownout"
+research: false
+---
+
+A brownout is a brief voltage dip when servos draw a 2–4 A burst from a shared power rail, forcing the microcontroller to reset mid-move.
+
+<figure class="idea-photo"><picture class="ink"><source media="screen and (prefers-color-scheme: dark) and (max-width: 639.98px)" srcset="/eyeball/glossary-brownout-mobile-dark.svg" width="420" height="654"><source media="screen and (prefers-color-scheme: dark)" srcset="/eyeball/glossary-brownout-dark.svg" width="880" height="320"><source media="screen and (max-width: 639.98px)" srcset="/eyeball/glossary-brownout-mobile.svg" width="420" height="654"><img src="/eyeball/glossary-brownout.svg" alt="Schematic and voltage waveforms comparing a shared USB 5 V rail that sags into the ~3.0–4.3 V brownout zone and resets the MCU during a 2–4 A servo burst against an isolated 5 V ≥ 4 A supply with a 1000 µF capacitor at PCA9685 V+ and common ground keeping 3.3 V MCU logic flat" width="880" height="320" loading="lazy"></picture><figcaption>Keeping servo bursts on an isolated 5 V supply with a 1000 µF bulk capacitor and common ground prevents 2–4 A spikes from resetting the 3.3 V MCU.</figcaption></figure>
+
+## Why it matters on the bench
+
+When several hobby servos kick off at once — especially during fast [saccades](/glossary/saccade) or when an arm jams past a missing [software endstop](/glossary/software-endstop) — their stall current drags a USB 5 V rail below the logic threshold. The symptom looks like flaky firmware: the board reboots, drops its [PWM pulse width](/glossary/pwm-pulse-width) stream, and twitches back to startup. A dedicated 5.0 V regulated supply with a bulk capacitor and a shared ground eliminates it cleanly in [Class 2: First powered single eye](/projects/eyeball/class-2-alpha-1).

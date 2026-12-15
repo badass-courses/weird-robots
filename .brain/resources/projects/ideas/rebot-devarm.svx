@@ -1,0 +1,33 @@
+---
+title: "reBot-DevArm B601"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Seeed OSHWA-certified sheet-metal and 3D-printed brushless QDD robotic arm (~$1,000 budget) with CERN-OHL-W-2.0 hardware."
+---
+
+Status: <span class="project-badge">Tier 3 · Benchtop metal</span> · Shortlisted · Sheet metal + 3D-printed hybrid · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/rebot-devarm-dark.svg" width="880" height="360"><img src="/ideas/blueprints/rebot-devarm.svg" alt="Two-panel schematic of Seeed reBot-DevArm B601: Panel A bent sheet-metal + printed hybrid 6-DOF arm elevation with CAN QDD actuators; Panel B ordered laser-cut bend geometry and CAN daisy chain." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of Seeed reBot-DevArm B601: Panel A bent sheet-metal + printed hybrid 6-DOF arm elevation with CAN QDD actuators; Panel B ordered laser-cut bend geometry and CAN daisy chain.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/rebot-devarm.jpg" alt="Seeed reBot-DevArm B601 brushless robotic arm" width="960" height="703" loading="lazy"><figcaption>reBot Arm B601 series (photo: Seeed-Projects/reBot-DevArm)</figcaption></figure>
+
+<video-player provider="youtube" video-id="pLRbNEAbGcQ" title="reBot Arm B601 Series - Seeed Open Source Brushless Robotic Arm"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=pLRbNEAbGcQ) · Seeed AI Robotics Lab overview (5:52)
+
+An OSHWA-certified open-source brushless arm combining sheet-metal structural parts with 3D-printed components, offered in **B601-DM (Damiao)** and **B601-RS (RobStride)** actuator variants — plus a newer bimanual torso platform ([reBot-Arm-T701](https://github.com/Seeed-Projects/reBot-Arm-T701)).
+
+- **Sources:** [Seeed-Projects/reBot-DevArm](https://github.com/Seeed-Projects/reBot-DevArm) (CERN-OHL-W-2.0 hardware + Apache-2.0 software, 4,833 stars, 512 forks, pushed Nov 26, 2026) and [Seeed Robotics Wiki](https://wiki.seeedstudio.com/robotics_page/).
+- **Cost & stack:** Targeted around a **$1,000 budget** for a brushless QDD arm; includes sheet-metal and printed CAD blueprints, screw-level BOM, Python SDK, ROS 1/2, Isaac Sim, and LeRobot support (already featured on [Back to Engineering](/channels/backtoengineering)).
+- **Why it stands out:** The easiest on-ramp into real metal robotics and brushless QDD torque — bridging plastic servo arms ([PAROL6](/projects/parol6), SO-101) and $6.5K all-metal rigs like OpenArm, with CERN open hardware licensing.
+- **Tradeoffs:** Sheet-metal parts require ordering laser-cut/bent metal (e.g. SendCutSend/JLCPCB/local fab) rather than pure home printing, and CAN-bus brushless tuning has a steeper setup curve than UART serial servos.
+
+## Degrees of freedom and bench progression
+
+Quasi-direct-drive (QDD) brushless motors with low gear ratios make each joint backdrivable and impact-tolerant, unlike non-backdrivable stepper arms. Start by folding a 1:1 cardstock strip of one bent sheet-metal link to inspect bend radii and fastener clearances before ordering laser-cut parts, then bring up a single Damiao or RobStride actuator on CAN bus on the bench to verify torque limits and E-stop behavior before assembling the full 6-DOF arm.
+
+## Graph connections
+
+- **Metal & CAN siblings:** Directly shares CAN brushless skills with [ElectroPup](/projects/ideas/electropup) and bridges plastic arms ([PAROL6](/projects/parol6)) up to flagship metal arms ([OpenArm](/projects/ideas/openarm)).
+- **Curriculum links:** Pair with [Steppers vs. brushless FOC](/projects/parol6/steppers-vs-foc) and [Skill tree](/skills) (`sheet-metal-fab`, `can-qdd-foc`).

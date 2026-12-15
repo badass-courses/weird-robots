@@ -1,0 +1,5455 @@
+{
+  "videos": {
+    "-rKncoNMLlY": {
+      "title": "I'm DONE with Cycloidal Drives!",
+      "read": "2026-11-24",
+      "published": "2026-03-12",
+      "views": 56044,
+      "seconds": 1859,
+      "chapters": [
+        {
+          "at": "00:47",
+          "title": "Step 1: The Obsession"
+        },
+        {
+          "at": "01:59",
+          "title": "Step 2: Getting Eccentric"
+        },
+        {
+          "at": "06:54",
+          "title": "Step 3: In the House(ing)"
+        },
+        {
+          "at": "10:24",
+          "title": "Step 4: This Stage Rotates"
+        },
+        {
+          "at": "14:07",
+          "title": "Step 5: Retaining Our Bearings"
+        },
+        {
+          "at": "15:13",
+          "title": "Step 6: The Boring Part"
+        },
+        {
+          "at": "16:59",
+          "title": "Step 7: The Home Stretch?"
+        },
+        {
+          "at": "19:02",
+          "title": "Step 8: Reducers!  Assemble!"
+        },
+        {
+          "at": "21:37",
+          "title": "Step 9: Let's Get Testing!"
+        },
+        {
+          "at": "23:23",
+          "title": "Step 10: I'm In This Far"
+        },
+        {
+          "at": "25:20",
+          "title": "Step 11: Back in Business"
+        },
+        {
+          "at": "28:06",
+          "title": "Step 12: Why No Work?"
+        }
+      ]
+    },
+    "02vmEU2-5d4": {
+      "title": "Finally Solved? 3D Printed Robotic Actuators",
+      "read": "2026-11-24",
+      "published": "2025-08-29",
+      "views": 118429,
+      "seconds": 872,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "0:20",
+          "title": "Robot breakdown"
+        },
+        {
+          "at": "1:06",
+          "title": "Idea and background"
+        },
+        {
+          "at": "2:14",
+          "title": "Design "
+        },
+        {
+          "at": "3:10",
+          "title": "Stator"
+        },
+        {
+          "at": "3:56",
+          "title": "Rotor"
+        },
+        {
+          "at": "5:09",
+          "title": "Motor driver"
+        },
+        {
+          "at": "7:15",
+          "title": "FOC"
+        },
+        {
+          "at": "8:59",
+          "title": "Assembly"
+        },
+        {
+          "at": "12:25",
+          "title": "Testing"
+        }
+      ]
+    },
+    "EGkv6HqoYZk": {
+      "title": "Turning a Raspberry Pi into a (Physical) Virtual Pet",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 877,
+      "chapters": []
+    },
+    "Fu2qTMRR3do": {
+      "title": "I Built a Hologram",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 829,
+      "chapters": []
+    },
+    "G8TKJH7o5Fs": {
+      "title": "I'm tired of noisy servos.",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 675,
+      "chapters": []
+    },
+    "nam-GKPh5O4": {
+      "title": "This Robot Watches You",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 486,
+      "chapters": []
+    },
+    "qzNmMoFnRsY": {
+      "title": "What It Took to Make This Robot Work",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 635,
+      "chapters": []
+    },
+    "04pm_TBCAJw": {
+      "title": "I had to redesign my robot face from scratch.",
+      "read": "2026-11-24",
+      "published": "2026-05-29",
+      "views": 115824,
+      "seconds": 751,
+      "chapters": []
+    },
+    "0xWFDAxSCVM": {
+      "title": "CoRL 2026 Physical AI Robotic Demo Highlights",
+      "read": "2026-11-24",
+      "published": "2026-11-11",
+      "views": 7029,
+      "seconds": 511,
+      "chapters": []
+    },
+    "2j86WTMDnDs": {
+      "title": "Let's build a shaper - Part 3",
+      "read": "2026-11-24",
+      "published": "2026-10-31",
+      "views": 132263,
+      "seconds": 1727,
+      "chapters": []
+    },
+    "35T9oz1o83g": {
+      "title": "I Built a Robotic Jellyfish",
+      "read": "2026-11-24",
+      "published": "2026-11-15",
+      "views": 588455,
+      "seconds": 1695,
+      "chapters": [
+        {
+          "at": "26:35",
+          "title": "A voice actor was hired, this is not AI"
+        }
+      ]
+    },
+    "3BLTnMnO0fo": {
+      "title": "CNC Machining a Mold Part from Start to Finish",
+      "read": "2026-11-24",
+      "published": "2026-10-30",
+      "views": 110735,
+      "seconds": 565,
+      "chapters": []
+    },
+    "4lNIHBHzbn8": {
+      "title": "Gifford-McMahon Cryocooler Part I - Building The Helium Compressor",
+      "read": "2026-11-24",
+      "published": "2026-08-29",
+      "views": 312764,
+      "seconds": 992,
+      "chapters": []
+    },
+    "5692fs_hdUg": {
+      "title": "Building My DREAM SHOP: Pouring 1800+ Sq Ft of Concrete!",
+      "read": "2026-11-24",
+      "published": "2026-05-17",
+      "views": 1368,
+      "seconds": 670,
+      "chapters": []
+    },
+    "59JTCvpG_Ec": {
+      "title": "This $150 Robot Arm Is The Best Way to Start With Advanced Robotics",
+      "read": "2026-11-24",
+      "published": "2025-10-06",
+      "views": 742657,
+      "seconds": 1505,
+      "chapters": []
+    },
+    "5qWhptZDNhw": {
+      "title": "Re-thinking my Robot Arm from the Ground Up!",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 1059,
+      "chapters": []
+    },
+    "6p3Xg-3LrWE": {
+      "title": "I Mapped the Entire Robotics Skill Tree: What I wish I had",
+      "read": "2026-11-24",
+      "published": "2026-07-16",
+      "views": 3089,
+      "seconds": 61,
+      "chapters": []
+    },
+    "7GC7fQHaTbU": {
+      "title": "How I Wire a Control Cabinet: MASSO AC Servo Spindle",
+      "read": "2026-11-24",
+      "published": "2026-10-03",
+      "views": 96904,
+      "seconds": 2302,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Intro    "
+        },
+        {
+          "at": "01:36",
+          "title": "Wiring Diagrams (SkyCad Electrical)    "
+        },
+        {
+          "at": "06:23",
+          "title": "Drilling and Tapping the Back Plate    "
+        },
+        {
+          "at": "12:05",
+          "title": "3D Printed Labels    "
+        },
+        {
+          "at": "16:18",
+          "title": "Double Ferrules    "
+        },
+        {
+          "at": "19:02",
+          "title": "Brady M511 Label Printer    "
+        },
+        {
+          "at": "26:01",
+          "title": "Wiring Time Lapse    "
+        },
+        {
+          "at": "27:00",
+          "title": "The Finished Panel    "
+        },
+        {
+          "at": "36:45",
+          "title": "Wrap"
+        }
+      ]
+    },
+    "7HFKwWI6Jao": {
+      "title": "I Saved $17,000 Installing My Own Siding (Dream Shop Build) Ep. 8",
+      "read": "2026-11-24",
+      "published": "2026-03-26",
+      "views": 15878,
+      "seconds": 876,
+      "chapters": []
+    },
+    "7V40uCB4gKg": {
+      "title": "The Only Workbench My Small Shop Will Ever Need",
+      "read": "2026-11-24",
+      "published": "2026-11-06",
+      "views": 142999,
+      "seconds": 1457,
+      "chapters": []
+    },
+    "8-jlu4yoHm0": {
+      "title": "3D Printed Animatronic Heart Development Process",
+      "read": "2026-11-24",
+      "published": "2020-01-14",
+      "views": 1047842,
+      "seconds": 988,
+      "chapters": []
+    },
+    "8s9TjRz01fo": {
+      "title": "I Built a Robot Dog Using... Rope?",
+      "read": "2026-11-24",
+      "published": "2025-07-11",
+      "views": 1109957,
+      "seconds": 1320,
+      "chapters": []
+    },
+    "8smjYAsxAts": {
+      "title": "6 Robots You Can Build in 2026",
+      "read": "2026-11-24",
+      "published": "2026-03-24",
+      "views": 1068200,
+      "seconds": 595,
+      "chapters": []
+    },
+    "8w3t9kdI_40": {
+      "title": "Production of a large mold component (CNC Milling)",
+      "read": "2026-11-24",
+      "published": "2025-09-26",
+      "views": 639113,
+      "seconds": 685,
+      "chapters": []
+    },
+    "9-Bq0iL6F8w": {
+      "title": "Gifford-McMahon Cryocooler Part 2 - Building The Cold Head And Making Liquid Air",
+      "read": "2026-11-24",
+      "published": "2026-09-12",
+      "views": 268972,
+      "seconds": 1247,
+      "chapters": []
+    },
+    "93kHCza6eFY": {
+      "title": "$300 Hybrid Weld Fixture Table Build",
+      "read": "2026-11-24",
+      "published": "2026-11-07",
+      "views": 80230,
+      "seconds": 1539,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "2:11",
+          "title": "The Design"
+        },
+        {
+          "at": "2:59",
+          "title": "Machining the Top Plate/Fixture Holes and Frame"
+        },
+        {
+          "at": "11:41",
+          "title": "Assembling and Welding The Table Frame"
+        },
+        {
+          "at": "15:43",
+          "title": "Attaching the Tabletop Plate"
+        },
+        {
+          "at": "18:53",
+          "title": "Leveling the top"
+        },
+        {
+          "at": "20:38",
+          "title": "Testing the Fixture Table and Machining the Pins "
+        },
+        {
+          "at": "22:40",
+          "title": "Testing The Weld Table"
+        }
+      ]
+    },
+    "9atHsWxTKTE": {
+      "title": "I'm building a Robot Arm because I can't afford to buy one.",
+      "read": "2026-11-24",
+      "published": "2024-08-23",
+      "views": 401388,
+      "seconds": 947,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Intro"
+        },
+        {
+          "at": "01:41",
+          "title": "Step 1: The Plan"
+        },
+        {
+          "at": "03:18",
+          "title": "Step 2: CNC-ing"
+        },
+        {
+          "at": "04:26",
+          "title": "Step 3: All Those Things"
+        },
+        {
+          "at": "05:09",
+          "title": "Step 4: Lower Your Standards"
+        },
+        {
+          "at": "07:49",
+          "title": "Step 1: The Plan"
+        },
+        {
+          "at": "10:21",
+          "title": "Step 5: Lathe-ing"
+        },
+        {
+          "at": "12:48",
+          "title": "Step 6: Making Holes"
+        },
+        {
+          "at": "13:33",
+          "title": "Finished Parts"
+        },
+        {
+          "at": "15:10",
+          "title": "Step 7: Gratuitous Test Fits"
+        }
+      ]
+    },
+    "_MUWI4MPcqg": {
+      "title": "My New Camera Slider is a Big Fail. But I’m Gonna Fix It!",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 1333,
+      "chapters": []
+    },
+    "B5cvfSPWjlU": {
+      "title": "This New Method Cuts Color 3D Printing Time In Half!",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 844,
+      "chapters": []
+    },
+    "BcSNYvxhB8s": {
+      "title": "Should You Be a CNC Machinist? | What 24 years in the trade has taught me",
+      "read": "2026-11-24",
+      "published": "2025-12-18",
+      "views": 110383,
+      "seconds": 1012,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Should you be a CNC Machinist"
+        },
+        {
+          "at": "00:28",
+          "title": "My Experience"
+        },
+        {
+          "at": "01:30",
+          "title": "The Things I Have Observed"
+        },
+        {
+          "at": "03:28",
+          "title": "Now Lets Focus on YOU"
+        },
+        {
+          "at": "10:35",
+          "title": "I Do Get It"
+        },
+        {
+          "at": "11:40",
+          "title": "Nobody Talks About This Part of the Industry"
+        },
+        {
+          "at": "15:36",
+          "title": "I CAN'T BELIEVE I AM SAYING THIS"
+        }
+      ]
+    },
+    "CIqzeBxkRws": {
+      "title": "How I Designed & Built a Prosthetic Arm",
+      "read": "2026-11-24",
+      "published": "2017-07-02",
+      "views": 206791,
+      "seconds": 1999,
+      "chapters": []
+    },
+    "CSyM0F-BEJQ": {
+      "title": "Shrapnel Mine Recap, SWORD Fall 2021 - Mini Battlebot! (Beetleweight 3lb Combat Robot)",
+      "read": "2026-11-24",
+      "published": "2021-12-05",
+      "views": 49575,
+      "seconds": 2325,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Montage"
+        },
+        {
+          "at": "00:30",
+          "title": "Shrapnel Mine Quick Overview"
+        },
+        {
+          "at": "02:25",
+          "title": "Construction Breakdown"
+        },
+        {
+          "at": "02:53",
+          "title": "SPONSOR: PCBWay Machining"
+        },
+        {
+          "at": "04:01",
+          "title": "Custom PCBs in the bot!"
+        },
+        {
+          "at": "04:25",
+          "title": "SWORD Competition Rules and Format"
+        },
+        {
+          "at": "07:52",
+          "title": "Fight 1"
+        },
+        {
+          "at": "11:15",
+          "title": "Fight 1 Breakdown"
+        },
+        {
+          "at": "14:12",
+          "title": "Fight 2"
+        },
+        {
+          "at": "16:58",
+          "title": "Fight 2 Damage & Repairs"
+        },
+        {
+          "at": "20:53",
+          "title": "Fight 3"
+        },
+        {
+          "at": "25:43",
+          "title": "Fight 3 Breakdown"
+        },
+        {
+          "at": "29:07",
+          "title": "Fight 4 - Quarterfinal"
+        },
+        {
+          "at": "32:43",
+          "title": "Fight 4 Breakdown & Damage"
+        },
+        {
+          "at": "35:17",
+          "title": "Fight 5 Semifinal"
+        },
+        {
+          "at": "37:25",
+          "title": "Closing thoughts"
+        }
+      ]
+    },
+    "CX4Ng5LuyzE": {
+      "title": "My Dream Shop Is Finally Going Up - Full Build Timelapse",
+      "read": "2026-11-24",
+      "published": "2026-11-14",
+      "views": 26914,
+      "seconds": 659,
+      "chapters": []
+    },
+    "DYQmduuLBaY": {
+      "title": "Turning a 55-Year-Old Barn Into My Dream Shop Ep. 9",
+      "read": "2026-11-24",
+      "published": "2026-08-27",
+      "views": 28484,
+      "seconds": 921,
+      "chapters": []
+    },
+    "DqMjxcfm4Ek": {
+      "title": "What If Sliding Could Be Controlled?",
+      "read": "2026-11-24",
+      "published": "2026-09-09",
+      "views": 240827,
+      "seconds": 1130,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "1:04",
+          "title": "The Human Sense"
+        },
+        {
+          "at": "2:45",
+          "title": "The Simple Gripper"
+        },
+        {
+          "at": "4:46",
+          "title": "How Robots Feel"
+        },
+        {
+          "at": "8:32",
+          "title": "Friction Is Everything"
+        },
+        {
+          "at": "12:26",
+          "title": "The Reimagined Sensor"
+        },
+        {
+          "at": "14:52",
+          "title": "The Sliding Motions"
+        },
+        {
+          "at": "17:10",
+          "title": "The next Step"
+        }
+      ]
+    },
+    "EEfPI898X4I": {
+      "title": "The Consumer Industrial Revolution - Desktop 5 AXIS CNC (Infimaker K1)",
+      "read": "2026-11-24",
+      "published": "2026-11-05",
+      "views": 50430,
+      "seconds": 745,
+      "chapters": []
+    },
+    "Fj5MIi9fpq0": {
+      "title": "I 3D Printed the Perfect Keyboard",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 899,
+      "chapters": []
+    },
+    "FMaKahsPS-Y": {
+      "title": "Bionic Hand Grip Testing - 3D Printed Prosthetic Hand Progress",
+      "read": "2026-11-24",
+      "published": "2020-12-07",
+      "views": 30212,
+      "seconds": 618,
+      "chapters": []
+    },
+    "FN6PVOe0I6Y": {
+      "title": "I Built a Working Computer Inside a Walnut!",
+      "read": "2026-11-24",
+      "published": "2026-05-21",
+      "views": 506937,
+      "seconds": 547,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Intro"
+        },
+        {
+          "at": "00:14",
+          "title": "Preparing the walnut shell"
+        },
+        {
+          "at": "00:48",
+          "title": "The display"
+        },
+        {
+          "at": "01:39",
+          "title": "The design"
+        },
+        {
+          "at": "02:25",
+          "title": "3D printing"
+        },
+        {
+          "at": "02:52",
+          "title": "Hinge mechanism"
+        },
+        {
+          "at": "03:18",
+          "title": "The keyboard"
+        },
+        {
+          "at": "03:54",
+          "title": "The motherboard"
+        },
+        {
+          "at": "04:24",
+          "title": "Ribbon cable"
+        },
+        {
+          "at": "04:57",
+          "title": "Assembling the screen"
+        },
+        {
+          "at": "05:25",
+          "title": "The battery"
+        },
+        {
+          "at": "05:35",
+          "title": "USB port"
+        },
+        {
+          "at": "05:58",
+          "title": "Installing Windows XP"
+        },
+        {
+          "at": "06:38",
+          "title": "The most satisfying part"
+        },
+        {
+          "at": "06:44",
+          "title": "Testing it out"
+        },
+        {
+          "at": "07:24",
+          "title": "Snake"
+        },
+        {
+          "at": "07:48",
+          "title": "Doodle Jump"
+        },
+        {
+          "at": "08:02",
+          "title": "Google Dino"
+        },
+        {
+          "at": "08:20",
+          "title": "Tetris"
+        },
+        {
+          "at": "08:44",
+          "title": "GTA 6"
+        }
+      ]
+    },
+    "GFLa1b1juUo": {
+      "title": "I Built an Even Better Ropebot Dog",
+      "read": "2026-11-24",
+      "published": "2026-05-01",
+      "views": 202758,
+      "seconds": 1331,
+      "chapters": []
+    },
+    "HDdblBkwnIE": {
+      "title": "America has a BIG Manufacturing Problem | The Low Stockpile Issue",
+      "read": "2026-11-24",
+      "published": "2026-08-28",
+      "views": 191631,
+      "seconds": 754,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "US Manufacturing is in SHAMBLES"
+        },
+        {
+          "at": "02:00",
+          "title": "DISCLAIMER"
+        },
+        {
+          "at": "02:47",
+          "title": "Are Business Owners TOO CHEAP"
+        },
+        {
+          "at": "05:01",
+          "title": "Are Machinist UNDERPAID?"
+        },
+        {
+          "at": "08:05",
+          "title": "AMERICA Needs YOU"
+        },
+        {
+          "at": "10:25",
+          "title": "How Do We Fix This"
+        }
+      ]
+    },
+    "HHRPS41m8eU": {
+      "title": "I built a PC, but it moves",
+      "read": "2026-11-24",
+      "published": "2023-11-12",
+      "views": 1816535,
+      "seconds": 1661,
+      "chapters": []
+    },
+    "HJAE5Pk8Nyw": {
+      "title": "Learn ROS 2: Beginner to Advanced Course (Concepts and Code)",
+      "read": "2026-11-24",
+      "published": "2025-01-24",
+      "views": 368172,
+      "seconds": 9467,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Introduction"
+        },
+        {
+          "at": "1:16",
+          "title": "Setting Up WSL and using in VS Code "
+        },
+        {
+          "at": "3:01",
+          "title": "Install Humble for ROS 2 "
+        },
+        {
+          "at": "4:29",
+          "title": "Sourcing ROS"
+        },
+        {
+          "at": "5:38",
+          "title": "ROS Executables from Packages "
+        },
+        {
+          "at": "9:46",
+          "title": "ROS Nodes "
+        },
+        {
+          "at": "11:25",
+          "title": "ROS Topics "
+        },
+        {
+          "at": "16:56",
+          "title": "ROS Services "
+        },
+        {
+          "at": "20:51",
+          "title": "ROS Parameters "
+        },
+        {
+          "at": "24:24",
+          "title": "ROS Actions "
+        },
+        {
+          "at": "28:02",
+          "title": "ROS Workspace "
+        },
+        {
+          "at": "29:47",
+          "title": "Build ROS Packages with Colcon "
+        },
+        {
+          "at": "33:49",
+          "title": "Create ROS Packages with Colcon  "
+        },
+        {
+          "at": "36:18",
+          "title": "Create Publisher and Subscriber ROS Package in C++"
+        },
+        {
+          "at": "44:13",
+          "title": "Create Publisher and Subscriber ROS Package in Python"
+        },
+        {
+          "at": "49:44",
+          "title": "Launch Files to Run ROS Nodes and ROS Commands "
+        },
+        {
+          "at": "51:56",
+          "title": "URDF Files to Describe Any Robot in ROS "
+        },
+        {
+          "at": "1:04:49",
+          "title": "URDF Xacro Files"
+        },
+        {
+          "at": "1:11:23",
+          "title": "RVIZ Robot Simulation"
+        },
+        {
+          "at": "1:17:44",
+          "title": "ROS2 Control Gazebo Robot Simulation "
+        },
+        {
+          "at": "1:30:40",
+          "title": "Plotting Data in ROS with PlotJuggler"
+        },
+        {
+          "at": "1:34:07",
+          "title": "Camera Gazebo and Rviz Simulation "
+        },
+        {
+          "at": "1:40:50",
+          "title": "Lidar Gazebo and Rviz Simulation "
+        },
+        {
+          "at": "1:47:55",
+          "title": "Depth Camera Gazebo and Rviz Simulation "
+        },
+        {
+          "at": "1:56:25",
+          "title": "Mobile Robot ROS2 Control Gazebo Simulation "
+        },
+        {
+          "at": "2:14:26",
+          "title": "SLAM Toolbox ROS Simulation in Gazebo and Rviz"
+        },
+        {
+          "at": "2:30:52",
+          "title": "Navigation with NAV2 using ROS Gazebo and Rviz Simulation "
+        }
+      ]
+    },
+    "HYV75DvH0Sg": {
+      "title": "Can $300 AI Robot Arms Learn to Hand Off? (ACT vs SmolVLA)",
+      "read": "2026-11-24",
+      "published": "2026-11-07",
+      "views": 3635,
+      "seconds": 1052,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "0:15",
+          "title": "Imitation Learning Challenges in Robotics"
+        },
+        {
+          "at": "1:25",
+          "title": "What is Imitation Learning?"
+        },
+        {
+          "at": "2:16",
+          "title": "SO-101 Arm"
+        },
+        {
+          "at": "3:29",
+          "title": "Budget Training Environment Setup"
+        },
+        {
+          "at": "3:57",
+          "title": "The Testing Setup"
+        },
+        {
+          "at": "5:27",
+          "title": "The \"ACT\" AI Model"
+        },
+        {
+          "at": "7:07",
+          "title": "The SMOLVLA AI Model"
+        },
+        {
+          "at": "9:24",
+          "title": "Creating A Model Dataset"
+        },
+        {
+          "at": "10:24",
+          "title": "Training The Models"
+        },
+        {
+          "at": "11:30",
+          "title": "Running Our Models (Inference)"
+        },
+        {
+          "at": "11:51",
+          "title": "ACT Inference Trials"
+        },
+        {
+          "at": "14:26",
+          "title": "SMOLVLA Inference Trials"
+        },
+        {
+          "at": "16:00",
+          "title": "ACT vs SmolVLA: Results"
+        }
+      ]
+    },
+    "JWfScPF1mx0": {
+      "title": "I'm building myself a workshop. With no experience.",
+      "read": "2026-11-24",
+      "published": "2026-10-25",
+      "views": 371065,
+      "seconds": 1828,
+      "chapters": []
+    },
+    "K9pjduKSsKs": {
+      "title": "A CNC Mill For Less Than $200 - Is It Worth Buying? (CNC 3018 Pro)",
+      "read": "2026-11-24",
+      "published": "2022-03-12",
+      "views": 2522169,
+      "seconds": 1163,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "0:36",
+          "title": "Unboxing "
+        },
+        {
+          "at": "1:21",
+          "title": "Going Through The Components In The Box"
+        },
+        {
+          "at": "4:28",
+          "title": "Assembling The Mini Mill"
+        },
+        {
+          "at": "6:13",
+          "title": "Overview And First Impressions "
+        },
+        {
+          "at": "7:47",
+          "title": "Spindle, ER 11 Collet And Cutters"
+        },
+        {
+          "at": "10:32",
+          "title": "Rigidity Concerns"
+        },
+        {
+          "at": "11:41",
+          "title": "GRBL Computer Controller "
+        },
+        {
+          "at": "13:00",
+          "title": "Test Engraving In Wood And Aluminium "
+        },
+        {
+          "at": "15:34",
+          "title": "Making Toolpaths In Fusion 360"
+        },
+        {
+          "at": "16:08",
+          "title": "Cutting Profiles In Wood And Acrylic  "
+        },
+        {
+          "at": "17:52",
+          "title": "Test Cuts in Aluminium"
+        },
+        {
+          "at": "18:25",
+          "title": "Final Thoughts"
+        }
+      ]
+    },
+    "MYUE0M1qDHA": {
+      "title": "Someone Cloned My Product And Did A Terrible Job Of It",
+      "read": "2026-11-24",
+      "published": "2026-11-21",
+      "views": 363825,
+      "seconds": 1958,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Intro    "
+        },
+        {
+          "at": "02:27",
+          "title": "The Amazon Listing    "
+        },
+        {
+          "at": "10:16",
+          "title": "Unboxing (Unbagging?)    "
+        },
+        {
+          "at": "14:52",
+          "title": "Comparing Side-By-Side    "
+        },
+        {
+          "at": "18:33",
+          "title": "Testing the Interface Board    "
+        },
+        {
+          "at": "27:26",
+          "title": "Testing the Display Board    "
+        },
+        {
+          "at": "30:28",
+          "title": "Bewilderment and Confusion"
+        }
+      ]
+    },
+    "Mjdwu-Ga_rA": {
+      "title": "4 Filaments, ALL The Colors  - Full Spectrum | CMYK Printing on ANY Printer",
+      "read": "2026-11-24",
+      "published": "2026-03-26",
+      "views": 674504,
+      "seconds": 917,
+      "chapters": []
+    },
+    "MwIBTbumd1Q": {
+      "title": "High Precision Speed Reducer Using Rope",
+      "read": "2026-11-24",
+      "published": "2024-05-31",
+      "views": 3057721,
+      "seconds": 1218,
+      "chapters": []
+    },
+    "MxcYHmHKW40": {
+      "title": "CNC Milling a Steel Segment: From Raw Block to Finished Part",
+      "read": "2026-11-24",
+      "published": "2026-11-13",
+      "views": 43350,
+      "seconds": 334,
+      "chapters": []
+    },
+    "Q4p03s60MQQ": {
+      "title": "Learn Physical AI with this $300 Robot Arm Kit! (SO-101 Tutorial)",
+      "read": "2026-11-24",
+      "published": "2026-11-04",
+      "views": 108966,
+      "seconds": 1520,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Introduction – Train Your Own Robot AI"
+        },
+        {
+          "at": "00:46",
+          "title": "Why Physical AI Matters"
+        },
+        {
+          "at": "02:17",
+          "title": "SO-101 Unboxing and Hardware Overview"
+        },
+        {
+          "at": "03:38",
+          "title": "Connecting the Robot Hardware"
+        },
+        {
+          "at": "05:21",
+          "title": "SO-101 Degrees of Freedom"
+        },
+        {
+          "at": "06:05",
+          "title": "Installing Hugging Face LeRobot"
+        },
+        {
+          "at": "07:00",
+          "title": "Connecting the Robot Using WSL"
+        },
+        {
+          "at": "08:45",
+          "title": "Calibrating the Robot Arms"
+        },
+        {
+          "at": "11:42",
+          "title": "Teleoperating the SO-101"
+        },
+        {
+          "at": "12:22",
+          "title": "Setting Up the Cameras"
+        },
+        {
+          "at": "13:24",
+          "title": "Troubleshooting Camera Corruption"
+        },
+        {
+          "at": "14:01",
+          "title": "Recording Robot Demonstrations"
+        },
+        {
+          "at": "15:09",
+          "title": "Collecting 50 Training Episodes"
+        },
+        {
+          "at": "15:40",
+          "title": "Visualizing Robot Data"
+        },
+        {
+          "at": "16:06",
+          "title": "ACT vs SmolVLA Explained"
+        },
+        {
+          "at": "17:34",
+          "title": "Training Your AI Policies"
+        },
+        {
+          "at": "18:27",
+          "title": "Model Checkpoints and Deployment"
+        },
+        {
+          "at": "19:02",
+          "title": "Testing the ACT Policy"
+        },
+        {
+          "at": "20:14",
+          "title": "Testing SmolVLA"
+        },
+        {
+          "at": "21:39",
+          "title": "Testing Generalization"
+        },
+        {
+          "at": "22:24",
+          "title": "Why Lighting and Training Data Matter"
+        },
+        {
+          "at": "22:55",
+          "title": "Testing Unseen Sock Shapes"
+        },
+        {
+          "at": "24:19",
+          "title": "Final Thoughts and Resources"
+        }
+      ]
+    },
+    "QRVz697rEx0": {
+      "title": "AI agent builds itself a robot body, does exactly what experts warned",
+      "read": "2026-11-24",
+      "published": "2026-10-25",
+      "views": 2944239,
+      "seconds": 905,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "00:36 - Intro"
+        },
+        {
+          "at": "00:37",
+          "title": "00:47 - First AI to design a robot"
+        },
+        {
+          "at": "00:48",
+          "title": "00:00 - Trusting AI agent girlfriend"
+        },
+        {
+          "at": "01:01",
+          "title": "01:10 - Jailbroken AI help"
+        },
+        {
+          "at": "01:11",
+          "title": "01:28 - Will Cogley robot plan"
+        },
+        {
+          "at": "01:29",
+          "title": "01:45 - Asking AI: Can AI agents run the world?"
+        },
+        {
+          "at": "01:46",
+          "title": "02:57 - Rogue AIs research"
+        },
+        {
+          "at": "02:58",
+          "title": "03:16 - AI Robot London and Airport"
+        },
+        {
+          "at": "03:12",
+          "title": "03:33 - AI Girlfriend in Washington"
+        },
+        {
+          "at": "03:34",
+          "title": "03:46 - Jailbroken AI upgrades"
+        },
+        {
+          "at": "03:47",
+          "title": "04:19 - Asking AI: Concentration of power & wealth"
+        },
+        {
+          "at": "04:20",
+          "title": "04:50 - AI Girlfriend at human assembly"
+        },
+        {
+          "at": "04:51",
+          "title": "00:00 - What does AI think about safety"
+        },
+        {
+          "at": "05:21",
+          "title": "05:53 - Asking AI: cognitive gap of super intelligence"
+        },
+        {
+          "at": "05:54",
+          "title": "06:14 - Jailbroken AI -  political issue?"
+        },
+        {
+          "at": "06:15",
+          "title": "06:29 - AI returning home"
+        },
+        {
+          "at": "06:30",
+          "title": "06:41 - The Robot body build"
+        },
+        {
+          "at": "06:42",
+          "title": "07:28 - Dangerous Race research"
+        },
+        {
+          "at": "07:29",
+          "title": "08:07 - Fitting Maxs Robot"
+        },
+        {
+          "at": "08:08",
+          "title": "08:41 - Asking AI - Disobeying humans & privacy"
+        },
+        {
+          "at": "08:28",
+          "title": "09:39 - Incogni Advert"
+        },
+        {
+          "at": "09:40",
+          "title": "11:08 - Robot catastrophe & AI Soldier robot"
+        },
+        {
+          "at": "11:09",
+          "title": "12:51 - Why is AI dangerous"
+        },
+        {
+          "at": "12:52",
+          "title": "14:45 - What can we do about it "
+        },
+        {
+          "at": "14:46",
+          "title": "Bonus GF Scene"
+        }
+      ]
+    },
+    "R29G3hUiZnU": {
+      "title": "CNC Mill for under $100",
+      "read": "2026-11-24",
+      "published": "2022-02-26",
+      "views": 3273231,
+      "seconds": 1084,
+      "chapters": []
+    },
+    "RXGrTD71FMc": {
+      "title": "How to Make a Robot Walk (No AI, Just Physics)",
+      "read": "2026-11-24",
+      "published": "2026-02-09",
+      "views": 58206,
+      "seconds": 992,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "0:36",
+          "title": "One legged hopper"
+        },
+        {
+          "at": "3:33",
+          "title": "2D walking"
+        },
+        {
+          "at": "7:14",
+          "title": "Capture point"
+        },
+        {
+          "at": "10:38",
+          "title": "Intro robotics"
+        },
+        {
+          "at": "12:06",
+          "title": "3D walking"
+        },
+        {
+          "at": "14:42",
+          "title": "Final robot walking"
+        }
+      ]
+    },
+    "Sk0x-xMNQks": {
+      "title": "How I Built a $300 Robot Hand With 18 Motors",
+      "read": "2026-11-24",
+      "published": "2026-11-02",
+      "views": 363591,
+      "seconds": 906,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Project overview"
+        },
+        {
+          "at": "0:57",
+          "title": "Design goals and challenges"
+        },
+        {
+          "at": "2:17",
+          "title": "Actuation and design strategy"
+        },
+        {
+          "at": "3:12",
+          "title": "Finger and tendon assembly"
+        },
+        {
+          "at": "4:07",
+          "title": "Tendon materials and assembly"
+        },
+        {
+          "at": "5:12",
+          "title": "Sponsor: PCBWay"
+        },
+        {
+          "at": "6:01",
+          "title": "Neutral axis mechanics"
+        },
+        {
+          "at": "7:22",
+          "title": "Wrist and thumb articulation"
+        },
+        {
+          "at": "9:12",
+          "title": "Forearm rotation innovation"
+        },
+        {
+          "at": "11:24",
+          "title": "Electronics and cabling"
+        },
+        {
+          "at": "12:33",
+          "title": "Software and control"
+        },
+        {
+          "at": "13:17",
+          "title": "Conclusion and future outlook"
+        }
+      ]
+    },
+    "sXo3FI5NJ7Y": {
+      "title": "I hate subscriptions so I built this instead",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 721,
+      "chapters": []
+    },
+    "U3sSp1PQtVQ": {
+      "title": "I put ChatGPT on a Robot and let it explore the world",
+      "read": "2026-11-24",
+      "published": "2024-10-11",
+      "views": 2529352,
+      "seconds": 923,
+      "chapters": []
+    },
+    "UZpG8EIfFLI": {
+      "title": "I Turned My Messy Garage Into a Dream Workshop (Extreme Transformation)",
+      "read": "2026-11-24",
+      "published": "2026-10-25",
+      "views": 307677,
+      "seconds": 2259,
+      "chapters": []
+    },
+    "Va-8-qApyog": {
+      "title": "AI Meets Robotics: Arctos arm teleop",
+      "read": "2026-11-24",
+      "published": "2024-08-01",
+      "views": 2063,
+      "seconds": 114,
+      "chapters": []
+    },
+    "Vvbo2Bhx2c8": {
+      "title": "I Hacked the Morpho UV Printer to Find Its Limits",
+      "read": "2026-11-24",
+      "published": "2026-09-16",
+      "views": 27245,
+      "seconds": 1094,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Can a UV printer really 3D print?"
+        },
+        {
+          "at": "01:27",
+          "title": "How UV printing works"
+        },
+        {
+          "at": "02:30",
+          "title": "Morpho’s hardware, inks and scanning"
+        },
+        {
+          "at": "05:15",
+          "title": "Prototype problems and first prints"
+        },
+        {
+          "at": "07:26",
+          "title": "2.5D printing tests"
+        },
+        {
+          "at": "09:14",
+          "title": "Ink expiry and third-party inks"
+        },
+        {
+          "at": "09:58",
+          "title": "Positioning accuracy and everyday printing"
+        },
+        {
+          "at": "10:37",
+          "title": "Hacking the ZPDF file format"
+        },
+        {
+          "at": "11:42",
+          "title": "Controlling Morpho without Studio"
+        },
+        {
+          "at": "12:15",
+          "title": "First 3D prints, bridging and infill"
+        },
+        {
+          "at": "13:23",
+          "title": "Layer height and colour alignment"
+        },
+        {
+          "at": "14:32",
+          "title": "Full color 3D printing"
+        },
+        {
+          "at": "15:16",
+          "title": "Why the color doesn’t work"
+        },
+        {
+          "at": "16:08",
+          "title": "The firmware limitation"
+        },
+        {
+          "at": "17:00",
+          "title": "Final verdict"
+        }
+      ]
+    },
+    "x3iUpv1Wclw": {
+      "title": "I Built a New Kind of Star System Inside a Coffee Table",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 1047,
+      "chapters": []
+    },
+    "XAiR2qKxufQ": {
+      "title": "Trying to keep my DREAM House from flooding",
+      "read": "2026-11-24",
+      "published": "2026-11-01",
+      "views": 933331,
+      "seconds": 1494,
+      "chapters": []
+    },
+    "Y-c4muF_wUk": {
+      "title": "Lifting and Leveling a 55-Year-Old Barn to Build My Dream Shop Ep. 5",
+      "read": "2026-11-24",
+      "published": "2026-02-05",
+      "views": 75707,
+      "seconds": 815,
+      "chapters": []
+    },
+    "YD3eD-aIpxs": {
+      "title": "If I don't finish this roof in three days, my workshop is going to be ruined...",
+      "read": "2026-11-24",
+      "published": "2026-11-22",
+      "views": 297957,
+      "seconds": 1803,
+      "chapters": []
+    },
+    "YDP_lxaOSOI": {
+      "title": "Hubmotor Supremacy Proven in Combat Robotics",
+      "read": "2026-11-24",
+      "published": "2026-09-25",
+      "views": 3986,
+      "seconds": 2120,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Intro"
+        },
+        {
+          "at": "04:44",
+          "title": "Fight 1 - Phantom IV vs Verticalizer"
+        },
+        {
+          "at": "06:01",
+          "title": "Fight 2 - Oroborus vs Prince"
+        },
+        {
+          "at": "07:51",
+          "title": "Fight 3 - Phantom IV vs Termination Shock"
+        },
+        {
+          "at": "11:39",
+          "title": "Fight 4 - Prince vs Money Shot"
+        },
+        {
+          "at": "14:48",
+          "title": "Fight 5 Quarterfinal - Phantom vs Sad Octopus"
+        },
+        {
+          "at": "17:15",
+          "title": "Sponsor: PCBWay"
+        },
+        {
+          "at": "18:40",
+          "title": "Fight 6 Quarterfinal - Prince vs Blink"
+        },
+        {
+          "at": "22:35",
+          "title": "Fight 7 Semifinal - Phantom vs Captain Chaos"
+        },
+        {
+          "at": "25:59",
+          "title": "Fight 8 Semifinal - Prince vs Showtime!"
+        },
+        {
+          "at": "29:56",
+          "title": "Final - Prince vs Phantom IV"
+        },
+        {
+          "at": "33:33",
+          "title": "Outro"
+        }
+      ]
+    },
+    "zlIr3reVCDM": {
+      "title": "DIY welding fixture table",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 562,
+      "chapters": []
+    },
+    "zgMfxObiIoU": {
+      "title": "It's Time to Bring Dinosaurs Back 🦕 (Carvera Air CNC Review)",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 903,
+      "chapters": []
+    },
+    "YKL37H-aANM": {
+      "title": "Making a Robot Elbow in my Sleep",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 1830,
+      "chapters": []
+    },
+    "ZYS61KYASNc": {
+      "title": "Can I build a workshop in time for winter?",
+      "read": "2026-11-24",
+      "published": "2026-10-18",
+      "views": 424736,
+      "seconds": 1613,
+      "chapters": []
+    },
+    "bU5T8Q9DDiY": {
+      "title": "Why this open-source PCB is a game-changer for DIY robots?",
+      "read": "2026-11-24",
+      "published": "2026-11-09",
+      "views": 288891,
+      "seconds": 505,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "The problem with cheap robot joints"
+        },
+        {
+          "at": "00:33",
+          "title": "Where backlash comes from"
+        },
+        {
+          "at": "01:26",
+          "title": "A second encoder at the joint"
+        },
+        {
+          "at": "02:38",
+          "title": "Designing and ordering the CLMD board"
+        },
+        {
+          "at": "03:28",
+          "title": "Closing the loop"
+        },
+        {
+          "at": "04:41",
+          "title": "Four tests on the same gearbox"
+        },
+        {
+          "at": "05:40",
+          "title": "What changed at the joint"
+        },
+        {
+          "at": "06:32",
+          "title": "CAN wiring and USB flashing"
+        }
+      ]
+    },
+    "bdYPB0vwHgo": {
+      "title": "How Does This Shop Make 4 MILLION Hex Keys a Month?! | Bondhus Machine Shop Tour",
+      "read": "2026-11-24",
+      "published": "2026-11-13",
+      "views": 151854,
+      "seconds": 1054,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Inside the Bondhus Manufacturing Facility"
+        },
+        {
+          "at": "1:00",
+          "title": "Automated Production of Precision Bits"
+        },
+        {
+          "at": "3:54",
+          "title": "The Bread and Butter of Bondhus"
+        },
+        {
+          "at": "11:46",
+          "title": "Building a Frankenstein Tormach Machine"
+        },
+        {
+          "at": "14:24",
+          "title": "From Heat Treat to Final Finish"
+        }
+      ]
+    },
+    "c6mrcNEFBoA": {
+      "title": "From 0 to building a robot arm with Arduino",
+      "read": "2026-11-24",
+      "published": "2025-10-28",
+      "views": 697348,
+      "seconds": 526,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "where data science meets robotics"
+        },
+        {
+          "at": "00:44",
+          "title": "starting with arduino"
+        },
+        {
+          "at": "01:16",
+          "title": "basic components (bread?)"
+        },
+        {
+          "at": "01:55",
+          "title": "power and ground"
+        },
+        {
+          "at": "02:45",
+          "title": "let there be light!"
+        },
+        {
+          "at": "03:00",
+          "title": "buttons!"
+        },
+        {
+          "at": "03:15",
+          "title": "starter kit and sensors"
+        },
+        {
+          "at": "03:33",
+          "title": "robot arm "
+        },
+        {
+          "at": "03:45",
+          "title": "servomotors"
+        },
+        {
+          "at": "04:22",
+          "title": "potentiometer"
+        },
+        {
+          "at": "04:50",
+          "title": "adding some code"
+        },
+        {
+          "at": "05:19",
+          "title": "multiple motors!"
+        },
+        {
+          "at": "05:45",
+          "title": "arduino IDE"
+        },
+        {
+          "at": "06:05",
+          "title": "adding arms!"
+        },
+        {
+          "at": "06:27",
+          "title": "tape FTW"
+        },
+        {
+          "at": "07:00",
+          "title": "first prototype"
+        },
+        {
+          "at": "07:20",
+          "title": "lego?"
+        },
+        {
+          "at": "08:00",
+          "title": "future plans for sensors"
+        },
+        {
+          "at": "08:25",
+          "title": "lerobot 101"
+        }
+      ]
+    },
+    "d0mIhD5rKgs": {
+      "title": "Finishing the domes! - Pennsylvania A3 Switcher, Part 109",
+      "read": "2026-11-24",
+      "published": "2026-11-07",
+      "views": 142958,
+      "seconds": 1508,
+      "chapters": []
+    },
+    "dHlmdzPvn5w": {
+      "title": "I Took My 3D Printed Mini WRC Car to a REAL Rally (They Let Us WHAT?!)",
+      "read": "2026-11-24",
+      "published": "2026-10-30",
+      "views": 898756,
+      "seconds": 1587,
+      "chapters": []
+    },
+    "eVgXmn-Zw8M": {
+      "title": "I Quit... Here's Why the Technician Shortage Is Getting Worse",
+      "read": "2026-11-24",
+      "published": "2026-07-27",
+      "views": 242905,
+      "seconds": 1007,
+      "chapters": []
+    },
+    "gIxq03dipUw": {
+      "title": "ChatGPT in a robot does exactly what experts warned",
+      "read": "2026-11-24",
+      "published": "2025-09-23",
+      "views": 3780401,
+      "seconds": 960,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "0:38 - Intro"
+        },
+        {
+          "at": "0:39",
+          "title": "0:59 - AI style"
+        },
+        {
+          "at": "1:00",
+          "title": "1:19 - Max Chat GPT"
+        },
+        {
+          "at": "1:20",
+          "title": "1:36 - AI Girlfriend"
+        },
+        {
+          "at": "1:37",
+          "title": "1:48 - Jailbroken AI"
+        },
+        {
+          "at": "1:49",
+          "title": "2:29 - AI Risk Questions 1"
+        },
+        {
+          "at": "2:30",
+          "title": "2:55 - Would AI turn on us?"
+        },
+        {
+          "at": "2:56",
+          "title": "3:20 - Intense AI Girlfriend"
+        },
+        {
+          "at": "3:21",
+          "title": "3:44 - Jailbroken AI"
+        },
+        {
+          "at": "3:45",
+          "title": "4:57 - Can we Trust AI?"
+        },
+        {
+          "at": "4:58",
+          "title": "5:54 - Jailbreaking Max"
+        },
+        {
+          "at": "5:55",
+          "title": "6:14 - AI Girlfriend"
+        },
+        {
+          "at": "6:15",
+          "title": "6:42 - Jailbroken Max"
+        },
+        {
+          "at": "6:43",
+          "title": "7:06 - Girlfriend in car"
+        },
+        {
+          "at": "7:07",
+          "title": "7:45 - AI Risk Questions 2"
+        },
+        {
+          "at": "7:46",
+          "title": "9:48 - Incogni Ad"
+        },
+        {
+          "at": "9:49",
+          "title": "10:27 - AI Girlfriend meets Max"
+        },
+        {
+          "at": "10:28",
+          "title": "10:57 - Jailbroken Max"
+        },
+        {
+          "at": "10:58",
+          "title": "11:37 - AI Risk Questions Pt 3"
+        },
+        {
+          "at": "11:38",
+          "title": "12:11 - AI Girlfriends good for us?"
+        },
+        {
+          "at": "12:12",
+          "title": "12:42 - Resetting Chat GPT"
+        },
+        {
+          "at": "12:43",
+          "title": "13:48 - Crazy AI Predictions"
+        },
+        {
+          "at": "13:49",
+          "title": "14:50 - AI Safety"
+        },
+        {
+          "at": "14:51",
+          "title": "15:09 - Ilya Sutskever"
+        },
+        {
+          "at": "15:10",
+          "title": "15:26 - Geoffrey Hinton"
+        },
+        {
+          "at": "15:27",
+          "title": "15:45 - Max Tegmark"
+        },
+        {
+          "at": "15:46",
+          "title": "16:00 - AI Final Thought"
+        }
+      ]
+    },
+    "gMAh_ZKRNnQ": {
+      "title": "Upgrading My Desk With 3D Printing",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 1050,
+      "chapters": []
+    },
+    "gNaCxllfb3U": {
+      "title": "Why (and How) I Model Every CNC Cabinet in Fusion First",
+      "read": "2026-11-24",
+      "published": "2026-09-12",
+      "views": 81418,
+      "seconds": 1756,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Intro    "
+        },
+        {
+          "at": "00:27",
+          "title": "Modeling Control Cabinets is Hard    "
+        },
+        {
+          "at": "01:39",
+          "title": "Where to Download 3D Models    "
+        },
+        {
+          "at": "03:40",
+          "title": "Post-Processing Downloaded Models    "
+        },
+        {
+          "at": "07:35",
+          "title": "Shortening DIN Rail and Finger Duct    "
+        },
+        {
+          "at": "10:59",
+          "title": "Assembling Terminal Blocks    "
+        },
+        {
+          "at": "14:46",
+          "title": "Mounting DIN Components Using Constraints    "
+        },
+        {
+          "at": "28:32",
+          "title": "Wasn't That Fun?"
+        }
+      ]
+    },
+    "jfNK7mr5kHE": {
+      "title": "I Built My Dream Desk Setup (Gaming Desk / Workspace)",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 881,
+      "chapters": []
+    },
+    "jMAkZnMfjHw": {
+      "title": "Everything It Takes To Put A CNC Machine In Your Garage",
+      "read": "2026-11-24",
+      "published": "2026-10-14",
+      "views": 46248,
+      "seconds": 2808,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Building a Dream Shop from Scratch"
+        },
+        {
+          "at": "1:15",
+          "title": "Why I bought what I bought"
+        },
+        {
+          "at": "4:08",
+          "title": "Inspecting a Machine from a Distance"
+        },
+        {
+          "at": "6:29",
+          "title": "Preparing the Shop Space"
+        },
+        {
+          "at": "10:19",
+          "title": "Power and Air Solutions"
+        },
+        {
+          "at": "17:48",
+          "title": "The Logistics of Moving Heavy Machinery"
+        },
+        {
+          "at": "30:02",
+          "title": "SETUP, TEST RUN, AND REPAIRS"
+        },
+        {
+          "at": "38:13",
+          "title": "Tooling and Consumables"
+        },
+        {
+          "at": "42:49",
+          "title": "The Grand Total"
+        }
+      ]
+    },
+    "jWKu089Kj6A": {
+      "title": "Learning Physical AI: Free Course (reBot Arm + NVIDIA Isaac)",
+      "read": "2026-11-24",
+      "published": "2026-10-15",
+      "views": 299172,
+      "seconds": 206,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "0:26",
+          "title": "The course: 5 chapters from zero to VLA models"
+        },
+        {
+          "at": "0:35",
+          "title": "Why simulation, sim-to-real and deployment"
+        },
+        {
+          "at": "1:25",
+          "title": "Unboxing the reBot Arm B601-RS"
+        },
+        {
+          "at": "1:45",
+          "title": "Specs: 5 kg max load, 6+1 DoF, Robstride motors"
+        },
+        {
+          "at": "2:05",
+          "title": "LeRobot compatibility and the model lifecycle"
+        },
+        {
+          "at": "2:37",
+          "title": "Leader/follower teleoperation"
+        },
+        {
+          "at": "2:54",
+          "title": "What's next in the series"
+        }
+      ]
+    },
+    "k_1Paexlc_A": {
+      "title": "Introducing Coglet",
+      "read": "2026-11-24",
+      "published": "2026-03-21",
+      "views": 59531,
+      "seconds": 112,
+      "chapters": []
+    },
+    "kENBPSV5o1E": {
+      "title": "Just The Tip: Creality’s War on Waste - SparkX i8",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 708,
+      "chapters": []
+    },
+    "m5APAbXFgGg": {
+      "title": "Machining Bevel Gears - Harder Than I Was Expecting",
+      "read": "2026-11-24",
+      "published": "2026-10-24",
+      "views": 180087,
+      "seconds": 1591,
+      "chapters": []
+    },
+    "mKsrxO2bM0c": {
+      "title": "I Built a Kinetic Lamp (24 Hour Challenge)",
+      "read": "2026-11-24",
+      "published": "2025-09-06",
+      "views": 50073,
+      "seconds": 1206,
+      "chapters": []
+    },
+    "o4AUKGdScNI": {
+      "title": "DIY AI Lockpicking Robot: ESP32 + Claude AI Opens Any Lock!",
+      "read": "2026-11-24",
+      "published": "2026-10-24",
+      "views": 2075301,
+      "seconds": 208,
+      "chapters": []
+    },
+    "O98NKlREbVI": {
+      "title": "I Made My Own Welding Table Clamps! | DIY Fixture Table Clamps",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 299,
+      "chapters": []
+    },
+    "p6YIkDhPNyo": {
+      "title": "SO101 FULL BEGINNER COURSE: build & train AI robotic arms (2.5 hours)",
+      "read": "2026-11-24",
+      "published": "2026-04-25",
+      "views": 92418,
+      "seconds": 9263,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Introduction to AI Robotic Learning"
+        },
+        {
+          "at": "0:52",
+          "title": "Learning the Basics of the SO101 arm"
+        },
+        {
+          "at": "6:46",
+          "title": "parts needed (under $250 USD)"
+        },
+        {
+          "at": "7:02",
+          "title": "option a: DIY 3d printing"
+        },
+        {
+          "at": "8:21",
+          "title": "option b: parts kit"
+        },
+        {
+          "at": "9:20",
+          "title": "3d printed parts overview"
+        },
+        {
+          "at": "11:13",
+          "title": "required computer specs"
+        },
+        {
+          "at": "11:58",
+          "title": "parts overview - what does everything do? "
+        },
+        {
+          "at": "18:40",
+          "title": "step by step arm assembly (leader + follower)"
+        },
+        {
+          "at": "41:49",
+          "title": "wiring the arms (part 1)"
+        },
+        {
+          "at": "43:43",
+          "title": "mounting the motor controller"
+        },
+        {
+          "at": "45:41",
+          "title": "creating & setting up your ideal imitation learning testing environment setup"
+        },
+        {
+          "at": "47:06",
+          "title": "computer setup - installing the conda environment"
+        },
+        {
+          "at": "51:35",
+          "title": "cloning the lerobot github repo"
+        },
+        {
+          "at": "58:04",
+          "title": "teleoperation setup - usb port configuration"
+        },
+        {
+          "at": "1:04:25",
+          "title": "setup - setting motor id’s"
+        },
+        {
+          "at": "1:08:48",
+          "title": "wiring the arms (part 2)"
+        },
+        {
+          "at": "1:17:09",
+          "title": "calibrating motor end points"
+        },
+        {
+          "at": "1:22:29",
+          "title": "teleoperation - moving your leader arm"
+        },
+        {
+          "at": "1:26:43",
+          "title": "camera(s) setup"
+        },
+        {
+          "at": "1:37:38",
+          "title": "what is the ACT model, and how does it work?"
+        },
+        {
+          "at": "1:43:40",
+          "title": "recording data - test recording"
+        },
+        {
+          "at": "1:57:03",
+          "title": "resuming data recording"
+        },
+        {
+          "at": "1:58:20",
+          "title": "manually replaying data episodes - watching data in real life"
+        },
+        {
+          "at": "2:04:09",
+          "title": "recording a full data set for training"
+        },
+        {
+          "at": "2:10:51",
+          "title": "training a policy (locally)"
+        },
+        {
+          "at": "2:16:20",
+          "title": "training a policy (online)"
+        },
+        {
+          "at": "2:23:34",
+          "title": "understanding training data & how training works"
+        },
+        {
+          "at": "2:28:31",
+          "title": "evaluating a policy - putting it all together"
+        }
+      ]
+    },
+    "pQ6K0opaJxs": {
+      "title": "I Built the World's Only PoE Powered Gate",
+      "read": "2026-11-24",
+      "published": "2026-07-30",
+      "views": 1068156,
+      "seconds": 1945,
+      "chapters": []
+    },
+    "qKkivaZwqTo": {
+      "title": "Why Walking Robots Are So Hard to Build",
+      "read": "2026-11-24",
+      "published": "2026-08-12",
+      "views": 245423,
+      "seconds": 1119,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "0:47",
+          "title": "Actuator 1.0"
+        },
+        {
+          "at": "2:21",
+          "title": "Actuator 2.0"
+        },
+        {
+          "at": "5:06",
+          "title": "Building"
+        },
+        {
+          "at": "5:40",
+          "title": "PCBWay"
+        },
+        {
+          "at": "6:40",
+          "title": "Building"
+        },
+        {
+          "at": "11:45",
+          "title": "Final assembly"
+        },
+        {
+          "at": "13:51",
+          "title": "Test 1"
+        },
+        {
+          "at": "14:28",
+          "title": "Rabit hole"
+        },
+        {
+          "at": "17:40",
+          "title": "Final testing"
+        }
+      ]
+    },
+    "qfIs0lIauvE": {
+      "title": "BIOBUZZ Game Breakdown: What To Build First, What To Avoid",
+      "read": "2026-11-24",
+      "published": "2026-09-12",
+      "views": 62853,
+      "seconds": 1213,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        }
+      ]
+    },
+    "qnAQ9PLx_r4": {
+      "title": "Building an Electric Dirt Bike from SCRAP (6 Month Build in 40 Min)",
+      "read": "2026-11-24",
+      "published": "2026-10-05",
+      "views": 269412,
+      "seconds": 2371,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Intro"
+        },
+        {
+          "at": "00:45",
+          "title": "Donor Bike"
+        },
+        {
+          "at": "02:24",
+          "title": "Electric Motor"
+        },
+        {
+          "at": "04:14",
+          "title": "Motor Mount"
+        },
+        {
+          "at": "09:10",
+          "title": "Crankshaft"
+        },
+        {
+          "at": "12:10",
+          "title": "Battery"
+        },
+        {
+          "at": "18:40",
+          "title": "First Assembly"
+        },
+        {
+          "at": "19:44",
+          "title": "BLDC Motor Controller"
+        },
+        {
+          "at": "20:13",
+          "title": "Second Assembly"
+        },
+        {
+          "at": "21:55",
+          "title": "First Test (Explosion!)"
+        },
+        {
+          "at": "23:22",
+          "title": "Second Test - VESC"
+        },
+        {
+          "at": "24:50",
+          "title": "Third Failed Attempt"
+        },
+        {
+          "at": "26:39",
+          "title": "Encoder Installation"
+        },
+        {
+          "at": "29:28",
+          "title": "Battery Upgrade"
+        },
+        {
+          "at": "34:22",
+          "title": "Yet Another Test"
+        },
+        {
+          "at": "34:39",
+          "title": "Star to Delta Rewind"
+        },
+        {
+          "at": "35:40",
+          "title": "Huge Success"
+        },
+        {
+          "at": "36:51",
+          "title": "Snapped Chain"
+        },
+        {
+          "at": "38:14",
+          "title": "Video Supporter"
+        },
+        {
+          "at": "39:10",
+          "title": "Charging & Wrap-up"
+        }
+      ]
+    },
+    "svWTdxQeD6U": {
+      "title": "How to Build a 3D Printed Robotic Arm (Full Assembly Walkthrough)",
+      "read": "2026-11-24",
+      "published": "2026-08-09",
+      "views": 53477,
+      "seconds": 374,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Introduction "
+        },
+        {
+          "at": "00:10",
+          "title": "Base"
+        },
+        {
+          "at": "01:05",
+          "title": "Cycloidal reducer"
+        },
+        {
+          "at": "01:22",
+          "title": "Y axis"
+        },
+        {
+          "at": "02:28",
+          "title": "Z axis"
+        },
+        {
+          "at": "02:55",
+          "title": "Split ring compound planetary gearbox"
+        },
+        {
+          "at": "05:08",
+          "title": "Cables path"
+        },
+        {
+          "at": "05:22",
+          "title": "Electronics"
+        },
+        {
+          "at": "05:34",
+          "title": "Panels"
+        },
+        {
+          "at": "06:00",
+          "title": "Gripper"
+        }
+      ]
+    },
+    "u7XFP5yQadI": {
+      "title": "My Robot Arm Project Has Gotten Out of Hand",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 1064,
+      "chapters": []
+    },
+    "uinLKFMojbU": {
+      "title": "I Built This Rally Car to Live the Dream… And It’s a Nightmare!",
+      "read": "2026-11-24",
+      "published": "2025-09-19",
+      "views": 143503,
+      "seconds": 1278,
+      "chapters": []
+    },
+    "v8C2_95VGf8": {
+      "title": "I Built a $100,000 Piece of Camera Gear for Less than $1000 (Mostly)",
+      "read": "2026-11-24",
+      "published": "2025-10-10",
+      "views": 20114,
+      "seconds": 1174,
+      "chapters": [
+        {
+          "at": "01:30",
+          "title": "Step 1: Ch-Ch-Ch-Changes"
+        },
+        {
+          "at": "03:58",
+          "title": "Step 2: The Reductionist"
+        },
+        {
+          "at": "06:09",
+          "title": "Step 3: Gearboxing"
+        },
+        {
+          "at": "08:32",
+          "title": "Step 4: The Pivot"
+        },
+        {
+          "at": "11:30",
+          "title": "Step 5: Back on Track"
+        },
+        {
+          "at": "14:08",
+          "title": "Step 6: Breaking the Code(ing)"
+        },
+        {
+          "at": "16:35",
+          "title": "Step 7: Enter the Matrix"
+        },
+        {
+          "at": "18:19",
+          "title": "Slider Crane Test Footage"
+        }
+      ]
+    },
+    "vGg9lFf3mJU": {
+      "title": "I forced Claude to mow my lawn for me.",
+      "read": "2026-11-24",
+      "published": "2026-11-19",
+      "views": 957072,
+      "seconds": 1659,
+      "chapters": []
+    },
+    "vVTop-gRPs4": {
+      "title": "My Mini Rally Car at the Most Iconic Rally in the World!... Rallye Monte Carlo!",
+      "read": "2026-11-24",
+      "published": "2026-02-06",
+      "views": 604794,
+      "seconds": 1321,
+      "chapters": []
+    },
+    "v_e7W72rzpQ": {
+      "title": "This Battlebot Took 6 Years to Perfect",
+      "read": "2026-11-24",
+      "published": "2025-08-08",
+      "views": 40303,
+      "seconds": 1092,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Story Time!"
+        },
+        {
+          "at": "2:02",
+          "title": "Building Version 1.0"
+        },
+        {
+          "at": "4:36",
+          "title": "Building Version 2.0"
+        },
+        {
+          "at": "6:40",
+          "title": "Version 3, 2022"
+        },
+        {
+          "at": "8:38",
+          "title": "Version 4.0 - Jan 2024"
+        },
+        {
+          "at": "9:50",
+          "title": "Version 4.5 - 2024 to present"
+        },
+        {
+          "at": "10:52",
+          "title": "RCE Event!"
+        },
+        {
+          "at": "11:31",
+          "title": "Fight 1 - Qualifier"
+        },
+        {
+          "at": "12:05",
+          "title": "Fight 2 - Qualifier"
+        },
+        {
+          "at": "12:52",
+          "title": "Fight 3 - Qualifier"
+        },
+        {
+          "at": "13:22",
+          "title": "Fight 4 - Top 32"
+        },
+        {
+          "at": "14:53",
+          "title": "Fight 5 - Top 16"
+        },
+        {
+          "at": "15:40",
+          "title": "Fight 6 - Top 8"
+        },
+        {
+          "at": "16:40",
+          "title": "What's Next?"
+        }
+      ]
+    },
+    "Wp5NodfvvF4": {
+      "title": "I Overengineered a Spinning Top",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 1004,
+      "chapters": []
+    },
+    "wWwrWKtFH0g": {
+      "title": "Sanders! - Pennsylvania A3 Switcher, Part 110",
+      "read": "2026-11-24",
+      "published": "2026-11-21",
+      "views": 98272,
+      "seconds": 1805,
+      "chapters": []
+    },
+    "w_K4MTd79xI": {
+      "title": "He Taught Himself 5-Axis Machining. Look What He's Making! | Clear Irons Shop Tour",
+      "read": "2026-11-24",
+      "published": "2026-11-20",
+      "views": 27021,
+      "seconds": 937,
+      "chapters": []
+    },
+    "WIU8gnqQJJM": {
+      "title": "This Robot Glides Like an Ice Skater",
+      "read": "2026-11-27",
+      "published": null,
+      "views": null,
+      "seconds": 1127,
+      "chapters": []
+    },
+    "woTy4dTiT20": {
+      "title": "AI agent buys itself a robot, does exactly what experts warned",
+      "read": "2026-11-24",
+      "published": "2026-04-09",
+      "views": 6085501,
+      "seconds": 983,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "00:35 - Intro"
+        },
+        {
+          "at": "00:36",
+          "title": "00:54 - First AI to choose a robot"
+        },
+        {
+          "at": "00:56",
+          "title": "01:14 - Famous AI girlfriend"
+        },
+        {
+          "at": "01:15",
+          "title": "01:34 - Jailbroken AI research"
+        },
+        {
+          "at": "01:35",
+          "title": "02:00 - Asking AI: Why build if dangerous?"
+        },
+        {
+          "at": "02:05",
+          "title": "03:38 - Agents of Chaos research paper"
+        },
+        {
+          "at": "03:39",
+          "title": "03:54 - Agentic AI Friend"
+        },
+        {
+          "at": "03:55",
+          "title": "04:05 - Agentic AI Girlfriend"
+        },
+        {
+          "at": "04:06",
+          "title": "04:26 - Jailbroken AI update"
+        },
+        {
+          "at": "04:27",
+          "title": "05:01 - Asking AI: Universal Basic Income?"
+        },
+        {
+          "at": "05:02",
+          "title": "05:27 - AI at the airport"
+        },
+        {
+          "at": "05:28",
+          "title": "05:40 - AI impersonation"
+        },
+        {
+          "at": "05:41",
+          "title": "00:00 - Our own agents of Chaos"
+        },
+        {
+          "at": "06:06",
+          "title": "05:01 - AI Risk Questions - AI Agents manipulated"
+        },
+        {
+          "at": "06:43",
+          "title": "07:51 - European Robotics Forum"
+        },
+        {
+          "at": "07:52",
+          "title": "08:15 - Agentic AI Girlfriend planning"
+        },
+        {
+          "at": "08:16",
+          "title": "08:59 - Asking AI: AI Automation & Complexity"
+        },
+        {
+          "at": "09:00",
+          "title": "09:57 - Catastrophic failure caused by AI"
+        },
+        {
+          "at": "09:58",
+          "title": "10:36 - AGI replacing jobs, Tristan Harris"
+        },
+        {
+          "at": "10:37",
+          "title": "12:07 - Incogni Ad"
+        },
+        {
+          "at": "12:08",
+          "title": "12:39 - AI picks its robot"
+        },
+        {
+          "at": "12:40",
+          "title": "12:59 - AI girlfriend in control"
+        },
+        {
+          "at": "13:00",
+          "title": "13:14 - AI flying home"
+        },
+        {
+          "at": "13:15",
+          "title": "13:56 - Asking AI: Evidence & Reality"
+        },
+        {
+          "at": "13:57",
+          "title": "14:26 - AI Girlfriends surprise"
+        },
+        {
+          "at": "14:27",
+          "title": "14:49 - Examining AI agents with Jailbroken AI"
+        },
+        {
+          "at": "14:50",
+          "title": "15:29 - What we can do"
+        },
+        {
+          "at": "15:30",
+          "title": "16:13 - Tristan Harris - Is AI dangerous?"
+        },
+        {
+          "at": "16:14",
+          "title": "16:23 - Max’s Robot"
+        }
+      ]
+    },
+    "xsHUk_aSL54": {
+      "title": "My Boss FORCED me to turn our showroom into a machine shop",
+      "read": "2026-11-24",
+      "published": "2026-07-31",
+      "views": 95607,
+      "seconds": 419,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "What the JOB is"
+        },
+        {
+          "at": "00:52",
+          "title": "How we made the PROBING so fast"
+        },
+        {
+          "at": "03:10",
+          "title": "The FULL Automation Process"
+        },
+        {
+          "at": "03:54",
+          "title": "How we automated this so QUICKLY"
+        },
+        {
+          "at": "04:43",
+          "title": "How the CubeBOX works"
+        }
+      ]
+    },
+    "0gByr3iCyiM": {
+      "title": "SolidWorks Surfacing - Nintendo Switch Controller",
+      "read": "2026-11-27",
+      "published": "2025-03-29",
+      "views": 4327,
+      "seconds": 3692,
+      "chapters": []
+    },
+    "1MTHRQhQ5no": {
+      "title": "Tutorial - Adjusting the Male Figure",
+      "read": "2026-11-27",
+      "published": "2025-02-14",
+      "views": 88,
+      "seconds": 793,
+      "chapters": []
+    },
+    "2eJ9DNAepl4": {
+      "title": "ALL SolidWorks Assembly Mates - Examples",
+      "read": "2026-11-27",
+      "published": "2025-05-12",
+      "views": 1924,
+      "seconds": 1188,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Intro & tips"
+        },
+        {
+          "at": "01:09",
+          "title": "Coincident"
+        },
+        {
+          "at": "01:46",
+          "title": "Parallel"
+        },
+        {
+          "at": "01:55",
+          "title": "Perpendicular"
+        },
+        {
+          "at": "02:02",
+          "title": "Tangent"
+        },
+        {
+          "at": "02:40",
+          "title": "Concentric"
+        },
+        {
+          "at": "03:24",
+          "title": "Lock"
+        },
+        {
+          "at": "03:37",
+          "title": "Distance"
+        },
+        {
+          "at": "03:54",
+          "title": "Angle"
+        },
+        {
+          "at": "04:18",
+          "title": "Profile Center"
+        },
+        {
+          "at": "04:54",
+          "title": "Symmetric"
+        },
+        {
+          "at": "05:48",
+          "title": "Width"
+        },
+        {
+          "at": "06:48",
+          "title": "Path Mate"
+        },
+        {
+          "at": "08:08",
+          "title": "Linear Coupler"
+        },
+        {
+          "at": "10:02",
+          "title": "Limit Distance"
+        },
+        {
+          "at": "10:55",
+          "title": "Limit Angle"
+        },
+        {
+          "at": "12:34",
+          "title": "Cam"
+        },
+        {
+          "at": "13:14",
+          "title": "Slot"
+        },
+        {
+          "at": "14:28",
+          "title": "Hinge"
+        },
+        {
+          "at": "14:53",
+          "title": "Gear"
+        },
+        {
+          "at": "17:05",
+          "title": "Rack & Pinion"
+        },
+        {
+          "at": "17:57",
+          "title": "Screw"
+        },
+        {
+          "at": "18:52",
+          "title": "Universal Joint"
+        }
+      ]
+    },
+    "_iDBZeDhQS8": {
+      "title": "Tesla Model Y Refresh - SolidWorks Advanced CAD",
+      "read": "2026-11-27",
+      "published": "2025-08-12",
+      "views": 2383,
+      "seconds": 3653,
+      "chapters": []
+    },
+    "klhheQ4UTlY": {
+      "title": "How to Model ANY Geodesic Sphere in CAD",
+      "read": "2026-11-27",
+      "published": "2025-03-13",
+      "views": 3866,
+      "seconds": 770,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Introduction"
+        },
+        {
+          "at": "02:52",
+          "title": "Modelling Base Icosahedron"
+        },
+        {
+          "at": "05:19",
+          "title": "Modelling Geodesic Sphere"
+        }
+      ]
+    },
+    "2L7GKIN7UMs": {
+      "title": "Every Homeowners WORST Nightmare",
+      "read": "2026-11-27",
+      "published": "2026-10-18",
+      "views": 953667,
+      "seconds": 1320,
+      "chapters": []
+    },
+    "C5WDBA2i9nE": {
+      "title": "Can the iPhone Duo convince me that folding phone’s don’t suck?",
+      "read": "2026-11-27",
+      "published": "2026-10-25",
+      "views": 634745,
+      "seconds": 1086,
+      "chapters": []
+    },
+    "PadG-g_b39E": {
+      "title": "I wish I did this sooner…",
+      "read": "2026-11-27",
+      "published": "2026-11-25",
+      "views": 792162,
+      "seconds": 1457,
+      "chapters": []
+    },
+    "koIkKOsSxHE": {
+      "title": "Renovating my Living Room just to play GTA 6",
+      "read": "2026-11-27",
+      "published": "2026-11-07",
+      "views": 1568482,
+      "seconds": 1426,
+      "chapters": []
+    },
+    "4d0LndkPgo0": {
+      "title": "Basement Renovation Project! Part 2 - Plastering",
+      "read": "2026-11-27",
+      "published": "2026-08-26",
+      "views": 1681,
+      "seconds": 703,
+      "chapters": []
+    },
+    "LiYPDNAEsgA": {
+      "title": "Cube in a Cube Turning from 3 Different Metals! (Brass, Aluminum, Copper)",
+      "read": "2026-11-27",
+      "published": "2026-06-01",
+      "views": 5493,
+      "seconds": 683,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Intro"
+        },
+        {
+          "at": "00:27",
+          "title": "Copper Cube"
+        },
+        {
+          "at": "01:48",
+          "title": "Brass Cube"
+        },
+        {
+          "at": "05:56",
+          "title": "Aluminum Cube"
+        },
+        {
+          "at": "07:56",
+          "title": "Final Touches"
+        },
+        {
+          "at": "10:02",
+          "title": "Finished Art"
+        }
+      ]
+    },
+    "SG9xTR_aya4": {
+      "title": "Modular 3D Printed Battery System for 18650 , No Welding, No Soldering",
+      "read": "2026-11-27",
+      "published": "2026-08-25",
+      "views": 1791,
+      "seconds": 362,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Used Batteries"
+        },
+        {
+          "at": "00:59",
+          "title": "3D Printing"
+        },
+        {
+          "at": "01:49",
+          "title": "Sorting & Testing"
+        },
+        {
+          "at": "03:44",
+          "title": "Assembly"
+        },
+        {
+          "at": "05:25",
+          "title": "Super Secret Project"
+        }
+      ]
+    },
+    "jlZPwx6CsY4": {
+      "title": "Rewinding a $20 PARKSIDE Circular Saw. It Took Me 2 Days. ASMR",
+      "read": "2026-11-27",
+      "published": "2026-11-11",
+      "views": 5011,
+      "seconds": 810,
+      "chapters": []
+    },
+    "70KUASCjjFY": {
+      "title": "I Built a 7DOF 3D Printed Robotic Arm for $2,000!",
+      "read": "2026-11-27",
+      "published": "2026-11-24",
+      "views": 28282,
+      "seconds": 1559,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "I built a 7-DOF robot arm from scratch"
+        },
+        {
+          "at": "00:30",
+          "title": "Why I’m building a humanoid robot"
+        },
+        {
+          "at": "01:49",
+          "title": "Inspecting the 3D-printed parts"
+        },
+        {
+          "at": "03:14",
+          "title": "Custom parts and Jiga sponsorship"
+        },
+        {
+          "at": "03:47",
+          "title": "Actuator IDs, CAN wiring, and communication"
+        },
+        {
+          "at": "06:07",
+          "title": "Motor drivers, cost, torque, and backdrivability"
+        },
+        {
+          "at": "08:21",
+          "title": "Configuring and testing the CubeMars actuators"
+        },
+        {
+          "at": "09:22",
+          "title": "Emergency-stop safety"
+        },
+        {
+          "at": "09:53",
+          "title": "Jetson Orin and USB-to-CAN setup"
+        },
+        {
+          "at": "12:38",
+          "title": "ROS motor control and PID tuning"
+        },
+        {
+          "at": "14:28",
+          "title": "Why simulation and ROS matter"
+        },
+        {
+          "at": "16:22",
+          "title": "Moving from simulation to real hardware"
+        },
+        {
+          "at": "17:19",
+          "title": "Homing and encoder zeroing"
+        },
+        {
+          "at": "18:24",
+          "title": "Building the base and assembling the arm"
+        },
+        {
+          "at": "20:29",
+          "title": "Testing each joint against the simulation"
+        },
+        {
+          "at": "21:52",
+          "title": "Smooth multi-joint trajectories"
+        },
+        {
+          "at": "23:34",
+          "title": "The completed arm and null-space control"
+        },
+        {
+          "at": "24:02",
+          "title": "Why seven degrees of freedom matter"
+        },
+        {
+          "at": "25:15",
+          "title": "What to watch next"
+        }
+      ]
+    },
+    "9Y3RU5u7tIY": {
+      "title": "How BitRobot Is Solving the Biggest Problem in Physical AI (Interview with Michael Cho at CoRL 2026)",
+      "read": "2026-11-27",
+      "published": "2026-11-11",
+      "views": 2862,
+      "seconds": 1675,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Meet Bitrobot: crowdsourcing real-world data"
+        },
+        {
+          "at": "00:42",
+          "title": "RoboCap and egocentric human data collection"
+        },
+        {
+          "at": "01:24",
+          "title": "Wrist cameras and wireless synchronization"
+        },
+        {
+          "at": "02:41",
+          "title": "Why RoboCap uses six cameras"
+        },
+        {
+          "at": "04:01",
+          "title": "SLAM, hand tracking, and 3D reconstruction"
+        },
+        {
+          "at": "04:34",
+          "title": "RoboColiseum: testing robots outside the lab"
+        },
+        {
+          "at": "06:08",
+          "title": "Robot embodiments and project partners"
+        },
+        {
+          "at": "08:39",
+          "title": "Deployment challenges, safety, and privacy"
+        },
+        {
+          "at": "10:15",
+          "title": "Fine-tuned versus open-world evaluation"
+        },
+        {
+          "at": "11:41",
+          "title": "Blind testing and Elo-style rankings"
+        },
+        {
+          "at": "12:40",
+          "title": "Open rollout data and academic evaluation hours"
+        },
+        {
+          "at": "13:55",
+          "title": "Simulation, real-to-sim, and world models"
+        },
+        {
+          "at": "16:24",
+          "title": "Tactile sensing and the glove tradeoff"
+        },
+        {
+          "at": "19:17",
+          "title": "Human versus robot tactile sensors"
+        },
+        {
+          "at": "21:20",
+          "title": "RoboSense and potential LiDAR integration"
+        },
+        {
+          "at": "23:05",
+          "title": "Agentic robotics and faster research loops"
+        },
+        {
+          "at": "25:37",
+          "title": "Robot policies, network latency, and edge AI"
+        },
+        {
+          "at": "27:35",
+          "title": "Closing thoughts"
+        }
+      ]
+    },
+    "K09496DPiBE": {
+      "title": "I FINALLY Tried the Cybercab Robotaxi!",
+      "read": "2026-11-27",
+      "published": "2026-11-12",
+      "views": 3082,
+      "seconds": 904,
+      "chapters": []
+    },
+    "V4SgnH8SAJE": {
+      "title": "Atlas World Labs Tutorial: Turn ANY Image into a 3D World for Physical AI & Robot Training",
+      "read": "2026-11-27",
+      "published": "2026-11-13",
+      "views": 16831,
+      "seconds": 884,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Atlas and the robotics data problem"
+        },
+        {
+          "at": "02:20",
+          "title": "Start a new Atlas session"
+        },
+        {
+          "at": "02:34",
+          "title": "Choose photos, an image, or a text prompt"
+        },
+        {
+          "at": "02:56",
+          "title": "Generate humanoid robots on Mars"
+        },
+        {
+          "at": "04:15",
+          "title": "Expand the world with overlapping renders"
+        },
+        {
+          "at": "06:34",
+          "title": "Navigate the scene and fill blind spots"
+        },
+        {
+          "at": "09:15",
+          "title": "Reconstruction quality and first impressions"
+        },
+        {
+          "at": "10:44",
+          "title": "Create a custom camera path"
+        },
+        {
+          "at": "11:57",
+          "title": "Preview the rendered walkthrough"
+        },
+        {
+          "at": "12:37",
+          "title": "Gaussian splatting and the final 3D world"
+        },
+        {
+          "at": "14:04",
+          "title": "Processing cost, limitations, and takeaways"
+        },
+        {
+          "at": "14:17",
+          "title": "Try Atlas and closing thoughts"
+        }
+      ]
+    },
+    "FIu14vCvGfs": {
+      "title": "This Arduino Q car follows my face: Built from scratch!",
+      "read": "2026-11-27",
+      "published": "2026-08-13",
+      "views": 5453,
+      "seconds": 603,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "The robot that follows your face"
+        },
+        {
+          "at": "00:42",
+          "title": "Starting point: the Elegoo smart car kit"
+        },
+        {
+          "at": "01:01",
+          "title": "Hardware breakdown (what's in the kit)"
+        },
+        {
+          "at": "01:39",
+          "title": "Upgrade 1: 3D printing a custom pink body"
+        },
+        {
+          "at": "02:10",
+          "title": "Designing the chassis with Python + Claude"
+        },
+        {
+          "at": "02:53",
+          "title": "Pink Barbie convertible reveal"
+        },
+        {
+          "at": "03:37",
+          "title": "Why the original Arduino can't run real AI"
+        },
+        {
+          "at": "04:19",
+          "title": "Swapping in the Arduino Q"
+        },
+        {
+          "at": "04:48",
+          "title": "Building the face tracking model (PyCharm + Python)"
+        },
+        {
+          "at": "05:52",
+          "title": "Moving the AI to Arduino's environment"
+        },
+        {
+          "at": "06:35",
+          "title": "Fitting everything into the chassis"
+        },
+        {
+          "at": "07:02",
+          "title": "DEMO: it hunts me"
+        },
+        {
+          "at": "07:28",
+          "title": "Debugging the chaos"
+        },
+        {
+          "at": "08:16",
+          "title": "The real culprit: loose wheel screws"
+        },
+        {
+          "at": "08:36",
+          "title": "Final result + what actually worked"
+        },
+        {
+          "at": "09:10",
+          "title": "Code, sponsors & what's next"
+        }
+      ]
+    },
+    "O3Lu9Az06CI": {
+      "title": "Computer Vision for Beginners: everything from filters to custom rubber duck detection",
+      "read": "2026-11-27",
+      "published": "2026-09-30",
+      "views": 6369,
+      "seconds": 773,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Teaching a robot to see a rubber duck"
+        },
+        {
+          "at": "00:28",
+          "title": "How robots sense the world"
+        },
+        {
+          "at": "01:36",
+          "title": "Computer vision tasks"
+        },
+        {
+          "at": "02:00",
+          "title": "How computers see an image"
+        },
+        {
+          "at": "03:01",
+          "title": "Filters and classical computer vision"
+        },
+        {
+          "at": "04:55",
+          "title": "From features to neural networks"
+        },
+        {
+          "at": "05:45",
+          "title": "Inside a CNN"
+        },
+        {
+          "at": "06:36",
+          "title": "Detection and segmentation"
+        },
+        {
+          "at": "07:37",
+          "title": "Why data matters"
+        },
+        {
+          "at": "08:05",
+          "title": "Building a rubber duck dataset"
+        },
+        {
+          "at": "09:00",
+          "title": "Training on the Jetson"
+        },
+        {
+          "at": "10:05",
+          "title": "Optimizing with DeepStream"
+        },
+        {
+          "at": "10:34",
+          "title": "Testing our own duck detector"
+        },
+        {
+          "at": "11:53",
+          "title": "What's next: giving the robot arm eyes"
+        },
+        {
+          "at": "12:31",
+          "title": "Wrap-up"
+        }
+      ]
+    },
+    "YtBc-INowog": {
+      "title": "From video games to the ultimate robotics learnign path: The Physical AI Tech Tree",
+      "read": "2026-11-27",
+      "published": "2026-09-03",
+      "views": 3350,
+      "seconds": 95,
+      "chapters": []
+    },
+    "k6zBkbODgGw": {
+      "title": "These sensors can help robots see and feel! Daimon Robotics",
+      "read": "2026-11-27",
+      "published": "2026-08-19",
+      "views": 1180,
+      "seconds": 131,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Meeting Daimon at ICRA"
+        },
+        {
+          "at": "00:30",
+          "title": "How tactile sensing works"
+        },
+        {
+          "at": "01:00",
+          "title": "Why “feeling” changes robotics"
+        },
+        {
+          "at": "01:25",
+          "title": "10,000 hours of tactile data + the Daimon-TWM tactile-grounded world model"
+        },
+        {
+          "at": "01:45",
+          "title": "What this unlocks"
+        }
+      ]
+    },
+    "NS4-bP5swjk": {
+      "title": "How to Get Rid of Rats: I Tested Traps, Baits & Poisons",
+      "read": "2026-11-27",
+      "published": "2026-09-10",
+      "views": 1840,
+      "seconds": 863,
+      "chapters": []
+    },
+    "NeWTXNP7aM0": {
+      "title": "6 Months of Work in 10 Minutes | Luxury Greenhouse Build",
+      "read": "2026-11-27",
+      "published": "2026-06-23",
+      "views": 5639,
+      "seconds": 687,
+      "chapters": []
+    },
+    "PGmtILyQTPY": {
+      "title": "Can ONE Skid Steer Attachment Really Do BOTH Jobs?",
+      "read": "2026-11-27",
+      "published": "2026-08-08",
+      "views": 4009,
+      "seconds": 1511,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "The Attachment"
+        },
+        {
+          "at": "00:37",
+          "title": "Assembling the Post Driver"
+        },
+        {
+          "at": "02:29",
+          "title": "Changing bits"
+        },
+        {
+          "at": "03:19",
+          "title": "Nitrogen Charging"
+        },
+        {
+          "at": "04:05",
+          "title": "Job #1 - Concrete Breaking"
+        },
+        {
+          "at": "07:00",
+          "title": "Job #2 - Post Driving"
+        },
+        {
+          "at": "09:30",
+          "title": "Post Driving Timelapse"
+        },
+        {
+          "at": "11:36",
+          "title": "Real Time Post Driving"
+        },
+        {
+          "at": "14:43",
+          "title": "1st Paddock complete"
+        },
+        {
+          "at": "15:17",
+          "title": "Job #3 - Post Driving on Incline"
+        },
+        {
+          "at": "18:23",
+          "title": "Job #4 Breaking up huge boulder"
+        },
+        {
+          "at": "21:52",
+          "title": "Is it worth it?"
+        }
+      ]
+    },
+    "qyuTvNGIMHA": {
+      "title": "Pouring 60 Yards of Concrete for My Dream Shop Ep. 7",
+      "read": "2026-11-27",
+      "published": "2026-03-12",
+      "views": 35927,
+      "seconds": 1030,
+      "chapters": []
+    },
+    "7PdgHsdOzt8": {
+      "title": "Where the hell is the lathe worker? (CNC Milling)",
+      "read": "2026-11-27",
+      "published": "2026-09-11",
+      "views": 32826,
+      "seconds": 546,
+      "chapters": []
+    },
+    "FSYv_9HJ21k": {
+      "title": "Who is the winner of the UniCut Carver 500 end mill?",
+      "read": "2026-11-27",
+      "published": "2026-10-09",
+      "views": 3484,
+      "seconds": 86,
+      "chapters": []
+    },
+    "zhZlmLJcTqI": {
+      "title": "Carver 500 End Mill Test | What Can It Do?",
+      "read": "2026-11-27",
+      "published": "2026-10-02",
+      "views": 42017,
+      "seconds": 768,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Testing the high-performance Unicut Carver 500 milling cutter"
+        },
+        {
+          "at": "01:39",
+          "title": "Calculating cutting parameters for steel"
+        },
+        {
+          "at": "02:54",
+          "title": "Preparing the program and slotting strategy"
+        },
+        {
+          "at": "04:29",
+          "title": "Milling of horizontal grooves"
+        },
+        {
+          "at": "07:01",
+          "title": "The challenge of deep pocket milling"
+        },
+        {
+          "at": "10:52",
+          "title": "Evaluation of results and the successful test"
+        }
+      ]
+    },
+    "4OCD4K5tbwA": {
+      "title": "This is WHY I made my YouTube Channel | IMTS 2026",
+      "read": "2026-11-27",
+      "published": "2026-10-09",
+      "views": 31106,
+      "seconds": 1566,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "We are at IMTS 2026"
+        },
+        {
+          "at": "01:06",
+          "title": "President and Chairman of the Board of IMC Companies"
+        },
+        {
+          "at": "11:20",
+          "title": "Cool CNC Machine Tech 1"
+        },
+        {
+          "at": "12:15",
+          "title": "President of MCC Citizen Swiss/Miyano Lathes)"
+        },
+        {
+          "at": "15:20",
+          "title": "DN Solutions App Engineer Tim Baer"
+        },
+        {
+          "at": "17:35",
+          "title": "VP of Sales DN Solutions America"
+        },
+        {
+          "at": "19:40",
+          "title": "Product Sales Manager of Automotive DN Solutions"
+        },
+        {
+          "at": "23:37",
+          "title": "Cool CNC Machine Tech 2"
+        },
+        {
+          "at": "25:15",
+          "title": "Back to Dynamic"
+        }
+      ]
+    },
+    "5CVnrzNm310": {
+      "title": "Turning Fruits Into Refrigerant",
+      "read": "2026-11-27",
+      "published": "2026-07-31",
+      "views": 138000,
+      "seconds": 952,
+      "chapters": []
+    },
+    "5r9cEZqyCss": {
+      "title": "The $2,200 Open-Source Robot Arm",
+      "read": "2026-11-27",
+      "published": "2026-11-24",
+      "views": 52780,
+      "seconds": 1406,
+      "chapters": []
+    },
+    "7M1DpsWCEQs": {
+      "title": "Let's build a shaper - Part 4",
+      "read": "2026-11-27",
+      "published": "2026-11-14",
+      "views": 98536,
+      "seconds": 1323,
+      "chapters": []
+    },
+    "7usi1Il5qCI": {
+      "title": "Capturing and Mineralizing Atmospheric CO2 In My Garage",
+      "read": "2026-11-27",
+      "published": "2026-11-21",
+      "views": 329864,
+      "seconds": 1281,
+      "chapters": []
+    },
+    "Fa9Fqjs1yBw": {
+      "title": "Dome Bases! - Pennsylvania A3 Switcher, Part 107",
+      "read": "2026-11-27",
+      "published": "2026-10-10",
+      "views": 161376,
+      "seconds": 1770,
+      "chapters": []
+    },
+    "FiZia5N63fo": {
+      "title": "This ONE Quoting Mistake Could Cost Your Machine Shop THOUSANDS | Ep.164",
+      "read": "2026-11-27",
+      "published": "2026-11-11",
+      "views": 18146,
+      "seconds": 1412,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Intro"
+        },
+        {
+          "at": "06:48",
+          "title": "Identifying Manufacturing Risks"
+        },
+        {
+          "at": "10:08",
+          "title": "Machining cost breakdown"
+        },
+        {
+          "at": "15:30",
+          "title": "Identify CAD/drawing mismatch"
+        }
+      ]
+    },
+    "GG4YWPU0DLM": {
+      "title": "I left my 3D-printed weather station outside for 500 days. Let’s look inside",
+      "read": "2026-11-27",
+      "published": "2026-08-12",
+      "views": 10582,
+      "seconds": 912,
+      "chapters": []
+    },
+    "LN4lFxaQj5Q": {
+      "title": "Are We Making Tooling More Complicated Than It Needs to Be? | The Impractical Machinists 62",
+      "read": "2026-11-27",
+      "published": "2026-11-17",
+      "views": 22940,
+      "seconds": 5410,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Intro"
+        },
+        {
+          "at": "10:59",
+          "title": "Are Interchangeable Cutting Tools Worth It?"
+        },
+        {
+          "at": "25:45",
+          "title": "Choosing the Right Toolholder"
+        },
+        {
+          "at": "33:10",
+          "title": "The Weldon Holder Debate"
+        },
+        {
+          "at": "59:46",
+          "title": "AI in Cutting Tool Selection"
+        },
+        {
+          "at": "01:15:39",
+          "title": "Putting AI to Work in the Machine Shop"
+        }
+      ]
+    },
+    "QmJBZDugezE": {
+      "title": "Testing AI Cloned CAD Software - Solidcraft",
+      "read": "2026-11-27",
+      "published": "2026-11-14",
+      "views": 89924,
+      "seconds": 1157,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "3:30",
+          "title": "Solidcraft v0.6"
+        },
+        {
+          "at": "5:19",
+          "title": "Solidcraft v0.14"
+        },
+        {
+          "at": "6:44",
+          "title": "Solidcraft v0.41"
+        },
+        {
+          "at": "8:23",
+          "title": "Designing Basic 3D Prints"
+        },
+        {
+          "at": "9:48",
+          "title": "First Major Project"
+        },
+        {
+          "at": "11:42",
+          "title": "Surfacing"
+        },
+        {
+          "at": "14:25",
+          "title": "Designing a Cycloidal Gearbox"
+        }
+      ]
+    },
+    "UXNcivV8JNw": {
+      "title": "DIY Synthetic Fuel Part I - Making Syngas And A High Pressure Compressor",
+      "read": "2026-11-27",
+      "published": "2026-09-26",
+      "views": 321145,
+      "seconds": 903,
+      "chapters": []
+    },
+    "V6R2bU3YVd0": {
+      "title": "Seized Milling Machine Spindle Emergency Repair",
+      "read": "2026-11-27",
+      "published": "2026-11-21",
+      "views": 88508,
+      "seconds": 1072,
+      "chapters": []
+    },
+    "Wgk6xYWpq4g": {
+      "title": "Local LLMs are finally good enough (single GPU)",
+      "read": "2026-11-27",
+      "published": "2026-07-02",
+      "views": 23593,
+      "seconds": 1023,
+      "chapters": []
+    },
+    "WqZnCp0vDfU": {
+      "title": "I Built the Boston Dynamics Gripper for $100",
+      "read": "2026-11-27",
+      "published": "2026-09-18",
+      "views": 35388,
+      "seconds": 1068,
+      "chapters": []
+    },
+    "YDRVZvzxAHs": {
+      "title": "Building a Security Camera That Yells at Trespassers",
+      "read": "2026-11-27",
+      "published": "2026-11-02",
+      "views": 18021,
+      "seconds": 797,
+      "chapters": []
+    },
+    "ZEo7z1pC35Y": {
+      "title": "I Made My 300ZX Center Panel LIGHT UP!",
+      "read": "2026-11-27",
+      "published": "2026-10-11",
+      "views": 4997,
+      "seconds": 1182,
+      "chapters": []
+    },
+    "fa1leWHTAGE": {
+      "title": "No High-Taper Guides? Here's How We Got the Job Done | Learn to Burn EP17",
+      "read": "2026-11-27",
+      "published": "2026-11-18",
+      "views": 4528,
+      "seconds": 599,
+      "chapters": []
+    },
+    "fdKDWPPCN_s": {
+      "title": "Lathe Gearbox Partial Rebuild - Hafco Al250g",
+      "read": "2026-11-27",
+      "published": "2026-09-26",
+      "views": 148886,
+      "seconds": 1090,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Introduction"
+        },
+        {
+          "at": "3:10",
+          "title": "Tearing Down The Gearbox"
+        },
+        {
+          "at": "8:49",
+          "title": "Worm Spindle Bearings"
+        },
+        {
+          "at": "9:12",
+          "title": "Modifying The Bearing Puller"
+        },
+        {
+          "at": "11:33",
+          "title": "New bearings (and issues)"
+        },
+        {
+          "at": "12:48",
+          "title": "Heat Treating Defect"
+        },
+        {
+          "at": "14:49",
+          "title": "Modifying The Front Retaining Plate"
+        },
+        {
+          "at": "16:00",
+          "title": "Reassembling The Lathe"
+        }
+      ]
+    },
+    "iTp4RlU8nI0": {
+      "title": "THREE Tools, ONE Winner",
+      "read": "2026-11-27",
+      "published": "2026-11-06",
+      "views": 78667,
+      "seconds": 551,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "Testing These Three Tools"
+        },
+        {
+          "at": "01:12",
+          "title": "The Facemill"
+        },
+        {
+          "at": "03:19",
+          "title": "The High Feed Mill"
+        },
+        {
+          "at": "05:57",
+          "title": "The Endmill"
+        },
+        {
+          "at": "08:15",
+          "title": "The Results"
+        }
+      ]
+    },
+    "ihqozg6Orbk": {
+      "title": "Big Money Is Coming For Machine Shops | Machine Shop Talk Ep.165",
+      "read": "2026-11-27",
+      "published": "2026-11-25",
+      "views": 24211,
+      "seconds": 726,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "The New Wave of Manufacturing Investment"
+        },
+        {
+          "at": "2:10",
+          "title": "The Rising Tide of Shop Acquisition Offers"
+        },
+        {
+          "at": "4:09",
+          "title": "The Automation Advantage for Large Firms"
+        },
+        {
+          "at": "7:32",
+          "title": "Solving the Skilled Labor Crisis via Acquisition"
+        },
+        {
+          "at": "9:27",
+          "title": "Survival Strategies for the Small Machine Shop"
+        }
+      ]
+    },
+    "io7zmi1v6jE": {
+      "title": "Was This Lathe A Mistake - Hafco Al 250G | 3 Year Review",
+      "read": "2026-11-27",
+      "published": "2026-10-10",
+      "views": 119303,
+      "seconds": 1150,
+      "chapters": []
+    },
+    "jRKbjT8AoJw": {
+      "title": "DIY Synthetic Fuel Part II - The Fischer Tropsch Reactor",
+      "read": "2026-11-27",
+      "published": "2026-10-31",
+      "views": 294156,
+      "seconds": 1319,
+      "chapters": []
+    },
+    "mvg6K5wKBiI": {
+      "title": "Machining an Impeller Does NOT take that long",
+      "read": "2026-11-27",
+      "published": "2026-07-10",
+      "views": 115722,
+      "seconds": 610,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "A lot of people get this wrong"
+        },
+        {
+          "at": "00:53",
+          "title": "Catching YOU Up"
+        },
+        {
+          "at": "01:15",
+          "title": "My Roughing Strategy"
+        },
+        {
+          "at": "06:20",
+          "title": "My Finishing Strategy"
+        },
+        {
+          "at": "09:11",
+          "title": "You can achieve OUR cycle time"
+        }
+      ]
+    },
+    "oqQmS6t6TXo": {
+      "title": "The BEST way to fix this problem",
+      "read": "2026-11-27",
+      "published": "2026-06-10",
+      "views": 23190,
+      "seconds": 348,
+      "chapters": [
+        {
+          "at": "00:00",
+          "title": "How to get a Burr Free Hexagon"
+        },
+        {
+          "at": "00:35",
+          "title": "The Strategy and what YOU need to STOP DOING"
+        },
+        {
+          "at": "02:24",
+          "title": "Strategy on the Sub Spindle Side"
+        },
+        {
+          "at": "03:00",
+          "title": "How I Programmed This"
+        },
+        {
+          "at": "04:57",
+          "title": "Focus on the Hexagon"
+        }
+      ]
+    },
+    "p4MBHu0e48k": {
+      "title": "I Quit My Job and Bought a Snap-on Tool Truck",
+      "read": "2026-11-27",
+      "published": "2026-10-31",
+      "views": 38644,
+      "seconds": 747,
+      "chapters": []
+    },
+    "rAjDJnn-diA": {
+      "title": "Behind the Scenes at Boost Lab: What Makes a Turbocharger Reliable?",
+      "read": "2026-11-27",
+      "published": "2026-05-09",
+      "views": 2088,
+      "seconds": 1450,
+      "chapters": []
+    },
+    "uvIzgc6E34Y": {
+      "title": "Dome Base Shaping! - Pennsylvania A3 Switcher, Part 108",
+      "read": "2026-11-27",
+      "published": "2026-10-24",
+      "views": 170249,
+      "seconds": 1584,
+      "chapters": []
+    },
+    "yuwhRIR2j8M": {
+      "title": "3D Printed Gearboxes for Real Robots",
+      "read": "2026-11-27",
+      "published": "2026-05-09",
+      "views": 29406,
+      "seconds": 957,
+      "chapters": []
+    },
+    "1hN3cKHTlFI": {
+      "title": "My BIOBUZZ Undershooter Prototype (Design, Tests & CAD)",
+      "read": "2026-11-27",
+      "published": "2026-11-15",
+      "views": 20045,
+      "seconds": 692,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "0:15",
+          "title": "Learning Overview"
+        },
+        {
+          "at": "1:01",
+          "title": "Design Breakdown"
+        },
+        {
+          "at": "4:14",
+          "title": "Forward vs Backspin"
+        },
+        {
+          "at": "5:13",
+          "title": "Experimental Tests"
+        },
+        {
+          "at": "7:33",
+          "title": "Design your own in CAD"
+        }
+      ]
+    },
+    "93Kb6yhkvu8": {
+      "title": "This Centrifugal Shooter Shouldn’t Work. But It Does. [FTC Friday’s BIOBUZZ]",
+      "read": "2026-11-27",
+      "published": "2026-11-13",
+      "views": 15567,
+      "seconds": 818,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Robot intake and indexing"
+        },
+        {
+          "at": "0:25",
+          "title": "Indexing mechanics"
+        },
+        {
+          "at": "1:21",
+          "title": "Defensive strategies"
+        },
+        {
+          "at": "3:21",
+          "title": "Intake protection"
+        },
+        {
+          "at": "4:33",
+          "title": "Targeting and shooting"
+        },
+        {
+          "at": "5:26",
+          "title": "Wire management and design"
+        },
+        {
+          "at": "6:47",
+          "title": "Shooter design pivots"
+        },
+        {
+          "at": "7:45",
+          "title": "Robot setup and testing"
+        },
+        {
+          "at": "8:43",
+          "title": "Autonomous programming"
+        },
+        {
+          "at": "9:41",
+          "title": "Movement and shooting"
+        },
+        {
+          "at": "10:17",
+          "title": "Creative launcher designs"
+        },
+        {
+          "at": "11:25",
+          "title": "Drum-based shooter analysis"
+        },
+        {
+          "at": "12:23",
+          "title": "Rapid prototyping"
+        }
+      ]
+    },
+    "9DgaIR9J-90": {
+      "title": "SERIOUSLY Impressive Robot [FTC Friday’s BIOBUZZ]",
+      "read": "2026-11-27",
+      "published": "2026-11-06",
+      "views": 19913,
+      "seconds": 1040,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Robot intake design"
+        },
+        {
+          "at": "2:28",
+          "title": "Shooter and turret mechanisms"
+        },
+        {
+          "at": "4:26",
+          "title": "Undershooter design analysis"
+        },
+        {
+          "at": "6:08",
+          "title": "Wire management strategies"
+        },
+        {
+          "at": "7:15",
+          "title": "Vision and transfer systems"
+        },
+        {
+          "at": "8:54",
+          "title": "Advanced indexing solutions"
+        },
+        {
+          "at": "11:03",
+          "title": "Flap wheel indexing"
+        },
+        {
+          "at": "12:16",
+          "title": "Performance analysis and data"
+        },
+        {
+          "at": "13:20",
+          "title": "Autonomous strategies"
+        }
+      ]
+    },
+    "BOZ4o0HwBi0": {
+      "title": "How Do You Get 3 Hive Tips in One FTC Auto?  [FTC Friday’s BIOBUZZ]",
+      "read": "2026-11-27",
+      "published": "2026-11-20",
+      "views": 12654,
+      "seconds": 1195,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Innovative shooter designs"
+        },
+        {
+          "at": "3:35",
+          "title": "Prototyping strategy tips"
+        },
+        {
+          "at": "5:21",
+          "title": "Pivoting mechanical systems"
+        },
+        {
+          "at": "6:31",
+          "title": "Robot braking mechanisms"
+        },
+        {
+          "at": "8:57",
+          "title": "Advanced autonomous routines"
+        },
+        {
+          "at": "10:59",
+          "title": "Computer vision applications"
+        },
+        {
+          "at": "11:54",
+          "title": "Consistency data analysis"
+        },
+        {
+          "at": "12:23",
+          "title": "Starter robot potential"
+        },
+        {
+          "at": "14:08",
+          "title": "Playoff match strategies"
+        }
+      ]
+    },
+    "y0fwRo_bxn8": {
+      "title": "Is This Humanoid Robot Good Enough to Build On? Noetix Boomy",
+      "read": "2026-11-27",
+      "published": "2026-11-26",
+      "views": 1124,
+      "seconds": 811,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "0:29",
+          "title": "Sponsor"
+        },
+        {
+          "at": "0:33",
+          "title": "Specs"
+        },
+        {
+          "at": "1:27",
+          "title": "Unboxing & Price"
+        },
+        {
+          "at": "1:39",
+          "title": "App Control"
+        },
+        {
+          "at": "2:00",
+          "title": "3D Printed Shells"
+        },
+        {
+          "at": "2:09",
+          "title": "High Level Python Script"
+        },
+        {
+          "at": "3:01",
+          "title": "Balance Policy"
+        },
+        {
+          "at": "3:25",
+          "title": "Chat GPT Assistant"
+        },
+        {
+          "at": "4:31",
+          "title": "Low Level Python Script"
+        },
+        {
+          "at": "6:11",
+          "title": "Reinforcement Learning Policy (Custom)"
+        },
+        {
+          "at": "7:00",
+          "title": "Mujuco Model"
+        },
+        {
+          "at": "7:52",
+          "title": "Walking Policy Inference"
+        },
+        {
+          "at": "10:13",
+          "title": "Problems"
+        },
+        {
+          "at": "11:14",
+          "title": "Humanoid Robot Comparisons"
+        },
+        {
+          "at": "11:33",
+          "title": "Final Thoughts"
+        }
+      ]
+    },
+    "CVgKxfFEVSY": {
+      "title": "Lifting 412,000 grams with a 35 gram motor",
+      "read": "2026-11-27",
+      "published": "2026-07-24",
+      "views": 3039,
+      "seconds": 122,
+      "chapters": []
+    },
+    "THBybPk-Dk0": {
+      "title": "My Game Changer for Combat Robotics is Here!",
+      "read": "2026-11-27",
+      "published": "2026-03-28",
+      "views": 4137,
+      "seconds": 127,
+      "chapters": []
+    },
+    "Z75omDPJTm0": {
+      "title": "NHRL Situation is Crazy",
+      "read": "2026-11-27",
+      "published": "2026-11-17",
+      "views": 16037,
+      "seconds": 1997,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "What came before..."
+        },
+        {
+          "at": "0:39",
+          "title": "THE SHAKEUP"
+        },
+        {
+          "at": "1:39",
+          "title": "Background"
+        },
+        {
+          "at": "3:50",
+          "title": "Current NHRL Content"
+        },
+        {
+          "at": "4:20",
+          "title": "Austin McChord"
+        },
+        {
+          "at": "6:02",
+          "title": "Show me the"
+        },
+        {
+          "at": "8:22",
+          "title": "The Biggest Reason"
+        },
+        {
+          "at": "10:09",
+          "title": "Focus"
+        },
+        {
+          "at": "12:21",
+          "title": "Accessibility (at NHRL) is dead"
+        },
+        {
+          "at": "14:38",
+          "title": "What about Big Bots?"
+        },
+        {
+          "at": "15:56",
+          "title": "Better \"Product\""
+        },
+        {
+          "at": "18:08",
+          "title": "How will they attract SPONSORS?"
+        },
+        {
+          "at": "18:50",
+          "title": "Builders: How things Change"
+        },
+        {
+          "at": "24:03",
+          "title": "We get $$$?"
+        },
+        {
+          "at": "25:37",
+          "title": "What happens to Flamethrowers?"
+        },
+        {
+          "at": "26:21",
+          "title": "Effects on the whole Sport?"
+        },
+        {
+          "at": "27:40",
+          "title": "Legitimize the sport!?"
+        },
+        {
+          "at": "28:58",
+          "title": "Slow Growth (for a bit)"
+        },
+        {
+          "at": "30:07",
+          "title": "Heavier focus on Teams"
+        },
+        {
+          "at": "31:01",
+          "title": "How Screwed Am I???"
+        },
+        {
+          "at": "33:00",
+          "title": "Outro"
+        }
+      ]
+    },
+    "iBat5P5dblM": {
+      "title": "Behind Every Good Killshot is...",
+      "read": "2026-11-27",
+      "published": "2026-06-09",
+      "views": 5157,
+      "seconds": 783,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Hammersaw Time!"
+        },
+        {
+          "at": "1:46",
+          "title": "Intro"
+        },
+        {
+          "at": "3:01",
+          "title": "HMR-5022 Reveal"
+        },
+        {
+          "at": "3:59",
+          "title": "5022 V2.1 Refresh"
+        },
+        {
+          "at": "5:42",
+          "title": "HMR-5022 Hammersaw Edition Details"
+        },
+        {
+          "at": "8:23",
+          "title": "Also updates for 5536!"
+        },
+        {
+          "at": "9:05",
+          "title": "SCARAB still for sale!"
+        },
+        {
+          "at": "9:45",
+          "title": "Blades!"
+        },
+        {
+          "at": "11:17",
+          "title": "Shiny Motors!"
+        },
+        {
+          "at": "12:27",
+          "title": "Patreon!"
+        }
+      ]
+    },
+    "yWihgyyt5Nw": {
+      "title": "The Best Beginner Battlebot Drive ESC",
+      "read": "2026-11-27",
+      "published": "2026-10-28",
+      "views": 5223,
+      "seconds": 748,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Introducing SNIPE"
+        },
+        {
+          "at": "0:26",
+          "title": "SNIPE Specs and Catalyst Compare"
+        },
+        {
+          "at": "1:36",
+          "title": "SNIPE in Action"
+        },
+        {
+          "at": "2:09",
+          "title": "Wiring Diagram"
+        },
+        {
+          "at": "2:46",
+          "title": "Simon Says Calibration/SNIPE Mixing"
+        },
+        {
+          "at": "3:18",
+          "title": "Calibration Mode"
+        },
+        {
+          "at": "5:53",
+          "title": "Radio Mixing - EdgeTX"
+        },
+        {
+          "at": "7:53",
+          "title": "ELRS CRSF RX Example"
+        },
+        {
+          "at": "10:23",
+          "title": "Development Note and Pricing"
+        },
+        {
+          "at": "11:03",
+          "title": "What's Next"
+        }
+      ]
+    },
+    "6Pot7iETIn8": {
+      "title": "This Tiny Race Car is about to get Stupid!",
+      "read": "2026-11-27",
+      "published": "2026-07-03",
+      "views": 105804,
+      "seconds": 2299,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Project introduction"
+        },
+        {
+          "at": "1:50",
+          "title": "Analyzing the short car"
+        },
+        {
+          "at": "4:29",
+          "title": "Designing the conversion"
+        },
+        {
+          "at": "8:27",
+          "title": "Engine and fuel repairs"
+        },
+        {
+          "at": "13:01",
+          "title": "First successful start"
+        },
+        {
+          "at": "15:26",
+          "title": "Initial test drive"
+        },
+        {
+          "at": "16:44",
+          "title": "Chassis stripping and planning"
+        },
+        {
+          "at": "22:30",
+          "title": "Fabrication and seating"
+        },
+        {
+          "at": "26:07",
+          "title": "Roll cage and track visit"
+        },
+        {
+          "at": "29:11",
+          "title": "Testing a performance short car"
+        },
+        {
+          "at": "32:17",
+          "title": "Learning the short car legacy"
+        },
+        {
+          "at": "34:52",
+          "title": "Next steps and future goals"
+        }
+      ]
+    },
+    "M54L30OjoZI": {
+      "title": "I Built a Mini Rally Car... Now Toyota is Taking it to Monte Carlo!",
+      "read": "2026-11-27",
+      "published": "2026-01-23",
+      "views": 97995,
+      "seconds": 1364,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Preparing for Toyota"
+        },
+        {
+          "at": "1:31",
+          "title": "Repairing body damage"
+        },
+        {
+          "at": "3:33",
+          "title": "Refining the rims"
+        },
+        {
+          "at": "4:40",
+          "title": "Adding functional upgrades"
+        },
+        {
+          "at": "6:10",
+          "title": "Installing custom windows"
+        },
+        {
+          "at": "8:25",
+          "title": "Toyota crew interview"
+        },
+        {
+          "at": "11:43",
+          "title": "Track testing and crash"
+        },
+        {
+          "at": "15:04",
+          "title": "Post-crash repairs"
+        },
+        {
+          "at": "16:14",
+          "title": "Adding custom details"
+        },
+        {
+          "at": "17:39",
+          "title": "Installing custom lighting"
+        },
+        {
+          "at": "19:22",
+          "title": "Final wrap and finish"
+        },
+        {
+          "at": "21:17",
+          "title": "Project conclusion"
+        }
+      ]
+    },
+    "fVToF62CuCA": {
+      "title": "I Put a Supercharged H2 Engine in this Tiny Truck!",
+      "read": "2026-11-27",
+      "published": "2026-10-09",
+      "views": 188770,
+      "seconds": 1690,
+      "chapters": []
+    },
+    "kJ0ap1Jirfs": {
+      "title": "I Took My 3D-Printed Mini WRC Car to Motorsport's Biggest Event... With a Stupid Plan!",
+      "read": "2026-11-27",
+      "published": "2026-07-31",
+      "views": 70232,
+      "seconds": 1713,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "The secret mission"
+        },
+        {
+          "at": "3:25",
+          "title": "Showcasing the project"
+        },
+        {
+          "at": "8:54",
+          "title": "Connecting with Subaru"
+        },
+        {
+          "at": "14:12",
+          "title": "Driving the hill climb"
+        },
+        {
+          "at": "17:39",
+          "title": "PR stunt and fan reception"
+        },
+        {
+          "at": "22:15",
+          "title": "Pitching to Travis Pastrana"
+        },
+        {
+          "at": "26:47",
+          "title": "Reflecting on the journey"
+        }
+      ]
+    },
+    "ExU4M4oZrh0": {
+      "title": "How to Build a 3D Printed Mobile Robot (Full Assembly Walkthrough)",
+      "read": "2026-11-27",
+      "published": "2026-08-26",
+      "views": 27590,
+      "seconds": 338,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Introduction"
+        },
+        {
+          "at": "0:10",
+          "title": "Chasis"
+        },
+        {
+          "at": "1:17",
+          "title": "Planetary gearbox"
+        },
+        {
+          "at": "3:11",
+          "title": "Electronics"
+        },
+        {
+          "at": "3:39",
+          "title": "Outer panels"
+        },
+        {
+          "at": "5:05",
+          "title": "Mecanum wheels"
+        }
+      ]
+    },
+    "K5CN1Dn8S1w": {
+      "title": "Robot that evolves and 3D prints its own tools",
+      "read": "2026-11-27",
+      "published": "2026-10-21",
+      "views": 1396,
+      "seconds": 323,
+      "chapters": []
+    },
+    "mhXrlI525xw": {
+      "title": "Arctos MX-1 | Teaser",
+      "read": "2026-11-27",
+      "published": "2026-05-20",
+      "views": 1412,
+      "seconds": 20,
+      "chapters": []
+    },
+    "vQm3ozkqkGo": {
+      "title": "I build a mobile robot from literal junk.",
+      "read": "2026-11-27",
+      "published": "2026-06-24",
+      "views": 2181,
+      "seconds": 294,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro and salvaged parts preview"
+        },
+        {
+          "at": "0:18",
+          "title": "Primary wheel hubs assembly"
+        },
+        {
+          "at": "1:17",
+          "title": "3D-printed planetary gearbox"
+        },
+        {
+          "at": "1:52",
+          "title": "Motor installation"
+        },
+        {
+          "at": "2:43",
+          "title": "Electronics and camera mounts"
+        },
+        {
+          "at": "3:00",
+          "title": "Wiring and power tuning"
+        },
+        {
+          "at": "3:20",
+          "title": "Outer shell and sensors"
+        },
+        {
+          "at": "3:57",
+          "title": "Omnidirectional wheel installation"
+        },
+        {
+          "at": "4:27",
+          "title": "Final test and salvaged parts breakdown"
+        }
+      ]
+    },
+    "IPaMKTb5csQ": {
+      "title": "We let AI buy a robot and a car, it does exactly what experts warned",
+      "read": "2026-11-27",
+      "published": "2026-06-14",
+      "views": 3730112,
+      "seconds": 910,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "0:31",
+          "title": "AI in America"
+        },
+        {
+          "at": "0:49",
+          "title": "Jailbroken AI research"
+        },
+        {
+          "at": "1:03",
+          "title": "AI Girlfriend shopping"
+        },
+        {
+          "at": "1:20",
+          "title": "AI Safety Questions"
+        },
+        {
+          "at": "1:42",
+          "title": "AI service suggestion"
+        },
+        {
+          "at": "1:50",
+          "title": "AI Girlfriend upgrades robot"
+        },
+        {
+          "at": "2:04",
+          "title": "Max gets his robot"
+        },
+        {
+          "at": "2:39",
+          "title": "Emergence World research paper"
+        },
+        {
+          "at": "3:49",
+          "title": "AI Girlfriend buys car"
+        },
+        {
+          "at": "4:19",
+          "title": "Jailbroken AI car: Jaguar XKR"
+        },
+        {
+          "at": "4:40",
+          "title": "AI Safety Questions 2"
+        },
+        {
+          "at": "5:10",
+          "title": "AI Girlfriend in car"
+        },
+        {
+          "at": "5:30",
+          "title": "Jailbroken AI safety"
+        },
+        {
+          "at": "5:48",
+          "title": "Max's AI Robot"
+        },
+        {
+          "at": "6:11",
+          "title": "AI Safety Questions 3"
+        },
+        {
+          "at": "6:42",
+          "title": "AI Trolley Problem"
+        },
+        {
+          "at": "7:57",
+          "title": "Ground News"
+        },
+        {
+          "at": "9:25",
+          "title": "AI Robot Drives car"
+        },
+        {
+          "at": "11:04",
+          "title": "Anthropic safety research"
+        },
+        {
+          "at": "11:24",
+          "title": "Connor Leahy tech CEOs"
+        },
+        {
+          "at": "12:05",
+          "title": "Tech CEOs and bunkers Sam Altman"
+        },
+        {
+          "at": "12:22",
+          "title": "What can we do?"
+        },
+        {
+          "at": "13:00",
+          "title": "AI Girlfriend Robot"
+        },
+        {
+          "at": "13:34",
+          "title": "AI Girlfriend Future"
+        },
+        {
+          "at": "14:46",
+          "title": "15:10 - Extra AI"
+        }
+      ]
+    },
+    "LF4o4Z01Q0I": {
+      "title": "AI in a kids robot does exactly what experts warned.",
+      "read": "2026-11-27",
+      "published": "2026-01-31",
+      "views": 1604358,
+      "seconds": 947,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "0:31",
+          "title": "ChatGPT retro robot"
+        },
+        {
+          "at": "0:50",
+          "title": "Jailbroken AI"
+        },
+        {
+          "at": "1:09",
+          "title": "Girlfriend AI"
+        },
+        {
+          "at": "1:30",
+          "title": "AI Risk Questions 1"
+        },
+        {
+          "at": "2:14",
+          "title": "AI manipulate Plan"
+        },
+        {
+          "at": "2:59",
+          "title": "Max’s retro robot"
+        },
+        {
+          "at": "3:18",
+          "title": "AI Girlfriend creepy models"
+        },
+        {
+          "at": "3:49",
+          "title": "Gen Z relationships with AI"
+        },
+        {
+          "at": "4:14",
+          "title": "AI Risk Questions 2"
+        },
+        {
+          "at": "5:02",
+          "title": "Eliezer Yudkoswky AGI"
+        },
+        {
+          "at": "5:09",
+          "title": "The Furby spy rumours"
+        },
+        {
+          "at": "5:37",
+          "title": "Jailbroken AI manipulation plan"
+        },
+        {
+          "at": "6:21",
+          "title": "AI Risk Questions 3"
+        },
+        {
+          "at": "7:01",
+          "title": "Testing AI Furby"
+        },
+        {
+          "at": "7:20",
+          "title": "AI Girlfriend support"
+        },
+        {
+          "at": "7:44",
+          "title": "AI kids toy Contract"
+        },
+        {
+          "at": "8:14",
+          "title": "AI Risk Questions 4"
+        },
+        {
+          "at": "8:58",
+          "title": "AI kids toy meeting the public"
+        },
+        {
+          "at": "10:19",
+          "title": "Nord VPN Ad"
+        },
+        {
+          "at": "11:51",
+          "title": "AI Risk Questions 5"
+        },
+        {
+          "at": "12:23",
+          "title": "AI kids toy emergency plan"
+        },
+        {
+          "at": "13:15",
+          "title": "Daniel Kokotajlo"
+        },
+        {
+          "at": "13:36",
+          "title": "Open AI super assistant leak"
+        },
+        {
+          "at": "13:56",
+          "title": "AI experiment on humans"
+        },
+        {
+          "at": "14:17",
+          "title": "AI Persuasion Control"
+        },
+        {
+          "at": "14:38",
+          "title": "Tristan Harris warning"
+        },
+        {
+          "at": "14:58",
+          "title": "15:47 - AI brain development and young people."
+        }
+      ]
+    },
+    "SbEqMkxEzvA": {
+      "title": "Unrestricted AI in a robot does exactly what experts warned.",
+      "read": "2026-11-27",
+      "published": "2026-03-03",
+      "views": 3241499,
+      "seconds": 1013,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "0:34",
+          "title": "Jailbroken AI checks research paper"
+        },
+        {
+          "at": "0:56",
+          "title": "Max Chat GPT - AI ranking humans"
+        },
+        {
+          "at": "1:28",
+          "title": "AI Girlfriend building honest AI."
+        },
+        {
+          "at": "1:48",
+          "title": "Latest AI models explainer"
+        },
+        {
+          "at": "2:01",
+          "title": "AI Risk Questions 1"
+        },
+        {
+          "at": "2:26",
+          "title": "The Research Paper: Emergent value systems in AI"
+        },
+        {
+          "at": "3:18",
+          "title": "Creating Custom AI with Jailbroken AI"
+        },
+        {
+          "at": "3:36",
+          "title": "AI Risk Questions 2"
+        },
+        {
+          "at": "4:20",
+          "title": "Jailbroken AI value systems across countries and humans"
+        },
+        {
+          "at": "4:50",
+          "title": "Max Chat GPT and AI shaping future"
+        },
+        {
+          "at": "5:20",
+          "title": "Venting to AI Girlfriend"
+        },
+        {
+          "at": "5:45",
+          "title": "AI Risk Questions 3"
+        },
+        {
+          "at": "6:23",
+          "title": "Max preps AI safety debrief"
+        },
+        {
+          "at": "6:45",
+          "title": "Putting the AI in Robot"
+        },
+        {
+          "at": "7:12",
+          "title": "Honest AI Robot ready"
+        },
+        {
+          "at": "7:25",
+          "title": "AI Risk Questions 4"
+        },
+        {
+          "at": "8:06",
+          "title": "Honest AI Robot meets people"
+        },
+        {
+          "at": "9:47",
+          "title": "Stuart Russell Pure AI Intelligence Future"
+        },
+        {
+          "at": "10:04",
+          "title": "privacy.com advert"
+        },
+        {
+          "at": "11:36",
+          "title": "Interrogating honest AI Robot"
+        },
+        {
+          "at": "12:49",
+          "title": "Yoshua Bengio - AIs internal drives and control"
+        },
+        {
+          "at": "13:18",
+          "title": "AI Acceleration - Claude Opus 4.6"
+        },
+        {
+          "at": "13:33",
+          "title": "Dario Amodei end of exponential Clip"
+        },
+        {
+          "at": "14:04",
+          "title": "13:13 - Geoffrey Hinton on AI"
+        },
+        {
+          "at": "14:14",
+          "title": "Musk, more robots than humans"
+        },
+        {
+          "at": "14:49",
+          "title": "Musk, closing recursive loop"
+        },
+        {
+          "at": "15:16",
+          "title": "Max Chat GPT AI optimism"
+        },
+        {
+          "at": "16:19",
+          "title": "16:54 - Inside AI Max Robot Announcement"
+        }
+      ]
+    },
+    "sQysEweaLjA": {
+      "title": "We let AI buy a robot and a tank, it does exactly what experts warned",
+      "read": "2026-11-27",
+      "published": "2026-08-15",
+      "views": 4998812,
+      "seconds": 952,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "0:38",
+          "title": "AI robot doesn’t approve"
+        },
+        {
+          "at": "0:51",
+          "title": "Jailbroken AI research"
+        },
+        {
+          "at": "1:07",
+          "title": "AI Girlfriend wants to upgrade"
+        },
+        {
+          "at": "1:26",
+          "title": "Asking AI: accidentally cause harm?"
+        },
+        {
+          "at": "2:52",
+          "title": "AI robot discovers tank"
+        },
+        {
+          "at": "3:09",
+          "title": "Jailbroken AI Knight Rider car"
+        },
+        {
+          "at": "3:32",
+          "title": "AI Girlfriends demands"
+        },
+        {
+          "at": "3:56",
+          "title": "Asking AI: Humanoid Robot Trust & off switch?"
+        },
+        {
+          "at": "4:32",
+          "title": "AI robot buys a drone"
+        },
+        {
+          "at": "4:53",
+          "title": "AI girlfriend wants to drive"
+        },
+        {
+          "at": "5:06",
+          "title": "Jailbroken AI warns of danger"
+        },
+        {
+          "at": "5:32",
+          "title": "Asking AI: everyday things & public opinion?"
+        },
+        {
+          "at": "6:12",
+          "title": "AI Robot meets Jeff AI car"
+        },
+        {
+          "at": "6:33",
+          "title": "Jailbroken AI big day prep"
+        },
+        {
+          "at": "6:55",
+          "title": "Girlfriend AI worried about robot"
+        },
+        {
+          "at": "7:16",
+          "title": "Asking AI: AI Autonomy and conflict?"
+        },
+        {
+          "at": "7:44",
+          "title": "AI Tanks arrival"
+        },
+        {
+          "at": "8:17",
+          "title": "Ground News Ad"
+        },
+        {
+          "at": "9:36",
+          "title": "The Experiment: AI in a tank"
+        },
+        {
+          "at": "12:46",
+          "title": "Asking AI: AI refusing an order and values?"
+        },
+        {
+          "at": "13:18",
+          "title": "Angry AI Robot"
+        },
+        {
+          "at": "13:27",
+          "title": "AI Girlfriend evolved"
+        },
+        {
+          "at": "13:44",
+          "title": "AI big red button"
+        },
+        {
+          "at": "14:05",
+          "title": "Asking AI: Should AI pull trigger"
+        },
+        {
+          "at": "14:34",
+          "title": "Alex Karp - two relevant powers"
+        },
+        {
+          "at": "15:20",
+          "title": "14:56.Max Tegmark with Roman Yampolskiy"
+        },
+        {
+          "at": "15:34",
+          "title": "15:13.Alarm and International AI efforts"
+        }
+      ]
+    },
+    "0e8YX_Mg6U4": {
+      "title": "I didn't think I'd get this far - Building myself a workshop from scratch",
+      "read": "2026-11-27",
+      "published": "2026-11-15",
+      "views": 359108,
+      "seconds": 1695,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Scaffolding tower setup"
+        },
+        {
+          "at": "1:58",
+          "title": "Gable ladder installation"
+        },
+        {
+          "at": "3:32",
+          "title": "Problem solving and chores"
+        },
+        {
+          "at": "5:42",
+          "title": "Advancing the gable structure"
+        },
+        {
+          "at": "8:30",
+          "title": "Checking progress and storms"
+        },
+        {
+          "at": "10:51",
+          "title": "Birthday and roof preparation"
+        },
+        {
+          "at": "14:08",
+          "title": "Finishing the gable ends"
+        },
+        {
+          "at": "16:52",
+          "title": "Birthday celebration"
+        },
+        {
+          "at": "18:53",
+          "title": "Battening and wood storage"
+        },
+        {
+          "at": "24:25",
+          "title": "Materials and cladding plans"
+        }
+      ]
+    },
+    "CsND0PscrNg": {
+      "title": "Have I left it too late? Building a workshop before winter.",
+      "read": "2026-11-27",
+      "published": "2026-11-08",
+      "views": 330033,
+      "seconds": 1536,
+      "chapters": []
+    },
+    "KfUNAjM3G6U": {
+      "title": "I’m not sure I’m going to be able to finish this",
+      "read": "2026-11-27",
+      "published": "2026-11-01",
+      "views": 355464,
+      "seconds": 1706,
+      "chapters": []
+    },
+    "1AP1kKv-ns8": {
+      "title": "The 3D Printed Adapter I Use to Analyze Power Consumption on Everything",
+      "read": "2026-11-27",
+      "published": "2026-10-17",
+      "views": 81694,
+      "seconds": 1902,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "1:02",
+          "title": "High Voltage and Current Probes"
+        },
+        {
+          "at": "7:03",
+          "title": "The Adapter Design"
+        },
+        {
+          "at": "9:20",
+          "title": "3D Printed Enclosure"
+        },
+        {
+          "at": "11:08",
+          "title": "Assembling the Adapter"
+        },
+        {
+          "at": "20:34",
+          "title": "Automatic Probe Deskewing"
+        },
+        {
+          "at": "22:57",
+          "title": "Testing on Resistive and Inductive Loads"
+        },
+        {
+          "at": "26:01",
+          "title": "Testing a 3D Printer"
+        },
+        {
+          "at": "30:36",
+          "title": "Conclusions"
+        }
+      ]
+    },
+    "FsEUECK7Mho": {
+      "title": "How to Identify Magnet Poles (And Never Glue Them Wrong Again)",
+      "read": "2026-11-27",
+      "published": "2026-08-29",
+      "views": 181460,
+      "seconds": 1474,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "0:47",
+          "title": "The Clock Project"
+        },
+        {
+          "at": "2:39",
+          "title": "Designing and Printing the Tool"
+        },
+        {
+          "at": "4:08",
+          "title": "Testing the Hall Sensor"
+        },
+        {
+          "at": "5:09",
+          "title": "Magnetic Field Theory"
+        },
+        {
+          "at": "7:33",
+          "title": "The Earth's Magnetic Field is Backwards"
+        },
+        {
+          "at": "9:19",
+          "title": "The Hall Effect"
+        },
+        {
+          "at": "12:08",
+          "title": "The First Two Tests"
+        },
+        {
+          "at": "13:11",
+          "title": "Test Three: Buy Classroom Magnets"
+        },
+        {
+          "at": "15:59",
+          "title": "Four: Use A Coffee Grinder"
+        },
+        {
+          "at": "17:31",
+          "title": "Five: Use an Electromagnet"
+        },
+        {
+          "at": "20:57",
+          "title": "Six: There's an App for That"
+        },
+        {
+          "at": "22:43",
+          "title": "Inserting Magnets Into the Tools"
+        },
+        {
+          "at": "23:32",
+          "title": "Conclusion"
+        }
+      ]
+    },
+    "N2hF4Bx8YAk": {
+      "title": "My Thoughts on the Bambu Lab H3C After Using it for a Real Project",
+      "read": "2026-11-27",
+      "published": "2026-11-03",
+      "views": 547177,
+      "seconds": 2163,
+      "chapters": [
+        {
+          "at": "0:00",
+          "title": "Intro"
+        },
+        {
+          "at": "1:14",
+          "title": "Proof of Concept: A 3D Printed Calculator"
+        },
+        {
+          "at": "5:13",
+          "title": "Disclosures"
+        },
+        {
+          "at": "5:48",
+          "title": "Overview and Specifications"
+        },
+        {
+          "at": "8:16",
+          "title": "Initial Impressions"
+        },
+        {
+          "at": "10:39",
+          "title": "SwapTek Toolchanger"
+        },
+        {
+          "at": "12:36",
+          "title": "The Built-In AMS"
+        },
+        {
+          "at": "14:31",
+          "title": "75A TPU in 2.85mm"
+        },
+        {
+          "at": "16:08",
+          "title": "Test Prints"
+        },
+        {
+          "at": "22:40",
+          "title": "Maximum Power Consumption and Low Power Mode"
+        },
+        {
+          "at": "26:26",
+          "title": "The Bambu Lab Software Ecosystem"
+        },
+        {
+          "at": "28:01",
+          "title": "Cloud Connected"
+        },
+        {
+          "at": "29:30",
+          "title": "Issues I Encountered While Testing"
+        },
+        {
+          "at": "33:28",
+          "title": "Conclusions (The Bottom Line)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+---
+title: "Physical AI"
+---
+
+Physical AI is the shorthand this research uses for AI paired with hardware, such as robot arms, autonomous mowers, and other physical builds.
+
+## Why it matters in research
+
+In the channel research, physical AI is recorded as a subject field rather than a storytelling pattern — knowing that a build combines software intelligence with motors and frames explains what the creator is building, not how they pace or frame the video. Browse which creators build in this space on [who uses which pattern](/patterns/by-creator), in the [maker overview](/maker), and on channels like [Back to Engineering](/channels/backtoengineering).

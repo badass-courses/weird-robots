@@ -1,0 +1,23 @@
+---
+title: "Blending print colors with four filaments: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/ygk3d/breakdown) · [Watch the video](https://www.youtube.com/watch?v=Mjdwu-Ga_rA)
+
+YGK3D tests slicer-generated color blends on a filament printer without adding a mixing nozzle.
+
+## Build and payoff
+
+- [00:00](https://www.youtube.com/watch?v=Mjdwu-Ga_rA&t=0s) The opening puts a many-colored print beside the limit of four available filaments.
+- [03:08](https://www.youtube.com/watch?v=Mjdwu-Ga_rA&t=188s) The maker explains how the slicer makes neighboring colors blend visually on purpose.
+- [05:35](https://www.youtube.com/watch?v=Mjdwu-Ga_rA&t=335s) The comparison shows better blending with more translucent filaments.
+- [07:40](https://www.youtube.com/watch?v=Mjdwu-Ga_rA&t=460s) The maker shows why top and bottom surfaces are a weak point of the method.
+
+## Patterns
+
+[Concrete promise](/patterns/concrete-promise): [00:00](https://www.youtube.com/watch?v=Mjdwu-Ga_rA&t=0s) The opening makes the title's promise concrete by contrasting the sample's colors with the number of filaments the printer supports.
+
+## What to borrow
+
+Show the best sample first, but include a close view and a sample orientation where the effect breaks down.

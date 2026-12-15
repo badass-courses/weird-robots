@@ -1,0 +1,24 @@
+---
+title: "A walking controller built from a pendulum model: video breakdown"
+found: "Nov 26, 2026"
+---
+
+[Channel breakdown](/channels/foodforrobots/breakdown) · [Watch the video](https://www.youtube.com/watch?v=RXGrTD71FMc)
+
+Food for Robots builds up a walking controller from a simple model of how a body falls between steps.
+
+## Build and payoff
+
+- [03:35](https://www.youtube.com/watch?v=RXGrTD71FMc&t=215s) The explanation moves to a model with a torso and two legs.
+- [06:33](https://www.youtube.com/watch?v=RXGrTD71FMc&t=393s) The maker starts the controller with the job of holding the torso at the desired height.
+- [07:52](https://www.youtube.com/watch?v=RXGrTD71FMc&t=472s) The maker approximates the robot as an inverted pendulum.
+- [09:40](https://www.youtube.com/watch?v=RXGrTD71FMc&t=580s) The swing leg follows a height trajectory, complementing the calculation of where to land.
+- [15:00](https://www.youtube.com/watch?v=RXGrTD71FMc&t=900s) The maker tries the controller on a different robot after tuning the parameters and step timing.
+
+## Patterns
+
+[Learning in public](/patterns/learning-in-public): [10:01](https://www.youtube.com/watch?v=RXGrTD71FMc&t=601s) The maker stops after deriving a working gait to explain a flaw in the model's assumptions.
+
+## What to borrow
+
+Build up the explanation in the same order as the controller. Once it walks, point out what the simple model leaves out.

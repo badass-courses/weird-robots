@@ -1,0 +1,12 @@
+---
+title: "Center of buoyancy"
+research: false
+---
+
+Center of buoyancy is the geometric center of the water volume a submerged body displaces — the single point where upward buoyant force acts.
+
+## Why it matters on the bench
+
+Gravity pulls down through the center of gravity (`CG`), while water pushes up through the center of buoyancy (`CB`). When `CB` sits cleanly above `CG`, any roll or pitch tilt creates a restoring torque that pulls the robot upright automatically, removing the need for extra actuators on those axes.
+
+You can test this in a kitchen sink with a strip of pool noodle and metal washers before cutting pipe or printing a frame. Both [Aqua Bots ROV hull](/projects/ideas/aquabots-rov-hull) and [TinkerSub KB-1](/projects/ideas/tinkersub-kb1) place foam high and heavy motors or batteries low for passive self-righting, while [OpenFish-Edu](/projects/ideas/openfish-edu) uses adhesive ballast weights to keep its body level while swimming.

@@ -1,0 +1,32 @@
+---
+title: "mjbots quad A1 + moteus"
+found: "Nov 26, 2026"
+preview:
+  kind: "Idea wiki"
+  detail: "Josh Pieper’s CNC aluminum and carbon-fiber jumping quadruped powered by the open-source STM32 CAN-FD moteus FOC controller."
+---
+
+Status: <span class="project-badge">Tier 4 · Deep custom</span> · Evaluating · CNC aluminum + carbon fiber · Evaluated Nov 26, 2026 · [Idea board](/projects/ideas)
+
+<figure class="idea-photo idea-blueprint"><picture class="ink"><source media="screen and (prefers-color-scheme: dark)" srcset="/ideas/blueprints/mjbots-quad-a1-dark.svg" width="880" height="360"><img src="/ideas/blueprints/mjbots-quad-a1.svg" alt="Two-panel schematic of mjbots quad A1 + moteus: Panel A concentric CNC aluminum &amp; carbon-fiber leg with belt-driven knee and coaxial hip FOC actuators; Panel B dynamic jump trajectory and STM32 CAN-FD telemetry." width="880" height="360" loading="lazy"></picture><figcaption>Schematic — Two-panel schematic of mjbots quad A1 + moteus: Panel A concentric CNC aluminum &amp; carbon-fiber leg with belt-driven knee and coaxial hip FOC actuators; Panel B dynamic jump trajectory and STM32 CAN-FD telemetry.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ideas/mjbots-quad.jpg" alt="mjbots quad A1 aluminum and carbon-fiber brushless quadruped" width="960" height="540" loading="lazy"><figcaption>mjbots quad A1 (photo: Josh Pieper / mjbots)</figcaption></figure>
+
+<video-player provider="youtube" video-id="GTjzoLOAtDU" title="First jump for the mjbots quad A1"></video-player>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=GTjzoLOAtDU) · Josh Pieper jump test (0:41)
+
+Josh Pieper’s dynamic, jumping QDD brushless quadruped built from machined aluminum and carbon fiber around the fully open-source **moteus** STM32 CAN-FD brushless FOC servo controller family.
+
+- **Sources:** [mjbots/moteus](https://github.com/mjbots/moteus) (Apache-2.0, 1,400 stars, pushed Nov 25, 2026), [mjbots/quad](https://github.com/mjbots/quad) (108 stars, pushed Jun 17, 2026), and [mjbots.com](https://mjbots.com/).
+- **Why it stands out:** Even if you don’t clone the whole `quad A1`, `moteus` is the gold-standard open-source FOC driver/actuator stack for building custom metal/carbon legged robots or CNC-machined QDD joints with real torque control and high-rate CAN-FD telemetry.
+- **Tradeoffs:** Deepest full-stack engineering climb on the board (C++/Bazel host stack, custom machined/carbon leg parts, high-power LiPo management) — better suited as an actuator foundation or long-arc flagship build after earlier tiers.
+
+## Degrees of freedom and bench progression
+
+Twelve high-bandwidth torque-controlled joints (`12 DOF`) running open-source field-oriented control (`moteus`) turn a quadruped from a slow kinematic walker into a dynamic jumping machine. You do not have to clone the entire `quad A1` first: bench-testing a single `moteus` controller on one brushless motor with a 1-DOF leg rig teaches high-rate CAN-FD telemetry, phase-current torque control, and regenerative braking safely.
+
+## Graph connections
+
+- **Quadruped & FOC siblings:** Compare open-source `moteus` FOC here against welded commercial-actuator frames in [MEVIUS2](/projects/ideas/mevius2) and home-printed CAN legs in [ElectroPup](/projects/ideas/electropup).
+- **Curriculum & skill tree:** Pairs directly with [Steppers vs. brushless FOC](/projects/parol6/steppers-vs-foc) and anchors `dynamic-legged-foc` on [Skill tree](/skills).

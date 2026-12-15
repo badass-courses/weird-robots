@@ -1,0 +1,25 @@
+---
+title: "Training a rubber-duck detector: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/backtoengineering/breakdown) · [Computer Vision for Beginners: everything from filters to custom rubber duck detection](https://www.youtube.com/watch?v=O3Lu9Az06CI)
+
+Back to Engineering compares basic image operations with object detection and trains a detector for a rubber duck.
+
+Published Sep 30, 2026 · 12:53 · 6,369 views (YouTube, Nov 27, 2026).
+
+## Build and payoff
+
+- [02:51](https://www.youtube.com/watch?v=O3Lu9Az06CI&t=171s) The maker introduces filters as operations on the numerical representation of an image.
+- [06:43](https://www.youtube.com/watch?v=O3Lu9Az06CI&t=403s) A stock detector provides a concrete limitation: it can label familiar categories but has no rubber-duck class.
+- [08:26](https://www.youtube.com/watch?v=O3Lu9Az06CI&t=506s) The maker labels frames with and without the duck, then separates training and validation examples.
+- [10:41](https://www.youtube.com/watch?v=O3Lu9Az06CI&t=641s) The maker tests detection from several angles and notes that the overlay is more reliable in some positions than in others.
+
+## Patterns
+
+[Test and verdict](/patterns/test-and-verdict). At [10:41](https://www.youtube.com/watch?v=O3Lu9Az06CI&t=641s) the working demo keeps multiple angles in view, including ones where the detector is less reliable.
+
+## What to borrow
+
+Show where the baseline fails before training anything. Reuse the same object for the final test so viewers can judge what changed.

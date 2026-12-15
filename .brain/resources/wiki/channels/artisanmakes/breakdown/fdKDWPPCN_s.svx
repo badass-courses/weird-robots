@@ -1,0 +1,25 @@
+---
+title: "Replacing lathe spindle bearings and rechecking runout: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/artisanmakes/breakdown) · [Watch: Lathe Gearbox Partial Rebuild - Hafco Al250g](https://www.youtube.com/watch?v=fdKDWPPCN_s)
+
+Published Sep 26, 2026 · 148,886 views on Nov 27, 2026 · 1,090 seconds.
+
+Artisan Makes opens a lathe gearbox to replace spindle bearings, then compares spindle runout before and after the work.
+
+## Build and payoff
+
+- [01:37](https://www.youtube.com/watch?v=fdKDWPPCN_s&t=97s) The repair starts with a runout reading, which the maker treats as too high to leave alone.
+- [10:25](https://www.youtube.com/watch?v=fdKDWPPCN_s&t=625s) The maker drills and taps a part for set screws while preparing to fit the replacements.
+- [16:00](https://www.youtube.com/watch?v=fdKDWPPCN_s&t=960s) The new bearings go in and the spindle and gearbox are reassembled.
+- [17:29](https://www.youtube.com/watch?v=fdKDWPPCN_s&t=1049s) The new runout reading improves but falls short of the maker's target. The maker separately reports a better finish on cut parts.
+
+## Patterns
+
+[Test and verdict](/patterns/test-and-verdict) · [17:29](https://www.youtube.com/watch?v=fdKDWPPCN_s&t=1049s): Artisan Makes reports improved but still higher-than-target runout and separates that result from surface finish.
+
+## What to borrow
+
+Name the target again at the end. A better reading and a better finish can both be useful without making the outcome a full pass.

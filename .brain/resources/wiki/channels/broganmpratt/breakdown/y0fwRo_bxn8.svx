@@ -1,0 +1,26 @@
+---
+title: "Testing custom controls on the Boomy humanoid: video breakdown"
+found: "Nov 27, 2026"
+---
+
+[Channel breakdown](/channels/broganmpratt/breakdown) · [Is This Humanoid Robot Good Enough to Build On? Noetix Boomy](https://www.youtube.com/watch?v=y0fwRo_bxn8)
+
+Published Nov 26, 2026 · 1,124 views as of Nov 27, 2026 · 13:31 runtime.
+
+Brogan Pratt tests the Noetix Boomy as a development platform, from mirroring a joint movement to running a custom walking policy.
+
+## Build and payoff
+
+- [04:41](https://www.youtube.com/watch?v=y0fwRo_bxn8&t=281s) Pratt explains that the low-level controller turns off the robot’s balancing behavior.
+- [05:08](https://www.youtube.com/watch?v=y0fwRo_bxn8&t=308s) The right arm mirrors the movement of the left arm in the joint-control test.
+- [06:43](https://www.youtube.com/watch?v=y0fwRo_bxn8&t=403s) Pratt explains how the walking policy learns in simulation through rewards and penalties.
+- [09:21](https://www.youtube.com/watch?v=y0fwRo_bxn8&t=561s) Pratt tests the walking policy on the physical robot with a tether attached.
+- [10:07](https://www.youtube.com/watch?v=y0fwRo_bxn8&t=607s) Pratt suggests walking more slowly and then describes the result as better.
+
+## Patterns
+
+[Finding the limit](/patterns/find-the-limit) · [06:09](https://www.youtube.com/watch?v=y0fwRo_bxn8&t=369s). The review moves from joint control to replacing the stock controller with a trained walking policy, then shows a run that needs a slower pace.
+
+## What to borrow
+
+Test the interface you would actually build on. A stock walking demo, a joint command and a custom walking policy answer different questions.
