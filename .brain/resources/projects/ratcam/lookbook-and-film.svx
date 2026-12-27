@@ -7,7 +7,7 @@ preview:
   detail: "Why a mathematically clean mesh still looked like a pit bull, recovering canon from the director's words, catching a fake eye reflection, and mastering The Base Jump."
 ---
 
-**Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · **4 Lookbook & Film** · [5 Sewer Lair](/projects/ratcam/sewer-lair) · [Glossary](/projects/ratcam/glossary)
+**Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · **4 Lookbook & Film** · [Glossary](/projects/ratcam/glossary)
 
 **On this page:** [A clean mesh can still lose the character](#a-clean-mesh-can-still-lose-the-character) · [Always audit the cheat](#always-audit-the-cheat) · [The Base Jump and sandboxed rendering](#the-base-jump-and-sandboxed-rendering) · [Reprompt blueprint](#reprompt-blueprint)
 
@@ -58,7 +58,7 @@ During the 4K glamour lookdev sprint (bubble bath, Old Hollywood B&W, 70s shag c
 
 ## The Base Jump and sandboxed rendering
 
-With the full-body cage and canonical lookbook locked, the crew rendered the 36-beat clay animatic (`Cut 11`) and caught three frame-level bugs before mastering `v13` (19.3 seconds, 579 frames, 1080p): a chute-yank frame gap, a disappearing phone mid-glide, and canopy slats clipping the blinds.
+With the full-body cage and canonical lookbook locked, ShitRat got a whole new body—box-modeled from scratch with his own fur—and his first film is a base jump off a New York office tower ([watch Joel's December 26 post on X](https://x.com/joelhooks/status/2136937228421271563)). The crew rendered the 36-beat clay animatic (`Cut 11`) and caught three frame-level bugs before mastering `v13` (19.3 seconds, 579 frames, 1080p): a chute-yank frame gap, a disappearing phone mid-glide, and canopy slats clipping the blinds.
 
 > [!WARNING] Friction · Untrusted `.blend` files can execute code on open
 > Because Blender files can embed auto-run Python scripts, running headless renders directly in a user home directory is an avoidable security risk. All headless render jobs moved inside a `bwrap` sandbox with zero home-directory mounts and zero network access.
@@ -89,4 +89,4 @@ With the full-body cage and canonical lookbook locked, the crew rendered the 36-
 
 ---
 
-[← Previous · Chapter 3: Rat 2 & Box-Modeling Swarm](/projects/ratcam/box-modeling) · [Overview](/projects/ratcam) · [Glossary](/projects/ratcam/glossary) · [Next · Chapter 5: The 70s Sewer Lair →](/projects/ratcam/sewer-lair)
+[← Previous · Chapter 3: Rat 2 & Box-Modeling Swarm](/projects/ratcam/box-modeling) · [Overview](/projects/ratcam) · [Next · Ratcam Glossary →](/projects/ratcam/glossary)
