@@ -1,0 +1,82 @@
+---
+title: "Chapter 5 · The 70s sewer lair & finding the bastard"
+preview:
+  kind: "Weird Robots · Ratcam"
+  art: "/ratcam/30-lair-approved-bastard.webp"
+  theme: "split"
+  detail: "Moving Rat 2 into a 1970s Lower East Side sewer apartment, catching a hallucinated third hand, and tracing an accidental 34,500-hair haircut."
+---
+
+**Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · **5 Sewer Lair** · [Glossary](/projects/ratcam/glossary)
+
+**On this page:** [Clay previz in the 70s sewer flat](#clay-previz-in-the-70s-sewer-flat) · [Locking the body and catching a third hand](#locking-the-body-and-catching-a-third-hand) · [Dig in and find the bastard](#dig-in-and-find-the-bastard) · [Honest labels and the 4K go](#honest-labels-and-the-4k-go) · [Reprompt blueprint](#reprompt-blueprint)
+
+On December 27, Rat 2 left the neutral studio backdrop and moved into his own room: a cluttered 1970s Lower East Side sewer apartment lit by a warm table lamp, pink neon, and blue Venetian blinds.
+
+## Clay previz in the 70s sewer flat
+
+Before burning GPU hours on full Cycles fur, the crew staged the entire room and camera timing in bare clay (`Cut 3`): creeping camera push with no hard stop, real Rat 2 proportions in every shot (ducking his head down to meet the whiskey glass because his arms are genuinely short), and holding on the wide room for four seconds before the lamp clicks off.
+
+<figure class="idea-photo"><img src="/ratcam/27-lair-clay.webp" alt="Clay previz wide shot of Rat 2 lounging on a red couch inside a 1970s sewer apartment lit by warm lamp, pink neon, and blue blinds" width="960" height="402" loading="lazy"><figcaption>Clay previz wide shot (Cut 3): locking room layout, prop placement, three-color lighting, and real-body reach before turning fur on.</figcaption></figure>
+
+## Locking the body and catching a third hand
+
+> [!NOTE] Joel's body pick (Dec 27, 12:35 PM)
+> *"bro, keep the opinions flowing. it's fine. it's fun to explore. but yeah, like i think that 116, but with just a little bit of trimming down the gut, and it would be perfect. but also, the little bit of gut isn't bad."*
+
+We locked the body around a ~7% gut trim—keeping the weight and chest mass without looking bloated—while keeping his face, arms, and room props consistent.
+
+> [!WARNING] Friction · The alternate concept had a third hand
+> Before Joel settled on `116`, an alternate generated body concept ("the ox") looked heroic at thumbnail scale—until review caught **a third hand growing out from behind the creatine tub**. Even late in lookdev, generated concept plates still require a limb-and-anatomy inspection before anyone models from them.
+
+## Dig in and find the bastard
+
+Right after locking the silhouette, Joel noticed the body coat looked too plush—like a groomed pet—compared to the scruffy "bastard" close-up he had approved earlier.
+
+> [!NOTE] Joel's fur steering (Dec 27, 12:36–12:41 PM)
+> *"i do wish we could bring in some of the bastards fur"*
+> *"the bastard was a fur that we already have been through and designed previously, so i'm not asking for anything new here. if we could pull that up and see if we can apply that, that'd be great"*
+> *"dig in and find the bastard"*
+
+Instead of guessing from memory, the lead ran a forensic hair-by-hair diff comparing the approved bastard groom (1,323 messy tufts) against the current sewer-lair render region by region.
+
+<figure class="idea-photo"><img src="/ratcam/28-find-the-bastard.webp" alt="Three-panel forensic fur audit comparing the original approved bastard coat on the left, Rat 2's scruffy head in the middle, and his accidentally trimmed chest and belly on the right" width="1440" height="535" loading="lazy"><figcaption>Forensic fur audit: approved bastard close-up (left), scruffy head in the lair render (middle), and the over-trimmed body coat (right).</figcaption></figure>
+
+> [!WARNING] Friction · The accidental 34,500-hair haircut
+> The approved bastard coat had never disappeared—**it was already on his whole body.** An earlier instruction to make his chest and arm muscles read better had trimmed roughly **34,500 hairs** across his chest, shoulders, and arms down to less than half length, chopping off the exact ragged tips that gave the bastard coat its bite. Restoring full hair length let the fur clumps follow his anatomy instead of buzzing him like carpet.
+
+## Honest labels and the 4K go
+
+> [!WARNING] Friction · Catching a mislabeled render before sign-off
+> On the first comparison strip, Option #3 was presented as "bastard fur"—until the lead audited its own groom stack before Joel picked and caught that #3 actually stacked a **brand-new clump layer** on top of the approved coat. We paused Joel's pick, rendered the genuine untouched `bastard-1` at full length as **Option #4**, and put `#2` (trimmed), `#4` (real uncut bastard), and `#3` (extra clumps) side by side with exact labels.
+
+<figure class="idea-photo"><img src="/ratcam/29-bastard-strip.webp" alt="Side-by-side three-panel comparison of Option 2 trimmed coat on the left, Option 4 genuine uncut bastard fur in the middle, and Option 3 extra clumps on the right" width="1440" height="500" loading="lazy"><figcaption>Honest side-by-side comparison: Option 2 (less gut, trimmed), Option 4 (less gut, genuine uncut bastard-1 coat), and Option 3 (extra clumps).</figcaption></figure>
+
+At 1:34 PM PT on December 27, Joel called **`"go"`** on Option #4 to render the full 4K master (checked at 1:1 for stray specks, smears, and hair-through-skin pokes, with zero unrequested tweaks).
+
+<figure class="idea-photo"><img src="/ratcam/30-lair-approved-bastard.webp" alt="Joel-approved Option 4 render of Rat 2 lounging on the red couch in his 1970s Lower East Side sewer apartment with uncut bastard fur, warm lamp, pink neon, and whiskey glass" width="1440" height="810" loading="lazy"><figcaption>Joel's approved Option #4 (Dec 27, 1:34 PM PT): ~7% gut trim + genuine uncut bastard-1 coat in the 1970s sewer flat—currently rendering its 4K master.</figcaption></figure>
+
+## Reprompt blueprint
+
+```text
+1. Block every new environment and camera move in bare clay first (with real
+   character proportions and rough multi-color key lights) before paying for
+   full fur renders.
+
+2. Inspect every generated concept plate at 100% for hallucinated anatomy
+   (extra hands, fused fingers, broken props) before letting any artist or
+   agent treat it as reference.
+
+3. When a previously approved lookdev pass (like a fur groom) stops reading
+   right in a new scene, diff the actual hair/shader parameters region by
+   region instead of piling new modifiers on top—check whether a length trim
+   or flat fill light erased the original character.
+
+4. Never mislabel a comparison option. If a render includes extra newly
+   invented tweaks alongside an approved preset, stop the review, render the
+   untouched preset side-by-side, and let the director pick with honest labels.
+```
+
+---
+
+[← Previous · Chapter 4: Canon Lookbook & Base Jump](/projects/ratcam/lookbook-and-film) · [Overview](/projects/ratcam) · [Next · Ratcam Glossary →](/projects/ratcam/glossary)

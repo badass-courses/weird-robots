@@ -28,7 +28,7 @@ Four strips of cardboard and four brass fasteners. I want to see what happens if
 - [Steam Deck as a robot controller](/steam-deck): Using a SteamOS handheld (dual sticks, haptic trackpads, 6-axis gyro, rear dead-man paddles, 7-inch live HUD) as a field controller and bench jog pendant.
 - [PAROL6](/projects/parol6) <span class="project-badge">Building</span>
 - [Animatronic eyeball](/projects/eyeball) <span class="project-badge">Active</span>: Six builds from cardboard to a four-servo eye. Three more classes are sketches.
-- [Ratcam](/projects/ratcam) <span class="project-badge">Active</span>: Four-chapter end-to-end build log from a 2,266-triangle webcam puppet to a 9-agent Blender box-modeling swarm, verbatim prompts, real WIP renders, blueprints, and a live commit-rule simulator.
+- [Ratcam](/projects/ratcam) <span class="project-badge">Active</span>: Five-chapter end-to-end build log from a 2,266-triangle webcam puppet to a 9-agent Blender box-modeling swarm and 70s sewer lair, with verbatim prompts, real WIP renders, blueprints, and a live commit-rule simulator.
 
 ## Robot wikis
 
