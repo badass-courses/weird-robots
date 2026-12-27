@@ -64,7 +64,7 @@ We used **Nano Banana 3** (`google/nano-banana-3/edit` on fal at 4K, ~$0.40/shee
 
 <figure class="idea-photo"><img src="/ratcam/18-lookbook-portrait.webp" alt="Approved canonical furred Rat 2 studio portrait" width="666" height="1008" loading="lazy"><figcaption><strong>Canon lookbook:</strong> Rat 2 after the transcript-audited lookbook brought his ears, nose scar, and scruffy coat back on model.</figcaption></figure>
 
-<figure class="idea-photo"><img src="/ratcam/the-sewer-lair-tall.webp" alt="A big scruffy grey-brown rat slouches on a worn rust-coloured couch in a smoky, neon-lit room, one foot on a cluttered coffee table, a glass of whiskey in his hand." width="1728" height="2160" loading="lazy"><figcaption><strong>The Sewer Lair (Dec 27):</strong> ShitRat at home—everything in the room built in 3D, down to the dust. See the <a href="/projects/ratcam/sewer-lair">wide frame and 4K master</a>.</figcaption></figure>
+<figure class="idea-photo"><img src="/ratcam/the-sewer-lair-tall-v2.webp" alt="A big scruffy grey-brown rat slouches on a worn rust-coloured couch in a smoky, neon-lit room, one foot on a cluttered coffee table, a glass of whiskey in his hand." width="1728" height="2160" loading="lazy"><figcaption><strong>The Sewer Lair (Dec 27):</strong> ShitRat at home—everything in the room built in 3D, down to the dust. See the <a href="/projects/ratcam/sewer-lair">wide frame and 4K master</a>.</figcaption></figure>
 
 ## Master reprompt guide
 

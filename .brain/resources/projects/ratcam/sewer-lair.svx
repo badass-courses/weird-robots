@@ -2,7 +2,7 @@
 title: "Chapter 5 · The Sewer Lair"
 preview:
   kind: "Weird Robots · Ratcam"
-  art: "/ratcam/the-sewer-lair-tall.webp"
+  art: "/ratcam/the-sewer-lair-tall-v2.webp"
   theme: "split"
   detail: "ShitRat at home: one couch, one whiskey, far too many supplements—everything in the room built in 3D, down to the dust."
 ---
@@ -17,13 +17,13 @@ The Sewer Lair. ShitRat at home: one couch, one whiskey, far too many supplement
 
 After locking the 13,335-quad Rat 2 cage ([Chapter 3](/projects/ratcam/box-modeling)) and recovering his canonical ears, nose scar, and scruffy coat ([Chapter 4](/projects/ratcam/lookbook-and-film)), Rat 2 moved out of the neutral studio backdrop and into his own present-day Lower East Side flat, where everything looks like 1977 because he likes it that way—lit by a warm table lamp, pink neon, and blue Venetian blinds.
 
-<figure class="idea-photo"><img src="/ratcam/the-sewer-lair-tall.webp" alt="A big scruffy grey-brown rat slouches on a worn rust-coloured couch in a smoky, neon-lit room, one foot on a cluttered coffee table, a glass of whiskey in his hand." width="1728" height="2160" loading="lazy"><figcaption>The Sewer Lair (vertical portrait crop): Rat 2 with his full-length scruffy coat, warm table lamp, pink neon rim light, and glass of whiskey.</figcaption></figure>
+<figure class="idea-photo"><img src="/ratcam/the-sewer-lair-tall-v2.webp" alt="A big scruffy grey-brown rat slouches on a worn rust-coloured couch in a smoky, neon-lit room, one foot on a cluttered coffee table, a glass of whiskey in his hand." width="1728" height="2160" loading="lazy"><figcaption>The Sewer Lair (vertical portrait crop): Rat 2 with his full-length scruffy coat, warm table lamp, pink neon rim light, and glass of whiskey.</figcaption></figure>
 
 ## Full wide frame and 4K master
 
 Every prop in the wide frame—worn rust-colored couch, cluttered coffee table, custom labels, magazines, kettlebell, lamp, neon sign, and floating dust—is modeled and lit in 3D inside Cycles.
 
-<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/the-sewer-lair-4k.jpg"><img src="/ratcam/the-sewer-lair-web.webp" alt="A big scruffy grey-brown rat slouches on a worn rust-coloured couch in a smoky, neon-lit room, one foot on a cluttered coffee table, a glass of whiskey in his hand." width="1920" height="1080" loading="lazy"></a><figcaption>Full wide frame (1920 × 1080) · <a href="https://weirdrobots.com/ratcam/the-sewer-lair-4k.jpg">Open the full 4K master (3840 × 2160 JPEG)</a>.</figcaption></figure>
+<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/the-sewer-lair-4k-v2.jpg"><img src="/ratcam/the-sewer-lair-web-v2.webp" alt="A big scruffy grey-brown rat slouches on a worn rust-coloured couch in a smoky, neon-lit room, one foot on a cluttered coffee table, a glass of whiskey in his hand." width="1920" height="1080" loading="lazy"></a><figcaption>Full wide frame (1920 × 1080) · <a href="https://weirdrobots.com/ratcam/the-sewer-lair-4k-v2.jpg">Open the full 4K master (3840 × 2160 JPEG)</a>.</figcaption></figure>
 
 ## What came together here
 
