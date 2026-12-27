@@ -7,7 +7,7 @@ preview:
   detail: "Plain-English guide to every 3D box-modeling, character lookdev, and multi-agent concurrency term used across Ratcam."
 ---
 
-**Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · **Glossary**
+**Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · [5 Sewer Lair](/projects/ratcam/sewer-lair) · **Glossary**
 
 **On this page:** [Character & modeling terms](#character-and-modeling-terms) · [Rigging & acting terms](#rigging-and-acting-terms) · [Multi-agent & tooling terms](#multi-agent-and-tooling-terms)
 
@@ -42,4 +42,4 @@ Every specialized term used across the four Ratcam chapters, linked to its full 
 
 ---
 
-[← Previous · Chapter 4: Canon Lookbook & Base Jump](/projects/ratcam/lookbook-and-film) · [Overview](/projects/ratcam) · [Weird Robots Glossary →](/glossary)
+[← Previous · Chapter 5: The Sewer Lair](/projects/ratcam/sewer-lair) · [Overview](/projects/ratcam) · [Weird Robots Glossary →](/glossary)

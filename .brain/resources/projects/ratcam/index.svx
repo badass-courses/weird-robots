@@ -7,9 +7,9 @@ preview:
   detail: "End-to-end build log, verbatim prompts, NB3 friction, real mesh progression, glossary, and reprompt blueprints from Day 1 to Rat 2."
 ---
 
-**Chapters:** **Overview** · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · [Glossary](/projects/ratcam/glossary)
+**Chapters:** **Overview** · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · [5 Sewer Lair](/projects/ratcam/sewer-lair) · [Glossary](/projects/ratcam/glossary)
 
-**On this page:** [The four chapters](#the-four-chapters) · [Verbatim prompt timeline](#verbatim-prompt-timeline) · [Where NB3 helped and fought back](#where-nb3-helped-and-fought-back) · [Visual progression](#visual-progression) · [Master reprompt guide](#master-reprompt-guide) · [Public code](#public-code)
+**On this page:** [The five chapters](#the-five-chapters) · [Verbatim prompt timeline](#verbatim-prompt-timeline) · [Where NB3 helped and fought back](#where-nb3-helped-and-fought-back) · [Visual progression](#visual-progression) · [Master reprompt guide](#master-reprompt-guide) · [Public code](#public-code)
 
 Can an AI rat look you in the eye—and can nine coding agents [box-model](/glossary/box-modeling) him nose-to-tail in the same Blender file without tearing the joints apart?
 
@@ -17,14 +17,15 @@ Over eight days in December 2026, Ratcam went from a 2,266-triangle bald webcam 
 
 <figure class="idea-photo"><img src="/ratcam/10-r82-wire.webp" alt="Rat 2 modular quad-cage wireframe turnaround showing front, three-quarter, back, face, five-fingered hand, and left profile views" width="1440" height="1058" loading="lazy"><figcaption>Where the week landed: Rat 2's 13,335-quad cage (0 triangles, 0 n-gons) built by seven parallel agents over calibrated orthographic drawings.</figcaption></figure>
 
-## The four chapters
+## The five chapters
 
 Just like [Animatronic eyeball](/projects/eyeball), each chapter proves behavior at the lowest fidelity possible before raising visual complexity—and documents every piece of friction as a warning callout:
 
 - **Chapter 1 · [Day 1, blind judges & timing sliders](/projects/ratcam/live-puppet)** — Three rats in one afternoon, NB3 concept plates, CPU (`9.4 ms`) to Metal GPU (`3.0 ms`), live OBS eye contact, keeping blind judges honest, and the public TypeScript timing workbench (`pnpm ratcam timing`).
 - **Chapter 2 · [Clay acting, armpit surgery & orthographic drawings](/projects/ratcam/sculpt-and-drawings)** — Stripping fur back to bare grey clay, the night we fixed a tearing armpit mesh over three drawings, catching the "hole with pegs" mouth, and fighting NB3 for dead-flat 4-panel orthos + 8-expression turnarounds.
 - **Chapter 3 · [Rat 2 quad cage, 9-agent swarm & `@rat-stack/box-modeling`](/projects/ratcam/box-modeling)** — Watching the mesh evolve from `R1` sausages to `R82`/`R92` millimeter overlays, the 9-agent SQLite workbench setup, monochrome engineering blueprints (**FIG 01** & **FIG 02**), Spock formal invariants, and the live interactive **`SIM 06 · box-swarm`** simulator.
-- **Chapter 4 · [Canon lookbook, glamour shots & *The Base Jump*](/projects/ratcam/lookbook-and-film)** — Why a mathematically clean mesh still looked like a pit bull at 6:41 AM, auditing the director's transcript into a quote-anchored `LIKENESS.md`, catching a fake painted eye reflection, and [The Base Jump](https://x.com/joelhooks/status/2136937228421271563) (ShitRat 2's first film off a New York office tower).
+- **Chapter 4 · [Canon lookbook, glamour shots & *The Base Jump*](/projects/ratcam/lookbook-and-film)** — Why a mathematically clean mesh still looked like a pit bull at 6:41 AM, auditing the director's transcript into a quote-anchored `LIKENESS.md`, catching a fake painted eye reflection, and [The Base Jump](https://x.com/joelhooks/status/2136937228421271563) (his first film, base jumping off a building).
+- **Chapter 5 · [The Sewer Lair](/projects/ratcam/sewer-lair)** — ShitRat at home: one couch, one whiskey, far too many supplements—everything in the room built in 3D down to the dust, with the full 4K master.
 - **Reference · [Ratcam Glossary](/projects/ratcam/glossary)** — Plain-English definitions for every 3D modeling, acting, and multi-agent term (`box modeling`, `quad topology`, `three-loop seam lock`, `viseme`, `bruxing`, `morph target`, `optimistic concurrency`, `lookdev`).
 
 ## Verbatim prompt timeline
@@ -42,6 +43,7 @@ Every major turn happened because a human who knew what good looks like interrup
 | **7 · Swarm + MCP** | *"blender box modeling mcp as a ratstack cartridge"* · *"agents should be able to collaborate and work the same file"* · *"prioritize single model multi agent"* | Launched 7 part builders under an Art Director and shipped `@rat-stack/box-modeling` (36 tools, SQLite ledger, Spock 6-invariant proof) | [Chapter 3](/projects/ratcam/box-modeling) |
 | **8 · Canon rescue** | *"he looks like a pit bull and the left ear scar is insanely big"* · *"that chat's transcript has ALL of my steering"* · *"build a canonical shitrat lookbook"* | Audited every message since Dec 19 into `LIKENESS.md`; fixed ear silhouette & scar strength 3 in 45 minutes (*"yes he's back"*) | [Chapter 4](/projects/ratcam/lookbook-and-film) |
 | **9 · Optical audit** | *"the eyeball reflection is weird"* | Caught a painted cornea hexagon sticker; redid it as a true ray-traced studio reflection | [Chapter 4](/projects/ratcam/lookbook-and-film) |
+| **10 · The Sewer Lair** | *"dig in and find the bastard"* · *"go"* · *"yes its all fine to post"* | Restored his genuine uncut bastard coat after tracing an accidental 34,500-hair trim and rendered the 4K Sewer Lair master | [Chapter 5](/projects/ratcam/sewer-lair) |
 
 ## Where NB3 helped and fought back
 
@@ -60,7 +62,9 @@ We used **Nano Banana 3** (`google/nano-banana-3/edit` on fal at 4K, ~$0.40/shee
 
 <figure class="idea-photo"><img src="/ratcam/26-multi-agent-setup.webp" alt="Nine-agent Rat 2 swarm workstation setup showing live Head and Mouth stdio MCP sessions and calibrated millimeter workbench output" width="1440" height="860" loading="lazy"><figcaption><strong>The swarm setup:</strong> nine parallel agents sharing one SQLite ledger via <code>@rat-stack/box-modeling</code>, with calibrated millimeter ortho PNGs returned on every edit.</figcaption></figure>
 
-<figure class="idea-photo"><img src="/ratcam/18-lookbook-portrait.webp" alt="Approved canonical furred Rat 2 studio portrait" width="666" height="1008" loading="lazy"><figcaption><strong>The payoff:</strong> canonical Rat 2 after the transcript-audited lookbook brought his ears, nose scar, and scruffy coat back on model.</figcaption></figure>
+<figure class="idea-photo"><img src="/ratcam/18-lookbook-portrait.webp" alt="Approved canonical furred Rat 2 studio portrait" width="666" height="1008" loading="lazy"><figcaption><strong>Canon lookbook:</strong> Rat 2 after the transcript-audited lookbook brought his ears, nose scar, and scruffy coat back on model.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ratcam/the-sewer-lair-tall.webp" alt="A big scruffy grey-brown rat slouches on a worn rust-coloured couch in a smoky, neon-lit room, one foot on a cluttered coffee table, a glass of whiskey in his hand." width="1728" height="2160" loading="lazy"><figcaption><strong>The Sewer Lair (Dec 27):</strong> ShitRat at home—everything in the room built in 3D, down to the dust. See the <a href="/projects/ratcam/sewer-lair">wide frame and 4K master</a>.</figcaption></figure>
 
 ## Master reprompt guide
 
@@ -74,7 +78,7 @@ Each chapter ends with a copy-pasteable **Reprompt Blueprint**. To run the whole
 
 ## Public code
 
-- **First film (posted Dec 26):** [Watch *The Base Jump* on X](https://x.com/joelhooks/status/2136937228421271563) — ShitRat got a new body, box-modeled from scratch with his own fur, and his first film is a base jump off a New York office tower.
+- **First film (posted Dec 26):** [Watch *The Base Jump* on X](https://x.com/joelhooks/status/2136937228421271563) — ShitRat got a new body. He's a whole new rat, box-modeled from scratch, with his own fur, and in his first film he base jumps off a building.
 - **Live low-poly puppet & timing sliders:** [`joelhooks/ratcam/tree/main/packages/ratcam`](https://github.com/joelhooks/ratcam/tree/main/packages/ratcam)
 - **Multiplayer Blender box-modeling MCP cartridge:** [`joelhooks/rat-stack/tree/main/packages/box-modeling`](https://github.com/joelhooks/rat-stack/tree/main/packages/box-modeling) · [ratstack.sh/cartridges#box-modeling](https://ratstack.sh/cartridges#box-modeling)
 - **Physical companion build:** [Animatronic eyeball](/projects/eyeball) — bringing the same gaze and blink controls off the screen and onto a cardboard-and-servo workbench.

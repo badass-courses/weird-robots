@@ -7,7 +7,7 @@ preview:
   detail: "Seven parallel modeling agents, a 13,335-quad seam-locked character cage, and a formally verified multiplayer Blender MCP cartridge."
 ---
 
-**Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · **3 Box Modeling** · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · [Glossary](/projects/ratcam/glossary)
+**Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · **3 Box Modeling** · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · [5 Sewer Lair](/projects/ratcam/sewer-lair) · [Glossary](/projects/ratcam/glossary)
 
 **On this page:** [The 9-agent setup](#the-9-agent-setup) · [Watching the mesh get built](#watching-the-mesh-get-built) · [Rat 2 quad-cage and seam contract](#rat-2-quad-cage-and-seam-contract) · [Inside box-modeling and its Spock proof](#inside-box-modeling-and-its-spock-proof) · [Live commit-rule simulator](#live-commit-rule-simulator) · [Reprompt blueprint](#reprompt-blueprint)
 

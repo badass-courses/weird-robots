@@ -1,0 +1,57 @@
+---
+title: "Chapter 5 · The Sewer Lair"
+preview:
+  kind: "Weird Robots · Ratcam"
+  art: "/ratcam/the-sewer-lair-tall.webp"
+  theme: "split"
+  detail: "ShitRat at home: one couch, one whiskey, far too many supplements—everything in the room built in 3D, down to the dust."
+---
+
+**Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · **5 Sewer Lair** · [Glossary](/projects/ratcam/glossary)
+
+**On this page:** [ShitRat at home](#shitrat-at-home) · [Full wide frame and 4K master](#full-wide-frame-and-4k-master) · [What came together here](#what-came-together-here) · [Reprompt blueprint](#reprompt-blueprint)
+
+The Sewer Lair. ShitRat at home: one couch, one whiskey, far too many supplements. Everything in the room is 3D, down to the dust. Next he comes alive in it, as a loop.
+
+## ShitRat at home
+
+After locking the 13,335-quad Rat 2 cage ([Chapter 3](/projects/ratcam/box-modeling)) and recovering his canonical ears, nose scar, and scruffy coat ([Chapter 4](/projects/ratcam/lookbook-and-film)), Rat 2 moved out of the neutral studio backdrop and into his own 1970s Lower East Side flat—lit by a warm table lamp, pink neon, and blue Venetian blinds.
+
+<figure class="idea-photo"><img src="/ratcam/the-sewer-lair-tall.webp" alt="A big scruffy grey-brown rat slouches on a worn rust-coloured couch in a smoky, neon-lit room, one foot on a cluttered coffee table, a glass of whiskey in his hand." width="1728" height="2160" loading="lazy"><figcaption>The Sewer Lair (vertical portrait crop): Rat 2 with his genuine uncut bastard coat, warm table lamp, pink neon rim light, and glass of whiskey.</figcaption></figure>
+
+## Full wide frame and 4K master
+
+Every prop in the wide frame—worn rust-colored couch, cluttered coffee table, custom labels, magazines, kettlebell, lamp, neon sign, and floating dust—is modeled and lit in 3D inside Cycles.
+
+<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/the-sewer-lair-4k.jpg"><img src="/ratcam/the-sewer-lair-web.webp" alt="A big scruffy grey-brown rat slouches on a worn rust-coloured couch in a smoky, neon-lit room, one foot on a cluttered coffee table, a glass of whiskey in his hand." width="1920" height="1080" loading="lazy"></a><figcaption>Full wide frame (1920 × 1080) · <a href="https://weirdrobots.com/ratcam/the-sewer-lair-4k.jpg">Open the full 4K master (3840 × 2160 JPEG)</a>.</figcaption></figure>
+
+## What came together here
+
+> [!NOTE] Joel's steering prompts (Dec 27, 12:35–2:00 PM)
+> *"like i think that 116, but with just a little bit of trimming down the gut, and it would be perfect"*
+> *"i do wish we could bring in some of the bastards fur"* · *"dig in and find the bastard"*
+> *"go"* · *"yes its all fine to post"*
+
+> [!WARNING] Friction · Two late catches before locking the 4K master
+> 1. **The accidental 34,500-hair haircut.** His approved scruffy coat was already on his whole body—an earlier edit trying to show chest and arm definition had trimmed roughly `34,500` hairs down to less than half length, erasing the ragged tips. Restoring full length brought the coat back without inventing a new groom.
+> 2. **Honest side-by-side labels.** Before Joel picked a final render, an audit caught that one candidate stacked an extra invented clump layer on top of the approved preset. Pausing the pick to render the untouched preset beside it ensured the final 4K frame matched what Joel actually asked for.
+
+## Reprompt blueprint
+
+```text
+1. Stage every new environment, prop layout, and camera beat in bare clay
+   with rough multi-color key lights before committing to full 4K fur renders.
+
+2. When an approved groom stops reading right inside a new scene, diff the
+   actual hair/shader parameters region by region instead of piling new
+   modifiers on top—check whether a length trim or soft fill light erased the
+   silhouette.
+
+3. Never mislabel a comparison option. If a candidate includes extra tweaks
+   alongside an approved preset, render the untouched preset side-by-side with
+   exact labels before asking the director to pick.
+```
+
+---
+
+[← Previous · Chapter 4: Canon Lookbook & Base Jump](/projects/ratcam/lookbook-and-film) · [Overview](/projects/ratcam) · [Next · Ratcam Glossary →](/projects/ratcam/glossary)
