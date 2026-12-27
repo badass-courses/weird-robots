@@ -26,7 +26,8 @@ Every book, paper, dataset, reference clip, and open-source tool cited across th
 Ron Brinkmann, *The Art and Science of Digital Compositing: Techniques for Visual Effects, Animation and Motion Graphics*, 2nd edition, Morgan Kaufmann (Elsevier), 2008. ISBN 978-0-12-370638-6 (print), 978-0-08-087926-0 (ebook).
 
 - **Cite as:** `Brinkmann 2008, p. N` (printed page numbers only).
-- **Role in Ratcam:** Core digital compositing, lighting integration, and visual-effects reference across lookdev, scene integration, and motion passes.
+- **Chapter 15 contributors cited:** Perry Kass (Rhythm & Hues, pp. 503–505), Sandy Karpman (Pixar, pp. 507–508), and Lou Pecora (Digital Domain, pp. 510–512).
+- **Role in Ratcam:** Core digital compositing, lighting integration, and visual-effects checks for making Rat 2 sit in his room ([Ch 5](/projects/ratcam/sewer-lair#making-him-sit-in-the-room)).
 
 <h3 id="thomas-johnston-1981">Thomas &amp; Johnston 1981</h3>
 

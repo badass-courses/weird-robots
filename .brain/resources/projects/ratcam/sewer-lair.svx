@@ -9,7 +9,7 @@ preview:
 
 **Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · **5 Sewer Lair** · [Glossary](/projects/ratcam/glossary) · [Bibliography](/projects/ratcam/bibliography)
 
-**On this page:** [ShitRat at home](#shitrat-at-home) · [Full wide frame and 4K master](#full-wide-frame-and-4k-master) · [What came together here](#what-came-together-here) · [Reprompt blueprint](#reprompt-blueprint)
+**On this page:** [ShitRat at home](#shitrat-at-home) · [Full wide frame and 4K master](#full-wide-frame-and-4k-master) · [What came together here](#what-came-together-here) · [Making him sit in the room](#making-him-sit-in-the-room) · [Reprompt blueprint](#reprompt-blueprint)
 
 The Sewer Lair. ShitRat at home: one couch, one whiskey, far too many supplements. Everything in the room is 3D, down to the dust. Next he comes alive in it, as a loop.
 
@@ -36,6 +36,22 @@ Joel picked an early draft over a dozen later ones, and asked for a little less 
 > [!WARNING] Friction · Two late catches before locking the 4K master
 > 1. **The accidental 34,500-hair haircut.** His approved scruffy coat was already on his whole body—an earlier edit trying to show chest and arm definition had trimmed roughly `34,500` hairs down to less than half length, erasing the ragged tips. Restoring full length brought the coat back without inventing a new groom.
 > 2. **Honest side-by-side labels.** Before Joel picked a final render, an audit caught that one candidate stacked an extra invented clump layer on top of the approved preset. Pausing the pick to render the untouched preset beside it ensured the final 4K frame matched what Joel actually asked for.
+
+## Making him sit in the room
+
+Rendering him in the room gets you most of the way. These are the checks we run on top, from the book that has taught a generation of compositors, with what they mean for a rat on a couch.
+
+1. **Match the darks before the colours.** Turn the picture's brightness far up for a moment; if the outline of a layer shows, its blacks don't match ([Brinkmann 2008, pp. 380–381](/projects/ratcam/bibliography#brinkmann-2008)).
+2. **A shadow is missing light, not black paint.** Take away only the lamp that's blocked, and leave the others. Two hard shadows from the same lamp don't get darker where they cross ([Brinkmann 2008, pp. 374–377](/projects/ratcam/bibliography#brinkmann-2008)).
+3. **Where things touch, add a small, tight shadow** ([Brinkmann 2008, pp. 378–379](/projects/ratcam/bibliography#brinkmann-2008)). **Our note:** when he lifts the glass, that shadow has to go with it, and come back just before it lands.
+4. **Smoke shows depth through the darks.** The further away, the more the darks lift towards the colour of the air ([Brinkmann 2008, pp. 45–46](/projects/ratcam/bibliography#brinkmann-2008)).
+5. **Grade fur edges with the alpha divided out, then multiply it back.** A dark rim means multiplied twice; a bright rim means the opposite ([Brinkmann 2008, pp. 176–180](/projects/ratcam/bibliography#brinkmann-2008)).
+6. **Soften fur in small steps.** Perry Kass describes how Rhythm & Hues did it on Aslan in *Narnia*: a slight blur mixed back in, a bit more on some patches, then the edge, then matching grain ([Kass, in Brinkmann 2008, ch. 15, pp. 503–505](/projects/ratcam/bibliography#brinkmann-2008)).
+7. **Keep the grain moving.** Frozen grain is more noticeable than none ([Brinkmann 2008, pp. 400–401](/projects/ratcam/bibliography#brinkmann-2008)).
+8. **When the same note keeps coming back, render a mask for it.** Lou Pecora describes doing that at Digital Domain on *I, Robot* ([Pecora, in Brinkmann 2008, ch. 15, pp. 510–512](/projects/ratcam/bibliography#brinkmann-2008)).
+9. **With a locked camera, draw the set once and the characters every frame**, as Sandy Karpman describes from Pixar ([Karpman, in Brinkmann 2008, ch. 15, pp. 507–508](/projects/ratcam/bibliography#brinkmann-2008)). **Our note:** in locked-camera tests we tried that and drew the room again each time after all, because his shadow moves over it.
+
+A few good stills prove little. Watch it at real speed ([Brinkmann 2008, pp. 236–237](/projects/ratcam/bibliography#brinkmann-2008)).
 
 ## Reprompt blueprint
 
