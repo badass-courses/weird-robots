@@ -7,7 +7,7 @@ preview:
   detail: "From a 2,266-triangle webcam puppet and NB3 concept sheets to blind A/B hill-climbing and public acting timing sliders."
 ---
 
-**Chapters:** [Overview](/projects/ratcam) · **1 Live Puppet** · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · [5 Sewer Lair](/projects/ratcam/sewer-lair) · [Glossary](/projects/ratcam/glossary)
+**Chapters:** [Overview](/projects/ratcam) · **1 Live Puppet** · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · [5 Sewer Lair](/projects/ratcam/sewer-lair) · [Glossary](/projects/ratcam/glossary) · [Bibliography](/projects/ratcam/bibliography)
 
 **On this page:** [North Star and NB3 concept sheets](#north-star-and-nb3-concept-sheets) · [First live webcam call](#first-live-webcam-call) · [Keeping blind judges honest](#keeping-blind-judges-honest) · [Public paws and timing sliders](#public-paws-and-timing-sliders) · [Reprompt blueprint](#reprompt-blueprint)
 
@@ -36,7 +36,7 @@ Then we built three prototypes in one afternoon: a moving photo (failed—black-
 > *"is this even possible lol"*
 > *"the illusion of life, acting for animators ... would be better than gimmicks or accessories"*
 
-Six call attempts failed; the seventh worked using the low-poly rat on a live OBS virtual camera. Half an hour after Joel cut props and pushed for real acting principles—crisp [saccades](/glossary/saccade), micro-blinks, and breathing—blind judges scored the exact same rat **3–0** with acting switched on (lifting "alive" from `2.33` to `6.67`).
+Six call attempts failed; the seventh worked using the low-poly rat on a live OBS virtual camera. Half an hour after Joel cut props and pushed for real acting principles ([Thomas & Johnston 1981](/projects/ratcam/bibliography#thomas-johnston-1981); [Hooks 2017](/projects/ratcam/bibliography#hooks-2017))—crisp [saccades](/glossary/saccade), micro-blinks, and breathing—blind judges scored the exact same rat **3–0** with acting switched on (lifting "alive" from `2.33` to `6.67`).
 
 <figure class="idea-photo"><img src="/ratcam/03-obs-talking.webp" alt="Live OBS virtual camera frame of the low-poly crowned rat talking with open jaw, pink nose, and white whiskers" width="1440" height="810" loading="lazy"><figcaption>First working live OBS webcam talk test: a bald, low-poly puppet that holds eye contact and opens his jaw on live audio.</figcaption></figure>
 
@@ -65,7 +65,7 @@ Later, when we studied hand-and-head timing, we gave the public low-poly rat two
 > [!WARNING] Friction · Three real timing traps we hit
 > 1. **Debug builds lag gestures.** The Rust debug build ran ~20 fps and landed quick 100 ms moves up to 5 frames late. Build the **release** binary (as `packages/ratcam/README.md` specifies) to hold 30 fps within 1 frame.
 > 2. **Easing looks finished early at 0 ms.** Even when a move ends on the exact word timestamp, easing slows the paw over its final pixels—so it *looks* finished 1–2 frames (`33–67 ms`) early at 30 fps.
-> 3. **License wall & failed gesture predictor.** We inspected the CVPR 2023 TalkSHOW dataset strictly for private noncommercial research (its license bars commercial courses/tools, so zero TalkSHOW figures entered the public sliders). A small predictor trained on 255 seconds of one public *Last Week Tonight* YouTube bonus clip scored `0.867` on real words vs. `0.856` on shuffled words (lower is better), so we paused automatic gesture prediction and switched to human-weighted sliders + local webcam capture.
+> 3. **License wall & failed gesture predictor.** We inspected the CVPR 2023 TalkSHOW dataset ([Yi et al. 2023](/projects/ratcam/bibliography#yi-et-al-2023)) strictly for private noncommercial research (its license bars commercial courses/tools, so zero TalkSHOW figures entered the public sliders). A small predictor trained on 255 seconds of one public *Last Week Tonight* YouTube bonus clip ([Last Week Tonight 2026](/projects/ratcam/bibliography#last-week-tonight-2026)) scored `0.867` on real words vs. `0.856` on shuffled words (lower is better), so we paused automatic gesture prediction and switched to human-weighted sliders + local webcam capture.
 
 ## Reprompt blueprint
 

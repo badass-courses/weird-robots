@@ -7,7 +7,7 @@ preview:
   detail: "Why a mathematically clean mesh still looked like a pit bull, recovering canon from the director's words, catching a fake eye reflection, and mastering The Base Jump."
 ---
 
-**Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · **4 Lookbook & Film** · [5 Sewer Lair](/projects/ratcam/sewer-lair) · [Glossary](/projects/ratcam/glossary)
+**Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · **4 Lookbook & Film** · [5 Sewer Lair](/projects/ratcam/sewer-lair) · [Glossary](/projects/ratcam/glossary) · [Bibliography](/projects/ratcam/bibliography)
 
 **On this page:** [A clean mesh can still lose the character](#a-clean-mesh-can-still-lose-the-character) · [Always audit the cheat](#always-audit-the-cheat) · [The Base Jump and sandboxed rendering](#the-base-jump-and-sandboxed-rendering) · [Reprompt blueprint](#reprompt-blueprint)
 

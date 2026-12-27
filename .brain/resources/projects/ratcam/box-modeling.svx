@@ -7,7 +7,7 @@ preview:
   detail: "Seven parallel modeling agents, a 13,335-quad seam-locked character cage, and a formally verified multiplayer Blender MCP cartridge."
 ---
 
-**Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · **3 Box Modeling** · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · [5 Sewer Lair](/projects/ratcam/sewer-lair) · [Glossary](/projects/ratcam/glossary)
+**Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · **3 Box Modeling** · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · [5 Sewer Lair](/projects/ratcam/sewer-lair) · [Glossary](/projects/ratcam/glossary) · [Bibliography](/projects/ratcam/bibliography)
 
 **On this page:** [The 9-agent setup](#the-9-agent-setup) · [Watching the mesh get built](#watching-the-mesh-get-built) · [Rat 2 quad-cage and seam contract](#rat-2-quad-cage-and-seam-contract) · [Inside box-modeling and its Spock proof](#inside-box-modeling-and-its-spock-proof) · [Live commit-rule simulator](#live-commit-rule-simulator) · [Reprompt blueprint](#reprompt-blueprint)
 
@@ -22,7 +22,7 @@ Once the flat 4-panel [orthographic plates](/glossary/orthographic-plate) were l
 > [!WARNING] Friction · Why blind `bpy` scripts failed
 > Writing one-off Blender Python scripts turned every small vertex tweak into a blind batch job: vertex indices shifted after every cut, agents couldn't see the silhouette delta immediately, and reverting one bad ear pull risked wiping neighboring work. That friction forced us to build typed modeling hands instead of handing agents an arbitrary Python `exec` tool.
 
-So we split Rat 2 into seven parts behind a millimeter seam contract, launched seven parallel modeling workers under an Art Director, and built [`@rat-stack/box-modeling`](https://github.com/joelhooks/rat-stack/tree/main/packages/box-modeling) right underneath them—a serverless multiplayer Blender box-modeling MCP cartridge backed by one SQLite event ledger and [optimistic concurrency](/glossary/optimistic-concurrency).
+So we split Rat 2 into seven parts behind a millimeter seam contract, launched seven parallel modeling workers under an Art Director, and built [`@rat-stack/box-modeling`](https://github.com/joelhooks/rat-stack/tree/main/packages/box-modeling) right underneath them—a serverless multiplayer Blender box-modeling MCP cartridge backed by one SQLite event ledger and [optimistic concurrency](/glossary/optimistic-concurrency) ([Kung & Robinson 1981](/projects/ratcam/bibliography#kung-robinson-1981)).
 
 ## The 9-agent setup
 
@@ -52,7 +52,7 @@ Every assembly run automatically projects the subdivided cyan cage silhouette ri
 
 ## Rat 2 quad-cage and seam contract
 
-At revision 92, the welded Rat 2 cage is **13,351 vertices and 13,335 faces—100% quads, zero triangles, zero n-gons**. Standing bounding box: **`159.8 × 283.1 × 185.4 mm`** (`+X` his left, `-Y` nose, `+Z` up, origin mid-eye, floor `Z = -159 mm`), built for two levels of [Catmull-Clark subdivision](/glossary/catmull-clark-subdivision) behind a [three-loop seam lock](/glossary/three-loop-seam-lock).
+At revision 92, the welded Rat 2 cage is **13,351 vertices and 13,335 faces—100% quads, zero triangles, zero n-gons**. Standing bounding box: **`159.8 × 283.1 × 185.4 mm`** (`+X` his left, `-Y` nose, `+Z` up, origin mid-eye, floor `Z = -159 mm`), built for two levels of [Catmull-Clark subdivision](/glossary/catmull-clark-subdivision) ([Catmull & Clark 1978](/projects/ratcam/bibliography#catmull-clark-1978)) behind a [three-loop seam lock](/glossary/three-loop-seam-lock).
 
 <figure class="idea-photo"><picture class="ink"><source media="screen and (prefers-color-scheme: dark) and (max-width: 639.98px)" srcset="/blueprints/rat-2-architecture-mobile-dark.svg" width="420" height="885"><source media="screen and (prefers-color-scheme: dark)" srcset="/blueprints/rat-2-architecture-dark.svg" width="880" height="565"><source media="screen and (max-width: 639.98px)" srcset="/blueprints/rat-2-architecture-mobile.svg" width="420" height="885"><img src="/blueprints/rat-2-architecture.svg" alt="Monochrome technical blueprint of the Rat 2 modular 7-part quad cage, exact seam-ring vertex counts, three-loop subdivision lock, and five-layer detail stack" width="880" height="565" loading="lazy"></picture><figcaption>FIG 01 · Rat 2 (R92) modular quad-cage breakdown, three-loop seam lock, and five-layer detail stack.</figcaption></figure>
 

@@ -7,7 +7,7 @@ preview:
   detail: "End-to-end build log, verbatim prompts, NB3 friction, real mesh progression, glossary, and reprompt blueprints from Day 1 to Rat 2."
 ---
 
-**Chapters:** **Overview** · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · [5 Sewer Lair](/projects/ratcam/sewer-lair) · [Glossary](/projects/ratcam/glossary)
+**Chapters:** **Overview** · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · [5 Sewer Lair](/projects/ratcam/sewer-lair) · [Glossary](/projects/ratcam/glossary) · [Bibliography](/projects/ratcam/bibliography)
 
 **On this page:** [The five chapters](#the-five-chapters) · [Verbatim prompt timeline](#verbatim-prompt-timeline) · [Where NB3 helped and fought back](#where-nb3-helped-and-fought-back) · [Visual progression](#visual-progression) · [Master reprompt guide](#master-reprompt-guide) · [Public code](#public-code)
 
@@ -27,6 +27,7 @@ Just like [Animatronic eyeball](/projects/eyeball), each chapter proves behavior
 - **Chapter 4 · [Canon lookbook, glamour shots & *The Base Jump*](/projects/ratcam/lookbook-and-film)** — Why a mathematically clean mesh still looked like a pit bull at 6:41 AM, auditing the director's transcript into a quote-anchored `LIKENESS.md`, catching a fake painted eye reflection, and [The Base Jump](https://x.com/joelhooks/status/2136937228421271563) (his first film, base jumping off a building).
 - **Chapter 5 · [The Sewer Lair](/projects/ratcam/sewer-lair)** — ShitRat at home: one couch, one whiskey, far too many supplements—everything in the room built in 3D down to the dust, with the full 4K master.
 - **Reference · [Ratcam Glossary](/projects/ratcam/glossary)** — Plain-English definitions for every 3D modeling, acting, and multi-agent term (`box modeling`, `quad topology`, `three-loop seam lock`, `viseme`, `bruxing`, `morph target`, `optimistic concurrency`, `lookdev`).
+- **Sources · [Ratcam Bibliography](/projects/ratcam/bibliography)** — Course-wide books, papers, datasets, reference clips, and open-source tools under short anchorable keys (such as `Brinkmann 2008, p. N`).
 
 ## Verbatim prompt timeline
 
@@ -85,4 +86,4 @@ Each chapter ends with a copy-pasteable **Reprompt Blueprint**. To run the whole
 
 ---
 
-[Next · Chapter 1: Day 1, blind judges & timing sliders →](/projects/ratcam/live-puppet) · [Glossary](/projects/ratcam/glossary)
+[Next · Chapter 1: Day 1, blind judges & timing sliders →](/projects/ratcam/live-puppet) · [Glossary](/projects/ratcam/glossary) · [Bibliography](/projects/ratcam/bibliography)

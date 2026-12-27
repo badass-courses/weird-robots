@@ -1,0 +1,94 @@
+---
+title: "Bibliography · Ratcam sources & citations"
+preview:
+  kind: "Weird Robots · Ratcam"
+  art: "/blueprints/rat-2-architecture.svg"
+  theme: "ink"
+  detail: "Course-wide bibliography, short citation keys, and licensing boundaries for the books, papers, datasets, and open-source tools behind Ratcam."
+---
+
+**Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · [5 Sewer Lair](/projects/ratcam/sewer-lair) · [Glossary](/projects/ratcam/glossary) · **Bibliography**
+
+**On this page:** [How citations work here](#how-citations-work-here) · [Books](#books) · [Papers and datasets](#papers-and-datasets) · [Public video references](#public-video-references) · [Open-source software and tools](#open-source-software-and-tools)
+
+Every book, paper, dataset, reference clip, and open-source tool cited across the Ratcam chapters lives on this page under a short anchorable key (for example, `Brinkmann 2008, p. 378`).
+
+## How citations work here
+
+- **Paraphrase, never copy.** Paid books and reference texts are cited in our own words with **printed page numbers** (never e-reader locations), with zero verbatim excerpts and zero copied figures.
+- **Respect license boundaries.** Noncommercial research datasets (such as TalkSHOW) are named and linked for provenance only—no dataset files, derived timing figures, or meshes ship in the course or public tools.
+- **Link official clips only.** External video references are linked at their official URLs; no third-party frames, audio, or likenesses are embedded.
+
+## Books
+
+<h3 id="brinkmann-2008">Brinkmann 2008</h3>
+
+Ron Brinkmann, *The Art and Science of Digital Compositing: Techniques for Visual Effects, Animation and Motion Graphics*, 2nd edition, Morgan Kaufmann (Elsevier), 2008. ISBN 978-0-12-370638-6 (print), 978-0-08-087926-0 (ebook).
+
+- **Cite as:** `Brinkmann 2008, p. N` (printed page numbers only).
+- **Role in Ratcam:** Core digital compositing, lighting integration, and visual-effects reference across lookdev, scene integration, and motion passes.
+
+<h3 id="thomas-johnston-1981">Thomas &amp; Johnston 1981</h3>
+
+Frank Thomas and Ollie Johnston, *Disney Animation: The Illusion of Life*, Abbeville Press, 1981 (ISBN 978-0-89659-233-6); republished as *The Illusion of Life: Disney Animation*, Hyperion / Disney Editions, 1995 (ISBN 978-0-7868-6070-8).
+
+- **Cite as:** `Thomas & Johnston 1981` (or `Thomas & Johnston 1995, p. N` when citing the revised edition).
+- **Role in Ratcam:** Animation acting fundamentals—appealing silhouettes, timing, and performance over accessories ([Ch 1](/projects/ratcam/live-puppet)).
+
+<h3 id="hooks-2017">Hooks 2017</h3>
+
+Ed Hooks, *Acting for Animators*, 4th edition, Routledge, 2017. ISBN 978-1-138-66912-3.
+
+- **Cite as:** `Hooks 2017, p. N`.
+- **Role in Ratcam:** Character acting craft—eye contact, stillness before action, and thought-driven movement ([Ch 1](/projects/ratcam/live-puppet)).
+
+## Papers and datasets
+
+<h3 id="catmull-clark-1978">Catmull &amp; Clark 1978</h3>
+
+Edwin Catmull and James Clark, "Recursively generated B-spline surfaces on arbitrary topological meshes," *Computer-Aided Design*, vol. 10, no. 6, pp. 350–355, 1978. DOI: [10.1016/0010-4485(78)90110-0](https://doi.org/10.1016/0010-4485(78)90110-0).
+
+- **Cite as:** `Catmull & Clark 1978`.
+- **Role in Ratcam:** Mathematical basis for the `SubD L2` quad-cage workflow and [three-loop seam lock](/glossary/three-loop-seam-lock) ([Ch 3](/projects/ratcam/box-modeling), [Glossary](/glossary/catmull-clark-subdivision)).
+
+<h3 id="kung-robinson-1981">Kung &amp; Robinson 1981</h3>
+
+H. T. Kung and John T. Robinson, "On Optimistic Methods for Concurrency Control," *ACM Transactions on Database Systems (TODS)*, vol. 6, no. 2, pp. 213–226, 1981. DOI: [10.1145/319566.319567](https://doi.org/10.1145/319566.319567).
+
+- **Cite as:** `Kung & Robinson 1981`.
+- **Role in Ratcam:** Foundational optimistic concurrency control model behind the lock-free commit rule in `@rat-stack/box-modeling` ([Ch 3](/projects/ratcam/box-modeling), [Glossary](/glossary/optimistic-concurrency)).
+
+<h3 id="yi-et-al-2023">Yi et al. 2023</h3>
+
+Hongwei Yi, Hualin Liang, Yifei Liu, Qiong Cao, Yandong Wen, Timo Bolkart, Dacheng Tao, and Michael J. Black, "Generating Holistic 3D Human Motion from Speech" (TalkSHOW), *IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)*, 2023. [Project page](https://talkshow.is.tue.mpg.de/) · [arXiv:2212.04420](https://arxiv.org/abs/2212.04420).
+
+- **Cite as:** `Yi et al. 2023`.
+- **Role in Ratcam:** Inspected solely for private noncommercial research during timing exploration; because its license restricts use to noncommercial research, zero TalkSHOW data or timing parameters enter the public course sliders or tools ([Ch 1](/projects/ratcam/live-puppet)).
+
+## Public video references
+
+<h3 id="last-week-tonight-2026">Last Week Tonight 2026</h3>
+
+*Last Week Tonight with John Oliver*, "Ghanaian Movie Posters" (official YouTube bonus segment, published June 10, 2026): [youtube.com/watch?v=RJ2_ragq3zw](https://www.youtube.com/watch?v=RJ2_ragq3zw).
+
+- **Cite as:** `Last Week Tonight 2026`.
+- **Role in Ratcam:** Official public clip referenced during our early desk-timing test in [Chapter 1](/projects/ratcam/live-puppet); linked only, with no third-party frames, audio, or likeness included on this site.
+
+<h3 id="the-base-jump-2026">The Base Jump 2026</h3>
+
+Joel Hooks, *The Base Jump* (Rat 2's first finished film, posted December 26, 2026): [x.com/joelhooks/status/2136937228421271563](https://x.com/joelhooks/status/2136937228421271563).
+
+- **Cite as:** `The Base Jump 2026`.
+- **Role in Ratcam:** Public debut film for the box-modeled Rat 2 body ([Overview](/projects/ratcam), [Ch 4](/projects/ratcam/lookbook-and-film)).
+
+## Open-source software and tools
+
+- **[`joelhooks/ratcam` (`packages/ratcam`)](https://github.com/joelhooks/ratcam/tree/main/packages/ratcam)** — Public low-poly live webcam puppet, arm controls, and TypeScript timing workbench ([Ch 1](/projects/ratcam/live-puppet)).
+- **[`joelhooks/rat-stack` (`packages/box-modeling`)](https://github.com/joelhooks/rat-stack/tree/main/packages/box-modeling)** · [Cartridge docs](https://ratstack.sh/cartridges#box-modeling) — MIT-licensed multiplayer Blender box-modeling MCP cartridge backed by SQLite and a formally checked commit rule ([Ch 3](/projects/ratcam/box-modeling)).
+- **[Baku (`anomalyco/baku`)](https://github.com/anomalyco/baku)** (GPL-3.0-or-later) — Out-of-process stateless Blender CLI invoked across a process boundary by `@rat-stack/box-modeling` ([Ch 3](/projects/ratcam/box-modeling)).
+- **[Blender & Cycles](https://www.blender.org)** (GPL-2.0-or-later) — 3D modeling, rigging, and path-traced rendering suite used from bare clay through 4K lookdev ([Ch 2](/projects/ratcam/sculpt-and-drawings)–[Ch 5](/projects/ratcam/sewer-lair)).
+- **[Bubblewrap (`bwrap`)](https://github.com/containers/bubblewrap)** (LGPL-2.0-or-later) — Linux user-namespace sandbox isolating headless `.blend` renders from the host home directory and network ([Ch 4](/projects/ratcam/lookbook-and-film)).
+
+---
+
+[← Previous · Ratcam Glossary](/projects/ratcam/glossary) · [Overview](/projects/ratcam)
