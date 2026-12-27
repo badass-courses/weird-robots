@@ -9,7 +9,7 @@ preview:
 
 **Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · **5 Sewer Lair** · [Glossary](/projects/ratcam/glossary) · [Bibliography](/projects/ratcam/bibliography)
 
-**On this page:** [ShitRat at home](#shitrat-at-home) · [Full wide frame and 4K master](#full-wide-frame-and-4k-master) · [What came together here](#what-came-together-here) · [Making him sit in the room](#making-him-sit-in-the-room) · [Reprompt blueprint](#reprompt-blueprint)
+**On this page:** [ShitRat at home](#shitrat-at-home) · [Full wide frame and 4K master](#full-wide-frame-and-4k-master) · [What came together here](#what-came-together-here) · [How one frame is made](#how-one-frame-is-made) · [Making him sit in the room](#making-him-sit-in-the-room) · [Reprompt blueprint](#reprompt-blueprint)
 
 The Sewer Lair. ShitRat at home: one couch, one whiskey, far too many supplements. Everything in the room is 3D, down to the dust. Next he comes alive in it, as a loop.
 
@@ -36,6 +36,12 @@ Joel picked an early draft over a dozen later ones, and asked for a little less 
 > [!WARNING] Friction · Two late catches before locking the 4K master
 > 1. **The accidental 34,500-hair haircut.** His approved scruffy coat was already on his whole body—an earlier edit trying to show chest and arm definition had trimmed roughly `34,500` hairs down to less than half length, erasing the ragged tips. Restoring full length brought the coat back without inventing a new groom.
 > 2. **Honest side-by-side labels.** Before Joel picked a final render, an audit caught that one candidate stacked an extra invented clump layer on top of the approved preset. Pausing the pick to render the untouched preset beside it ensured the final 4K frame matched what Joel actually asked for.
+
+## How one frame is made
+
+How one frame is made. Every step is its own layer: the wall and window, the couch, the table with nobody home. Then he sits down, and the room gets his shadow and his light before it gets him. The glass is drawn on its own because it bends what's behind it. Haze, street light through the blinds, joint smoke and dust come last, then film and grain. Keeping them apart means one lamp or one curl of smoke can change without drawing the fur again.
+
+<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/sewer-lair-how-one-frame-is-made.jpg"><img src="/ratcam/sewer-lair-how-one-frame-is-made.webp" alt="Sixteen small pictures build up one frame: empty wall, couch, corner, table, a rat-shaped hole with his shadow, the furry rat alone, the whiskey glass alone, all of it together, then haze, light through blinds, joint smoke, dust, and the finished frame of the rat taking a sip." width="3100" height="1966" loading="lazy"></a><figcaption>Sixteen compositing layers from empty wall to finished frame (4 × 4 grid, from a frame of the coming loop) · <a href="https://weirdrobots.com/ratcam/sewer-lair-how-one-frame-is-made.jpg">Open full-size 3100 × 1966 breakdown sheet</a> to read every caption.</figcaption></figure>
 
 ## Making him sit in the room
 
