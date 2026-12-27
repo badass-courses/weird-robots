@@ -15,9 +15,9 @@ The Sewer Lair. ShitRat at home: one couch, one whiskey, far too many supplement
 
 ## ShitRat at home
 
-After locking the 13,335-quad Rat 2 cage ([Chapter 3](/projects/ratcam/box-modeling)) and recovering his canonical ears, nose scar, and scruffy coat ([Chapter 4](/projects/ratcam/lookbook-and-film)), Rat 2 moved out of the neutral studio backdrop and into his own 1970s Lower East Side flat—lit by a warm table lamp, pink neon, and blue Venetian blinds.
+After locking the 13,335-quad Rat 2 cage ([Chapter 3](/projects/ratcam/box-modeling)) and recovering his canonical ears, nose scar, and scruffy coat ([Chapter 4](/projects/ratcam/lookbook-and-film)), Rat 2 moved out of the neutral studio backdrop and into his own present-day Lower East Side flat, where everything looks like 1977 because he likes it that way—lit by a warm table lamp, pink neon, and blue Venetian blinds.
 
-<figure class="idea-photo"><img src="/ratcam/the-sewer-lair-tall.webp" alt="A big scruffy grey-brown rat slouches on a worn rust-coloured couch in a smoky, neon-lit room, one foot on a cluttered coffee table, a glass of whiskey in his hand." width="1728" height="2160" loading="lazy"><figcaption>The Sewer Lair (vertical portrait crop): Rat 2 with his genuine uncut bastard coat, warm table lamp, pink neon rim light, and glass of whiskey.</figcaption></figure>
+<figure class="idea-photo"><img src="/ratcam/the-sewer-lair-tall.webp" alt="A big scruffy grey-brown rat slouches on a worn rust-coloured couch in a smoky, neon-lit room, one foot on a cluttered coffee table, a glass of whiskey in his hand." width="1728" height="2160" loading="lazy"><figcaption>The Sewer Lair (vertical portrait crop): Rat 2 with his full-length scruffy coat, warm table lamp, pink neon rim light, and glass of whiskey.</figcaption></figure>
 
 ## Full wide frame and 4K master
 
@@ -27,10 +27,7 @@ Every prop in the wide frame—worn rust-colored couch, cluttered coffee table, 
 
 ## What came together here
 
-> [!NOTE] Joel's steering prompts (Dec 27, 12:35–2:00 PM)
-> *"like i think that 116, but with just a little bit of trimming down the gut, and it would be perfect"*
-> *"i do wish we could bring in some of the bastards fur"* · *"dig in and find the bastard"*
-> *"go"* · *"yes its all fine to post"*
+Joel picked an early draft over a dozen later ones, and asked for a little less gut and his old scruffy coat back.
 
 > [!WARNING] Friction · Two late catches before locking the 4K master
 > 1. **The accidental 34,500-hair haircut.** His approved scruffy coat was already on his whole body—an earlier edit trying to show chest and arm definition had trimmed roughly `34,500` hairs down to less than half length, erasing the ragged tips. Restoring full length brought the coat back without inventing a new groom.

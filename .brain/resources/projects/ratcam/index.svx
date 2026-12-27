@@ -43,7 +43,7 @@ Every major turn happened because a human who knew what good looks like interrup
 | **7 · Swarm + MCP** | *"blender box modeling mcp as a ratstack cartridge"* · *"agents should be able to collaborate and work the same file"* · *"prioritize single model multi agent"* | Launched 7 part builders under an Art Director and shipped `@rat-stack/box-modeling` (36 tools, SQLite ledger, Spock 6-invariant proof) | [Chapter 3](/projects/ratcam/box-modeling) |
 | **8 · Canon rescue** | *"he looks like a pit bull and the left ear scar is insanely big"* · *"that chat's transcript has ALL of my steering"* · *"build a canonical shitrat lookbook"* | Audited every message since Dec 19 into `LIKENESS.md`; fixed ear silhouette & scar strength 3 in 45 minutes (*"yes he's back"*) | [Chapter 4](/projects/ratcam/lookbook-and-film) |
 | **9 · Optical audit** | *"the eyeball reflection is weird"* | Caught a painted cornea hexagon sticker; redid it as a true ray-traced studio reflection | [Chapter 4](/projects/ratcam/lookbook-and-film) |
-| **10 · The Sewer Lair** | *"dig in and find the bastard"* · *"go"* · *"yes its all fine to post"* | Restored his genuine uncut bastard coat after tracing an accidental 34,500-hair trim and rendered the 4K Sewer Lair master | [Chapter 5](/projects/ratcam/sewer-lair) |
+| **10 · The Sewer Lair** | *(plain direction: early draft, less gut, old scruffy coat back)* | Restored his full-length scruffy coat after tracing an accidental 34,500-hair trim and rendered the 4K Sewer Lair master | [Chapter 5](/projects/ratcam/sewer-lair) |
 
 ## Where NB3 helped and fought back
 
