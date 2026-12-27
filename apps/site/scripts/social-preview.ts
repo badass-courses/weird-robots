@@ -26,7 +26,7 @@ const blueprintArtPattern =
 
 const skippedBlueprintSuffix = /(?:-(?:dark|mobile|a4))\.svg$/u;
 
-const napkinArtPattern = /^\/(?:eyeball|parol6)\/[^/]+-light\.webp$/u;
+const napkinArtPattern = /^\/(?:eyeball|parol6|ratcam)\/[^/]+-light\.webp$/u;
 
 const curatedArtGrid = new Map<string, readonly string[]>([
   [

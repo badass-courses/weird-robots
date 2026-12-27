@@ -1,0 +1,81 @@
+---
+title: "Chapter 1 · Day 1, blind judges & timing sliders"
+preview:
+  kind: "Weird Robots · Ratcam"
+  art: "/ratcam/04-timing-sliders.webp"
+  theme: "split"
+  detail: "From a 2,266-triangle webcam puppet to blind A/B hill-climbing and public acting timing sliders."
+---
+
+Ratcam did not start in Blender. It started on December 19 as a bald, low-poly, 2,266-triangle puppet driven by code—because a bad puppet that actually looks you in the eye beats a static render every time.
+
+> [!NOTE] Joel's opening prompt (Dec 19, 11:51 AM)
+> *"it'd be really fuckin cool if we could simulate a webcam for shitrat"*
+> *"like it should make fucking EYE CONTACT"*
+
+## 1. The North Star & three rats in one afternoon
+
+First we set a visual target: an on-air 1080p60 webcam frame with a live audio-to-viseme waveform so every agent knew what "done" looked like.
+
+<figure class="idea-photo"><img src="/ratcam/01-north-star.webp" alt="On-air 1080p60 live webcam north-star target showing a furry rat holding a USB cable beside a realtime voice-to-viseme waveform" width="1440" height="465" loading="lazy"><figcaption>Dec 19 North Star target (generated concept plate): a live 1080p60 webcam rat with real-time voice-to-viseme meters.</figcaption></figure>
+
+Then we built three prototypes in one afternoon: a moving photo (failed—black-bead eyes couldn't hold eye contact), a bald 2,266-triangle low-poly rat rendered in Rust/wgpu, and a furred pass. Moving from CPU rasterization (`9.4 ms`) to Metal GPU (`3.0 ms`) gave us live headroom to wire a full facial control board.
+
+<figure class="idea-photo"><img src="/ratcam/02-hillclimb-ab.webp" alt="Side-by-side blind A/B hill-climb comparison of the 2,266-triangle low-poly rat showing CPU raster at 9.4 ms on the left versus wgpu Metal at 3.0 ms on the right with ortho wireframes and facial sliders" width="1440" height="405" loading="lazy"><figcaption>Blind A/B hill-climb Round 001: 2,266-triangle low-poly rat with orthographic wireframes, facial control board, and emotion blend space (9.4 ms CPU vs. 3.0 ms Metal GPU).</figcaption></figure>
+
+## 2. First live webcam call & turning acting on
+
+> [!NOTE] Joel's steering prompts (Dec 19, 5:10–6:36 PM)
+> *"is this even possible lol"*
+> *"the illusion of life, acting for animators ... would be better than gimmicks or accessories"*
+
+Six call attempts failed; the seventh worked using the low-poly rat on a live OBS virtual camera. Half an hour after Joel cut props and pushed for real acting principles instead, blind judges scored the exact same rat **3–0** with acting switched on (lifting "alive" from `2.33` to `6.67`).
+
+<figure class="idea-photo"><img src="/ratcam/03-obs-talking.webp" alt="Live OBS virtual camera frame of the low-poly crowned rat talking with open jaw, pink nose, and white whiskers" width="1440" height="810" loading="lazy"><figcaption>First working live OBS webcam talk test: a bald, low-poly puppet that holds eye contact and opens his jaw on live audio.</figcaption></figure>
+
+## 3. Keeping the blind judges honest
+
+> [!NOTE] Joel's reality check (Dec 19, 9:24 PM)
+> *"are the judges high? lol"*
+
+Without the target image in the frame, multi-model judges drifted up near `8/10` on a rat that still looked rough. Putting the north-star target plate beside every candidate dropped his score immediately to **`4.33/10`**. That single rule—**always judge side-by-side against the target plate, never in isolation**—stayed mandatory for the rest of the build.
+
+## 4. Public low-poly paws & timing sliders
+
+Later, when we studied hand-and-head timing (starting from one public 10-minute *Last Week Tonight* YouTube bonus clip and checking TalkSHOW strictly for noncommercial research—never pulling TalkSHOW numbers into public tools), we gave the public low-poly rat two simple forearms and pink paws plus five live TypeScript timing sliders in [`joelhooks/ratcam`](https://github.com/joelhooks/ratcam/tree/main/packages/ratcam).
+
+<figure class="idea-photo"><img src="/ratcam/04-timing-sliders.webp" alt="Ratcam Timing web workbench showing the low-poly crowned rat raising a pink paw alongside five acting sliders and a word-by-word timeline track" width="1240" height="900" loading="lazy"><figcaption>The public timing workbench (<code>pnpm ratcam timing</code>): five acting sliders over a word timeline comparing mechanical motion (Robot) against stillness-paced gestures (Eye).</figcaption></figure>
+
+| Slider | Range | Step | Default | What it changes |
+| --- | --- | --- | --- | --- |
+| `wordShare` | `0..1` | `0.05` | `0.40` | Fraction of weighted words that get a gesture |
+| `moveMs` | `100..800` | `20` | `360` | Duration of each gesture sweep in milliseconds |
+| `handShiftMs` | `-250..250` | `10` | `0` | Early/late shift of the paw landing against the word |
+| `headBeforeHandMs` | `-250..250` | `10` | `-80` | Lead/lag of the head turn relative to the paw |
+| `stillBeforeMs` | `0..1000` | `50` | `300` | Required stillness hold before a burst; overlapping lower-weight words drop |
+
+One subtle discovery from frame measurements: even when a gesture is scheduled to land right on the word (`0 ms`), easing slows the paw down as it arrives, so it often *looks* finished 1–2 frames (`33–67 ms`) early at 30 fps.
+
+## Reprompt blueprint · Rebuild Chapter 1
+
+Use this exact sequence with any coding agent to recreate the live puppet and blind hill-climb loop from scratch:
+
+```text
+1. Build the ugliest possible real-time 3D head first (<2,500 tris, no fur)
+   with explicit gaze_yaw (-40..40°), gaze_pitch (-35..35°), eyelid openness,
+   and jaw controls over a live webcam / virtual camera sink.
+
+2. Generate a single North Star target image BEFORE any visual judging.
+   Every blind A/B council prompt must render Candidate A, Candidate B, and
+   the North Star side-by-side at identical framing—never judge a candidate alone.
+
+3. Add acting before props: saccades, blink timing, micro-breathing, and
+   stillness holds (`stillBeforeMs`) beat hats and accessories every time.
+
+4. Expose the controls as a typed TypeScript package (`packages/ratcam`) with a
+   release build hitting 30 fps and a browser timing workbench comparing
+   mechanical every-word motion against stillness-gated gestures.
+```
+
+- **Previous:** [Ratcam · Full story hub](/projects/ratcam)
+- **Next:** [Chapter 2 · Clay acting, armpit surgery & orthographic drawings](/projects/ratcam/sculpt-and-drawings)

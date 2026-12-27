@@ -1,0 +1,129 @@
+---
+title: "Chapter 3 · Rat 2 quad cage, 9-agent swarm & @rat-stack/box-modeling"
+preview:
+  kind: "Weird Robots · Ratcam"
+  art: "/blueprints/rat-2-architecture.svg"
+  theme: "split"
+  detail: "Seven parallel modeling agents, a 13,335-quad seam-locked character cage, and a formally verified multiplayer Blender MCP cartridge."
+---
+
+Once the flat 4-panel orthographic drawings were locked on December 25, two problems showed up at once: seven agents needed to box-model different parts of the same animal in parallel without tearing the joints apart, and agents writing blind `bpy` scripts couldn't see what they moved or cleanly undo a bad pull.
+
+> [!NOTE] Joel's swarm & tool prompts (Dec 25, 5:50–7:52 PM)
+> *"blender box modeling mcp as a ratstack cartridge"*
+> *"there is prior art for blender mcps on github plus baku"*
+> *"agents should be able to collaborate and work the same file"*
+> *"prioritize single model multi agent"*
+
+So we split Rat 2 into seven parts behind a millimeter seam contract, launched seven parallel modeling workers under an Art Director, and built [`@rat-stack/box-modeling`](https://github.com/joelhooks/rat-stack/tree/main/packages/box-modeling) right underneath them—a serverless multiplayer Blender box-modeling MCP cartridge backed by one SQLite event ledger and a formally verified commit rule.
+
+## 1. The 9-agent setup & what the agents actually see
+
+Each worker owns its own part (`head`, `mouth`, `ears`, `body`, `hand`, `feet & tail`, plus `assembly`, an `Art Director`, and the `MCP cartridge` builder). In `@rat-stack/box-modeling`, there is no central server and no open network port: every agent runs its own `stdio` MCP process against one shared SQLite file (`rat-2.sqlite`), acquires 20-minute auto-expiring region claims (`box_claim`), negotiates shared rings (`box_share_seam`), and receives a calibrated orthographic render with millimeter rulers and magenta pinned seam rings on every move.
+
+<figure class="idea-photo"><img src="/ratcam/26-multi-agent-setup.webp" alt="Multi-agent Rat 2 workstation view showing 9 parallel threads on the left, live Head and Mouth stdio MCP sessions negotiating lip seam R12 and blocking a stale write on top, and the calibrated millimeter workbench render below" width="1440" height="860" loading="lazy"><figcaption>The multi-agent setup: nine parallel workers (7 part builders, Art Director, MCP cartridge) coordinating through one SQLite ledger, with the actual calibrated <code>box_look()</code> return image at bottom.</figcaption></figure>
+
+## 2. Watching the mesh get built (R1 → R82 → R92)
+
+Look at how much cleaner the cage became once every part ran over the calibrated orthographic plates behind strict quad and seam-ring checks.
+
+<figure class="idea-photo"><img src="/ratcam/09-r1-wire.webp" alt="Rat 2 R1 early welded wireframe sheet showing coarse proportions, smooth sausage fingers, and rough ear loops" width="1440" height="1058" loading="lazy"><figcaption><strong>R1 (first welded assembly):</strong> coarse silhouette, smooth sausage fingers, and early block-out loops across all seven parts.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ratcam/10-r82-wire.webp" alt="Rat 2 R82 refined quad cage wireframe sheet showing sculpted knuckles, palm cushions, claws, cheek loops, and 100 percent quad topology" width="1440" height="1058" loading="lazy"><figcaption><strong>R82 (refined quad cage):</strong> sculpted knuckles, palm pads, curved claws, cheek and belly flow—100% quads, zero triangles, zero n-gons.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ratcam/11-r82-clay.webp" alt="Rat 2 R82 smooth clay turnaround sheet showing clean subdivision surfaces across front, three-quarter, back, face, hand, and left profile views" width="1440" height="1058" loading="lazy"><figcaption><strong>R82 bare clay turnaround:</strong> Catmull-Clark level-2 subdivision with zero pinching across all six welded part seams.</figcaption></figure>
+
+Two targeted part surgeries fixed the hardest anatomical areas—rebuilding the ear root off a pinched "dish on a pipe" into radiating quad rings, and constructing a real 1,820-quad oral cavity (gums, beveled incisors, tongue) behind the 36-point lip seam:
+
+<figure class="idea-photo"><img src="/ratcam/12-earroot-wire.webp" alt="Six-panel comparison of target ear anatomy versus rebuilt quad-loop ear roots on both the torn left ear and whole right ear" width="1440" height="960" loading="lazy"><figcaption><strong>Ear-root surgery:</strong> matching the target ear silhouette while routing clean concentric quad rings cleanly into the skull.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ratcam/13-mouth-cavity-wire.webp" alt="Wireframe view inside the Rat 2 mouth cavity showing quad-modeled upper and lower incisors, tongue, and dark oral lining" width="1440" height="1152" loading="lazy"><figcaption><strong>Inside the mouth cavity (1,820 quads):</strong> real beveled incisors, gums, and seated tongue—built behind a locked 36-point lip seam.</figcaption></figure>
+
+Every assembly run automatically projects the subdivided cyan cage silhouette right over the gold target contour at `0.125 mm/px` and emits a machine-checked receipt. At R92: **front mean error `0.825 mm`**, **0 open seams**, **0 non-manifold edges**, **0 crossings**, and **`0.00000 mm` max seam gap across all six interfaces**.
+
+<figure class="idea-photo"><img src="/ratcam/14-r92-overlay.webp" alt="Side-by-side comparison of the flat front orthographic plate on the left and the cyan R92 cage outline overlaid against the gold target contour on the right" width="1440" height="720" loading="lazy"><figcaption><strong>Automated silhouette gate (R92):</strong> cyan SubD-L2 outline laid directly on the gold orthographic target at 0.125 mm/px (front mean drift 0.825 mm).</figcaption></figure>
+
+## 3. Exact Rat 2 quad-cage & seam contract (R92)
+
+At revision 92, the welded Rat 2 cage is **13,351 vertices and 13,335 faces—100% quads, zero triangles, zero n-gons**. Standing bounding box: **`159.8 × 283.1 × 185.4 mm`** (`+X` his left, `-Y` nose, `+Z` up, origin mid-eye, floor `Z = -159 mm`).
+
+<figure class="idea-photo"><picture class="ink"><source media="screen and (prefers-color-scheme: dark) and (max-width: 639.98px)" srcset="/blueprints/rat-2-architecture-mobile-dark.svg" width="420" height="885"><source media="screen and (prefers-color-scheme: dark)" srcset="/blueprints/rat-2-architecture-dark.svg" width="880" height="565"><source media="screen and (max-width: 639.98px)" srcset="/blueprints/rat-2-architecture-mobile.svg" width="420" height="885"><img src="/blueprints/rat-2-architecture.svg" alt="Monochrome technical blueprint of the Rat 2 modular 7-part quad cage, exact seam-ring vertex counts, three-loop subdivision lock, and five-layer detail stack" width="880" height="565" loading="lazy"></picture><figcaption>FIG 01 · Rat 2 (R92) modular quad-cage breakdown, three-loop seam lock, and five-layer detail stack.</figcaption></figure>
+
+| Part | Symmetry | Quads (welded) | Seam rings owned | Notes |
+| --- | --- | --- | --- | --- |
+| **Head** | Mirrored (`+X`) | 1,012 (506 half) | `neck 24`, `lip 36`, `eyelid 16`, `ear.L/R 12` | 50 upper-face rig controls |
+| **Mouth** | Mirrored (`+X`) | 1,820 (910 half) | `lip 36` | Oral lining, gums, incisors, tongue; upgraded from 24 to 36 pts for speech |
+| **Ears** | Full asymmetric | 938 | `ear.L 12`, `ear.R 12` | Torn left ear, intact right ear |
+| **Body** | Full welded | 1,404 | `neck 24`, `wrist.L/R 12`, `ankle.L/R 12`, `tail 12` | Torso, arms, legs, 3-loop bending joints |
+| **Hand (×2)** | Mirrored pair | 4,416 (2,208 / side) | `wrist.L/R 12` | Five articulated digits, open thumb web, soft palm cushions, claws |
+| **Hind foot (×2)** | Mirrored pair | 2,812 (1,406 / side) | `ankle.L/R 12` | Five toes + claws planted cleanly at `Z = -159 mm` |
+| **Tail** | Full welded | 933 | `tail 12` | 220 mm ringed arc |
+| **Welded total** | — | **13,335 quads** | **6 seam interfaces** | **13,351 verts · 0 tris · 0 n-gons · 123-joint rig · 54 skin maps** |
+
+## 4. Inside `@rat-stack/box-modeling` & its Spock proof
+
+Built in TypeScript/Effect and shipped publicly at [`joelhooks/rat-stack/tree/main/packages/box-modeling`](https://github.com/joelhooks/rat-stack/tree/main/packages/box-modeling) (documented at [ratstack.sh/cartridges#box-modeling](https://ratstack.sh/cartridges#box-modeling)), the cartridge replaces fragile Python scripting with 36 typed contracts and six formally verified commit invariants.
+
+<figure class="idea-photo"><picture class="ink"><source media="screen and (prefers-color-scheme: dark) and (max-width: 639.98px)" srcset="/blueprints/box-modeling-swarm-mobile-dark.svg" width="420" height="905"><source media="screen and (prefers-color-scheme: dark)" srcset="/blueprints/box-modeling-swarm-dark.svg" width="880" height="565"><source media="screen and (max-width: 639.98px)" srcset="/blueprints/box-modeling-swarm-mobile.svg" width="420" height="905"><img src="/blueprints/box-modeling-swarm.svg" alt="Monochrome architecture diagram of @rat-stack/box-modeling showing serverless stdio agents, Workbench 36 typed Effect tools, SharedModel SQLite event ledger, out-of-process stateless Baku CLI engine, Messenger port, six Spock invariants, and the 0.05 mm morph staleness gate" width="880" height="565" loading="lazy"></picture><figcaption>FIG 02 · @rat-stack/box-modeling serverless architecture, SQLite event ledger, out-of-process Baku boundary, and six Spock invariants.</figcaption></figure>
+
+- **Stable point identity (`12.3`).** Vertices keep the ID of the move that created them and are never renumbered.
+- **One commit rule (`src/commit-rule.ts`).** Every move, undo, checkpoint, file import, morph, and weight update passes through one guard backed by `spec/CommitRule.spock` (6 inductive invariants, 49/49 planted faults caught across 6 review rounds, 5,280+ randomized multi-agent replay histories, 226 passing tests).
+- **Morph & weight staleness (`>0.05 mm`).** Base cage edits never silently warp existing expressions or block modeling; any vertex moving >0.05 mm relative to its neighbors flags affected morph/weight rows with editor and revision ID until cleared via `still_right`.
+- **Clean licence boundary.** GPL-3.0 [Baku](https://github.com/anomalyco/baku) runs strictly out-of-process as a stateless CLI (`ModelEngine` port). The MIT cartridge never bundles Baku or exposes arbitrary Python `exec`.
+- **First real multi-agent proof & honest scope.** Head and Mouth landed five joint edits across live revisions `R8–R12` on the shared lip seam in ~45 seconds with zero refusals and `5e-10 mm` seam agreement, and stress tests ran nine concurrent agents including mid-move crashes. Most overnight Rat 2 expressions were still sculpted on practice copies while the cartridge completed its six review rounds; a full 7-agent character modeled start-to-finish inside one SQLite ledger is the next milestone.
+
+## 5. Interactive simulator · Test the commit rule live
+
+Click any seam ring on the Rat 2 seam graph (`Lip 36 pt`, `Neck 24 pt`, `Wrist 12 pt`, `Ear 12 pt`), drag **Base Vertex Shift** past **0.05 mm** to watch morph staleness trigger, commit a joint seam edit, or fire all four Spock fault tests:
+
+<blueprint-sim kind="box-swarm" fallback="/blueprints/box-modeling-swarm.svg" title="Interactive @rat-stack/box-modeling multi-agent simulator showing the Rat 2 7-part seam graph, SQLite revision timeline, 6 Spock commit-rule invariants, and 0.05 mm morph staleness threshold" caption="SIM 06 · Live multiplayer box-modeling simulator. Click any seam ring, slide Base Vertex Shift past 0.05 mm, or fire the four Spock fault tests."></blueprint-sim>
+
+## Reprompt blueprint · Rebuild Chapter 3
+
+Give every modeling agent the same shared SQLite file and its own agent name in `config.json`:
+
+```json
+{
+  "engine": {
+    "command": ["ba"],
+    "folder": "/abs/path/to/blend-work",
+    "seconds": 60
+  },
+  "folders": {
+    "pictures": "/abs/path/to/flat-orthos",
+    "models": "/abs/path/to/exports",
+    "looks": "/abs/path/to/looks"
+  },
+  "shared": {
+    "file": "/abs/path/to/rat-2.sqlite",
+    "model": "rat-2",
+    "agent": "team/head",
+    "review": ["left", "front"]
+  },
+  "codeMode": true
+}
+```
+
+Then prompt your crew with one locked seam contract:
+
+```text
+1. Split the character into modular parts (head, mouth, ears, body, hand,
+   feet, tail) behind one JSON seam contract specifying exact ring vertex
+   counts (lip 36, neck 24, eyelid 16, ear/wrist/ankle/tail 12) and three
+   pinned loops per interface (minus1, welded seam, plus1) so Catmull-Clark
+   L2 subdivision cannot pinch across part boundaries.
+
+2. Assign one agent per part + one Art Director (`directs: true`). Every
+   agent runs `@rat-stack/box-modeling` over stdio against the same SQLite
+   ledger: claim your region (`box_claim`), agree before moving any shared
+   ring (`box_share_seam`), inspect the calibrated millimeter ortho PNG
+   after every edit (`box_look`), and verify 0 open seams / 0 crossings
+   (`box_check`).
+
+3. Enforce an automated assembly gate: project the welded SubD-L2 silhouette
+   in cyan over the gold orthographic plate at 0.125 mm/px and reject any
+   build with triangles, n-gons, or seam gaps > 0.001 mm.
+```
+
+- **Previous:** [Chapter 2 · Clay acting, armpit surgery & orthographic drawings](/projects/ratcam/sculpt-and-drawings)
+- **Next:** [Chapter 4 · Canon lookbook, glamour shots & The Base Jump](/projects/ratcam/lookbook-and-film)

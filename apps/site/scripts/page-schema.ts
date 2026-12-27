@@ -34,7 +34,7 @@ export type Channel = (typeof Channels.Type)[number];
 
 const ArtPath = Schema.String.check(
   Schema.isPattern(
-    /^\/(?:ideas\/blueprints|blueprints|art|eyeball|parol6)\/[a-z0-9_-]+\.(?:svg|webp)$/u
+    /^\/(?:ideas\/blueprints|blueprints|art|eyeball|parol6|ratcam)\/[a-z0-9_-]+\.(?:svg|webp)$/u
   )
 );
 
