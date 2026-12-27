@@ -29,6 +29,10 @@ Every prop in the wide frame—worn rust-colored couch, cluttered coffee table, 
 
 Joel picked an early draft over a dozen later ones, and asked for a little less gut and his old scruffy coat back.
 
+> [!NOTE] Joel's steering prompts (Dec 27)
+> *"like i think that 116 [an early draft], but with just a little bit of trimming down the gut, and it would be perfect"*
+> *"i do wish we could bring in some of the bastards fur"* · *"dig in and find the bastard"* · *"go"*
+
 > [!WARNING] Friction · Two late catches before locking the 4K master
 > 1. **The accidental 34,500-hair haircut.** His approved scruffy coat was already on his whole body—an earlier edit trying to show chest and arm definition had trimmed roughly `34,500` hairs down to less than half length, erasing the ragged tips. Restoring full length brought the coat back without inventing a new groom.
 > 2. **Honest side-by-side labels.** Before Joel picked a final render, an audit caught that one candidate stacked an extra invented clump layer on top of the approved preset. Pausing the pick to render the untouched preset beside it ensured the final 4K frame matched what Joel actually asked for.
