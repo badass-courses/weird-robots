@@ -17,8 +17,13 @@ export const Page = Schema.Struct({
   ),
 });
 
-export const Pages = Schema.Array(
-  Schema.Struct({ ...Page.fields, social: SocialMetadataSchema })
-);
+export const PublishedPage = Schema.Struct({
+  ...Page.fields,
+  social: SocialMetadataSchema,
+});
+
+export const Pages = Schema.Array(PublishedPage);
+
+export type PublishedWikiPage = typeof PublishedPage.Type;
 
 export type WikiPage = typeof Page.Type;

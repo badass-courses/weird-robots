@@ -6,7 +6,8 @@ import effectUiAssets from "virtual:joel-build-effect-ui-assets";
 
 import { serveAgentSkill } from "../../site/src/agent-skills.js";
 import { mcpPath, serveMcp } from "../../site/src/mcp.js";
-import { Pages } from "../../site/src/page.js";
+import { PublishedPage } from "../../site/src/page.js";
+import type { PublishedWikiPage } from "../../site/src/page.js";
 import { serveWiki } from "../../site/src/worker.js";
 import {
   lightThemeColor,
@@ -22,8 +23,6 @@ import {
   loadSuggestionDatabase,
   serveSuggestion,
 } from "./suggestion-intake.js";
-
-const pages = Schema.decodeUnknownSync(Pages)(pagesJson);
 
 const DocumentAssets = Schema.Struct({
   entryScript: Schema.String,
@@ -41,13 +40,39 @@ const readerAssets = Schema.decodeUnknownSync(
 
 const redirects = new Map(Object.entries(redirectsJson));
 
-const byPath = new Map(pages.map((page) => [page.path, page]));
+const decodePublishedPage = Schema.decodeUnknownSync(PublishedPage);
+
+const rawByPath = new Map<string, unknown>(
+  pagesJson.map((entry) => [entry.path, entry] as const)
+);
+
+const decodedByPath = new Map<string, PublishedWikiPage>();
+
+const findPageByPath = (path: string): Option.Option<PublishedWikiPage> => {
+  const cached = decodedByPath.get(path);
+
+  if (cached !== undefined) {
+    return Option.some(cached);
+  }
+
+  const raw = rawByPath.get(path);
+
+  if (raw === undefined) {
+    return Option.none();
+  }
+
+  const decoded = decodePublishedPage(raw);
+
+  decodedByPath.set(path, decoded);
+
+  return Option.some(decoded);
+};
 
 const link = (rel: string, href: string) =>
   `<link rel="${rel}" crossorigin href="${escapeAttribute(href)}">`;
 
 export const renderWikiPage = Effect.fn("reader.renderPage")(
-  function* renderWiki(page: (typeof Pages.Type)[number]) {
+  function* renderWiki(page: PublishedWikiPage) {
     const { title, canonical, effectUiVariant, html, handoff } =
       yield* renderEffectUiReader(page);
 
@@ -89,11 +114,8 @@ const route = (request: Request, pathname: string) => {
   return Effect.runPromise(
     pathname === suggestionRoute
       ? serveSuggestion(request, loadSuggestionDatabase, suggestionEnabled)
-      : serveWiki(
-          request,
-          (path) => Option.fromNullishOr(byPath.get(path)),
-          renderWikiPage,
-          (path) => renderNotFoundResponse(path, readerAssets.reader)
+      : serveWiki(request, findPageByPath, renderWikiPage, (path) =>
+          renderNotFoundResponse(path, readerAssets.reader)
         )
   );
 };
