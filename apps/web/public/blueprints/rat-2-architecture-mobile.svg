@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 885" width="420" height="885" role="img" aria-labelledby="r2m-t r2m-d">
+<title id="r2m-t">RAT 2 · QUAD-CAGE &amp; SEAMS</title>
+<desc id="r2m-d">Mobile vertical blueprint of the Rat 2 modular 7-part quad cage, seam rings, three-loop lock, and five-layer detail stack.</desc>
+<style>@media screen and (prefers-color-scheme: dark){svg{color-scheme:dark;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#1e1e2e;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#1e1e2e;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#cdd6f4;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#cdd6f4;}text:not([fill]){fill:#cdd6f4;}}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="r2m-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="r2m-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="r2m-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="r2m-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="0.75" fill="#000"/></pattern>
+<pattern id="r2m-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16,0 H0 V16" fill="none" stroke="#000" stroke-width="0.35"/></pattern>
+<marker id="r2m-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="r2m-open-arrow" viewBox="0 0 8 7" refX="7.0" refY="3.5" markerWidth="7.5" markerHeight="6.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M1,1 L7,3.5 L1,6" fill="none" stroke="#000" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/></marker>
+<marker id="r2m-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="r2m-slash" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto"><path d="M1.5,8.5 L8.5,1.5" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect width="420" height="885" fill="#fff"/>
+<rect x="8.0" y="8.0" width="404.0" height="869.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<rect x="16.0" y="16.0" width="388.0" height="853.0" fill="none" stroke="#000" stroke-width="2.1"/>
+<line x1="105.0" y1="8.0" x2="105.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="105.0" y1="869.0" x2="105.0" y2="877.0" stroke="#000" stroke-width="0.6"/>
+<line x1="210.0" y1="8.0" x2="210.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="210.0" y1="869.0" x2="210.0" y2="877.0" stroke="#000" stroke-width="0.6"/>
+<line x1="315.0" y1="8.0" x2="315.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="315.0" y1="869.0" x2="315.0" y2="877.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="309.8" x2="16.0" y2="309.8" stroke="#000" stroke-width="0.6"/>
+<line x1="404.0" y1="309.8" x2="412.0" y2="309.8" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="601.8" x2="16.0" y2="601.8" stroke="#000" stroke-width="0.6"/>
+<line x1="404.0" y1="601.8" x2="412.0" y2="601.8" stroke="#000" stroke-width="0.6"/>
+<line x1="16.0" y1="50.0" x2="404.0" y2="50.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="23.5" width="54.0" height="19.0" fill="#000"/><text x="53.0" y="37.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">FIG 01</text>
+<text x="90.0" y="36.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#000" text-anchor="start">RAT 2 · QUAD-CAGE &amp; SEAMS</text>
+<line x1="16.0" y1="833.0" x2="404.0" y2="833.0" stroke="#000" stroke-width="1.25"/>
+<text x="210.0" y="850.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">159.8 x 283.1 x 185.4 MM · 0 TRIS</text>
+<rect x="24.0" y="66.0" width="22.0" height="18.0" fill="#000"/><text x="35.0" y="79.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="54.0" y="79.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="start">SEVEN PARTS · SIX LOCKED SEAMS</text>
+<rect x="24.0" y="96.0" width="372.0" height="34.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="34.0" y="110.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">HEAD</text>
+<text x="386.0" y="110.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="end">506 half / 1,012q</text>
+<text x="34.0" y="124.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">neck 24 · lip 36 · eye 16</text>
+<rect x="24.0" y="138.0" width="372.0" height="34.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="34.0" y="152.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">MOUTH</text>
+<text x="386.0" y="152.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="end">910 half / 1,820q</text>
+<text x="34.0" y="166.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">lip 36 · gums &amp; teeth</text>
+<rect x="24.0" y="180.0" width="372.0" height="34.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="34.0" y="194.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">EARS (ASYM)</text>
+<text x="386.0" y="194.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="end">938q full pair</text>
+<text x="34.0" y="208.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">ear.L 12 · ear.R 12</text>
+<rect x="24.0" y="222.0" width="372.0" height="34.0" fill="#fff" stroke="#000" stroke-width="2.6"/>
+<text x="34.0" y="236.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">BODY</text>
+<text x="386.0" y="236.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="end">1,404q · 1,442v</text>
+<text x="34.0" y="250.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">6 seam rings · 3-loop</text>
+<rect x="24.0" y="264.0" width="372.0" height="34.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="34.0" y="278.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">HAND (X2)</text>
+<text x="386.0" y="278.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="end">2,208q / 4,416q</text>
+<text x="34.0" y="292.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">wrist 12 pt · 5 digits</text>
+<rect x="24.0" y="306.0" width="372.0" height="34.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="34.0" y="320.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">FOOT (X2)</text>
+<text x="386.0" y="320.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="end">1,406q / 2,812q</text>
+<text x="34.0" y="334.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">ankle 12 pt · 5 toes</text>
+<rect x="24.0" y="348.0" width="372.0" height="34.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="34.0" y="362.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">TAIL</text>
+<text x="386.0" y="362.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="end">933q · 220 mm</text>
+<text x="34.0" y="376.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">tail 12 pt · ringed</text>
+<rect x="24.0" y="396.0" width="372.0" height="34.0" fill="#fff" stroke="#000" stroke-width="0.85"/>
+<text x="210.0" y="417.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">WELDED: 13,351 VERTS · 13,335 QUADS · 0 TRIS</text>
+<line x1="24.0" y1="446.0" x2="396.0" y2="446.0" stroke="#000" stroke-width="0.85" stroke-dasharray="6 4"/>
+<rect x="24.0" y="458.0" width="22.0" height="18.0" fill="#000"/><text x="35.0" y="471.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="54.0" y="471.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="start">THREE-LOOP SEAM LOCK</text>
+<rect x="24.0" y="486.0" width="372.0" height="108.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="38.0" y="508.0" width="82.0" height="46.0" fill="#fff"/>
+<rect x="38.0" y="508.0" width="82.0" height="46.0" fill="url(#r2m-hatch45)" stroke="#000" stroke-width="1.25"/>
+<rect x="120.0" y="508.0" width="46.0" height="46.0" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<rect x="166.0" y="508.0" width="88.0" height="46.0" fill="#fff" stroke="#000" stroke-width="2.6"/>
+<rect x="254.0" y="508.0" width="46.0" height="46.0" fill="#fff" stroke="#000" stroke-width="1.25"/>
+<rect x="300.0" y="508.0" width="82.0" height="46.0" fill="#fff"/>
+<rect x="300.0" y="508.0" width="82.0" height="46.0" fill="url(#r2m-hatch135)" stroke="#000" stroke-width="1.25"/>
+<line x1="210.0" y1="500.0" x2="210.0" y2="562.0" stroke="#000" stroke-width="2.6"/>
+<circle cx="210.0" cy="531.0" r="4.0" fill="#000" stroke="#000" stroke-width="1.75"/>
+<text x="143.0" y="572.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">minus1</text>
+<text x="210.0" y="572.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">SEAM</text>
+<text x="277.0" y="572.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">plus1</text>
+<text x="210.0" y="587.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">ONLY SEAM WELDED · SUPPORTS LOCKED</text>
+<line x1="24.0" y1="608.0" x2="396.0" y2="608.0" stroke="#000" stroke-width="0.85" stroke-dasharray="6 4"/>
+<rect x="24.0" y="620.0" width="22.0" height="18.0" fill="#000"/><text x="35.0" y="633.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#fff" text-anchor="middle">C</text>
+<text x="54.0" y="633.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="start">FIVE-LAYER DETAIL BUDGET</text>
+<rect x="24.0" y="646.0" width="372.0" height="26.0" fill="#fff" stroke="#000" stroke-width="2.6"/>
+<text x="34.0" y="663.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">L1 CAGE</text>
+<text x="148.0" y="663.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">silhouette, folds, lids, lips</text>
+<rect x="24.0" y="678.0" width="372.0" height="26.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="34.0" y="695.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">L2 DISPLACE</text>
+<text x="148.0" y="695.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">tail rings, creases, scar</text>
+<rect x="24.0" y="710.0" width="372.0" height="26.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="34.0" y="727.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">L3 NORMAL</text>
+<text x="148.0" y="727.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">pores, grain, claw ridges</text>
+<rect x="24.0" y="742.0" width="372.0" height="26.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="34.0" y="759.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">L4 TENSION</text>
+<text x="148.0" y="759.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">brow, nose &amp; wrist squeeze</text>
+<rect x="24.0" y="774.0" width="372.0" height="26.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="34.0" y="791.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">L5 CORRECTIVE</text>
+<text x="148.0" y="791.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">armpit, elbow, thumb slide</text>
+</svg>

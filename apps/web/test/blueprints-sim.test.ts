@@ -5,11 +5,13 @@ import {
   analyzeBlinkGap,
   blinkLidSim,
   blueprintSimRegistry,
+  boxSwarmSim,
   concentricSectionSim,
   eyeballQuadSim,
   fourBarSim,
   handEyeSim,
   jumperXraySim,
+  solveBoxSwarm,
   solveConcentricSection,
   solveEyeballQuad,
   solveFourBar,
@@ -887,10 +889,102 @@ it("SIM 05 jumper-xray: 22-DoF kinematics from jumper.xml, X-ray cutaway, orbit 
   expect(next.phaseDeg).toBeCloseTo(60, 4);
 });
 
-it("All 6 sims: unique defs IDs, >= 9.0 px font floor, and valid SVG XML across full sweeps", () => {
-  expect(ALL_BLUEPRINT_SIMS).toHaveLength(6);
+const sweepBoxSwarm = (parser: DOMParser) => {
+  for (const seamIndex of [0, 1, 2, 3]) {
+    for (const baseShiftMm of [0, 0.05, 0.06, 0.15, 0.25]) {
+      const p = { ...boxSwarmSim.defaultParams, seamIndex, baseShiftMm };
+
+      assertCleanSvg(
+        parser,
+        boxSwarmSim,
+        boxSwarmSim.render(p),
+        `box-swarm(${seamIndex},${baseShiftMm})`
+      );
+    }
+  }
+
+  for (const actionId of [
+    "joint_lip_commit",
+    "stale_write_refused",
+    "one_sided_seam_refused",
+    "claim_trespass_refused",
+    "undo_others_refused",
+  ]) {
+    const next =
+      boxSwarmSim.onAction?.(actionId, boxSwarmSim.defaultParams) ??
+      boxSwarmSim.defaultParams;
+
+    assertCleanSvg(
+      parser,
+      boxSwarmSim,
+      boxSwarmSim.render(next),
+      `box-swarm(${actionId})`
+    );
+  }
+
+  const clicked =
+    boxSwarmSim.onPointerDrag?.(224, 192, boxSwarmSim.defaultParams) ??
+    boxSwarmSim.defaultParams;
+
+  assertCleanSvg(
+    parser,
+    boxSwarmSim,
+    boxSwarmSim.render(clicked),
+    "box-swarm-click-neck"
+  );
+};
+
+it("SIM 06 box-swarm: 7-part seam graph, 0.05 mm morph staleness threshold, joint commit, and 4 Spock fault blocks", () => {
+  const clean = solveBoxSwarm(boxSwarmSim.defaultParams);
+
+  expect(clean.seam.id).toBe("lip");
+  expect(clean.seam.points).toBe(36);
+  expect(clean.morphStale).toBe(false);
+  expect(clean.statusTone).toBe("ok");
+
+  const stale = solveBoxSwarm({
+    ...boxSwarmSim.defaultParams,
+    baseShiftMm: 0.08,
+  });
+
+  expect(stale.morphStale).toBe(true);
+  expect(stale.morphStaleCount).toBeGreaterThan(0);
+  expect(stale.statusTone).toBe("warn");
+
+  const joint =
+    boxSwarmSim.onAction?.("joint_lip_commit", boxSwarmSim.defaultParams) ??
+    boxSwarmSim.defaultParams;
+
+  expect(joint.revision).toBe(13);
+
+  for (const scenario of [
+    "stale_write_refused",
+    "one_sided_seam_refused",
+    "claim_trespass_refused",
+    "undo_others_refused",
+  ]) {
+    const faultParams =
+      boxSwarmSim.onAction?.(scenario, boxSwarmSim.defaultParams) ??
+      boxSwarmSim.defaultParams;
+
+    const frame = boxSwarmSim.render(faultParams);
+
+    expect(frame.statusBanner?.tone, scenario).toBe("fault");
+    expect(frame.statusBanner?.text, scenario).toMatch(/REFUSED/u);
+  }
+
+  const pickedNeck =
+    boxSwarmSim.onPointerDrag?.(224, 192, boxSwarmSim.defaultParams) ??
+    boxSwarmSim.defaultParams;
+
+  expect(pickedNeck.seamIndex).toBe(1);
+});
+
+it("All 7 sims: unique defs IDs, >= 9.0 px font floor, and valid SVG XML across full sweeps", () => {
+  expect(ALL_BLUEPRINT_SIMS).toHaveLength(7);
   expect(Object.keys(blueprintSimRegistry).toSorted()).toEqual([
     "blink-lid",
+    "box-swarm",
     "concentric-section",
     "eyeball-quad",
     "four-bar",
@@ -925,4 +1019,5 @@ it("All 6 sims: unique defs IDs, >= 9.0 px font floor, and valid SVG XML across 
   sweepConcentric(parser);
   sweepEyeballQuad(parser);
   sweepJumperXray(parser);
+  sweepBoxSwarm(parser);
 });

@@ -14,6 +14,10 @@ export const BlueprintDeliberateBreakScenario = Schema.Literals([
   "pivot_offset_5mm",
   "mannequin_stare",
   "scale_24mm_collapse",
+  "stale_write_refused",
+  "one_sided_seam_refused",
+  "claim_trespass_refused",
+  "undo_others_refused",
 ]);
 
 export type BlueprintDeliberateBreakScenarioValue =
@@ -31,6 +35,12 @@ export const BLUEPRINT_SCENARIOS_BY_KIND: Readonly<
   "blink-lid": ["pivot_offset_5mm"],
   "concentric-section": ["mannequin_stare", "scale_24mm_collapse"],
   "jumper-xray": [],
+  "box-swarm": [
+    "stale_write_refused",
+    "one_sided_seam_refused",
+    "claim_trespass_refused",
+    "undo_others_refused",
+  ],
 };
 
 const BlueprintReadoutTone = Schema.Literals(["normal", "warn", "fault"]);

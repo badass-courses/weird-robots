@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 905" width="420" height="905" role="img" aria-labelledby="swm-t swm-d">
+<title id="swm-t">BOX-MODELING · SWARM LEDGER</title>
+<desc id="swm-d">Mobile vertical architecture diagram of @rat-stack/box-modeling showing multi-agent stdio processes, SQLite ledger, stateless Baku engine, and six Spock invariants.</desc>
+<style>@media screen and (prefers-color-scheme: dark){svg{color-scheme:dark;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#1e1e2e;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#1e1e2e;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#cdd6f4;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#cdd6f4;}text:not([fill]){fill:#cdd6f4;}}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="swm-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="swm-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="swm-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="swm-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="0.75" fill="#000"/></pattern>
+<pattern id="swm-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16,0 H0 V16" fill="none" stroke="#000" stroke-width="0.35"/></pattern>
+<marker id="swm-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="swm-open-arrow" viewBox="0 0 8 7" refX="7.0" refY="3.5" markerWidth="7.5" markerHeight="6.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M1,1 L7,3.5 L1,6" fill="none" stroke="#000" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/></marker>
+<marker id="swm-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="swm-slash" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto"><path d="M1.5,8.5 L8.5,1.5" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect width="420" height="905" fill="#fff"/>
+<rect x="8.0" y="8.0" width="404.0" height="889.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<rect x="16.0" y="16.0" width="388.0" height="873.0" fill="none" stroke="#000" stroke-width="2.1"/>
+<line x1="105.0" y1="8.0" x2="105.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="105.0" y1="889.0" x2="105.0" y2="897.0" stroke="#000" stroke-width="0.6"/>
+<line x1="210.0" y1="8.0" x2="210.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="210.0" y1="889.0" x2="210.0" y2="897.0" stroke="#000" stroke-width="0.6"/>
+<line x1="315.0" y1="8.0" x2="315.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="315.0" y1="889.0" x2="315.0" y2="897.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="316.8" x2="16.0" y2="316.8" stroke="#000" stroke-width="0.6"/>
+<line x1="404.0" y1="316.8" x2="412.0" y2="316.8" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="615.4" x2="16.0" y2="615.4" stroke="#000" stroke-width="0.6"/>
+<line x1="404.0" y1="615.4" x2="412.0" y2="615.4" stroke="#000" stroke-width="0.6"/>
+<line x1="16.0" y1="50.0" x2="404.0" y2="50.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="23.5" width="54.0" height="19.0" fill="#000"/><text x="53.0" y="37.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">FIG 02</text>
+<text x="90.0" y="36.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#000" text-anchor="start">BOX-MODELING · SWARM LEDGER</text>
+<line x1="16.0" y1="853.0" x2="404.0" y2="853.0" stroke="#000" stroke-width="1.25"/>
+<text x="210.0" y="870.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">226 TESTS · 5,280+ REPLAYS · ZERO EXEC</text>
+<rect x="24.0" y="66.0" width="22.0" height="18.0" fill="#000"/><text x="35.0" y="79.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="54.0" y="79.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="start">SERVERLESS STDIO SWARM</text>
+<rect x="24.0" y="96.0" width="178.0" height="56.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="24.0" y="96.0" width="178.0" height="20.0" fill="#000"/>
+<text x="113.0" y="110.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">AGENT A · HEAD</text>
+<text x="113.0" y="134.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">stdio MCP / Code Mode</text>
+<rect x="218.0" y="96.0" width="178.0" height="56.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="218.0" y="96.0" width="178.0" height="20.0" fill="#000"/>
+<text x="307.0" y="110.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">AGENT B · MOUTH</text>
+<text x="307.0" y="134.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">stdio MCP / Code Mode</text>
+<line x1="113.0" y1="152.0" x2="113.0" y2="180.0" stroke="#000" stroke-width="1.25" marker-end="url(#swm-open-arrow)"/>
+<line x1="307.0" y1="152.0" x2="307.0" y2="180.0" stroke="#000" stroke-width="1.25" marker-end="url(#swm-open-arrow)"/>
+<rect x="24.0" y="180.0" width="372.0" height="66.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="24.0" y="180.0" width="372.0" height="20.0" fill="#000"/>
+<text x="210.0" y="194.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">WORKBENCH · 36 TYPED TOOLS</text>
+<text x="210.0" y="218.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">Stable IDs (12.3) · 1 move = 1 undo</text>
+<text x="210.0" y="236.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">Calibrated ortho PNG on every reply</text>
+<line x1="210.0" y1="246.0" x2="210.0" y2="274.0" stroke="#000" stroke-width="1.25" marker-start="url(#swm-open-arrow)" marker-end="url(#swm-open-arrow)"/>
+<rect x="24.0" y="274.0" width="372.0" height="128.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="27.0" y="277.0" width="366.0" height="122.0" fill="none" stroke="#000" stroke-width="0.6"/>
+<rect x="24.0" y="274.0" width="372.0" height="21.0" fill="#000"/>
+<text x="210.0" y="288.9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">SHAREDMODEL · SQLITE LEDGER</text>
+<text x="210.0" y="313.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">One linear revision log (R0..RN)</text>
+<text x="210.0" y="334.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">20m expiring claims · 2-party seams</text>
+<text x="210.0" y="355.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">Morphs + skeleton + skin weights</text>
+<text x="210.0" y="376.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">Full event replay -&gt; exact same mesh</text>
+<line x1="113.0" y1="402.0" x2="113.0" y2="428.0" stroke="#000" stroke-width="1.25" marker-start="url(#swm-open-arrow)" marker-end="url(#swm-open-arrow)"/>
+<line x1="307.0" y1="402.0" x2="307.0" y2="428.0" stroke="#000" stroke-width="1.25" marker-end="url(#swm-open-arrow)"/>
+<rect x="24.0" y="428.0" width="178.0" height="64.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="24.0" y="428.0" width="178.0" height="20.0" fill="#000"/>
+<text x="113.0" y="442.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">MODELENGINE</text>
+<text x="113.0" y="466.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">Stateless Baku CLI</text>
+<text x="113.0" y="483.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">out-of-process GPL</text>
+<rect x="218.0" y="428.0" width="178.0" height="64.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="218.0" y="428.0" width="178.0" height="20.0" fill="#000"/>
+<text x="307.0" y="442.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">MESSENGER</text>
+<text x="307.0" y="466.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="middle">box_ask JSON stdin</text>
+<text x="307.0" y="483.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="middle">seam &amp; claim mail</text>
+<line x1="24.0" y1="508.0" x2="396.0" y2="508.0" stroke="#000" stroke-width="0.85" stroke-dasharray="6 4"/>
+<rect x="24.0" y="520.0" width="22.0" height="18.0" fill="#000"/><text x="35.0" y="533.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="54.0" y="533.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="start">SPOCK COMMIT PROOF (6 INVARIANTS)</text>
+<rect x="24.0" y="548.0" width="372.0" height="26.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="34.0" y="565.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">in_step</text>
+<text x="386.0" y="565.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="end">changed &lt;= rev</text>
+<rect x="24.0" y="580.0" width="372.0" height="26.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="34.0" y="597.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">nothing_overwritten</text>
+<text x="386.0" y="597.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="end">changed &lt;= saw(who)</text>
+<rect x="24.0" y="612.0" width="372.0" height="26.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="34.0" y="629.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">claims_hold</text>
+<text x="386.0" y="629.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="end">20m region lock</text>
+<rect x="24.0" y="644.0" width="372.0" height="26.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="34.0" y="661.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">one_holder</text>
+<text x="386.0" y="661.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="end">no zombie claim</text>
+<rect x="24.0" y="676.0" width="372.0" height="26.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="34.0" y="693.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">undo_is_your_own</text>
+<text x="386.0" y="693.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="end">never undo peer</text>
+<rect x="24.0" y="708.0" width="372.0" height="26.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="34.0" y="725.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">seams_need_both</text>
+<text x="386.0" y="725.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="end">both sides agree</text>
+<rect x="24.0" y="748.0" width="372.0" height="62.0" fill="#fff" stroke="#000" stroke-width="2.6"/>
+<text x="34.0" y="768.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#000" text-anchor="start">MORPH &amp; WEIGHT STALENESS (&gt;0.05 MM)</text>
+<text x="34.0" y="786.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">Base edits flag affected offsets + editor.</text>
+<text x="34.0" y="801.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="400" fill="#000" text-anchor="start">Never warps silently; clears on still_right.</text>
+</svg>

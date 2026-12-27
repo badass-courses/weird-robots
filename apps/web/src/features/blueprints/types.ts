@@ -4,7 +4,8 @@ export type BlueprintSimKind =
   | "hand-eye"
   | "blink-lid"
   | "concentric-section"
-  | "jumper-xray";
+  | "jumper-xray"
+  | "box-swarm";
 
 export type BlueprintControl =
   | {

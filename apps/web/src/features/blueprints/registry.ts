@@ -1,6 +1,8 @@
 import { BlueprintSimKind as BlueprintSimKindSchema } from "../../../../site/src/reader-node.js";
 import { analyzeBlinkGap, blinkLidSim } from "./blink-lid.js";
 import type { BlinkGapAnalysis } from "./blink-lid.js";
+import { boxSwarmSim, solveBoxSwarm } from "./box-swarm.js";
+import type { BoxSwarmFaultCode, BoxSwarmState } from "./box-swarm.js";
 import {
   concentricSectionSim,
   solveConcentricSection,
@@ -24,11 +26,13 @@ export {
   analyzeBlinkGap,
   blinkLidSim,
   BlueprintSimKindSchema,
+  boxSwarmSim,
   concentricSectionSim,
   eyeballQuadSim,
   fourBarSim,
   handEyeSim,
   jumperXraySim,
+  solveBoxSwarm,
   solveConcentricSection,
   solveEyeballQuad,
   solveFourBar,
@@ -38,6 +42,8 @@ export {
 
 export type {
   BlinkGapAnalysis,
+  BoxSwarmFaultCode,
+  BoxSwarmState,
   ConcentricState,
   Eyeball3DState,
   FourBarSolution,
@@ -57,6 +63,7 @@ export const blueprintSimRegistry: Readonly<
   "blink-lid": blinkLidSim,
   "concentric-section": concentricSectionSim,
   "jumper-xray": jumperXraySim,
+  "box-swarm": boxSwarmSim,
 };
 
 export const ALL_BLUEPRINT_SIMS: readonly BlueprintSimDefinition[] = [
@@ -66,6 +73,7 @@ export const ALL_BLUEPRINT_SIMS: readonly BlueprintSimDefinition[] = [
   blinkLidSim,
   concentricSectionSim,
   jumperXraySim,
+  boxSwarmSim,
 ];
 
 export const getBlueprintSim = (

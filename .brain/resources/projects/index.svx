@@ -11,6 +11,7 @@ My <picture class="ink notebook-spot"><source media="screen and (prefers-color-s
 
 - [PAROL6](/projects/parol6) <span class="project-badge">Building</span>
 - [Animatronic eyeball](/projects/eyeball) <span class="project-badge">Active</span>
+- [Rat 2 & multiplayer box-modeling](/projects/ratcam) <span class="project-badge">Active</span>
 - [Moth Concierge](/projects/moth-concierge) <span class="project-badge">Animation study</span>
 - [Skill tree](/skills) <span class="project-badge">Active</span>
 - [Idea board](/projects/ideas) <span class="project-badge">Evaluating</span>

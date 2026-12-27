@@ -1,0 +1,106 @@
+---
+title: "Rat 2 & multiplayer box-modeling"
+preview:
+  kind: "Weird Robots"
+  headline: "Rat 2 & multiplayer box-modeling"
+  subtitle: "Seven agents box-modeling one quad cage over a single SQLite ledger."
+  art: "/blueprints/rat-2-architecture.svg"
+  artAlt: "Monochrome technical blueprint of the Rat 2 seven-part quad cage, six locked seam rings, three-loop subdivision weld, and five-layer detail budget."
+  detail: "Technical breakdown of the 13,335-quad Rat 2 mesh, its seam contract, and the @rat-stack/box-modeling MCP cartridge."
+---
+
+The first version of our animated rat stopped at the waist. No legs, no hind feet, no tail, and an open mouth that looked like a hole with pegs hanging in it. When a short film called for a full-body base jump off a roof, we stopped patching the old sculpt and rebuilt him nose-to-tail the way a character modeler works by hand: clean quad loops over flat orthographic drawings.
+
+Two problems showed up at once. First, seven agents needed to box-model different parts of the same animal at the same time without tearing the joints apart. Second, agents writing blind `bpy` scripts can't see what they moved or undo one bad pull cleanly. So we split the rat into seven parts behind a strict millimeter seam contract and built [`@rat-stack/box-modeling`](https://github.com/joelhooks/rat-stack/tree/main/packages/box-modeling) right underneath them—a multiplayer Blender box-modeling MCP cartridge backed by one SQLite event ledger and a formally verified commit rule.
+
+## Part 1 · The Rat 2 quad cage (R92)
+
+At revision 92, the welded Rat 2 cage is **13,351 vertices and 13,335 faces—100% quads, zero triangles, zero n-gons.** It stands **159.8 × 283.1 × 185.4 mm** in millimeter world coordinates (`+X` his left, `-Y` nose, `+Z` up, origin midway between the eyes, floor at `Z = -159 mm`), built for two levels of Catmull-Clark subdivision.
+
+<figure class="idea-photo"><picture class="ink"><source media="screen and (prefers-color-scheme: dark) and (max-width: 639.98px)" srcset="/blueprints/rat-2-architecture-mobile-dark.svg" width="420" height="840"><source media="screen and (prefers-color-scheme: dark)" srcset="/blueprints/rat-2-architecture-dark.svg" width="880" height="520"><source media="screen and (max-width: 639.98px)" srcset="/blueprints/rat-2-architecture-mobile.svg" width="420" height="840"><img src="/blueprints/rat-2-architecture.svg" width="880" height="520" alt="Technical blueprint of Rat 2 showing its seven box-modeled quad parts, six locked seam rings, three-loop subdivision weld, and five-layer detail stack."></picture><figcaption>FIG 01 · Rat 2 (R92) modular quad-cage breakdown, three-loop seam lock, and five-layer detail stack.</figcaption></figure>
+
+### Seven parts, one contract
+
+A rat splits cleanly at the neck, lips, ear roots, wrists, ankles, and tail base. Five bilateral parts are authored as `+X` halves and mirrored across `X = 0`. Ears are the one asymmetric part, authored as a full pair so the canonically torn left ear and intact right ear live on distinct geometry.
+
+| Part | Authored | Welded quads | Joins at | Notes |
+| --- | --- | --- | --- | --- |
+| **Head** | 506 quads · 559 verts (half) | 1,012 | `neck`, `lip`, `ear.L/R`, `eyelid` | Skull, brow, cheeks, whisker pads, jaw, 50 upper-face controls |
+| **Mouth** | 910 quads · 961 verts (half) | 1,820 | `lip` | Oral bag, gums, upper/lower incisors, tongue, palate, throat |
+| **Ears** | 938 quads · 952 verts (full) | 938 | `ear.L`, `ear.R` | Asymmetric pair; broad root swept out of skull skin |
+| **Hands** | 2,208 quads · 2,215 verts (left) | 4,416 | `wrist.L`, `wrist.R` | Four fingers, short thumb, soft palm pads, claws |
+| **Feet** | 1,406 quads · 1,413 verts (left) | 2,812 | `ankle.L`, `ankle.R` | Long hind foot, five toes, claws, grounded at `Z = -159 mm` |
+| **Tail** | 933 quads · 940 verts (full) | 933 | `tail` | Ringed 220 mm arc |
+| **Body** | 1,404 quads · 1,442 verts (full) | 1,404 | All 6 limb/head rings | Torso, shoulders, arms, belly, hips, legs; 3-loop joint flow |
+
+### Why seams lock three loops instead of one
+
+Welding a single shared boundary ring isn't enough for a subdivision surface. If two neighbors angle their adjacent edge loops differently, Catmull-Clark level 2 pinches along the weld even when the shared vertices match to the micron.
+
+Every seam in the contract (`neck` 24 points, `lip` 36 points, `eyelid` 16 points, `ear.L/R` 12 each, `wrist.L/R` 12 each, `ankle.L/R` 12 each, `tail` 12 points) fixes **three loops**:
+
+1. **`points`** — the shared ring, ordered by the right-hand rule around the outward normal with no repeated closing index. Only this ring gets welded.
+2. **`minus1`** — one support loop inward on the minus side, pinned in place.
+3. **`plus1`** — one support loop inward on the plus side, pinned in place.
+
+Upgrading the lip ring from 24 points (R20) to 36 points (R92) let the closed-mouth seal hide the incisors cleanly while surviving wide shouts and speech shapes across 281 sampled jaw poses with zero diagonal crossings.
+
+### What goes into the cage vs. maps
+
+Keep the cage light and put detail in the right layer—no map can rescue a bad silhouette, and extra geometry under thick fur only slows down rigging:
+
+- **Quad cage:** anything that changes the silhouette, bends, or contacts another surface (skull, lids, lips, nostrils, ear tear, knuckles, pads, claws, major skin folds).
+- **Sculpt displacement:** medium relief visible in profile up close (tail rings, palm creases, whisker bumps, scar groove, ragged ear rim).
+- **Normal and bump maps:** surface grain that never breaks the outline (pores, fine wrinkles, claw ridges).
+- **Tension maps:** compression creases that appear only when skin squeezes at brows, nose bridge, mouth corners, and wrists.
+- **Rig correctives:** sliding skin and volume preservation at the armpit, elbow, thumb root, hip, and knee across a 123-joint rig and 54 exported skin maps.
+
+## Part 2 · The multiplayer swarm tool (`@rat-stack/box-modeling`)
+
+Blind scripts fail at character modeling because the script writer never looks over the reference plate between moves. [`@rat-stack/box-modeling`](https://ratstack.sh/cartridges#box-modeling) gives coding agents 36 typed Effect/MCP tools (plus Code Mode) so they work like a human box-modeler: inspect the cage over calibrated front, left, and top plates with millimeter rulers, make one small move, look at the returned picture, and undo it if it's wrong.
+
+<figure class="idea-photo"><picture class="ink"><source media="screen and (prefers-color-scheme: dark) and (max-width: 639.98px)" srcset="/blueprints/box-modeling-swarm-mobile-dark.svg" width="420" height="860"><source media="screen and (prefers-color-scheme: dark)" srcset="/blueprints/box-modeling-swarm-dark.svg" width="880" height="520"><source media="screen and (max-width: 639.98px)" srcset="/blueprints/box-modeling-swarm-mobile.svg" width="420" height="860"><img src="/blueprints/box-modeling-swarm.svg" width="880" height="520" alt="System architecture of @rat-stack/box-modeling showing serverless multi-agent stdio processes, single SQLite event ledger, out-of-process stateless Baku engine, pluggable Messenger port, and six formally verified Spock commit invariants."></picture><figcaption>FIG 02 · @rat-stack/box-modeling serverless multi-agent architecture, Spock commit invariants, and 0.05 mm morph staleness gate.</figcaption></figure>
+
+### Five architectural choices that keep the swarm from wrecking the mesh
+
+1. **Stable move-creation point IDs.** Every vertex keeps the name of the move that created it (`12.3` is the fourth vertex of move 12) and is never renumbered. "Outer corner of the left lid" keeps the same ID through a thousand edits.
+2. **Stateless out-of-process geometry engine.** `ModelEngine` is a pure function: mesh + one typed move in, new mesh + vertex lineage out. Headless [Baku](https://github.com/anomalyco/baku) (GPL-3.0) runs strictly as an external process driven by a small original MIT script (`engine/baku-program.js`). There is no arbitrary Python execution tool, and an in-memory `./fake` engine runs the test suite with zero Blender startup cost.
+3. **Serverless multiplayer over one SQLite file.** There is no daemon and no open network port. Every agent runs its own stdio process against the same SQLite event ledger (`src/sqlite-host.ts`). Moves land atomically or return a named refusal plus a fresh rendered picture. A newcomer replays the event log from zero to the exact same mesh.
+4. **One commit rule for every mutation.** Point edits, undos, checkpoint restores, part re-cuts, morphs, skeletons, and skin weights all pass through `src/commit-rule.ts`. Region claims (`box_claim`) expire automatically after 20 quiet minutes so a crashed agent never deadlocks the crew. Shared seams (`box_share_seam`) move only when both neighboring agents agree (or an art-director host overrides).
+5. **Morphs and skin weights live in the same ledger.** Expressions (`morphs`) and skin weights record the exact base revision they were authored against. Whenever the base cage moves a vertex relative to its neighbors by more than **0.05 mm**, affected morph and weight rows are automatically flagged with who moved them—never silently warped, never blocking the edit, and cleared only after the owner reviews and marks `still_right`.
+
+### Formal verification & review hardening
+
+A subtle concurrency bug in a shared mesh ledger wastes an entire modeling session, so the commit rule was modeled directly in `spec/CommitRule.spock` with six inductive invariants:
+
+- **`in_step`** — `changed == truly_changed` and both stay within `0..revision`.
+- **`nothing_overwritten`** — a commit is refused whenever `changed > saw(who)`.
+- **`claims_hold`** — no peer can commit or undo inside another agent's active 20-minute claim.
+- **`one_holder`** — an ended claim never silently revives on a later move.
+- **`undo_is_your_own`** — undo reverses only your own last move and stops if another agent built a move, name, lock, morph, or weight on top of it.
+- **`seams_need_both`** — a shared seam cannot move on one-sided consent alone.
+
+Six weakened bug models (`SkipStale`, `IgnoreClaim`, `UndoOthers`, `UndoHidesChange`, `OneSideAgrees`, `RevivesClaim`) prove each invariant catches its target violation. Across six rounds of adversarial code review, the package caught **49/49 planted faults**, uncovered and fixed a 1-in-6,000 randomized replay bug, passed **5,280+ randomized multi-agent histories**, and shipped publicly with **226 passing tests**.
+
+## Interactive visualization · Swarm seam & commit-rule simulator
+
+Click any seam ring on the Rat 2 schematic (or toggle it below), slide **Base Vertex Shift** past `0.05 mm` to trigger morph staleness marking, run a **Joint Seam Commit**, or fire the four deliberate-break concurrency faults from `spec/CommitRule.spock` to watch the commit guard refuse illegal writes live.
+
+<blueprint-sim kind="box-swarm" fallback="/blueprints/box-modeling-swarm.svg" title="Interactive @rat-stack/box-modeling multiplayer seam map, SQLite event ledger, morph staleness bar, and Spock commit-rule simulator" caption="SIM 06 · Live multiplayer box-modeling simulator. Click any seam ring (Lip 36 pt, Neck 24 pt, Wrist 12 pt, Ear 12 pt), slide Base Vertex Shift past 0.05 mm to watch morph staleness flag affected points, or fire the four Spock fault tests."></blueprint-sim>
+
+## Two things geometry checks can't catch
+
+Building the tool and passing every mesh check taught two lessons that matter just as much as the code:
+
+1. **A mathematically clean mesh can still drift off-character.** Rat 2 passed all 546 animation frames with zero self-intersections and still looked like a pit bull with half his left ear missing the next morning. Topology checks prove a body won't tear; only a canonical lookbook grounded in concrete visual targets proves it's still the right creature.
+2. **Audit every visual shortcut.** On a later gym still, a hex ceiling reflection in the rat's eye looked off on close inspection—it turned out to be a camera-facing hexagon graphic painted directly onto the cornea rather than a real reflection. Replacing it with a true ray-traced reflection (using explicitly disclosed off-camera studio fill so the curve read cleanly) fixed both the image and the habit.
+
+## Honest limits & links
+
+- **Same-machine only.** SQLite locks aren't safe over network filesystems, and the cartridge intentionally ships no network listener; putting it on a network requires adding caller auth to its declared `Authorize` contracts first.
+- **Commit latency at scale.** Around 2,000 vertices moving simultaneously across 160 undo steps, a commit takes roughly 1 second.
+- **Practice copies vs. full live swarm.** Head and Mouth proved live two-agent shared-seam editing on Rat 2 (landing five joint moves across revisions 8–12 in ~45 seconds with zero refusals and `5e-10 mm` seam match), and the ledger was stress-tested up to nine concurrent agents with mid-move process kills. Most of Rat 2's overnight expressions were still authored on isolated practice copies while the six review rounds ran, so a full seven-agent crew building a whole character end-to-end inside one live file is the next real test.
+
+**Public source:** [`@rat-stack/box-modeling` on GitHub](https://github.com/joelhooks/rat-stack/tree/main/packages/box-modeling) · [Cartridge catalog entry](https://ratstack.sh/cartridges#box-modeling) · [Public Ratcam runtime (`joelhooks/ratcam`)](https://github.com/joelhooks/ratcam)
+
+[Back to projects](/projects)

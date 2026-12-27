@@ -118,6 +118,7 @@ export const BlueprintSimKind = Schema.Literals([
   "blink-lid",
   "concentric-section",
   "jumper-xray",
+  "box-swarm",
 ]);
 
 export const BlueprintSimSpecSchema = Schema.Struct({

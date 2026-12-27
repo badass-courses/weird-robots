@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 565" width="880" height="565" role="img" aria-labelledby="swd-t swd-d">
+<title id="swd-t">@RAT-STACK/BOX-MODELING · MULTIPLAYER LEDGER &amp; COMMIT RULE</title>
+<desc id="swd-d">Monochrome system architecture diagram of @rat-stack/box-modeling showing serverless multi-agent stdio processes, single SQLite event ledger, out-of-process stateless Baku/Blender engine, pluggable Messenger port, and six formally verified Spock commit invariants.</desc>
+<style>svg{color-scheme:dark;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#1e1e2e;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#1e1e2e;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#cdd6f4;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#cdd6f4;}text:not([fill]){fill:#cdd6f4;}@media print{svg{color-scheme:light;}[fill="#fff"],[fill="#ffffff"],[fill="#FFF"],[fill="#FFFFFF"],[fill="white"]{fill:#fff;}[stroke="#fff"],[stroke="#ffffff"],[stroke="#FFF"],[stroke="#FFFFFF"],[stroke="white"]{stroke:#fff;}[fill="#000"],[fill="#000000"],[fill="black"]{fill:#000;}[stroke="#000"],[stroke="#000000"],[stroke="black"]{stroke:#000;}text:not([fill]){fill:#000;}}</style>
+<defs>
+<pattern id="swd-hatch45" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="swd-hatch135" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#000" stroke-width="0.75"/></pattern>
+<pattern id="swd-xhatch" width="5.5" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,0 V5.5 M0,0 H5.5" fill="none" stroke="#000" stroke-width="0.65"/></pattern>
+<pattern id="swd-stipple" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="0.75" fill="#000"/></pattern>
+<pattern id="swd-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16,0 H0 V16" fill="none" stroke="#000" stroke-width="0.35"/></pattern>
+<marker id="swd-arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="7" markerHeight="5.2" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0 L8,3 L0,6 Z" fill="#000"/></marker>
+<marker id="swd-open-arrow" viewBox="0 0 8 7" refX="7.0" refY="3.5" markerWidth="7.5" markerHeight="6.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M1,1 L7,3.5 L1,6" fill="none" stroke="#000" stroke-width="1.35" stroke-linecap="square" stroke-linejoin="miter"/></marker>
+<marker id="swd-tick" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="10" markerHeight="7.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0,0.8 L8,3 L0,5.2 Z" fill="#000"/></marker>
+<marker id="swd-slash" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="10" markerHeight="10" markerUnits="strokeWidth" orient="auto"><path d="M1.5,8.5 L8.5,1.5" stroke="#000" stroke-width="1.35" fill="none"/></marker>
+</defs>
+<rect width="880" height="565" fill="#fff"/>
+<rect x="8.0" y="8.0" width="864.0" height="549.0" fill="none" stroke="#000" stroke-width="0.85"/>
+<rect x="16.0" y="16.0" width="848.0" height="533.0" fill="none" stroke="#000" stroke-width="2.1"/>
+<line x1="220.0" y1="8.0" x2="220.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="220.0" y1="549.0" x2="220.0" y2="557.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="8.0" x2="440.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="440.0" y1="549.0" x2="440.0" y2="557.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="8.0" x2="660.0" y2="16.0" stroke="#000" stroke-width="0.6"/>
+<line x1="660.0" y1="549.0" x2="660.0" y2="557.0" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="197.8" x2="16.0" y2="197.8" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="197.8" x2="872.0" y2="197.8" stroke="#000" stroke-width="0.6"/>
+<line x1="8.0" y1="384.2" x2="16.0" y2="384.2" stroke="#000" stroke-width="0.6"/>
+<line x1="864.0" y1="384.2" x2="872.0" y2="384.2" stroke="#000" stroke-width="0.6"/>
+<line x1="16.0" y1="50.0" x2="864.0" y2="50.0" stroke="#000" stroke-width="1.25"/>
+<rect x="26.0" y="23.5" width="54.0" height="19.0" fill="#000"/><text x="53.0" y="37.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">FIG 02</text>
+<text x="90.0" y="36.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#000" text-anchor="start">@RAT-STACK/BOX-MODELING · MULTIPLAYER LEDGER &amp; COMMIT RULE</text>
+<text x="854.0" y="36.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="end">36 TOOLS · SQLITE · SPOCK PROOF</text>
+<line x1="16.0" y1="485.0" x2="864.0" y2="485.0" stroke="#000" stroke-width="1.25"/>
+<text x="440.0" y="502.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="middle">LICENSE: MIT CARTRIDGE · OUT-OF-PROCESS GPL BAKU</text>
+<text x="440.0" y="517.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="middle">TESTS: 226 PASS · 5,280+ RANDOM HISTORIES</text>
+<text x="440.0" y="531.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">ZERO ARBITRARY PYTHON EXEC</text>
+<line x1="542.0" y1="62.0" x2="542.0" y2="474.0" stroke="#000" stroke-width="0.85" stroke-dasharray="6 4"/>
+<rect x="28.0" y="66.0" width="22.0" height="18.0" fill="#000"/><text x="39.0" y="79.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#fff" text-anchor="middle">A</text>
+<text x="58.0" y="79.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="start">SERVERLESS STDIO SWARM (ONE MACHINE · NO OPEN PORT)</text>
+<rect x="32.0" y="96.0" width="152.0" height="62.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="32.0" y="96.0" width="152.0" height="20.0" fill="#000"/>
+<text x="108.0" y="110.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">AGENT 1 · HEAD</text>
+<text x="108.0" y="134.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">stdio MCP / Code Mode</text>
+<text x="108.0" y="149.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">owns process + auth</text>
+<rect x="198.0" y="96.0" width="152.0" height="62.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="198.0" y="96.0" width="152.0" height="20.0" fill="#000"/>
+<text x="274.0" y="110.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">AGENT 2 · MOUTH</text>
+<text x="274.0" y="134.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">stdio MCP / Code Mode</text>
+<text x="274.0" y="149.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">owns process + auth</text>
+<rect x="364.0" y="96.0" width="152.0" height="62.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="364.0" y="96.0" width="152.0" height="20.0" fill="#000"/>
+<text x="440.0" y="110.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">AGENT N · BODY</text>
+<text x="440.0" y="134.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">stdio MCP / Code Mode</text>
+<text x="440.0" y="149.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">owns process + auth</text>
+<line x1="108.0" y1="158.0" x2="108.0" y2="192.0" stroke="#000" stroke-width="1.25" marker-end="url(#swd-open-arrow)"/>
+<line x1="274.0" y1="158.0" x2="274.0" y2="192.0" stroke="#000" stroke-width="1.25" marker-end="url(#swd-open-arrow)"/>
+<line x1="440.0" y1="158.0" x2="440.0" y2="192.0" stroke="#000" stroke-width="1.25" marker-end="url(#swd-open-arrow)"/>
+<rect x="32.0" y="192.0" width="484.0" height="72.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="32.0" y="192.0" width="484.0" height="20.0" fill="#000"/>
+<text x="274.0" y="206.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">WORKBENCH · 36 TYPED EFFECT CONTRACTS</text>
+<text x="274.0" y="230.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">Stable point IDs: 12.3 = 4th vert of move 12 (never renumbered)</text>
+<text x="274.0" y="248.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="middle">Every edit = 1 typed patch + 1 undo step + calibrated ortho PNG</text>
+<line x1="176.0" y1="264.0" x2="176.0" y2="298.0" stroke="#000" stroke-width="1.25" marker-start="url(#swd-open-arrow)" marker-end="url(#swd-open-arrow)"/>
+<line x1="416.0" y1="264.0" x2="416.0" y2="298.0" stroke="#000" stroke-width="1.25" marker-start="url(#swd-open-arrow)" marker-end="url(#swd-open-arrow)"/>
+<rect x="32.0" y="298.0" width="286.0" height="158.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="35.0" y="301.0" width="280.0" height="152.0" fill="none" stroke="#000" stroke-width="0.6"/>
+<rect x="32.0" y="298.0" width="286.0" height="21.0" fill="#000"/>
+<text x="175.0" y="312.9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">SHAREDMODEL · SQLITE LEDGER</text>
+<text x="175.0" y="337.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">1. src/commit-rule.ts gates every write</text>
+<text x="175.0" y="356.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="middle">2. One linear revision history (R0..RN)</text>
+<text x="175.0" y="375.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="middle">3. 20m auto-expiring region claims</text>
+<text x="175.0" y="394.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="middle">4. Two-party seam lock (box_share_seam)</text>
+<text x="175.0" y="413.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="middle">5. Morphs + skeleton + skin weights</text>
+<text x="175.0" y="432.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="400" fill="#000" text-anchor="middle">6. Full replay rebuilds identical mesh</text>
+<rect x="336.0" y="298.0" width="180.0" height="82.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="336.0" y="298.0" width="180.0" height="20.0" fill="#000"/>
+<text x="426.0" y="312.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">MODELENGINE PORT</text>
+<text x="426.0" y="336.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="middle">Out-of-process Baku CLI</text>
+<text x="426.0" y="353.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">mesh + 1 move -&gt; new mesh</text>
+<text x="426.0" y="370.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">stateless · ./fake for tests</text>
+<rect x="336.0" y="396.0" width="180.0" height="60.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="336.0" y="396.0" width="180.0" height="20.0" fill="#000"/>
+<text x="426.0" y="410.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">MESSENGER PORT</text>
+<text x="426.0" y="434.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="middle">box_ask -&gt; JSON on stdin</text>
+<text x="426.0" y="450.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="middle">seam &amp; claim requests</text>
+<line x1="318.0" y1="426.0" x2="336.0" y2="426.0" stroke="#000" stroke-width="1.25" marker-end="url(#swd-open-arrow)"/>
+<rect x="560.0" y="66.0" width="22.0" height="18.0" fill="#000"/><text x="571.0" y="79.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#fff" text-anchor="middle">B</text>
+<text x="590.0" y="79.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="start">SPOCK COMMIT PROOF (6 INVARIANTS)</text>
+<rect x="560.0" y="98.0" width="294.0" height="30.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="564.0" y="103.0" width="24.0" height="20.0" fill="#000"/><text x="576.0" y="117.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">OK</text>
+<text x="596.0" y="112.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="start">in_step</text>
+<text x="596.0" y="124.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">changed == truly_changed &lt;= rev</text>
+<rect x="560.0" y="134.0" width="294.0" height="30.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="564.0" y="139.0" width="24.0" height="20.0" fill="#000"/><text x="576.0" y="153.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">OK</text>
+<text x="596.0" y="148.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="start">nothing_overwritten</text>
+<text x="596.0" y="160.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">refuse if changed &gt; saw(who)</text>
+<rect x="560.0" y="170.0" width="294.0" height="30.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="564.0" y="175.0" width="24.0" height="20.0" fill="#000"/><text x="576.0" y="189.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">OK</text>
+<text x="596.0" y="184.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="start">claims_hold</text>
+<text x="596.0" y="196.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">block moves inside active claim</text>
+<rect x="560.0" y="206.0" width="294.0" height="30.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="564.0" y="211.0" width="24.0" height="20.0" fill="#000"/><text x="576.0" y="225.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">OK</text>
+<text x="596.0" y="220.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="start">one_holder</text>
+<text x="596.0" y="232.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">ended claim never revives itself</text>
+<rect x="560.0" y="242.0" width="294.0" height="30.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="564.0" y="247.0" width="24.0" height="20.0" fill="#000"/><text x="576.0" y="261.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">OK</text>
+<text x="596.0" y="256.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="start">undo_is_your_own</text>
+<text x="596.0" y="268.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">undo stops if another built on it</text>
+<rect x="560.0" y="278.0" width="294.0" height="30.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<rect x="564.0" y="283.0" width="24.0" height="20.0" fill="#000"/><text x="576.0" y="297.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#fff" text-anchor="middle">OK</text>
+<text x="596.0" y="292.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="start">seams_need_both</text>
+<text x="596.0" y="304.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">both sides agree or art directs</text>
+<rect x="560.0" y="326.0" width="22.0" height="18.0" fill="#000"/><text x="571.0" y="339.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" fill="#fff" text-anchor="middle">C</text>
+<text x="590.0" y="339.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#000" text-anchor="start">MORPH &amp; WEIGHT STALENESS GATE</text>
+<rect x="560.0" y="354.0" width="294.0" height="102.0" fill="#fff" stroke="#000" stroke-width="1.75"/>
+<text x="572.0" y="372.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#000" text-anchor="start">IF BASE VERT SHIFT &gt; 0.05 MM:</text>
+<text x="572.0" y="389.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">- Affected morph + weight rows flagged</text>
+<text x="572.0" y="405.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">- Records exact editor &amp; revision id</text>
+<text x="572.0" y="421.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="400" fill="#000" text-anchor="start">- Never silently warps or blocks edit</text>
+<text x="572.0" y="437.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#000" text-anchor="start">- Clears only on owner still_right</text>
+</svg>
