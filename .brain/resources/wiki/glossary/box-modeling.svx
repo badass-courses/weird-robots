@@ -1,0 +1,10 @@
+---
+title: "Box modeling"
+research: false
+---
+
+Box modeling is a 3D character-building technique that starts from simple low-polygon primitives—cubes, cylinders, and edge loops—and pushes, extrudes, and subdivides them over aligned [orthographic plates](/glossary/orthographic-plate) until the silhouette matches from every angle.
+
+## Why it matters in agentic builds
+
+Unlike freehand digital sculpting or blind mesh-generation scripts, box modeling keeps vertex counts low and intentional from the very first ring. Every edge loop serves a bending joint, eyelid, or lip roll, which makes automated checks for [quad topology](/glossary/quad-topology), symmetry, and seam alignment fast and exact. Covered in [Ratcam Chapter 2](/projects/ratcam/sculpt-and-drawings) and [Chapter 3](/projects/ratcam/box-modeling).

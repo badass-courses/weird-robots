@@ -1,0 +1,10 @@
+---
+title: "Three-loop seam lock"
+research: false
+---
+
+A three-loop seam lock is a modular mesh contract that pins three parallel edge loops at every boundary between two parts: the shared welded seam ring plus one support loop immediately inside each neighbor (`minus1` and `plus1`).
+
+## Why it matters under subdivision
+
+Pinning only the welded ring isn't enough for [Catmull-Clark subdivision](/glossary/catmull-clark-subdivision): the tangent across the weld depends on the first ring on either side. Locking all three loops lets parallel agents sculpt different parts of one character and weld them with `0.00000 mm` gap and zero subdivision pinching. Covered in [Ratcam Chapter 3](/projects/ratcam/box-modeling).

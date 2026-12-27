@@ -1,0 +1,45 @@
+---
+title: "Glossary · Ratcam jargon & terms"
+preview:
+  kind: "Weird Robots · Ratcam"
+  art: "/blueprints/rat-2-architecture.svg"
+  theme: "ink"
+  detail: "Plain-English guide to every 3D box-modeling, character lookdev, and multi-agent concurrency term used across Ratcam."
+---
+
+**Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · **Glossary**
+
+**On this page:** [Character & modeling terms](#character-and-modeling-terms) · [Rigging & acting terms](#rigging-and-acting-terms) · [Multi-agent & tooling terms](#multi-agent-and-tooling-terms)
+
+Every specialized term used across the four Ratcam chapters, linked to its full site-wide definition in the [Weird Robots Glossary](/glossary).
+
+## Character and modeling terms
+
+- **[Box modeling](/glossary/box-modeling)** — Building a 3D character from simple low-polygon loops over aligned reference drawings instead of freehand sculpting or blind scripts ([Ch 2](/projects/ratcam/sculpt-and-drawings), [Ch 3](/projects/ratcam/box-modeling)).
+- **[Orthographic plate](/glossary/orthographic-plate)** — A zero-perspective Front, Left, or Top reference view aligned to one millimeter scale so modelers can trace silhouettes without foreshortening ([Ch 2](/projects/ratcam/sculpt-and-drawings)).
+- **[Quad topology](/glossary/quad-topology)** — A mesh made 100% of four-sided polygons (`0` triangles, `0` n-gons) with concentric edge loops around eyes, lips, and bending joints ([Ch 3](/projects/ratcam/box-modeling)).
+- **[Catmull-Clark subdivision](/glossary/catmull-clark-subdivision)** — Recursive smoothing (`SubD L2`) that splits each coarse cage quad into 16 smooth quads ([Ch 3](/projects/ratcam/box-modeling)).
+- **[Three-loop seam lock](/glossary/three-loop-seam-lock)** — Pinning `minus1`, the welded seam ring, and `plus1` across every part interface so Catmull-Clark smoothing never pinches across modular boundaries ([Ch 3](/projects/ratcam/box-modeling)).
+- **[Lookdev](/glossary/lookdev)** — Look development: tuning fur grooms, skin shaders, eye catchlights, and canon likeness after the geometry cage locks ([Ch 4](/projects/ratcam/lookbook-and-film)).
+- **Silhouette gap** — Millimeter distance between the subdivided 3D cage outline (cyan) and the calibrated target orthographic contour (gold), measured at `0.125 mm/px` ([Ch 3](/projects/ratcam/box-modeling)).
+
+## Rigging and acting terms
+
+- **[Saccade](/glossary/saccade)** — A fast, ballistic 30–80 ms eye jump into dead-still fixation that reads as alive where smooth ramps read as robotic ([Ch 1](/projects/ratcam/live-puppet)).
+- **[Viseme](/glossary/viseme)** — A visual mouth and jaw shape matching a group of spoken phonemes (`AH`, `OH`, `M/B/P`) for realtime lip-sync ([Ch 1](/projects/ratcam/live-puppet)).
+- **[Bruxing](/glossary/bruxing)** — Rhythmic tooth-grinding jaw chatter real rats do when happy or relaxed, paired with eye pulsing (boggling) ([Ch 1](/projects/ratcam/live-puppet)).
+- **[Morph target](/glossary/morph-target)** — A blendshape layer storing per-vertex offsets on top of the neutral cage for expressions and speech; flagged stale in `@rat-stack/box-modeling` if underlying vertices move `> 0.05 mm` ([Ch 3](/projects/ratcam/box-modeling)).
+- **[Skin weights](/glossary/skin-weights)** — Per-vertex bone influence maps (up to 4 joints per vertex) controlling how skeleton joints pull the mesh; must match across shared part seams ([Ch 3](/projects/ratcam/box-modeling)).
+- **Stillness hold (`stillBeforeMs`)** — Required quiet period before a gesture burst so a character only moves on high-weight words instead of waving continuously ([Ch 1](/projects/ratcam/live-puppet)).
+
+## Multi-agent and tooling terms
+
+- **[Optimistic concurrency](/glossary/optimistic-concurrency)** — Letting parallel agents edit without global file locks and checking at commit time that nobody changed the vertices they read or wrote since their last-seen revision ([Ch 3](/projects/ratcam/box-modeling)).
+- **NB3 (Nano Banana 3)** — Google's `google/nano-banana-3/edit` image model (run at 4K on fal, ~$0.40/sheet) used to mock UI targets, concept boards, and flat orthographic reference plates ([Ch 1](/projects/ratcam/live-puppet), [Ch 2](/projects/ratcam/sculpt-and-drawings), [Ch 4](/projects/ratcam/lookbook-and-film)).
+- **Stable point ID (`12.3`)** — Move-creation vertex naming in `@rat-stack/box-modeling` (`4th` vertex created by move `12`) that never renumbers across edits or undos ([Ch 3](/projects/ratcam/box-modeling)).
+- **Spock commit proof** — Formal state-machine model (`spec/CommitRule.spock`) checking six inductive invariants (`in_step`, `nothing_overwritten`, `claims_hold`, `one_holder`, `undo_is_your_own`, `seams_need_both`) against planted concurrency bugs ([Ch 3](/projects/ratcam/box-modeling)).
+- **Canon lookbook (`LIKENESS.md`)** — A quote-anchored likeness specification where verbatim director steering quotes outrank generated image plates and agent summaries ([Ch 4](/projects/ratcam/lookbook-and-film)).
+
+---
+
+[← Previous · Chapter 4: Lookbook & Film](/projects/ratcam/lookbook-and-film) · [Overview](/projects/ratcam) · [Weird Robots Glossary →](/glossary)

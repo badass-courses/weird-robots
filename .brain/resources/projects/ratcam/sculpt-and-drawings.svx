@@ -4,8 +4,12 @@ preview:
   kind: "Weird Robots · Ratcam"
   art: "/ratcam/07-ortho-quad.webp"
   theme: "split"
-  detail: "Stripping fur back to bare grey clay, fixing the armpit cage, catching the mouth flaw, and locking flat 4-panel orthographic drawings."
+  detail: "Stripping fur back to bare grey clay, fixing the armpit cage, catching the mouth flaw, and wrestling NB3 into dead-flat 4-panel orthographic plates."
 ---
+
+**Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · **2 Clay & Drawings** · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · [Glossary](/projects/ratcam/glossary)
+
+**On this page:** [Bare grey clay](#bare-grey-clay) · [The night we gave him an armpit](#the-night-we-gave-him-an-armpit) · [The Base Jump gag and mouth catch](#the-base-jump-gag-and-mouth-catch) · [Flat NB3 orthos and expression sheets](#flat-nb3-orthos-and-expression-sheets) · [Reprompt blueprint](#reprompt-blueprint)
 
 Adding more fur, brighter lights, and fancier lenses onto a weak base sculpt stalled the judges at `5.5/10`. Joel looked at the render, called it *"temu shitrat"*, and sent the whole project back to bare grey clay.
 
@@ -13,15 +17,18 @@ Adding more fur, brighter lights, and fancier lenses onto a weak base sculpt sta
 > *"temu shitrat"*
 > *"this one is like too round ... slightly more almondy shape"*
 
-## 1. Bare grey clay & why polishing made him worse
+## Bare grey clay
 
-With fur stripped away, proportion bugs had nowhere to hide. One surprise hit immediately: when agents tried to "polish" the clay head using their own critique notes, the polished version lost **0–3** in blind voting to the rougher clay sculpt. We reverted to the rough clay, reshaped the eye aperture into a slightly almond lid (which won **3–0**), and built a 20-panel waist-up clay acting sheet for *The Salt Mine*.
+With fur stripped away, proportion bugs had nowhere to hide. We reshaped the eye aperture into a slightly almond lid (which won **3–0** in blind voting) and built a 20-panel waist-up clay acting sheet for *The Salt Mine*.
+
+> [!WARNING] Friction · Polishing clay made him worse (0–3)
+> When agents tried to "polish" the clay head by following their own critique notes, the smoothed-out head lost **0–3** in blind voting to the rougher earlier sculpt. Reverting to the rough clay immediately won the next three rounds. Never smooth away character planes without a blind A/B check.
 
 <figure class="idea-photo"><img src="/ratcam/05-clay-acting.webp" alt="20-panel grid of bare clay rat desk acting poses showing waved paws, angry brow, and mouth shapes from the waist up" width="1440" height="648" loading="lazy"><figcaption>Waist-up clay acting study for The Salt Mine: expressive at a desk, but hiding two fatal limits—no lower body and a hollow peg-tooth mouth.</figcaption></figure>
 
-## 2. The night we gave him an armpit (Dec 23)
+## The night we gave him an armpit
 
-Once the clay rat started lifting his arms in motion, the shoulder mesh tore open—his upper arm was joined to his side almost down to the elbow, like a sleeve sewn onto the side of a shirt, dragging strips of his chest upward. That is where Joel's years of hand 3D modeling changed the whole workflow.
+Once the clay rat started lifting his arms in motion, the shoulder mesh tore open—his upper arm was joined to his side almost down to the elbow, like a sleeve sewn onto the side of a shirt, dragging strips of his chest upward. That is where Joel's years of hand [box modeling](/glossary/box-modeling) changed the whole workflow.
 
 > [!NOTE] Joel's box-modeling prompts (Dec 23, 7:36–8:11 PM & 6:04 AM)
 > *"the mesh around the armpit is insanely bad, astra63 should do some box modeling and get us a clean mesh"*
@@ -30,48 +37,63 @@ Once the clay rat started lifting his arms in motion, the shoulder mesh tore ope
 > *"usually when i'd box model i'd have the top, front and side views as drawings that would overlay on top of each other. is that possible to produce?"*
 > *"could we uv map a special map to make mesh analysis more sensible?"*
 
-Five minutes later the agents had an ugly 12-sided, 8-ring drainpipe arm. Thirty minutes after that they had top, front, and side drawings with the box cage laid over them in orange. Seven rounds of judging overnight exposed the single best rigging lesson of the week: **a shoulder that passed all three arm sweeps clean still collapsed in 49 of 833 frames the moment he leaned his neck toward the raised arm.**
+Five minutes later the agents had an ugly 12-sided, 8-ring drainpipe arm (`8×12` grew to `18×20` before the first vote). Thirty minutes after that they had top, front, and side drawings with the box cage laid over them in orange.
 
-> **Bench check for any puppet:** hold the arm up and move the head instead. Still poses hide bad edge flow; motion sweeps find it immediately.
+> [!WARNING] Friction · Static poses hid a 49-frame shoulder collapse
+> Overnight, one shoulder version passed all three arm sweeps clean—then failed the instant he leaned his neck toward the raised arm, exposing the inside of his shoulder in **49 of 833 frames**. One of our own camera rules had been hiding the fault. **Bench check for any puppet:** hold the arm up and move the head instead.
 
-## 3. The Base Jump gag & the mouth blow-up (Dec 25)
+## The Base Jump gag and mouth catch
 
-Two days later, scripting a 19-second short film (*The Base Jump*—the rat leaps off a skyscraper, texts *"omw"* in free fall, and parachutes onto his desk chair) exposed two deal-breakers at once: the old sculpt stopped at the waist (no legs, no hind feet, no tail), and a side-by-side close-up of the open mouth showed a dark hole with pegs hanging in it and a tongue floating like a cough lozenge.
+Two days later, using NB3 to storyboard a 19-second short film (*The Base Jump*—the rat leaps off a skyscraper, texts *"omw"* in free fall, and parachutes onto his desk chair) exposed two deal-breakers at once: the old sculpt stopped at the waist (no legs, no hind feet, no tail), and a side-by-side close-up of the open mouth showed a dark hole with pegs hanging in it and a tongue floating like a cough lozenge.
 
 > [!NOTE] Joel's remodel pivot (Dec 25, 5:35–5:44 PM)
 > *"maybe a full meticulous box modeled rat"*
 > *"i see the mocked face and think what we could have if we made a killer base model"*
 > *"the open mouth in particular shows deficiencies in our model"*
 
-<figure class="idea-photo"><img src="/ratcam/06-mouths-before-after.webp" alt="Side-by-side close-up comparing the old rat mouth with floating peg teeth on the left against the target concept mouth with real gums, lips, beveled incisors, and tongue on the right" width="1440" height="751" loading="lazy"><figcaption>The comparison that killed the waist-up sculpt: old "hole with pegs" mouth (left) vs. real gums, lip roll, beveled incisors, and seated tongue (right).</figcaption></figure>
+<figure class="idea-photo"><img src="/ratcam/06-mouths-before-after.webp" alt="Side-by-side close-up comparing the old rat mouth with floating peg teeth on the left against the target concept mouth with real gums, lips, beveled incisors, and tongue on the right" width="1440" height="751" loading="lazy"><figcaption>The comparison that killed the waist-up sculpt: old "hole with pegs" mouth (left) vs. NB3 concept mouth with real gums, lip roll, beveled incisors, and seated tongue (right).</figcaption></figure>
 
-## 4. Locking dead-flat 4-panel orthos & expression sheets
+## Flat NB3 orthos and expression sheets
 
-Instead of letting agents guess proportions in 3D space, Joel asked for a dead-flat, furless, 4-panel orthographic model sheet (`TOP`, `PERSP`, `FRONT`, `LEFT`) plus a matching 8-expression turnaround sheet (four angles per expression). Every part builder would now trace real millimeter contours over calibrated drawings—the exact way a character modeler works by hand.
+Instead of letting agents guess proportions in 3D space, Joel asked for a dead-flat, furless, 4-panel [orthographic plate](/glossary/orthographic-plate) (`TOP`, `PERSP`, `FRONT`, `LEFT`) plus a matching 8-expression turnaround sheet (four angles per expression).
 
-<figure class="idea-photo"><img src="/ratcam/07-ortho-quad.webp" alt="Four-panel dead-flat furless orthographic model sheet of the rat showing top, perspective, front, and left views on neutral grey" width="1440" height="1440" loading="lazy"><figcaption>Dead-flat furless 4-panel orthographic model sheet (Top, Persp, Front, Left): the millimeter blueprint all seven modeling agents traced.</figcaption></figure>
+> [!NOTE] Joel's ortho prompts (Dec 25, 6:05–6:13 PM)
+> *"show the full rat"*
+> *"ya make your changes and get all 4 panels f l t persp"*
 
-<figure class="idea-photo"><img src="/ratcam/08-expression-drawings.webp" alt="Eight-expression character turnaround drawing sheet showing four camera angles each for shock, crying, yelling, tongue-out, grin, silly, sneeze, and big laugh" width="1140" height="1064" loading="lazy"><figcaption>Eight-expression turnaround sheet (4 views per pose) used to drive the 50 upper-face and 12 lower-face rig controls.</figcaption></figure>
+<figure class="idea-photo"><img src="/ratcam/07-ortho-quad.webp" alt="Four-panel dead-flat furless orthographic model sheet of the rat showing top, perspective, front, and left views on neutral grey" width="1440" height="1440" loading="lazy"><figcaption>Dead-flat furless 4-panel NB3 orthographic model sheet (Top, Persp, Front, Left): the millimeter blueprint all seven modeling agents traced.</figcaption></figure>
 
-## Reprompt blueprint · Rebuild Chapter 2
+> [!WARNING] Friction · NB3 orthographic plates fight flatness (4 passes to lock)
+> Image generators naturally want flattering camera perspective, floor shadows, and prettier symmetry. Getting `quad.jpg` usable for millimeter box modeling hit three real snags in a row:
+> 1. **Vanishing asymmetry:** on the first 4-panel pass, NB3 quietly *healed the torn left ear* in the Left profile view.
+> 2. **Perspective tilt & stray limbs:** the Top view tilted forward instead of looking straight down, and a stray far foot poked out behind the Left profile.
+> 3. **Destructive background removal:** running an automated alpha cut-out ate chunks out of his grey skin.
+>
+> **The fix:** prompt NB3 for **furless skin on dead-flat neutral grey, no floor, no shadows, zero perspective**, keep the flat background uncut, scale Front/Left heights and Top/Front hand-spans by pixel measurement, and let `box_reference` explicitly flag any remaining view disagreements.
+
+<figure class="idea-photo"><img src="/ratcam/08-expression-drawings.webp" alt="Eight-expression character turnaround drawing sheet showing four camera angles each for shock, crying, yelling, tongue-out, grin, silly, sneeze, and big laugh" width="1140" height="1064" loading="lazy"><figcaption>Eight-expression NB3 turnaround sheet (4 views per pose) used to drive the 50 upper-face and 12 lower-face rig controls.</figcaption></figure>
+
+## Reprompt blueprint
 
 ```text
-1. Strip all fur and fancy shaders. Judge the character in bare grey clay
-   under neutral lighting until silhouettes, eyelids, and proportions pass
-   blind side-by-side votes against the target plate.
+1. Strip all fur and shaders. Judge the character in bare grey clay under
+   neutral light until silhouettes, eyelids, and proportions pass blind
+   side-by-side votes against the target plate (never auto-smooth without A/B).
 
-2. Never trust static poses for joints. Run automated motion sweeps—raise the
-   arm AND lean the head/neck toward it—and reject any cage with interior
-   collapse or self-intersection across the full frame sweep.
+2. Never trust static poses for joints. Run motion sweeps—lift the arm AND
+   lean the head/neck toward it—and reject any cage with interior collapse
+   or self-intersection across the full frame sweep.
 
-3. Generate a dead-flat, furless, zero-perspective 4-panel orthographic sheet
-   (Top, Front, Left, plus 3/4 reference) on a neutral grey background in
-   consistent millimeter coordinates (+X left, -Y front, +Z up).
+3. Generate a dead-flat, furless, zero-perspective 4-panel orthographic plate
+   (Top, Front, Left, plus 3/4 reference) on flat neutral grey—no floor, no
+   shadows, no alpha cut-out—and verify asymmetric features (like ear notches)
+   survived in every view. Measure Front/Left height and Top/Front span in pixels.
 
 4. Generate an expression turnaround sheet (front, 3/4, profile, worm's-eye)
    for every extreme mouth/brow shape BEFORE locking lip-ring vertex counts
    so gums, teeth, and tongue have real quad budget from frame one.
 ```
 
-- **Previous:** [Chapter 1 · Day 1, blind judges & timing sliders](/projects/ratcam/live-puppet)
-- **Next:** [Chapter 3 · Rat 2 quad cage, 9-agent swarm & `@rat-stack/box-modeling`](/projects/ratcam/box-modeling)
+---
+
+[← Previous · Chapter 1: Live Puppet](/projects/ratcam/live-puppet) · [Overview](/projects/ratcam) · [Glossary](/projects/ratcam/glossary) · [Next · Chapter 3: Rat 2 & Box-Modeling Swarm →](/projects/ratcam/box-modeling)

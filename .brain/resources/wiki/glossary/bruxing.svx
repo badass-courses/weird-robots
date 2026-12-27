@@ -1,0 +1,10 @@
+---
+title: "Bruxing"
+research: false
+---
+
+Bruxing is a rhythmic tooth-grinding jaw chatter real rats perform when happy, relaxed, or self-soothing, often accompanied by rapid eye pulsing called boggling.
+
+## Why it matters in character acting
+
+Mapping character rigs to real species behavior—bruxing, forward-sweeping whiskers, and cupped ear tilts—reads immediately as alive instead of looking like a human face pasted onto an animal. Covered in [Ratcam Chapter 1](/projects/ratcam/live-puppet).

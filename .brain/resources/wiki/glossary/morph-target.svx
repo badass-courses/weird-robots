@@ -1,0 +1,10 @@
+---
+title: "Morph target"
+research: false
+---
+
+A morph target (or blendshape) is a stored layer of per-vertex offsets on top of a character's neutral rest mesh—used for blinks, sneers, lip shapes, and corrective wrinkles without altering underlying topology.
+
+## Why it matters in collaborative modeling
+
+Because morph targets store relative offsets on specific vertex IDs, editing the base mesh underneath can silently warp expressions. In [`@rat-stack/box-modeling`](https://github.com/joelhooks/rat-stack/tree/main/packages/box-modeling), every morph remembers the base revision it was authored against; moving a base vertex more than `0.05 mm` relative to its neighbors automatically flags affected morph vertices until the owner reviews them. Covered in [Ratcam Chapter 3](/projects/ratcam/box-modeling).

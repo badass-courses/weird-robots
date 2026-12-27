@@ -1,0 +1,10 @@
+---
+title: "Catmull-Clark subdivision"
+research: false
+---
+
+Catmull-Clark subdivision (SubD) is a recursive smoothing algorithm that splits every face of a coarse control cage into smaller quads and averages vertex positions into a smooth limit surface. Two levels (SubD L2) turns each coarse quad into 16 smooth quads.
+
+## Why it matters on modular meshes
+
+Because Catmull-Clark pulls every vertex toward its immediate neighbors, any triangle, n-gon, or unmatched edge loop across a part boundary creates a visible pinch or crease after smoothing. Modular cages avoid pinching by enforcing 100% [quad topology](/glossary/quad-topology) and a [three-loop seam lock](/glossary/three-loop-seam-lock) across every joint. Covered in [Ratcam Chapter 3](/projects/ratcam/box-modeling).

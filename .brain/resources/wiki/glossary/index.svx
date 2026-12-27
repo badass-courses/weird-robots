@@ -3,21 +3,24 @@ title: "Glossary"
 research: false
 preview:
   kind: "Glossary"
-  detail: "Alphabetical index of maker research metrics and workbench mechanics terms."
+  detail: "Alphabetical index of maker research metrics, workbench mechanics, and character-pipeline terms."
 ---
 
-Alphabetical index of YouTube maker research metrics and workbench mechanics terms.
+Alphabetical index of YouTube maker research metrics, workbench mechanics, and character-pipeline terms.
 
-[B](#b) · [C](#c) · [D](#d) · [E](#e) · [G](#g) · [I](#i) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [Z](#z)
+[B](#b) · [C](#c) · [D](#d) · [E](#e) · [G](#g) · [I](#i) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [Z](#z)
 
 ## B
 
 - [Backlash](/glossary/backlash)
+- [Box modeling](/glossary/box-modeling)
 - [Breakout](/glossary/breakout)
 - [Brownout](/glossary/brownout)
+- [Bruxing](/glossary/bruxing)
 
 ## C
 
+- [Catmull-Clark subdivision](/glossary/catmull-clark-subdivision)
 - [Center of buoyancy](/glossary/center-of-buoyancy)
 - [Concentric pivot](/glossary/concentric-pivot)
 - [Crank-rocker](/glossary/crank-rocker)
@@ -43,8 +46,18 @@ Alphabetical index of YouTube maker research metrics and workbench mechanics ter
 
 - [IPD](/glossary/ipd)
 
+## L
+
+- [Lookdev](/glossary/lookdev)
+
+## M
+
+- [Morph target](/glossary/morph-target)
+
 ## O
 
+- [Optimistic concurrency](/glossary/optimistic-concurrency)
+- [Orthographic plate](/glossary/orthographic-plate)
 - [Outlier](/glossary/outlier)
 
 ## P
@@ -53,6 +66,10 @@ Alphabetical index of YouTube maker research metrics and workbench mechanics ter
 - [Physical AI](/glossary/physical-ai)
 - [Pushrod](/glossary/pushrod)
 - [PWM pulse width](/glossary/pwm-pulse-width)
+
+## Q
+
+- [Quad topology](/glossary/quad-topology)
 
 ## R
 
@@ -63,6 +80,7 @@ Alphabetical index of YouTube maker research metrics and workbench mechanics ter
 - [Saccade](/glossary/saccade)
 - [Selective compliance](/glossary/selective-compliance)
 - [Series arc](/glossary/series-arc)
+- [Skin weights](/glossary/skin-weights)
 - [Software endstop](/glossary/software-endstop)
 - [Stick-slip](/glossary/stick-slip)
 - [Strain-limiting layer](/glossary/strain-limiting-layer)
@@ -70,12 +88,17 @@ Alphabetical index of YouTube maker research metrics and workbench mechanics ter
 
 ## T
 
+- [Three-loop seam lock](/glossary/three-loop-seam-lock)
 - [Tiller](/glossary/tiller)
 - [Transmission angle](/glossary/transmission-angle)
 
 ## U
 
 - [Underactuated](/glossary/underactuated)
+
+## V
+
+- [Viseme](/glossary/viseme)
 
 ## Z
 

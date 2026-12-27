@@ -1,0 +1,10 @@
+---
+title: "Viseme"
+research: false
+---
+
+A viseme is the visual mouth, lip, and jaw shape corresponding to a group of spoken sounds (phonemes)—for example, closed lips for `M/B/P`, rounded lips for `OH`, or wide jaw for `AH`.
+
+## Why it matters in live puppets
+
+Mapping realtime speech audio to a small set of clean visemes gives an animated puppet immediate lip-sync readability even at low polygon counts, before full muscle simulation enters the pipeline. Covered in [Ratcam Chapter 1](/projects/ratcam/live-puppet).

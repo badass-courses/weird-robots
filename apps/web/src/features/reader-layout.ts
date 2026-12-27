@@ -17,6 +17,7 @@ export const navigation = [
 const parents = [
   ["/projects/parol6", "PAROL6"],
   ["/projects/eyeball", "Animatronic eyeball"],
+  ["/projects/ratcam", "Ratcam"],
   ["/projects/ideas", "Idea board"],
   ["/projects", "Projects"],
   ["/gear", "Gear"],

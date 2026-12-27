@@ -1,0 +1,10 @@
+---
+title: "Lookdev"
+research: false
+---
+
+Lookdev (look development) is the stage after geometry locks where fur grooms, skin shaders, roughness maps, eye optics, and studio lighting are tuned until the character holds likeness across camera angles and lighting moods.
+
+## Why it matters in multi-agent builds
+
+A character mesh can pass every geometric and animation check and still fail lookdev if proportions, scars, fur clump readability, or eye catchlights drift off canon. Anchoring lookdev to a director-approved lookbook prevents silent drift between runs. Covered in [Ratcam Chapter 4](/projects/ratcam/lookbook-and-film).

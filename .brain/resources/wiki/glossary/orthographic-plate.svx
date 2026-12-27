@@ -1,0 +1,10 @@
+---
+title: "Orthographic plate"
+research: false
+---
+
+An orthographic plate is a zero-perspective technical reference view—typically Front, Left, and Top aligned to one millimeter scale—that modelers place behind a viewport to trace silhouettes without foreshortening distortion.
+
+## Why it matters with image generators
+
+Image models like Nano Banana 3 default to flattering camera perspective, floor shadows, and inconsistent features across views (such as healing a torn ear in profile or tilting a top view). Producing usable orthographic plates requires flat neutral grey backgrounds, zero shadows, pixel-measured height alignment across views, and explicit conflict rules when two views still disagree. Covered in [Ratcam Chapter 2](/projects/ratcam/sculpt-and-drawings).

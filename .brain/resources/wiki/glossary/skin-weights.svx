@@ -1,0 +1,10 @@
+---
+title: "Skin weights"
+research: false
+---
+
+Skin weights are per-vertex influence values (typically capped at four joints per vertex and normalized to `1.0`) that tell a 3D mesh how much each skeleton bone pulls a given vertex during animation.
+
+## Why it matters across modular seams
+
+If two neighboring parts—such as a head and a mouth, or a torso and a wrist—assign different bone weights to the same shared seam vertices, the welded mesh tears open as soon as the character moves. Keeping skin weights inside the same versioned ledger as the cage catches seam mismatches and base-mesh drift automatically. Covered in [Ratcam Chapter 3](/projects/ratcam/box-modeling).

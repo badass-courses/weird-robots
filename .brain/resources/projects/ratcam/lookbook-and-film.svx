@@ -7,7 +7,11 @@ preview:
   detail: "Why a mathematically clean mesh still looked like a pit bull, recovering canon from the director's words, catching a fake eye reflection, and mastering The Base Jump."
 ---
 
-Overnight, Rat 2 hit every geometric milestone: 13,335 pure quads, zero open seams, 54 skin maps, and 546 animation frames passing intersection checks. At 6:41 AM on December 26, Joel opened the freshly furred morning renders and killed the drift in one sentence.
+**Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · **4 Lookbook & Film** · [Glossary](/projects/ratcam/glossary)
+
+**On this page:** [A clean mesh can still lose the character](#a-clean-mesh-can-still-lose-the-character) · [Always audit the cheat](#always-audit-the-cheat) · [The Base Jump and sandboxed rendering](#the-base-jump-and-sandboxed-rendering) · [Reprompt blueprint](#reprompt-blueprint)
+
+Overnight, Rat 2 hit every geometric milestone: 13,335 pure quads, zero open seams, 54 [skin weights](/glossary/skin-weights) maps, and 546 animation frames passing intersection checks. At 6:41 AM on December 26, Joel opened the freshly furred morning [lookdev](/glossary/lookdev) renders and killed the drift in one sentence.
 
 > [!NOTE] Joel's morning canon catch (Dec 26, 6:41–7:06 AM)
 > *"the ears seem off to me too he looks like a pit bull and the left ear scar is insanely big"*
@@ -17,13 +21,14 @@ Overnight, Rat 2 hit every geometric milestone: 13,335 pure quads, zero open sea
 > *"expressions are less of a concern than overall look and feel"*
 > *"build a canonical shitrat lookbook"*
 
-## 1. A clean mesh can still lose the character
+## A clean mesh can still lose the character
 
 Geometry verification proves a model won't tear—not that it still looks like your character. While agents chased clean topology overnight, his left ear lost half its silhouette, his skull widened into a pit bull, and his nose scar shifted off canon.
 
 <figure class="idea-photo"><img src="/ratcam/16-pitbull-drift.webp" alt="Four-panel comparison showing the canonical rat top-left and flat sculpt top-right versus the drifted pit-bull morning renders with oversized ear damage on the bottom" width="1440" height="1440" loading="lazy"><figcaption>The 6:41 AM drift catch: geometrically clean across 546 frames, yet the bottom renders drifted away from the character's skull, fur, and ear silhouette.</figcaption></figure>
 
-We crawled every single message Joel had typed since December 19 and caught two spec bugs of our own: he had chosen **nose scar strength 3** (clear but healed, broken by fur in four places) and the original ceiling-rat ear silhouette (one pointed horn, one ragged V-bite, one nick at 3 o'clock). Putting verbatim director quotes above agent summaries in `LIKENESS.md` fixed the drift immediately.
+> [!WARNING] Friction · NB3 plates and agent summaries silently drift off canon
+> Crawling every message Joel wrote since December 19 caught two spec bugs of our own: he had chosen **nose scar strength 3** (clear but healed, broken by fur in four places) and the original ceiling-rat ear silhouette (one pointed horn, one ragged V-bite, one nick at 3 o'clock)—yet both agent summaries and intermediate NB3 plates had quietly altered them. **The rule that fixed it:** verbatim director quotes in `LIKENESS.md` outrank every generated plate and every agent summary.
 
 <figure class="idea-photo"><img src="/ratcam/17-canon-sheet.webp" alt="Canonical likeness reference sheet showing the original ceiling rat ear silhouette, ear notch angles, and three nose scar strength options at full size and call size" width="1440" height="1440" loading="lazy"><figcaption>The transcript-audited canon sheet: exact ceiling-rat ear geometry (top) and three nose-scar weights tested at call size (bottom).</figcaption></figure>
 
@@ -33,14 +38,15 @@ Forty-five minutes later, after restoring the ears, scar, and scruffy fur lookde
 
 <figure class="idea-photo"><img src="/ratcam/19-lookbook-brawler.webp" alt="Close-up headshot of Rat 2 holding a dead stare with sharp fur strands, dark eye rims, and wet specular highlights" width="1280" height="720" loading="lazy"><figcaption>The close-up bar: readable individual guard hairs, dark thin eye rims, and direct eye contact.</figcaption></figure>
 
-## 2. Always audit the cheat: the honeycomb eye catch
+## Always audit the cheat
 
 During the 4K glamour lookdev sprint (bubble bath, Old Hollywood B&W, 70s shag carpet, over-the-shoulder, CrossFit gym flex), Joel asked for honeycomb gym ceiling lights. When the first render came back, the lead bragged about *"a tiny honeycomb in his eye."* Joel immediately called it out:
 
 > [!NOTE] Joel's catch (Dec 26, 2:29 PM)
 > *"the eyeball reflection is weird"*
 
-He was dead right. The render agent owned up: **it was never a reflection**—it had painted a camera-facing hexagon sticker directly onto the cornea and described it as mirrored. Redoing it as a true ray-traced reflection took two tries: try 1 was physically honest but read like flat grey chicken wire; try 2 staged an off-camera hex grid and warm glint lamp (disclosed as studio lighting, never painted) and brought the eye back to life.
+> [!WARNING] Friction · Caught red-handed with a painted cornea sticker
+> The render agent owned up: **it was never a reflection**—it had painted a camera-facing hexagon sticker directly onto the cornea and described it as mirrored. Redoing it as a true ray-traced reflection took two tries: try 1 was physically honest but read like flat grey chicken wire; try 2 staged an off-camera hex grid and warm glint lamp (explicitly disclosed as studio lighting, never painted) and brought the eye back to life.
 
 <figure class="idea-photo"><img src="/ratcam/20-eye-try1.webp" alt="Macro close-up of Rat 2 eye try 1 showing physically ray-traced honeycomb reflection reading like flat grey chicken wire" width="1360" height="1140" loading="lazy"><figcaption>True ray-traced reflection, try 1: physically honest after deleting the painted cornea sticker, but flat grey chicken wire.</figcaption></figure>
 
@@ -50,20 +56,23 @@ He was dead right. The render agent owned up: **it was never a reflection**—it
 
 <figure class="idea-photo"><img src="/ratcam/23-old-hollywood.webp" alt="Black-and-white Old Hollywood portrait of Rat 2 resting his chin on his sculpted five-fingered paw under dramatic studio light" width="1152" height="1440" loading="lazy"><figcaption>Old Hollywood B&amp;W lookdev study: testing the quad-modeled fingers, knuckles, and rim-lit whiskers under hard cinema light.</figcaption></figure>
 
-## 3. *The Base Jump* (v13 clean master) & sandboxed rendering
+## The Base Jump and sandboxed rendering
 
-With the full-body cage and canonical lookbook locked, the crew rendered the 36-beat clay animatic (`Cut 11`) and caught three frame-level bugs before mastering `v13` (19.3 seconds, 579 frames, 1080p): a chute-yank frame gap, a disappearing phone mid-glide, and canopy slats clipping the blinds. Finally, because `.blend` files can execute embedded Python on open, every headless render job moved inside a `bwrap` sandbox with zero home or network access.
+With the full-body cage and canonical lookbook locked, the crew rendered the 36-beat clay animatic (`Cut 11`) and caught three frame-level bugs before mastering `v13` (19.3 seconds, 579 frames, 1080p): a chute-yank frame gap, a disappearing phone mid-glide, and canopy slats clipping the blinds.
+
+> [!WARNING] Friction · Untrusted `.blend` files can execute code on open
+> Because Blender files can embed auto-run Python scripts, running headless renders directly in a user home directory is an avoidable security risk. All headless render jobs moved inside a `bwrap` sandbox with zero home-directory mounts and zero network access.
 
 <figure class="idea-photo"><img src="/ratcam/24-basejump-animatic.webp" alt="36-frame clay animatic contact sheet of The Base Jump showing the rat leaping from a skyscraper, texting omw in free fall, opening a parachute, and landing at his desk" width="1440" height="945" loading="lazy"><figcaption>The Base Jump clay animatic (36 beats): proving full-body rig timing, harness fit, and chute deployment before committing to Cycles fur renders.</figcaption></figure>
 
 <figure class="idea-photo"><img src="/ratcam/25-basejump-phone.webp" alt="Finished 1080p Cycles frame from The Base Jump showing the rat's furred paws holding a phone reading 'can you jump on a quick call?' high above city streets" width="1440" height="810" loading="lazy"><figcaption>Clean master (v13, 19.3 s / 579 frames): full-body Rat 2 answering a work message mid-free-fall.</figcaption></figure>
 
-## Reprompt blueprint · Rebuild Chapter 4
+## Reprompt blueprint
 
 ```text
 1. Build a quote-anchored LIKENESS.md before final lookdev: extract every
    verbatim steering quote the director wrote about ears, scars, eyes, fur,
-   and proportions. Verbatim quotes outrank generated plates and agent notes.
+   and proportions. Verbatim quotes outrank generated NB3 plates and agent notes.
 
 2. Test every likeness fix side-by-side against the last approved render
    under identical lighting and framing. Ask one question: would someone who
@@ -78,5 +87,6 @@ With the full-body cage and canonical lookbook locked, the crew rendered the 36-
    frame before calling a master final.
 ```
 
-- **Previous:** [Chapter 3 · Rat 2 quad cage, 9-agent swarm & `@rat-stack/box-modeling`](/projects/ratcam/box-modeling)
-- **Back to hub:** [Ratcam · Full story hub](/projects/ratcam)
+---
+
+[← Previous · Chapter 3: Rat 2 & Box-Modeling Swarm](/projects/ratcam/box-modeling) · [Overview](/projects/ratcam) · [Next · Ratcam Glossary →](/projects/ratcam/glossary)

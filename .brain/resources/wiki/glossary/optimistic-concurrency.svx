@@ -1,0 +1,10 @@
+---
+title: "Optimistic concurrency"
+research: false
+---
+
+Optimistic concurrency lets multiple agents work in parallel without holding long global locks, checking at commit time that nobody else modified the data an agent read or wrote since the revision it last saw.
+
+## Why it matters in multiplayer 3D tools
+
+Instead of locking an entire character file to one agent, each worker submits edits tagged with its last-seen revision against one shared event ledger. If a peer already touched the same vertices or seam, the commit rule refuses the stale write and returns a fresh view rather than silently overwriting work. Covered in [Ratcam Chapter 3](/projects/ratcam/box-modeling).

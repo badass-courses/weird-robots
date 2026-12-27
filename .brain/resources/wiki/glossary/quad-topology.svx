@@ -1,0 +1,10 @@
+---
+title: "Quad topology"
+research: false
+---
+
+Quad topology is a 3D mesh built exclusively from four-sided polygons (quads), with zero triangles and zero n-gons (five-or-more-sided faces), routed in continuous concentric loops around joints, eyes, and mouths.
+
+## Why it matters for animation
+
+Clean quad loops deform predictably when a limb bends or a mouth opens and subdivide smoothly under [Catmull-Clark subdivision](/glossary/catmull-clark-subdivision). Places where three or five edges meet a vertex (poles) are pushed away from high-crease regions so skin never pinches in motion. Covered in [Ratcam Chapter 3](/projects/ratcam/box-modeling).
