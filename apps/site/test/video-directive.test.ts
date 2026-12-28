@@ -42,10 +42,10 @@ it("reads a lazy YouTube iframe directive", () => {
   ]);
 });
 
-it("reads a looping Mux living poster with a local poster image", () => {
+it("reads a looping Mux living poster with a local poster image and renditions", () => {
   expect(
     compile(
-      '<video-player provider="mux" video-id="Loop01" title="Living poster" mode="loop" poster="/ratcam/the-sewer-lair-web-v2.webp"></video-player>'
+      '<video-player provider="mux" video-id="Loop01" title="Living poster" mode="loop" rendition="1080p" mobile-rendition="720p" poster="/ratcam/the-sewer-lair-web-v2.webp"></video-player>'
     )
   ).toEqual([
     ReaderNode.Video({
@@ -54,6 +54,8 @@ it("reads a looping Mux living poster with a local poster image", () => {
         id: "Loop01",
         title: "Living poster",
         mode: "loop",
+        rendition: "1080p",
+        mobileRendition: "720p",
         poster: "/ratcam/the-sewer-lair-web-v2.webp",
       },
     }),

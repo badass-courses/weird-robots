@@ -10,6 +10,14 @@ const Captions = Schema.Struct({
   label: Schema.NonEmptyString,
 });
 
+export const MuxRenditionSchema = Schema.Literals([
+  "highest",
+  "2160p",
+  "1080p",
+  "720p",
+  "540p",
+]);
+
 export const VideoSourceSchema = Schema.Union([
   Schema.Struct({
     provider: Schema.Literal("mux"),
@@ -21,6 +29,8 @@ export const VideoSourceSchema = Schema.Union([
       )
     ),
     mode: Schema.optionalKey(Schema.Literal("loop")),
+    rendition: Schema.optionalKey(MuxRenditionSchema),
+    mobileRendition: Schema.optionalKey(MuxRenditionSchema),
     posterTime: Schema.optionalKey(
       Schema.Finite.check(Schema.isGreaterThanOrEqualTo(0))
     ),
@@ -36,8 +46,8 @@ export const VideoSourceSchema = Schema.Union([
 
 export type VideoSource = typeof VideoSourceSchema.Type;
 
-export const muxVideoUrl = (id: string) =>
-  `https://stream.mux.com/${id}/highest.mp4`;
+export const muxVideoUrl = (id: string, rendition = "highest") =>
+  `https://stream.mux.com/${id}/${rendition}.mp4`;
 
 export const muxCaptionsUrl = (playbackId: string, trackId: string) =>
   `https://stream.mux.com/${playbackId}/text/${trackId}.vtt`;

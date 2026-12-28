@@ -85,7 +85,10 @@ const activeMedia = (
     )
     .onMount(PlayVideo())
     .children(
-      h.source.attrs({ src: muxVideoUrl(source.id), type: "video/mp4" }),
+      h.source.attrs({
+        src: muxVideoUrl(source.id, source.rendition),
+        type: "video/mp4",
+      }),
       captions === undefined
         ? null
         : h.track.attrs({
@@ -97,190 +100,39 @@ const activeMedia = (
     );
 };
 
-const startPlayback = (video: HTMLVideoElement) => {
-  void Effect.runPromise(
-    Effect.tryPromise(() => video.play()).pipe(Effect.ignore)
-  );
-};
-
-const MountLoopPoster = Mount.make(
-  "MountLoopPoster",
-  {
-    args: {
-      id: Schema.String,
-      src: Schema.String,
-      title: Schema.String,
-      poster: Schema.String,
-    },
-  },
-  (container: HTMLDivElement, { id, src, title, poster }) =>
-    Effect.gen(function* mountLoop() {
-      const soundBtn = container.querySelector("[data-loop-sound]");
-      const playBtn = container.querySelector("[data-loop-play]");
-      const posterImg = container.querySelector("img");
-
-      const video = document.createElement("video");
-      video.id = `player-media-${id}`;
-      video.setAttribute("aria-label", title);
-      video.poster = poster;
-      video.muted = true;
-      video.defaultMuted = true;
-      video.loop = true;
-      video.playsInline = true;
-      video.preload = "auto";
-
-      const sourceEl = document.createElement("source");
-      sourceEl.src = src;
-      sourceEl.type = "video/mp4";
-      video.append(sourceEl);
-
-      const syncUi = () => {
-        if (soundBtn instanceof HTMLButtonElement) {
-          const soundOn = !video.muted;
-          soundBtn.setAttribute("aria-pressed", String(soundOn));
-          soundBtn.textContent = soundOn ? "Sound on" : "Sound off";
-        }
-
-        if (playBtn instanceof HTMLButtonElement) {
-          const isPlaying = !video.paused && !video.ended;
-          playBtn.setAttribute("aria-pressed", String(isPlaying));
-          playBtn.textContent = isPlaying ? "Pause" : "Play";
-        }
-      };
-
-      const seamState = {
-        active: true,
-        mounted: false,
-        wrapped: false,
-        handle: 0,
-      };
-
-      const watchSeam = (
-        _now: DOMHighResTimeStamp,
-        meta: VideoFrameCallbackMetadata
-      ) => {
-        if (!seamState.active) {
-          return;
-        }
-
-        if (meta.mediaTime < 1) {
-          seamState.wrapped = false;
-        } else if (
-          !seamState.wrapped &&
-          Number.isFinite(video.duration) &&
-          video.duration > 2 &&
-          meta.mediaTime >= video.duration - 0.065
-        ) {
-          seamState.wrapped = true;
-          video.currentTime = 0;
-        }
-
-        if ("requestVideoFrameCallback" in video) {
-          seamState.handle = video.requestVideoFrameCallback(watchSeam);
-        }
-      };
-
-      const attachVideo = () => {
-        if (seamState.mounted) {
-          return;
-        }
-
-        seamState.mounted = true;
-        posterImg?.remove();
-        container.prepend(video);
-
-        if ("requestVideoFrameCallback" in video) {
-          seamState.handle = video.requestVideoFrameCallback(watchSeam);
-        }
-      };
-
-      const onSoundClick = () => {
-        attachVideo();
-        video.muted = !video.muted;
-
-        if (!video.muted && video.paused) {
-          startPlayback(video);
-        }
-
-        syncUi();
-      };
-
-      const onPlayClick = () => {
-        attachVideo();
-
-        if (video.paused) {
-          startPlayback(video);
-        } else {
-          video.pause();
-        }
-
-        syncUi();
-      };
-
-      soundBtn?.addEventListener("click", onSoundClick);
-      playBtn?.addEventListener("click", onPlayClick);
-      video.addEventListener("play", syncUi);
-      video.addEventListener("pause", syncUi);
-      video.addEventListener("volumechange", syncUi);
-
-      yield* Effect.addFinalizer(() =>
-        Effect.sync(() => {
-          seamState.active = false;
-
-          if ("cancelVideoFrameCallback" in video && seamState.handle !== 0) {
-            video.cancelVideoFrameCallback(seamState.handle);
-          }
-
-          soundBtn?.removeEventListener("click", onSoundClick);
-          playBtn?.removeEventListener("click", onPlayClick);
-          video.removeEventListener("play", syncUi);
-          video.removeEventListener("pause", syncUi);
-          video.removeEventListener("volumechange", syncUi);
-          video.pause();
-        })
-      );
-
-      const prefersReducedMotion =
-        globalThis.matchMedia?.("(prefers-reduced-motion: reduce)").matches ??
-        false;
-
-      if (!prefersReducedMotion) {
-        attachVideo();
-        yield* Effect.tryPromise(() => video.play()).pipe(Effect.ignore);
-      }
-
-      syncUi();
-
-      return yield* Effect.never;
-    }).pipe(Effect.scoped)
-);
-
 const loopPoster = (
   h: Html.H<PlayerMessage>,
   id: string,
   source: Extract<VideoSource, { readonly provider: "mux" }>
 ) => {
   const poster = posterUrl(source);
+  const src = muxVideoUrl(source.id, source.rendition);
+
+  const mobileSrc =
+    source.mobileRendition === undefined
+      ? ""
+      : muxVideoUrl(source.id, source.mobileRendition);
 
   return h.div
     .class("video-player video-player-loop")
-    .attr("data-mux-id", source.id)
-    .onMount(
-      MountLoopPoster({
-        id,
-        src: muxVideoUrl(source.id),
-        title: source.title,
-        poster,
-      })
-    )
+    .attrs({
+      "data-mux-id": source.id,
+      "data-loop-id": id,
+      "data-loop-src": src,
+      "data-loop-mobile-src": mobileSrc,
+      "data-loop-poster": poster,
+      "data-loop-title": source.title,
+    })
     .children(
-      h.img.attrs({
-        src: poster,
-        alt: source.title,
-        loading: "eager",
-        width: "1920",
-        height: "1080",
-      }),
+      h.div.class("video-loop-stage").children(
+        h.img.attrs({
+          src: poster,
+          alt: source.title,
+          loading: "eager",
+          width: "1920",
+          height: "1080",
+        })
+      ),
       h.div.class("video-loop-controls").children(
         h.button
           .class("video-loop-btn")

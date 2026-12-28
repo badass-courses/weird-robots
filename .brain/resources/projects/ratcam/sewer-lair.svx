@@ -15,13 +15,13 @@ The Sewer Lair. ShitRat at home: one couch, one whiskey, far too many supplement
 
 ## The living poster
 
-Thirty seconds, 24 frames a second, built to loop without a cut. Plays muted by default (paused automatically if your system requests reduced motion)—use **Sound off / Sound on** for the room mix.
+Thirty seconds, built to loop without a cut. It plays muted; tap Sound on to hear the room.
 
-<video-player provider="mux" video-id="mYPtqi9S02WU1aeZ02omw8TgZJaCPze9QDKlXWnNwG01hk" title="The Sewer Lair — 30-second living poster loop (4K, 24 fps)" mode="loop" poster="/ratcam/the-sewer-lair-web-v2.webp"></video-player>
+<video-player provider="mux" video-id="X00Z02k1mys2udn73e6DhMgp2fPOv01agJ02969QvbqQJeY" title="The Sewer Lair: 30-second living poster loop" mode="loop" rendition="1080p" poster="/ratcam/the-sewer-lair-web-v2.webp"></video-player>
 
-[Open the 4K loop directly (MP4)](https://stream.mux.com/mYPtqi9S02WU1aeZ02omw8TgZJaCPze9QDKlXWnNwG01hk/highest.mp4).
+[Open it in 4K (129 MB)](https://stream.mux.com/X00Z02k1mys2udn73e6DhMgp2fPOv01agJ02969QvbqQJeY/2160p.mp4).
 
-The camera stays locked. Instead of crossfading smoke, haze, and dust across the join, each atmospheric pass is built to repeat on its own cycle. ShitRat, the room around him, and the air layers are kept separate, so changing a curl of smoke or a lamp never means drawing his fur again.
+The camera stays locked. Instead of crossfading them across the join, the smoke, the haze and the dust each repeat on their own cycle. ShitRat, the room around him, and the air layers are kept separate, so changing a curl of smoke or a lamp never means drawing his fur again.
 
 ## ShitRat at home
 
@@ -49,9 +49,9 @@ Joel picked an early draft over a dozen later ones, and asked for a little less 
 
 ## How one frame is made
 
-Every step is its own layer: the empty room, then his shadow on it, then ShitRat lit one light at a time—lamp, neon, window and fill. The glass is drawn on its own because it bends what sits behind it. Light shafts, haze, joint smoke, and dust come last, then lens glow, film print, and grain. Keeping them apart means one lamp or one curl of smoke can change without drawing the fur again.
+Every step is its own layer: the empty room, then his shadow on it, then ShitRat lit one light at a time (lamp, neon, window and fill). The glass is drawn on its own because it bends what sits behind it. Light shafts, haze, joint smoke, and dust come last, then lens glow, film print, and grain. Keeping them apart means one lamp or one curl of smoke can change without drawing the fur again.
 
-<video-player provider="mux" video-id="a1p02Py3m5pGlC5Gv1pugk7vvrfje1GVYKvruDEY005TI" title="The Sewer Lair — 12-second layer build-up" poster-time="11"></video-player>
+<video-player provider="mux" video-id="a1p02Py3m5pGlC5Gv1pugk7vvrfje1GVYKvruDEY005TI" title="The Sewer Lair: 12-second layer build-up" poster-time="11"></video-player>
 
 [Watch the 12-second build-up (MP4)](https://stream.mux.com/a1p02Py3m5pGlC5Gv1pugk7vvrfje1GVYKvruDEY005TI/highest.mp4).
 

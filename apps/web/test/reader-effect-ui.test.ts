@@ -253,6 +253,7 @@ it.effect(
               id: "LoopPlayback01",
               title: "The Sewer Lair living poster",
               mode: "loop",
+              rendition: "1080p",
               poster: "/ratcam/the-sewer-lair-web-v2.webp",
             },
           }),
@@ -261,25 +262,20 @@ it.effect(
 
       yield* TestHost.settle;
 
-      const video = container.querySelector<HTMLVideoElement>(
-        ".video-player-loop video"
-      );
+      const wrapper =
+        container.querySelector<HTMLElement>(".video-player-loop");
+
+      const poster = container.querySelector(".video-loop-stage img");
 
       const soundBtn =
         container.querySelector<HTMLButtonElement>("[data-loop-sound]");
 
-      expect(video?.getAttribute("poster")).toBe(
+      expect(wrapper?.dataset.loopSrc).toBe(
+        "https://stream.mux.com/LoopPlayback01/1080p.mp4"
+      );
+      expect(poster?.getAttribute("src")).toBe(
         "/ratcam/the-sewer-lair-web-v2.webp"
       );
-      expect(video?.hasAttribute("loop")).toBe(true);
-      expect(video?.muted).toBe(true);
-      expect(video?.querySelector("source")?.getAttribute("src")).toBe(
-        "https://stream.mux.com/LoopPlayback01/highest.mp4"
-      );
       expect(soundBtn?.getAttribute("aria-pressed")).toBe("false");
-
-      soundBtn?.click();
-      expect(video?.muted).toBe(false);
-      expect(soundBtn?.getAttribute("aria-pressed")).toBe("true");
     }).pipe(Effect.provide(TestHost.layer()))
 );

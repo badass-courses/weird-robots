@@ -537,14 +537,47 @@ main > ul.watch-cards {
   white-space: nowrap;
 }
 
-.video-player-loop > video {
+.video-player.video-player-loop {
+  aspect-ratio: auto;
+}
+
+.video-loop-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  background: var(--surface);
+}
+
+.video-loop-stage > img,
+.video-loop-layer {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: inherit;
   object-fit: cover;
+}
+
+.video-loop-layer {
+  opacity: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.video-loop-layer.is-active {
+  opacity: 1;
+  z-index: 2;
+  pointer-events: auto;
 }
 
 .video-loop-controls {
   position: absolute;
   inset: auto 0.75rem 0.75rem auto;
-  z-index: 2;
+  z-index: 3;
   display: flex;
   gap: 0.5rem;
 }
@@ -556,7 +589,7 @@ main > ul.watch-cards {
   width: auto;
   height: auto;
   min-block-size: 2.75rem;
-  min-inline-size: 4.5rem;
+  min-inline-size: 4.75rem;
   padding: 0.45rem 0.9rem;
   border: 1px solid rgb(255 255 255 / 0.28);
   border-radius: 999px;
@@ -582,6 +615,36 @@ main > ul.watch-cards {
   border-color: var(--accent-text);
   background: var(--accent-text);
   color: var(--on-accent);
+}
+
+@media (max-width: 639.98px) {
+  .video-player.video-player-loop {
+    background: transparent;
+  }
+
+  .video-loop-controls {
+    position: static;
+    margin-block-start: 0.5rem;
+  }
+
+  .video-player-loop .video-loop-btn {
+    flex: 1 1 0;
+    border-color: var(--rule);
+    color: var(--text);
+    background: var(--surface);
+    backdrop-filter: none;
+  }
+
+  .video-player-loop .video-loop-btn:hover,
+  .video-player-loop .video-loop-btn:focus-visible {
+    background: var(--surface-hover, var(--surface));
+  }
+
+  .video-player-loop .video-loop-btn[aria-pressed="true"][data-loop-sound] {
+    border-color: var(--accent-text);
+    background: var(--accent-text);
+    color: var(--on-accent);
+  }
 }
 
 .watch-cards > li > p {

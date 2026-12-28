@@ -10,7 +10,11 @@ import {
   ReaderTag,
 } from "../src/reader-node.ts";
 import type { ReaderNodeValue } from "../src/reader-node.ts";
-import { posterUrl, VideoSourceSchema } from "../src/video-source.ts";
+import {
+  MuxRenditionSchema,
+  posterUrl,
+  VideoSourceSchema,
+} from "../src/video-source.ts";
 import type { VideoSource } from "../src/video-source.ts";
 import { ReaderInputError } from "./reader-input-error.ts";
 
@@ -30,6 +34,8 @@ const VideoAttributes = Schema.Struct({
   loading: Schema.optionalKey(Schema.Literal("lazy")),
   poster: Schema.optionalKey(Schema.String),
   mode: Schema.optionalKey(Schema.Literal("loop")),
+  rendition: Schema.optionalKey(MuxRenditionSchema),
+  "mobile-rendition": Schema.optionalKey(MuxRenditionSchema),
   "caption-id": Schema.optionalKey(Schema.String),
   "caption-language": Schema.optionalKey(Schema.String),
   "caption-label": Schema.optionalKey(Schema.String),
@@ -65,11 +71,13 @@ const readVideo = (attributes: Record<string, string>) => {
     "caption-id": captionId,
     "caption-language": language,
     "caption-label": label,
+    "mobile-rendition": mobileRendition,
     provider,
     title,
     loading,
     poster,
     mode,
+    rendition,
   } = decodeAttributes(attributes);
 
   const base =
@@ -82,8 +90,18 @@ const readVideo = (attributes: Record<string, string>) => {
   const withMode =
     mode === undefined ? withPosterImage : { ...withPosterImage, mode };
 
+  const withRendition =
+    rendition === undefined ? withMode : { ...withMode, rendition };
+
+  const withMobileRendition =
+    mobileRendition === undefined
+      ? withRendition
+      : { ...withRendition, mobileRendition };
+
   const withPoster =
-    time === undefined ? withMode : { ...withMode, posterTime: Number(time) };
+    time === undefined
+      ? withMobileRendition
+      : { ...withMobileRendition, posterTime: Number(time) };
 
   const source =
     captionId === undefined && language === undefined && label === undefined
