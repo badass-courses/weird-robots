@@ -176,8 +176,9 @@ it("exports the entire wiki as indexable HTML with exact figures and source URLs
 
     checkEvidence(route, facts, evidenceFromNodes(body));
 
-    const players = DomUtils.getElementsByClassName(
-      "video-player",
+    const players = DomUtils.findAll(
+      (element) =>
+        element.attribs.class?.split(/\s+/u).includes("video-player") === true,
       body
     ).filter(
       (player) =>
@@ -186,6 +187,34 @@ it("exports the entire wiki as indexable HTML with exact figures and source URLs
     );
 
     const posters = players.map((player) => {
+      if (player.attribs.class?.includes("video-player-loop") === true) {
+        const images = DomUtils.getElementsByTagName("img", player.children);
+        const [poster] = images;
+
+        const buttons = DomUtils.getElementsByTagName(
+          "button",
+          player.children
+        );
+
+        expect(buttons, `${route}: loop poster controls`).toHaveLength(2);
+        expect(
+          images,
+          `${route}: loop poster must have one prerendered poster`
+        ).toHaveLength(1);
+        expect(poster?.attribs.loading, route).toBe("eager");
+        expect(poster?.attribs.src, route).toMatch(
+          /^(?:\/[a-z\d/_-]+\.(?:webp|jpg|jpeg|png)|https:\/\/image\.mux\.com\/[^/]+\/thumbnail\.webp(?:\?time=[\d.]+)?)$/u
+        );
+        expect(
+          Number(poster?.attribs.width) / Number(poster?.attribs.height),
+          route
+        ).toBe(16 / 9);
+
+        return player.attribs["data-mux-id"] === undefined
+          ? poster?.attribs.src
+          : `https://image.mux.com/${player.attribs["data-mux-id"]}/thumbnail.webp`;
+      }
+
       const buttons = DomUtils.getElementsByTagName("button", player.children);
       const images = DomUtils.getElementsByTagName("img", buttons);
       const [poster] = images;

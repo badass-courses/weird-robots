@@ -28,6 +28,8 @@ const VideoAttributes = Schema.Struct({
   "video-id": Schema.String,
   title: Schema.String,
   loading: Schema.optionalKey(Schema.Literal("lazy")),
+  poster: Schema.optionalKey(Schema.String),
+  mode: Schema.optionalKey(Schema.Literal("loop")),
   "caption-id": Schema.optionalKey(Schema.String),
   "caption-language": Schema.optionalKey(Schema.String),
   "caption-label": Schema.optionalKey(Schema.String),
@@ -66,6 +68,8 @@ const readVideo = (attributes: Record<string, string>) => {
     provider,
     title,
     loading,
+    poster,
+    mode,
   } = decodeAttributes(attributes);
 
   const base =
@@ -73,8 +77,13 @@ const readVideo = (attributes: Record<string, string>) => {
       ? { provider, id, title }
       : { provider, id, title, loading };
 
+  const withPosterImage = poster === undefined ? base : { ...base, poster };
+
+  const withMode =
+    mode === undefined ? withPosterImage : { ...withPosterImage, mode };
+
   const withPoster =
-    time === undefined ? base : { ...base, posterTime: Number(time) };
+    time === undefined ? withMode : { ...withMode, posterTime: Number(time) };
 
   const source =
     captionId === undefined && language === undefined && label === undefined

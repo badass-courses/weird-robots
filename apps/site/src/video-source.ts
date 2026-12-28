@@ -15,6 +15,12 @@ export const VideoSourceSchema = Schema.Union([
     provider: Schema.Literal("mux"),
     id: Schema.String.check(Schema.isPattern(/^[a-z\d]+$/iu)),
     title: Schema.NonEmptyString,
+    poster: Schema.optionalKey(
+      Schema.String.check(
+        Schema.isPattern(/^\/[a-z\d/_-]+\.(?:webp|jpg|jpeg|png)$/u)
+      )
+    ),
+    mode: Schema.optionalKey(Schema.Literal("loop")),
     posterTime: Schema.optionalKey(
       Schema.Finite.check(Schema.isGreaterThanOrEqualTo(0))
     ),
@@ -36,10 +42,17 @@ export const muxVideoUrl = (id: string) =>
 export const muxCaptionsUrl = (playbackId: string, trackId: string) =>
   `https://stream.mux.com/${playbackId}/text/${trackId}.vtt`;
 
-export const posterUrl = (source: VideoSource) =>
-  source.provider === "youtube"
-    ? `https://i.ytimg.com/vi/${source.id}/mqdefault.jpg`
-    : `https://image.mux.com/${source.id}/thumbnail.webp${source.posterTime === undefined ? "" : `?time=${source.posterTime}`}`;
+export const posterUrl = (source: VideoSource) => {
+  if (source.provider === "youtube") {
+    return `https://i.ytimg.com/vi/${source.id}/mqdefault.jpg`;
+  }
+
+  if (source.poster !== undefined) {
+    return source.poster;
+  }
+
+  return `https://image.mux.com/${source.id}/thumbnail.webp${source.posterTime === undefined ? "" : `?time=${source.posterTime}`}`;
+};
 
 export const embedUrl = (id: string, autoplay = true) =>
   `https://www.youtube-nocookie.com/embed/${id}${autoplay ? "?autoplay=1" : ""}`;

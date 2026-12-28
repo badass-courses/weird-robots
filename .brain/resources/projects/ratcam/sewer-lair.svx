@@ -4,14 +4,24 @@ preview:
   kind: "Weird Robots · Ratcam"
   art: "/ratcam/the-sewer-lair-tall-v2.webp"
   theme: "split"
-  detail: "ShitRat at home: one couch, one whiskey, far too many supplements—everything in the room built in 3D, down to the dust."
+  detail: "ShitRat at home: a seamless 30-second 4K living poster, 12-step compositing breakdown, Brinkmann checks, and CC0 sound credits."
 ---
 
 **Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · **5 Sewer Lair** · [Glossary](/projects/ratcam/glossary) · [Bibliography](/projects/ratcam/bibliography)
 
-**On this page:** [ShitRat at home](#shitrat-at-home) · [Full wide frame and 4K master](#full-wide-frame-and-4k-master) · [What came together here](#what-came-together-here) · [How one frame is made](#how-one-frame-is-made) · [Making him sit in the room](#making-him-sit-in-the-room) · [Reprompt blueprint](#reprompt-blueprint)
+**On this page:** [The living poster](#the-living-poster) · [ShitRat at home](#shitrat-at-home) · [Full wide frame and 4K master](#full-wide-frame-and-4k-master) · [What came together here](#what-came-together-here) · [How one frame is made](#how-one-frame-is-made) · [Making him sit in the room](#making-him-sit-in-the-room) · [Sound credits](#sound-credits) · [Reprompt blueprint](#reprompt-blueprint)
 
-The Sewer Lair. ShitRat at home: one couch, one whiskey, far too many supplements. Everything in the room is 3D, down to the dust. Next he comes alive in it, as a loop.
+The Sewer Lair. ShitRat at home: one couch, one whiskey, far too many supplements. Everything in the room is 3D, down to the dust.
+
+## The living poster
+
+Thirty seconds, 24 frames a second, built to loop without a cut. Plays muted by default (paused automatically if your system requests reduced motion)—use **Sound off / Sound on** for the room mix.
+
+<video-player provider="mux" video-id="mYPtqi9S02WU1aeZ02omw8TgZJaCPze9QDKlXWnNwG01hk" title="The Sewer Lair — 30-second living poster loop (4K, 24 fps)" mode="loop" poster="/ratcam/the-sewer-lair-web-v2.webp"></video-player>
+
+[Open the 4K loop directly (MP4)](https://stream.mux.com/mYPtqi9S02WU1aeZ02omw8TgZJaCPze9QDKlXWnNwG01hk/highest.mp4).
+
+The camera stays locked. Instead of crossfading smoke, haze, and dust across the join, each atmospheric pass is built to repeat on its own cycle. ShitRat, the room around him, and the air layers are kept separate, so changing a curl of smoke or a lamp never means drawing his fur again.
 
 ## ShitRat at home
 
@@ -39,9 +49,13 @@ Joel picked an early draft over a dozen later ones, and asked for a little less 
 
 ## How one frame is made
 
-How one frame is made. Every step is its own layer: the wall and window, the couch, the table with nobody home. Then he sits down, and the room gets his shadow and his light before it gets him. The glass is drawn on its own because it bends what's behind it. Haze, street light through the blinds, joint smoke and dust come last, then film and grain. Keeping them apart means one lamp or one curl of smoke can change without drawing the fur again.
+Every step is its own layer: the empty room, then his shadow on it, then ShitRat lit one light at a time—lamp, neon, window and fill. The glass is drawn on its own because it bends what sits behind it. Light shafts, haze, joint smoke, and dust come last, then lens glow, film print, and grain. Keeping them apart means one lamp or one curl of smoke can change without drawing the fur again.
 
-<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/sewer-lair-how-one-frame-is-made.jpg"><img src="/ratcam/sewer-lair-how-one-frame-is-made.webp" alt="Sixteen small pictures build up one frame: empty wall, couch, corner, table, a rat-shaped hole with his shadow, the furry rat alone, the whiskey glass alone, all of it together, then haze, light through blinds, joint smoke, dust, and the finished frame of the rat taking a sip." width="3100" height="1966" loading="lazy"></a><figcaption>Sixteen compositing layers from empty wall to finished frame (4 × 4 grid, from a frame of the coming loop) · <a href="https://weirdrobots.com/ratcam/sewer-lair-how-one-frame-is-made.jpg">Open full-size 3100 × 1966 breakdown sheet</a> to read every caption.</figcaption></figure>
+<video-player provider="mux" video-id="a1p02Py3m5pGlC5Gv1pugk7vvrfje1GVYKvruDEY005TI" title="The Sewer Lair — 12-second layer build-up" poster-time="11"></video-player>
+
+[Watch the 12-second build-up (MP4)](https://stream.mux.com/a1p02Py3m5pGlC5Gv1pugk7vvrfje1GVYKvruDEY005TI/highest.mp4).
+
+<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/the-sewer-lair-how-one-frame-is-made.jpg"><picture><source media="(max-width: 639.98px)" srcset="/ratcam/the-sewer-lair-how-one-frame-is-made-mobile.webp" width="960" height="823"><img src="/ratcam/the-sewer-lair-how-one-frame-is-made.webp" alt="Twelve panels build up one frame of The Sewer Lair: empty room, his shadow on it, him in lamp light, plus neon, plus window and fill light, glass and whiskey, light shafts, haze, smoke from the joint, dust, lens glow, and the finished film-print and grain frame." width="1920" height="1646" loading="lazy"></picture></a><figcaption>Twelve compositing layers from empty room to finished frame (4 × 3 grid) · <a href="https://weirdrobots.com/ratcam/the-sewer-lair-how-one-frame-is-made.jpg">Open the full-size 3936 × 3374 breakdown sheet</a>.</figcaption></figure>
 
 ## Making him sit in the room
 
@@ -59,18 +73,40 @@ Rendering him in the room gets you most of the way. These are the checks we run 
 
 A few good stills prove little. Watch it at real speed ([Brinkmann 2008, pp. 236–237](/projects/ratcam/bibliography#brinkmann-2008)).
 
+## Sound credits
+
+All recordings below are [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) public domain. Only the nail taps and low interior room tone are synthesized; there is no music or dialogue.
+
+| Recording | Creator | Licence |
+| --- | --- | --- |
+| [Man sighing through his nose](https://bigsoundbank.com/sigh-by-the-nose-s1404.html) | Joseph Sardin | CC0 1.0 |
+| [Leather sofa, slow and fast sits and rises](https://freesound.org/people/Kinoton/sounds/397847/) | Kinoton | CC0 1.0 |
+| [One sit on a leather couch](https://freesound.org/people/21100375/sounds/593145/) | 21100375 | CC0 1.0 |
+| [Sleeve brushing against cloth](https://freesound.org/people/martian/sounds/19291/) | martian | CC0 1.0 |
+| [Cloth rustling](https://freesound.org/people/o_ciz/sounds/475440/) | o_ciz | CC0 1.0 |
+| [Smoked cigarette, short crackle](https://bigsoundbank.com/cigarette-1-s2132.html) | Joseph Sardin | CC0 1.0 |
+| [Smoked cigarette, second take](https://bigsoundbank.com/cigarette-2-s2133.html) | Joseph Sardin | CC0 1.0 |
+| [Gentle slurps and swallows from a glass of water](https://freesound.org/people/seenms/sounds/422263/) | seenms | CC0 1.0 |
+| [One gulp of beer followed by a satisfied breath](https://freesound.org/people/craigglenday/sounds/517173/) | craigglenday | CC0 1.0 |
+| [Man sighing through his mouth](https://bigsoundbank.com/sigh-by-the-mouth-s1405.html) | Joseph Sardin | CC0 1.0 |
+| [Late-night traffic at an apartment window in Malmö](https://freesound.org/people/giddster/sounds/383403/) | giddster | CC0 1.0 |
+| [Water trickling and dripping in a resonant sewer](https://freesound.org/people/kyles/sounds/454177/) | kyles | CC0 1.0 |
+| [Neon sign with a steady, fizzy buzz](https://freesound.org/people/kyles/sounds/637729/) | kyles | CC0 1.0 |
+
 ## Reprompt blueprint
 
 ```text
 1. Stage every new environment, prop layout, and camera beat in bare clay
    with rough multi-color key lights before committing to full 4K fur renders.
 
-2. When an approved groom stops reading right inside a new scene, diff the
-   actual hair/shader parameters region by region instead of piling new
-   modifiers on top—check whether a length trim or soft fill light erased the
-   silhouette.
+2. Keep character, room, glass, and atmospheric passes on separate layers so
+   you can iterate on lighting, haze, or smoke without re-rendering fur.
 
-3. Never mislabel a comparison option. If a candidate includes extra tweaks
+3. Build atmospheric passes (smoke, haze, dust) to repeat cleanly on their
+   own cycle rather than crossfading across a loop seam, and always judge
+   motion at real speed across the join.
+
+4. Never mislabel a comparison option. If a candidate includes extra tweaks
    alongside an approved preset, render the untouched preset side-by-side with
    exact labels before asking the director to pick.
 ```

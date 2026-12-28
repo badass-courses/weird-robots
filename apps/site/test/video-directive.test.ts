@@ -42,9 +42,29 @@ it("reads a lazy YouTube iframe directive", () => {
   ]);
 });
 
+it("reads a looping Mux living poster with a local poster image", () => {
+  expect(
+    compile(
+      '<video-player provider="mux" video-id="Loop01" title="Living poster" mode="loop" poster="/ratcam/the-sewer-lair-web-v2.webp"></video-player>'
+    )
+  ).toEqual([
+    ReaderNode.Video({
+      source: {
+        provider: "mux",
+        id: "Loop01",
+        title: "Living poster",
+        mode: "loop",
+        poster: "/ratcam/the-sewer-lair-web-v2.webp",
+      },
+    }),
+  ]);
+});
+
 it.each([
   'provider="mux" video-id="Playback01" loading="lazy"',
   'provider="youtube" video-id="IeNjttIZtzo" loading="eager"',
+  'provider="youtube" video-id="IeNjttIZtzo" mode="loop"',
+  'provider="youtube" video-id="IeNjttIZtzo" poster="/ratcam/poster.webp"',
   'provider="mux" video-id="Playback01?token=abc"',
   'provider="mux" video-id="Playback01" caption-id="Track1"',
   'provider="mux" video-id="Playback01" poster-time="-1"',

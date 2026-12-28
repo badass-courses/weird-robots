@@ -537,6 +537,53 @@ main > ul.watch-cards {
   white-space: nowrap;
 }
 
+.video-player-loop > video {
+  object-fit: cover;
+}
+
+.video-loop-controls {
+  position: absolute;
+  inset: auto 0.75rem 0.75rem auto;
+  z-index: 2;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.video-player-loop .video-loop-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  height: auto;
+  min-block-size: 2.75rem;
+  min-inline-size: 4.5rem;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid rgb(255 255 255 / 0.28);
+  border-radius: 999px;
+  color: #fff;
+  background: rgb(15 15 18 / 0.78);
+  backdrop-filter: blur(8px);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.video-player-loop .video-loop-btn:hover,
+.video-player-loop .video-loop-btn:focus-visible {
+  background: rgb(15 15 18 / 0.94);
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
+}
+
+.video-player-loop .video-loop-btn[aria-pressed="true"][data-loop-sound] {
+  border-color: var(--accent-text);
+  background: var(--accent-text);
+  color: var(--on-accent);
+}
+
 .watch-cards > li > p {
   margin: 0.7rem 0 0;
   font-size: 0.875rem;

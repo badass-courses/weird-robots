@@ -236,3 +236,50 @@ it.effect(
       expect(panel?.querySelector("textarea")?.value).toBe("Left side rubs");
     }).pipe(Effect.provide(TestHost.layer()))
 );
+
+it.effect(
+  "renders a muted looping Mux living poster with sound toggle and local poster",
+  () =>
+    Effect.gen(function* loopPosterTest() {
+      const { container } = yield* ssr(ReaderPage, {
+        path: "/loop-fixture",
+        title: "Loop fixture",
+        found: "",
+        related: [],
+        nodes: [
+          ReaderNode.Video({
+            source: {
+              provider: "mux",
+              id: "LoopPlayback01",
+              title: "The Sewer Lair living poster",
+              mode: "loop",
+              poster: "/ratcam/the-sewer-lair-web-v2.webp",
+            },
+          }),
+        ],
+      });
+
+      yield* TestHost.settle;
+
+      const video = container.querySelector<HTMLVideoElement>(
+        ".video-player-loop video"
+      );
+
+      const soundBtn =
+        container.querySelector<HTMLButtonElement>("[data-loop-sound]");
+
+      expect(video?.getAttribute("poster")).toBe(
+        "/ratcam/the-sewer-lair-web-v2.webp"
+      );
+      expect(video?.hasAttribute("loop")).toBe(true);
+      expect(video?.muted).toBe(true);
+      expect(video?.querySelector("source")?.getAttribute("src")).toBe(
+        "https://stream.mux.com/LoopPlayback01/highest.mp4"
+      );
+      expect(soundBtn?.getAttribute("aria-pressed")).toBe("false");
+
+      soundBtn?.click();
+      expect(video?.muted).toBe(false);
+      expect(soundBtn?.getAttribute("aria-pressed")).toBe("true");
+    }).pipe(Effect.provide(TestHost.layer()))
+);
