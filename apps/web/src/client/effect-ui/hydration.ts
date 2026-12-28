@@ -2,6 +2,7 @@ import { HtmlHydrate } from "@effect/ui/html";
 import { Effect, Schema } from "effect";
 
 import type { ReaderPage } from "./component.js";
+import { mountLoopPosters } from "./loop-poster.js";
 import { ReaderHandoff, readerHandoffId, readerRootId } from "./model.js";
 
 const decodeHandoff = Schema.decodeEffect(Schema.fromJsonString(ReaderHandoff));
@@ -31,6 +32,10 @@ export const hydrateReader = Effect.fn("reader.hydrate")(function* hydrate(
   yield* root.adopted;
 
   container.dataset.hydrated = "true";
+
+  const disposeLoopPosters = mountLoopPosters(container);
+
+  yield* Effect.addFinalizer(() => Effect.sync(disposeLoopPosters));
 
   return yield* Effect.never;
 });
