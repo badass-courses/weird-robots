@@ -279,7 +279,30 @@ const mountOneLoopPoster = (container: HTMLElement): (() => void) | null => {
 
     incoming.muted = true;
     incoming.volume = 0;
-    incoming.currentTime = 0;
+
+    if (incoming.currentTime > 0.01) {
+      incoming.currentTime = 0;
+    }
+
+    if (supportsVideoFrameCallback()) {
+      state.swapFiber = Effect.runFork(
+        Effect.sleep("400 millis").pipe(
+          Effect.andThen(
+            Effect.sync(() => {
+              if (state.swapping) {
+                fallbackToSingle();
+              }
+            })
+          )
+        )
+      );
+
+      incoming.requestVideoFrameCallback(() => {
+        if (state.swapping) {
+          completeSwap(outgoing, incoming);
+        }
+      });
+    }
 
     runPlay(
       incoming,
@@ -288,25 +311,7 @@ const mountOneLoopPoster = (container: HTMLElement): (() => void) | null => {
           return;
         }
 
-        if (supportsVideoFrameCallback()) {
-          state.swapFiber = Effect.runFork(
-            Effect.sleep("400 millis").pipe(
-              Effect.andThen(
-                Effect.sync(() => {
-                  if (state.swapping) {
-                    fallbackToSingle();
-                  }
-                })
-              )
-            )
-          );
-
-          incoming.requestVideoFrameCallback(() => {
-            if (state.swapping) {
-              completeSwap(outgoing, incoming);
-            }
-          });
-        } else {
+        if (!supportsVideoFrameCallback() && state.swapping) {
           completeSwap(outgoing, incoming);
         }
       },
