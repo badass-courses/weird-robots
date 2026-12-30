@@ -7,7 +7,7 @@ preview:
   detail: "Meet ShitRat on his couch and see how far you can get today with a character of your own."
 ---
 
-<nav class="course-nav" aria-label="Ratcam lessons"><strong>0 Meet the rat</strong> · <a href="/projects/ratcam/make-him-look-at-you">1 Make him look at you</a> · <a href="/projects/ratcam/write-down-who-yours-is">2 Write down who yours is</a> · <a href="/projects/ratcam/draw-him-flat">3 Draw him flat</a></nav>
+<nav class="course-nav" aria-label="Ratcam lessons"><strong>0&nbsp;Meet the rat</strong> · <a href="/projects/ratcam/make-him-look-at-you">1&nbsp;Make him look at you</a> · <a href="/projects/ratcam/write-down-who-yours-is">2&nbsp;Write down who yours is</a> · <a href="/projects/ratcam/draw-him-flat">3&nbsp;Draw him flat</a></nav>
 
 <video-player provider="mux" video-id="X00Z02k1mys2udn73e6DhMgp2fPOv01agJ02969QvbqQJeY" title="The Sewer Lair: 30-second living poster loop" mode="loop" rendition="1080p" poster="/ratcam/the-sewer-lair-web-v2.webp"></video-player>
 
@@ -23,7 +23,7 @@ That same day there was a bald, blocky rat on a video call, wearing a crown and 
 
 Watch the loop again and find the crown.
 
-<figure class="idea-photo"><img src="/ratcam/sewer-lair-details/10-the-crown.webp" alt="Close-up of the miniature circuit-board crown sitting on the red lid of a black supplement tub in the Sewer Lair." width="1280" height="720" loading="lazy"><figcaption>The crown on the lid of a supplement tub (still 10).</figcaption></figure>
+<figure class="idea-photo"><img src="/ratcam/sewer-lair-details/10-the-crown.webp" alt="Close-up of the miniature circuit-board crown sitting on the red lid of a black supplement tub in the Sewer Lair." width="1280" height="720" loading="lazy"><figcaption>The crown on the lid of a supplement tub.</figcaption></figure>
 
 ## What you'll make
 

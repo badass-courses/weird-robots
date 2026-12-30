@@ -4190,11 +4190,25 @@ main > details.bench-notebook {
   border-block-end: 1px solid var(--rule);
   color: var(--text-muted);
   font-size: 0.875rem;
-  line-height: 1.6;
+  line-height: 1.65;
+}
+
+.course-nav a,
+.course-nav strong {
+  white-space: nowrap;
 }
 
 .course-nav strong {
   color: var(--ink);
+}
+
+main[data-path^="/projects/ratcam"] figure.idea-photo {
+  margin-inline: 0;
+}
+
+main[data-path^="/projects/ratcam"] figure.idea-photo figcaption {
+  max-width: none;
+  margin: 0.5rem 0 0;
 }
 
 .lesson-line {

@@ -530,9 +530,6 @@ it("publishes plain-text .md twins with agent notes off the visible Ratcam lesso
     "/projects/ratcam/make-him-look-at-you",
     "/projects/ratcam/write-down-who-yours-is",
     "/projects/ratcam/draw-him-flat",
-    "/projects/ratcam/build-a-bust",
-    "/projects/ratcam/keep-him-himself",
-    "/projects/ratcam/give-him-a-room",
     "/projects/ratcam/draw-his-faces",
   ];
 
@@ -541,23 +538,19 @@ it("publishes plain-text .md twins with agent notes off the visible Ratcam lesso
     const md = read(`${route.slice(1)}.md`);
 
     expect(html, route).not.toContain("FOR THE AGENT");
-    expect(html, route).not.toContain("The learner judges every picture.");
+    expect(html, route).not.toContain("The learner judges every picture");
     expect(html, route).not.toContain("NEEDS:");
     expect(html, route).not.toContain("PICTURE NEEDED");
     expect(md, route).toContain("<!-- FOR THE AGENT -->");
     expect(md, route).toContain("The learner judges every picture");
-
-    if (
-      route === "/projects/ratcam" ||
-      route === "/projects/ratcam/make-him-look-at-you" ||
-      route === "/projects/ratcam/write-down-who-yours-is" ||
-      route === "/projects/ratcam/draw-him-flat"
-    ) {
-      expect(html, route).not.toContain("/projects/ratcam/build-a-bust");
-      expect(html, route).not.toContain("/projects/ratcam/keep-him-himself");
-      expect(html, route).not.toContain("/projects/ratcam/give-him-a-room");
-    }
+    expect(md, route).not.toContain("<nav");
+    expect(md, route).not.toContain("<figure");
+    expect(md, route).not.toContain("<video-player");
+    expect(md, route).not.toContain("<blockquote");
   }
+
+  expect(read("projects/ratcam.md")).toContain("[Video:");
+  expect(read("projects/ratcam.md")).toContain("[Picture:");
 
   const guide = read("llms.txt");
 

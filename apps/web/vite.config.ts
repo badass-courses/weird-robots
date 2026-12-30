@@ -72,12 +72,6 @@ export default defineConfig({
 
         const urls = pages.map((page) => new URL(page.path, socialOrigin).href);
 
-        const unlinkedDraftLessons = new Set([
-          "/projects/ratcam/build-a-bust",
-          "/projects/ratcam/keep-him-himself",
-          "/projects/ratcam/give-him-a-room",
-        ]);
-
         const ratcamLessonOrder = [
           "/projects/ratcam",
           "/projects/ratcam/make-him-look-at-you",
@@ -107,10 +101,6 @@ export default defineConfig({
             ? ""
             : `\n## Ratcam course\n\n${ratcamLines.join("\n")}\n`;
 
-        const listedPages = pages.filter(
-          (page) => !unlinkedDraftLessons.has(page.path)
-        );
-
         this.emitFile({
           type: "asset",
           fileName: "sitemap.xml",
@@ -119,15 +109,13 @@ export default defineConfig({
         this.emitFile({
           type: "asset",
           fileName: "llms.txt",
-          source: `# ${siteName}\n\n> Joel Hooks’ workshop notebook. Robots, animation and maker-video research.\n\n[Illustrations and diagrams](${socialOrigin}/visuals.md) · [Visual index (JSON)](${socialOrigin}/visuals.json)\n${ratcamSection}\n## Pages\n\n${listedPages
-            .map((page) => {
+          source: `# ${siteName}\n\n> Joel Hooks’ workshop notebook. Robots, animation and maker-video research.\n\n[Illustrations and diagrams](${socialOrigin}/visuals.md) · [Visual index (JSON)](${socialOrigin}/visuals.json)\n${ratcamSection}\n## Pages\n\n${pages
+            .map((page, index) => {
               const label = page.title
                 .replaceAll("[", "(")
                 .replaceAll("]", ")");
 
-              const { href } = new URL(page.path, socialOrigin);
-
-              return `- [${label}](${href})`;
+              return `- [${label}](${urls[index]})`;
             })
             .join("\n")}\n`,
         });

@@ -7,7 +7,7 @@ preview:
   detail: "Optional. Get one expression of your character from four angles that agree, before anyone builds a mouth that has to make it."
 ---
 
-<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0 Meet the rat</a> · <a href="/projects/ratcam/make-him-look-at-you">1 Make him look at you</a> · <a href="/projects/ratcam/write-down-who-yours-is">2 Write down who yours is</a> · <a href="/projects/ratcam/draw-him-flat">3 Draw him flat</a> · <strong>Side door: Draw his faces</strong></nav>
+<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0&nbsp;Meet the rat</a> · <a href="/projects/ratcam/make-him-look-at-you">1&nbsp;Make him look at you</a> · <a href="/projects/ratcam/write-down-who-yours-is">2&nbsp;Write down who yours is</a> · <a href="/projects/ratcam/draw-him-flat">3&nbsp;Draw him flat</a> · <strong>Side door: Draw his faces</strong></nav>
 
 This door is optional. The practice bust has no jaw, so the six lessons never need it. Take it when your character has to open his mouth or pull a face.
 

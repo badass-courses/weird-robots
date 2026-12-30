@@ -7,7 +7,7 @@ preview:
   detail: "Get the public Ratcam puppet looking at you, then time a gesture on a line of your own."
 ---
 
-<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0 Meet the rat</a> · <strong>1 Make him look at you</strong> · <a href="/projects/ratcam/write-down-who-yours-is">2 Write down who yours is</a> · <a href="/projects/ratcam/draw-him-flat">3 Draw him flat</a></nav>
+<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0&nbsp;Meet the rat</a> · <strong>1&nbsp;Make him look at you</strong> · <a href="/projects/ratcam/write-down-who-yours-is">2&nbsp;Write down who yours is</a> · <a href="/projects/ratcam/draw-him-flat">3&nbsp;Draw him flat</a></nav>
 
 <blockquote class="lesson-line">"like it should make fucking EYE CONTACT"</blockquote>
 
@@ -15,7 +15,7 @@ A face can look into the camera and still seem miles away. Watch the rat move on
 
 <video-player provider="local" video-id="/ratcam/robot-against-eye.mp4" title="Robot against Eye: the same line played two ways" poster="/ratcam/robot-against-eye-poster.webp"></video-player>
 
-Both sides are the same blocky rat on the same line. There's no sound yet. On the left his paws never stop. On the right he sits still, holds your gaze, and waits for a word worth moving on.
+Both sides are the same blocky rat on the same line. It has no sound. On the left his paws never stop. On the right he sits still, holds your gaze, and waits for a word worth moving on.
 
 ## Your turn
 

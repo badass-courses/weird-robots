@@ -7,7 +7,7 @@ preview:
   detail: "Turn your target picture into a front and a side drawing that agree, so you have something to measure."
 ---
 
-<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0 Meet the rat</a> · <a href="/projects/ratcam/make-him-look-at-you">1 Make him look at you</a> · <a href="/projects/ratcam/write-down-who-yours-is">2 Write down who yours is</a> · <strong>3 Draw him flat</strong></nav>
+<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0&nbsp;Meet the rat</a> · <a href="/projects/ratcam/make-him-look-at-you">1&nbsp;Make him look at you</a> · <a href="/projects/ratcam/write-down-who-yours-is">2&nbsp;Write down who yours is</a> · <strong>3&nbsp;Draw him flat</strong></nav>
 
 <blockquote class="lesson-line">"usually when i'd box model i'd have the top, front and side views as drawings"</blockquote>
 
@@ -40,6 +40,10 @@ Bring `LIKENESS.md` and your target picture.
    > "Exactly from his left side in pure profile, facing left. Only the near arm, near leg and near foot exist in the picture; no second hand, no second foot, no second ear. [His uneven thing, if it's on his left], as in the second picture. The near arm points straight at the viewer, so we see the hand end-on at shoulder height."
 
 4. **Catch it cheating.** Put the two next to each other. The generator has probably slipped something past you. What did it fix that you didn't ask it to fix? What's in there that shouldn't be? Say it before your agent does. Then draw that view again, with a sentence that names the mistake.
+
+   <figure class="idea-photo"><img src="/ratcam/ortho-first-cheat.webp" alt="An early side-profile drawing of the bare hairless rat standing on a grey floor with a shadow, his left ear healed smooth and a second foot and hand showing behind the near ones." width="1280" height="1280" loading="lazy"><figcaption>One of our first tries. The machine cheated in three places. Find them before you read on.</figcaption></figure>
+
+   His torn ear is healed, there's a second foot and hand behind the near ones, and he's standing on a floor with a shadow.
 
 5. **Put both on one ruler.**
 

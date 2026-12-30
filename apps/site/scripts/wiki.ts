@@ -94,8 +94,138 @@ const visibleMarkdown = (body: string) => {
   return index === -1 ? body : body.slice(0, index).trimEnd();
 };
 
-const plainTextTwin = (page: SourcePage, body: string) =>
-  `# ${page.title}\n\n${stripFrontmatter(body).trim()}\n`;
+const firstNonEmpty = (fallback: string, ...values: (string | undefined)[]) => {
+  for (const value of values) {
+    const trimmed = value?.trim();
+
+    if (trimmed !== undefined && trimmed !== "") {
+      return trimmed;
+    }
+  }
+
+  return fallback;
+};
+
+type HtmlElement = ReturnType<typeof DomUtils.getElementsByTagName>[number];
+
+const elementToMarkdown = (
+  first: HtmlElement,
+  indent: string,
+  line: string
+): string | null => {
+  if (first.name === "nav") {
+    return null;
+  }
+
+  if (first.name === "figure") {
+    const [figcaption] = DomUtils.getElementsByTagName(
+      "figcaption",
+      first.children
+    );
+
+    const [img] = DomUtils.getElementsByTagName("img", first.children);
+
+    const label = firstNonEmpty(
+      "Picture",
+      figcaption === undefined ? undefined : DomUtils.textContent(figcaption),
+      img?.attribs.alt
+    );
+
+    return `${indent}[Picture: ${label}]`;
+  }
+
+  if (first.name === "video-player" || first.name === "video-poster") {
+    const label = firstNonEmpty("Video", first.attribs.title);
+
+    return `${indent}[Video: ${label}]`;
+  }
+
+  if (first.name === "blueprint-sim") {
+    const label = firstNonEmpty(
+      "Diagram",
+      first.attribs.caption,
+      first.attribs.title
+    );
+
+    return `${indent}[Diagram: ${label}]`;
+  }
+
+  if (first.name === "blockquote") {
+    return `${indent}> ${DomUtils.textContent(first).trim()}`;
+  }
+
+  if (first.name === "h3") {
+    return `${indent}### ${DomUtils.textContent(first).trim()}`;
+  }
+
+  if (first.name === "h2") {
+    return `${indent}## ${DomUtils.textContent(first).trim()}`;
+  }
+
+  return line;
+};
+
+const htmlLineToMarkdown = (line: string): string | null => {
+  const trimmed = line.trim();
+
+  if (!trimmed.startsWith("<") || trimmed.startsWith("<!--")) {
+    return line;
+  }
+
+  if (trimmed === "</div>" || trimmed.startsWith("<div ")) {
+    return null;
+  }
+
+  const indent = line.slice(0, line.length - line.trimStart().length);
+  const parsed = parseDocument(trimmed);
+  const [first] = DomUtils.getElementsByTagName(() => true, parsed.children);
+
+  return first === undefined ? line : elementToMarkdown(first, indent, line);
+};
+
+const cleanMarkdownBody = (rawBody: string) => {
+  const lines = rawBody.split("\n");
+  const out: string[] = [];
+  let inFence = false;
+
+  for (const line of lines) {
+    if (line.trim().startsWith("```")) {
+      inFence = !inFence;
+      out.push(line);
+      continue;
+    }
+
+    if (inFence) {
+      out.push(line);
+      continue;
+    }
+
+    const converted = htmlLineToMarkdown(line);
+
+    if (converted !== null) {
+      out.push(converted);
+    }
+  }
+
+  return out
+    .join("\n")
+    .replaceAll(/\n{3,}/gu, "\n\n")
+    .trim();
+};
+
+const plainTextTwin = (page: SourcePage, body: string) => {
+  const stripped = stripFrontmatter(body);
+  const markerIndex = stripped.indexOf(agentMarker);
+
+  if (markerIndex === -1) {
+    return `# ${page.title}\n\n${cleanMarkdownBody(stripped)}\n`;
+  }
+
+  const visible = cleanMarkdownBody(stripped.slice(0, markerIndex));
+  const agentNotes = stripped.slice(markerIndex + agentMarker.length).trim();
+
+  return `# ${page.title}\n\n${visible}\n\n${agentMarker}\n${agentNotes}\n`;
+};
 
 const compileHtml = (page: SourcePage, highlight: CodeHighlighter) => {
   const byline =
@@ -444,12 +574,6 @@ export const wikiPages = (
     })
   );
 
-  const unlinkedDrafts = new Set([
-    "/projects/ratcam/build-a-bust",
-    "/projects/ratcam/keep-him-himself",
-    "/projects/ratcam/give-him-a-room",
-  ]);
-
   const compileWithBacklinks = ({
     page,
     markdown,
@@ -485,13 +609,11 @@ export const wikiPages = (
           title: page.title,
           found: page.found ?? "",
           nodes: compileReaderNodes(document.children, page.path),
-          related: incoming
-            .filter(({ page: link }) => !unlinkedDrafts.has(link.url))
-            .map(({ page: link }) => ({
-              title: link.title,
-              url: link.url,
-              context: contexts.get(`${link.url}\n${page.path}`) ?? "",
-            })),
+          related: incoming.map(({ page: link }) => ({
+            title: link.title,
+            url: link.url,
+            context: contexts.get(`${link.url}\n${page.path}`) ?? "",
+          })),
           markdown,
           plainNodes,
           preview,

@@ -7,7 +7,7 @@ preview:
   detail: "Pick a picture of your character and write down how you'll tell if the next drawing still looks like him."
 ---
 
-<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0 Meet the rat</a> · <a href="/projects/ratcam/make-him-look-at-you">1 Make him look at you</a> · <strong>2 Write down who yours is</strong> · <a href="/projects/ratcam/draw-him-flat">3 Draw him flat</a></nav>
+<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0&nbsp;Meet the rat</a> · <a href="/projects/ratcam/make-him-look-at-you">1&nbsp;Make him look at you</a> · <strong>2&nbsp;Write down who yours is</strong> · <a href="/projects/ratcam/draw-him-flat">3&nbsp;Draw him flat</a></nav>
 
 <blockquote class="lesson-line">"are the judges high? lol"</blockquote>
 
@@ -68,6 +68,8 @@ When it has gone wrong, it usually looks like one of these:
 Each judge saw a pair of pictures marked A and B. We kept quiet about which was new. That's what made the vote blind.
 
 Without the target in sight, a pretty rough rat was getting close to 8/10. Then we put the target right beside the candidates, with the faces the same size and in the same position. The score dropped to 4.33.
+
+<figure class="idea-photo"><img src="/ratcam/blind-target-ab.webp" alt="Three rat faces side by side at the same scale labeled Target on the left, A in the middle, and B on the right." width="1440" height="326" loading="lazy"><figcaption>Which one is closer? That's all the judges were asked.</figcaption></figure>
 
 From then on we showed the judges the whole lineup, plus a picture showing where A and B differed. Each judge picked a winner and we kept the new version only if it won. You can make that call yourself.
 
