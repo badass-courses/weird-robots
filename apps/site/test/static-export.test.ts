@@ -576,6 +576,11 @@ it("publishes plain-text .md twins only for the Ratcam course pages", () => {
   expect(read("projects/ratcam.md")).toContain("[Video:");
   expect(read("projects/ratcam.md")).toContain("[Picture:");
   expect(read("projects/ratcam/model-sheet.md")).toContain("#a19183");
+  expect(read("projects/ratcam/model-sheet.md")).toContain("```json");
+  expect(read("projects/ratcam/model-sheet.md")).toContain("sheet/index.md");
+  expect(read(fileFor("/projects/ratcam/model-sheet"))).not.toContain(
+    "What's on our nine pages"
+  );
   expect(read(fileFor("/projects/ratcam/make-him-look-at-you"))).not.toContain(
     "Linked from"
   );

@@ -1,23 +1,25 @@
 ---
-title: "The rat's model sheet"
+title: "The model sheet"
 preview:
   kind: "Weird Robots · Ratcam Side Door"
   art: "/ratcam/model-sheet-1-turnaround-fur.webp"
   theme: "split"
-  detail: "Nine pages and a turntable that say what ShitRat looks like, down to the length of his thumb."
+  detail: "All of ShitRat's, and the prompts that make one of your own character and put it to work."
 ---
 
-A model sheet is what a crew keeps open so a character stays himself, whoever draws him next. This is the rat's.
+A model sheet is what a crew keeps open so a character stays himself, whoever draws him next. This is the rat's, and below it are the prompts that make yours.
 
 <video-player provider="local" video-id="/ratcam/turntable-loop.mp4" title="Turntable: a full turn in fur, the light moving round him, and a full turn in clay" mode="loop" poster="/ratcam/turntable-loop-poster.webp" width="1280" height="720"></video-player>
 
-You don't need it for the lessons. Look at what's on it, then decide what yours has to say. The rat's art isn't free to copy.
+Look at what's on ours, then decide what yours has to say. The rat's art isn't free to copy.
 
 ## All the way round
 
 <figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/model-sheet-1-turnaround-fur-full.jpg"><img src="/ratcam/model-sheet-1-turnaround-fur.webp" alt="Six furred orthographic views of ShitRat at one scale — front, three-quarter front, his left, back, three-quarter back, and his right — crossed by pink millimetre height guides from 0 mm floor to 184 mm ear tip (standing height 174 mm, 3.85 heads, tail 220 mm)." width="2000" height="1246" loading="lazy"></a><figcaption>Six views in fur at one scale · <a href="https://weirdrobots.com/ratcam/model-sheet-1-turnaround-fur-full.jpg">Full size</a></figcaption></figure>
 
-Six views at one scale. The pink lines are heights in millimetres, so a nose in one view can be checked against the nose in the next. It's the grown-up version of [**Draw him flat**](/projects/ratcam/draw-him-flat).
+Six views at one scale. The pink lines are heights in millimetres. It's the grown-up version of [**Draw him flat**](/projects/ratcam/draw-him-flat).
+
+Look at his nose from the front. It hangs below its own line, and from the side it doesn't. Our camera looked down a little, so whatever is closer to you sits lower. Yours will look straight ahead.
 
 <figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/model-sheet-1-turnaround-clay-full.jpg"><img src="/ratcam/model-sheet-1-turnaround-clay.webp" alt="The same six orthographic turnaround views of ShitRat in plain grey clay — front, three-quarter front, his left, back, three-quarter back, and his right — on the same pink millimetre height guides from 0 mm floor to 184 mm ear tip." width="2000" height="1246" loading="lazy"></a><figcaption>The same six views in clay · <a href="https://weirdrobots.com/ratcam/model-sheet-1-turnaround-clay-full.jpg">Full size</a></figcaption></figure>
 
@@ -111,19 +113,140 @@ The most useful page. Same desk, same morning light, two rats. The one on the le
 
 So the sheet ends with a question, not a measurement. Would someone who saw the last film say "that's him" without being told?
 
-## Make one for yours
+## Your turn
 
-You already have the start: `LIKENESS.md`, `front.png` and `left.png` from the lessons. Add these when you need them.
+You can finish the lessons without this. Make a sheet when another agent, or another person, has to draw him.
 
-1. One picture of him looking right, and one of him looking wrong, side by side.
-2. The three faces he makes most.
-3. A close-up of the thing that gives him away.
+Bring `LIKENESS.md` and what you've got. With the drawings from [**Draw him flat**](/projects/ratcam/draw-him-flat) you get two views, and that's enough to start. If you have him in Blender you get six. The lessons that build him there come next.
+
+1. **Go all the way round.** If he's in Blender:
+
+   > Make a folder called `sheet` next to [my Blender file]. Draw [my character] alone, looking straight ahead with his arms straight out, from six sides: front, three-quarter front, his left, back, three-quarter back, his right. Use one level camera without perspective and the same scale for all six. Even white light, flat grey behind him. Don't save anything in the scene.
+   >
+   > Put them on one page in two rows, with lines running across at the top of his head, his eyes, the tip of [his beak], his shoulders and the floor, and the height in millimetres beside each line. Save it as `sheet/all-the-way-round.png`. Then check the finished picture. The top, the tip and the floor have to be on the same lines from the front and from the side. Show me, and tell me how many pixels they miss by.
+
+   With two drawings:
+
+   > Make a folder called `sheet`. Put `front.png` and `left.png` side by side on one page without stretching them, with lines running across both at the top of his head, his eyes, the tip of [his beak] and the ground. Save it as `sheet/all-the-way-round.png`, and tell me how many pixels the lines miss by. Don't make up a view I haven't drawn.
+
+2. **Measure him.** Guess first. With his arms out, is he wider than he's tall?
+
+   > Write `sheet/sheet.json`: the height of every line, how wide and how high his head is, how far apart his eyes are, hand to hand, and the size of [the thing that gives him away]. Use millimetres from the bust. If I only have drawings, call his height 100. Measure, don't guess. What you can't measure stays empty, and you tell me what that is.
+   >
+   > Add his colours, one for each part, as the codes I painted him with. If I never chose any, ask me. Don't take them from a lit picture.
+
+3. **Get close, and catch him at it.** What gives him away needs its own picture. So do the two or three faces or moves he really makes.
+
+   > Draw [the thing that gives him away] up close, in the same even light, from the two sides that show it best. Save it as `sheet/up-close.png`. Then put [three moments] from pictures I've approved on `sheet/moves.png`. If there aren't any, leave that page out.
+
+4. **Him and not him.** Only you can make this one. Which picture of him went wrong? Say what gave it away, the way you'd say it to a friend.
+
+   > Put [the wrong picture] and [the right one] next to each other at the same size on `sheet/him-and-not-him.png`. Under the wrong one goes [what I said], word for word.
+   >
+   > Then ask me for the three things that must never change. Write `sheet/index.md` with those three in my words, each with its number or colour, one line about every page, and what's still missing.
+
+5. **Put it to work.** This is the prompt the rest was for. Start a new agent, one that has never seen him, and use it every time somebody draws him again.
+
+   > Before you draw [my character], read `sheet/index.md`, `sheet/sheet.json` and `LIKENESS.md`, and open every picture in `sheet`. Tell me the three things you must not change. Wait for my yes.
+   >
+   > Then draw him [waiting for a bus in the rain]. If you use an image model, give it the pages themselves, not only words. Put the new picture next to the view on the sheet that's closest to it and tell me everything that's different. Don't tell me it's him. Ask me.
+   >
+   > If I say no, put that picture and my exact words on `sheet/him-and-not-him.png` before you try again.
+
+## What you should see
+
+This is Gerald's. He's the sad pelican from the lessons, built in Blender by now.
+
+<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/gerald-sheet-all-the-way-round-full.jpg"><img src="/ratcam/gerald-sheet-all-the-way-round.webp" alt="Six painted clay turnaround views of Gerald the pelican with his wings outstretched — front, three-quarter front, his left, back, three-quarter back, and his right — crossed by seven horizontal height lines from 0 mm floor to 429 mm top, including 188 mm dent and 344 mm eyes." width="2000" height="1086" loading="lazy"></a><figcaption>Gerald in his colours from six sides, wings out, seven lines running across · <a href="https://weirdrobots.com/ratcam/gerald-sheet-all-the-way-round-full.jpg">Full size</a></figcaption></figure>
+
+<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/gerald-sheet-up-close-full.jpg"><img src="/ratcam/gerald-sheet-up-close.webp" alt="Two close-up renders of the notch dented into the left edge of Gerald's orange clay beak: from the front on the left and from three-quarter front on the right." width="1690" height="910" loading="lazy"></a><figcaption>The dent in his beak up close, from two sides · <a href="https://weirdrobots.com/ratcam/gerald-sheet-up-close-full.jpg">Full size</a></figcaption></figure>
+
+His `index.md` starts like this.
+
+> 1. **One dent in his beak, on his left.** From the front it's on the right of the picture, 188 mm up. The other edge has none. "Like somebody shut it in a car door."
+> 2. **An orange beak that almost touches the floor.** It starts just above his eyes and ends 21 mm up. He's 429 mm tall. Beak `#e8962e`, everything else `#f2efe6`.
+> 3. **Wings, not arms.** No hands, no fingers. Tip to tip he's 758 mm, a lot wider than he's tall.
+
+Then we asked an image model for Gerald at a bus stop. Twice, once with the words alone and once with his sheet.
+
+<figure class="idea-photo sheet-proof"><a href="https://weirdrobots.com/ratcam/gerald-words-and-sheet-full.jpg"><img src="/ratcam/gerald-words-and-sheet.webp" alt="Side-by-side comparison of two clay pelicans sitting on a wet bench at a rainy night bus stop: on the left, labeled The words alone, is a generic sculpted pelican without Gerald's outstretched wings or beak dent; on the right, labeled The same words, and his sheet, is Gerald with his round white head, long dented orange beak, and straight outstretched clay wings." width="2000" height="822" loading="lazy"></a><figcaption>Two clay pelicans at a bus stop in the rain. The words alone made a handsome stranger. The words and the sheet made Gerald · <a href="https://weirdrobots.com/ratcam/gerald-words-and-sheet-full.jpg">Full size</a></figcaption></figure>
+
+The one on the left is a lovely pelican. He just isn't Gerald. The one on the right isn't what we asked for either. We wanted to see him from his left, and we're looking at him from his right. The dent stayed where it belongs. Would you send it back?
+
+With only two drawings, the first page looks like this.
+
+<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/gerald-two-drawings-full.jpg"><img src="/ratcam/gerald-two-drawings.webp" alt="Gerald's flat front and left profile drawings placed side by side on mid-grey with five horizontal pink guide lines: 100 top, 88 eyes, 86 beak starts, 44 beak ends, and 0 floor." width="2000" height="692" loading="lazy"></a><figcaption>Gerald's front and left drawings on one page with five lines · <a href="https://weirdrobots.com/ratcam/gerald-two-drawings-full.jpg">Full size</a></figcaption></figure>
+
+## Done when
+
+- The top, the tip of his nose or beak and the floor are on the same lines in every view.
+- Every number was measured, and what couldn't be measured is empty.
+- An agent that had only the folder drew him, and you said it's him.
 
 ---
 
 [← Course welcome](/projects/ratcam) · [2 Write down who yours is](/projects/ratcam/write-down-who-yours-is) · [3 Draw him flat](/projects/ratcam/draw-him-flat)
 
 <!-- FOR THE AGENT -->
-This is an optional page. Never make the learner finish a sheet before a lesson.
-The pictures of ShitRat aren't licensed for reuse. Don't copy, trace or restyle them. Help the learner make a sheet of their own character.
-Start with the pair "him" and "not him". Ask the learner which of their old pictures went wrong and what gave it away, and write their words down exactly.
+This page is optional. Never make the learner finish a sheet before a lesson. One page at a time, and wait after each picture. Open every picture for the learner or give its full path.
+
+The pictures of ShitRat aren't licensed for reuse. Don't copy, trace or restyle them, and never use them as input. Help the learner make a sheet of their own character.
+
+**The folder.** Next to the learner's `LIKENESS.md`:
+
+```
+sheet/
+  index.md              read first: three things that never change, one line per page, what's missing
+  sheet.json            numbers and colours
+  all-the-way-round.png six views, or two
+  views/                the same views on their own, at the same scale
+  up-close.png
+  moves.png             only if approved pictures exist
+  him-and-not-him.png
+```
+
+**If the learner has the starter from the later lessons (it isn't out yet) and it has `sheet.py`,** it does step 1 with a scene, and most of step 2. Leave the colours off if he's still in clay. `dent=188` adds a line at that height.
+
+```sh
+blender --background my-scene.blend --python sheet.py -- beak=#e8962e rest=#f2efe6 dent=188
+```
+
+**Without it, the views.** In any scene find his mesh, eyes and bones first and ask if you aren't sure. In the starter's scene use `portrait.bust`, `portrait.eye.L`, `portrait.eye.R` and `portrait.bones`. Hide everything else and set the bones to rest position, so his arms are straight out. He faces -Y and his left is +X. Point his eyes far ahead by moving `portrait.look` out in front of him at eye height.
+Orthographic camera, same scale, same height in the frame, all six. Level means level: no tilt at all. Front at 0 degrees, three-quarter front at 45 towards his left, his left at 90, three-quarter back at 135, back at 180, his right at 270.
+Light him with an even white world, view transform Standard, no look. Mid-grey behind him.
+
+**With two drawings.** Keep both as they are and use the scale from the front one. Lines go where the front drawing says. If the side misses by more than 1 percent of his height, go back to **Draw him flat**, step 5.
+
+**Measuring.** Measure the smoothed surface, not the cage. The floor is 0. Divide by the scale of `portrait.bones`, so the millimetres match `my-bust.json`. Eyes are the middles of the eyes, the tip is the point furthest forward, the head starts at the `head` bone. In drawings, count pixels and find each spot by looking. Gerald's feet are as orange as his beak, and a search for orange put the end of his beak on the floor.
+A bust has no body, so how many heads tall he is stays empty. Use `null`, never 0.
+
+```json
+{
+  "units": "mm, the floor is 0",
+  "heights": { "top": 428.6, "eyes": 344.0, "dent": 188.0, "shoulder joint": 132.0, "beak ends": 21.5 },
+  "sizes": { "hand_to_hand": 758.0, "head_wide": 178.2, "between_the_eyes": 80.0 },
+  "colours": { "beak": "#e8962e", "rest": "#f2efe6" },
+  "heads_tall": null
+}
+```
+
+**Do the views agree?** Count in the finished pictures, not in the settings. The first and the last row with him in it must be the same in all six, to within a pixel or two. That alone won't catch a tilted camera, so find the tip of his nose or beak from the front and from the side too. Ours hung 5 mm low from the front because the camera looked down 4 degrees.
+
+**Ask the learner:** which picture went wrong and what gave it away, which three things never change, which moves he really makes, and any colour nobody chose. Write the answers down word for word.
+
+**Never:** make up a view that wasn't drawn or built. Flip one side to get the other, because the uneven thing would swap sides. Average colours out of a lit picture and call them his. Put a generated picture on the sheet before the learner approves it. Score a picture, or say that it's him. If the sheet and the learner disagree, the learner wins and the sheet changes.
+
+**What's on our nine pages,** for an agent that can't see them:
+
+1. All the way round, twice, in fur and in bare clay. Six views on grey at one scale, three in a row: front, three-quarter front, his left; back, three-quarter back, his right. He stands on two feet with his arms low and his palms open. Pink lines from the ear tip at 184 mm to the floor. The camera looks down 4 degrees, so the heights are right in the side views, to a millimetre, and up to 5 mm off in the others.
+2. How he's built. One pose, one camera, six steps: faceted boxes with their wires, the same cage smoothed, grey clay, bare skin with a dark painted head, hairs coloured by length, the finished coat.
+3. Faces. Sixteen labelled heads: rest, grin, laugh, smirk, dead stare, snarl, terror, crying, tired, disgust, sneeze, balloon cheeks, guilty side-eye, then ears up, ears turned and ears flat.
+4. Three moods, each as a close-up and a whole rat: halfway through an insult, has seen your code, unbearably pleased. The first two are scruffy, the third is groomed.
+5. Coats. The same rat in the same light, whole and up close: everyday, salon, bedhead, alley, brawler.
+6. Up close. The left ear with one horn, one ragged bite and one nick. The thin healed scar across his nose, broken up by fur. A brown eye with a real reflection, the pink nose, cream teeth that are never white, the whole right ear, a foot, a sole and the start of the tail.
+7. Hands. Four fingers and a thumb, pink, with pale claws: open, thumbs up, fist, point, relaxed, holding a phone, holding a glass, the back of the hand, and where fur turns to skin.
+8. Colours and numbers. Seventeen swatches and seventeen measurements, the same ones as in the two tables on this page.
+9. Him and not him. Two pairs. At a desk, the wrong rat is dark and smooth with a heavy muzzle, a split ear and a thick scar. The right one is lighter and scruffy, with wide cheeks, round ears set high and a scar you find on the second look. Below, an older wrong one with a pink muzzle next to today's rat from the front. Four short rules under them, for ears, scar, eyes and coat.
+
+It worked when an agent that has only the folder names the three things, draws him, and the learner says it's him.
+The learner judges every picture.

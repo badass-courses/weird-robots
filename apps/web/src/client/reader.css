@@ -4321,6 +4321,14 @@ main[data-path="/projects/ratcam/model-sheet"] .colour-swatch {
   vertical-align: -0.14em;
 }
 
+@media (min-width: 900px) {
+  main[data-path="/projects/ratcam/model-sheet"] figure.idea-photo.sheet-proof {
+    width: min(64rem, calc(100vw - 3rem));
+    max-width: none;
+    margin-inline: calc(50% - min(32rem, calc(50vw - 1.5rem)));
+  }
+}
+
 main[data-path="/projects/ratcam/write-down-who-yours-is"] > hr + p,
 main[data-path="/projects/ratcam/draw-him-flat"] > hr + p,
 main[data-path="/projects/ratcam/model-sheet"] > hr + p {
