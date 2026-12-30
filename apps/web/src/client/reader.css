@@ -4385,6 +4385,9 @@ main[data-path="/projects/ratcam/model-sheet"] td:last-child {
 
 main[data-path="/projects/ratcam/write-down-who-yours-is"] > hr + p,
 main[data-path="/projects/ratcam/draw-him-flat"] > hr + p,
+main[data-path="/projects/ratcam/build-a-bust"] > hr + p,
+main[data-path="/projects/ratcam/keep-him-himself"] > hr + p,
+main[data-path="/projects/ratcam/give-him-a-room"] > hr + p,
 main[data-path="/projects/ratcam/model-sheet"] > hr + p {
   font-size: 0.875rem;
   line-height: 1.65;
@@ -4392,6 +4395,9 @@ main[data-path="/projects/ratcam/model-sheet"] > hr + p {
 
 main[data-path="/projects/ratcam/write-down-who-yours-is"] > hr + p a,
 main[data-path="/projects/ratcam/draw-him-flat"] > hr + p a,
+main[data-path="/projects/ratcam/build-a-bust"] > hr + p a,
+main[data-path="/projects/ratcam/keep-him-himself"] > hr + p a,
+main[data-path="/projects/ratcam/give-him-a-room"] > hr + p a,
 main[data-path="/projects/ratcam/model-sheet"] > hr + p a {
   white-space: nowrap;
 }

@@ -7,7 +7,7 @@ preview:
   detail: "Get the public Ratcam puppet looking at you, then time a gesture on a line of your own."
 ---
 
-<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0&nbsp;Meet the rat</a> · <strong>1&nbsp;Make him look at you</strong> · <a href="/projects/ratcam/write-down-who-yours-is">2&nbsp;Write down who yours is</a> · <a href="/projects/ratcam/draw-him-flat">3&nbsp;Draw him flat</a></nav>
+<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0&nbsp;Meet the rat</a> · <strong>1&nbsp;Make him look at you</strong> · <a href="/projects/ratcam/write-down-who-yours-is">2&nbsp;Write down who yours is</a> · <a href="/projects/ratcam/draw-him-flat">3&nbsp;Draw him flat</a> · <a href="/projects/ratcam/build-a-bust">4&nbsp;Build a bust, then try to break it</a> · <a href="/projects/ratcam/keep-him-himself">5&nbsp;Keep him himself</a> · <a href="/projects/ratcam/give-him-a-room">6&nbsp;Give him a room</a></nav>
 
 <blockquote class="lesson-line">"like it should make fucking EYE CONTACT"</blockquote>
 
@@ -104,7 +104,7 @@ Stop the timing command and the live feed when you're done.
 
 The first rat was a moving photo. His black eyes couldn't hold your gaze. The bald puppet did better on a call because we could make his eyes settle, blink and look away. We showed the same puppet, with and without those small movements, to three AI models we used as judges. They picked the one that moved like it was thinking. He was still bald.
 
-Keep `timing.json`, `words.json` and your take. In [**Write down who yours is**](/projects/ratcam/write-down-who-yours-is) you pick what makes your own character recognizable. In **Give him a room** you set that pause again by hand, on a different body.
+Keep `timing.json`, `words.json` and your take. In [**Write down who yours is**](/projects/ratcam/write-down-who-yours-is) you pick what makes your own character recognizable. In [**Give him a room**](/projects/ratcam/give-him-a-room) you set that pause again by hand, on a different body.
 
 ---
 

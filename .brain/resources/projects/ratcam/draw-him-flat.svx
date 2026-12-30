@@ -7,7 +7,7 @@ preview:
   detail: "Turn your target picture into a front and a side drawing that agree, so you have something to measure."
 ---
 
-<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0&nbsp;Meet the rat</a> · <a href="/projects/ratcam/make-him-look-at-you">1&nbsp;Make him look at you</a> · <a href="/projects/ratcam/write-down-who-yours-is">2&nbsp;Write down who yours is</a> · <strong>3&nbsp;Draw him flat</strong></nav>
+<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0&nbsp;Meet the rat</a> · <a href="/projects/ratcam/make-him-look-at-you">1&nbsp;Make him look at you</a> · <a href="/projects/ratcam/write-down-who-yours-is">2&nbsp;Write down who yours is</a> · <strong>3&nbsp;Draw him flat</strong> · <a href="/projects/ratcam/build-a-bust">4&nbsp;Build a bust, then try to break it</a> · <a href="/projects/ratcam/keep-him-himself">5&nbsp;Keep him himself</a> · <a href="/projects/ratcam/give-him-a-room">6&nbsp;Give him a room</a></nav>
 
 <blockquote class="lesson-line">"usually when i'd box model i'd have the top, front and side views as drawings"</blockquote>
 
@@ -92,11 +92,11 @@ Asking for a flat drawing wasn't enough. What worked was naming everything that 
 
 In our own side view the near arm points straight at you. That worked for the rat. It's what put a hand on Gerald's chest, so we took it out.
 
-Keep `front.png` and `left.png`. In **Build a bust, then try to break it** they go behind a blocky body, and you shape him to fit them.
+Keep `front.png` and `left.png`. In [**Build a bust, then try to break it**](/projects/ratcam/build-a-bust) they go behind a blocky body, and you shape him to fit them.
 
 ---
 
-[← 2 Write down who yours is](/projects/ratcam/write-down-who-yours-is) · [Course welcome](/projects/ratcam) · [The model sheet](/projects/ratcam/model-sheet)
+[← 2 Write down who yours is](/projects/ratcam/write-down-who-yours-is) · [Course welcome](/projects/ratcam) · [The model sheet](/projects/ratcam/model-sheet) · [Next · 4 Build a bust, then try to break it →](/projects/ratcam/build-a-bust)
 
 <!-- FOR THE AGENT -->
 Go one step at a time: the uneven thing, the front, the side, the guess, the ruler. Wait for the learner after every picture.
