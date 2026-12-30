@@ -25,19 +25,19 @@ That's ours. The rat's art isn't free to copy, so here you make your own.
 
 Bring `LIKENESS.md` and your target picture.
 
-1. **Find the thing the machine will fix.** Image generators like things even. They'll heal a torn ear without telling you. Read `LIKENESS.md` and pick the one uneven thing that matters most. If he's the same on both sides, leave that line out of the prompts.
+1. **Find the thing the machine will fix.** Image generators like things even. They'll heal a torn ear without telling you. Whatever you don't tell them, they make up. Read `LIKENESS.md`. You need the one uneven thing that matters most, what he has for hands, and what he stands on. If he's the same on both sides, leave the uneven line out of the prompts.
 
-2. **Draw the front.** We used Nano Banana 3 on fal (`google/nano-banana-3/edit`), about $0.40 a drawing. Any image model that can work from your picture will do.
+2. **Draw the front.** We used Nano Banana 3 on fal (`google/nano-banana-3/edit`), $0.09 to $0.40 a picture, depending on its size. The small one will do. Any image model that can work from your picture is fine.
 
-   > Use [my image model] with [my target picture] as the input. Make one drawing, save it as `front.png`, and show me. This is the prompt:
+   > Use [my image model] with [my target picture] as the input. Make one picture, save it as `front.png`, and show me. Fill the blanks from `LIKENESS.md` and read them to me first. This is the prompt:
    >
-   > "Turn this into a flat model sheet drawing plate for a 3D modeller: pure orthographic projection as from an infinitely distant camera, no perspective, no foreshortening, no lens. Plain even mid-grey background, one flat colour everywhere, with no floor, no horizon, no shadow at all under or behind him. Completely flat, shadowless, even light from every side, matt skin. Keep [my character, without fur or clothes], his proportions and outline. Exactly from the front, perfectly symmetrical: both feet level and pointing straight at the viewer with soles flat on an invisible line, arms straight out to the sides just below shoulder height, palms facing forward. [His uneven thing] stays exactly as it is in the picture."
+   > "Turn this into a flat model sheet drawing plate for a 3D modeller: pure orthographic projection as from an infinitely distant camera, no perspective, no foreshortening, no lens. Plain even mid-grey background, one flat colour everywhere, with no floor, no horizon, no shadow at all under or behind him. Completely flat, shadowless, even light from every side, matt skin. Keep [my character] and his proportions, as a bare shape: no loose fur, feathers or clothes. Exactly from the front, standing upright. His [arms] are straight out to the sides just below shoulder height, level, flat side to the viewer. At the end of each one: [what he has for hands]. Nothing else. He stands on [what he stands on], level on an invisible line. [His uneven thing], on [his left side, which is the right side of this picture], stays exactly as it is in the picture. The other side has none."
 
-3. **Draw his left side.** Same beginning, different ending.
+3. **Draw his left side.** Turn him in your head first. Gerald's dent is in the left edge of his beak. From his left you look straight at it, so it's a hollow, not a bite out of the outline. What does yours look like from there? That goes in the last blank. If it's on his right, you can't see it from here, so leave that sentence out. The arms stay out of this one. You measure those on the front.
 
-   > Now make `left.png` from the same target picture, with my front drawing as the second picture. Use the same prompt up to "his proportions and outline", then this:
+   > Now make `left.png`, the same size, from the same target picture, with my front drawing as the second picture. Use the same prompt up to "fur, feathers or clothes", then this:
    >
-   > "Exactly from his left side in pure profile, facing left. Only the near arm, near leg and near foot exist in the picture; no second hand, no second foot, no second ear. [His uneven thing, if it's on his left], as in the second picture. The near arm points straight at the viewer, so we see the hand end-on at shoulder height."
+   > "Exactly from his left side in pure profile, facing left, the same height as in the second picture. Leave his [arms] out completely: his side is smooth there, like a shop dummy without arms. No arm, no hand anywhere. Only the near [leg and foot] exist in the picture; no second foot, no second eye. [How his uneven thing looks from this side], at the same height as in the second picture."
 
 4. **Catch it cheating.** Put the two next to each other. The generator has probably slipped something past you. What did it fix that you didn't ask it to fix? What's in there that shouldn't be? Say it before your agent does. Then draw that view again, with a sentence that names the mistake.
 
@@ -47,34 +47,40 @@ Bring `LIKENESS.md` and your target picture.
 
 5. **Put both on one ruler.**
 
-   > Measure him in both drawings, from the very top of his head to the soles of his feet. Resize the side drawing until the two heights match. Don't stretch it. Then put them next to each other with straight lines running across both: top of the head, eyes, tip of the nose, chin, soles. Show me, and let me say whether the lines hit.
+   > Measure him in both drawings, from the top of his skull, not his hair, to the bottom of [what he stands on]. Resize the side drawing until the two heights match. Don't stretch it. Then put them next to each other with straight lines running across both: skull, eyes, tip of the nose or beak, chin if he has one, and the ground. Show me, and let me say whether the lines hit.
 
-   Use the top and the bottom, not the shoulders. We shrank a practice drawing on purpose to see if this works. Going by the shoulders got the size wrong, because a round shoulder starts lower from the side. Going by the top and the bottom got it right.
+   Don't go by the shoulders. We tried that on a drawing we'd shrunk on purpose, and got the size wrong. A round shoulder starts lower from the side.
 
-   If one line still misses, decide which drawing you believe, and have your agent write that in `LIKENESS.md`.
+   The lines only check how high things are. So turn him in your head once more: is [his uneven thing] in the same place on him in both drawings? If not, or if a line still misses, decide which drawing you believe and have your agent write that in `LIKENESS.md`.
 
 ## What you should see
 
-A plain, slightly dull version of your character, twice, on flat grey. No floor and no shadow. A line through his eyes in one drawing goes through his eyes in the other.
+A plain, slightly dull version of your character, twice, on flat grey. A line through his eyes in one drawing goes through his eyes in the other.
 
-<figure class="idea-photo"><img src="/ratcam/lines-before-and-after.webp" alt="Front and left side practice drawings on flat grey with horizontal red measurement lines running across both, mismatched on the top row and aligned on the bottom row." width="1000" height="640" loading="lazy"><figcaption>The front and left practice drawings with lines running across both, before and after matching.</figcaption></figure>
+<figure class="idea-photo"><img src="/ratcam/gerald-second-try.webp" alt="Gerald drawn flat on even grey from the front with wings outstretched and from the left without arms, with four horizontal red alignment lines running across skull, eyes, beak tip, and feet." width="1440" height="929" loading="lazy"><figcaption>His second try.</figcaption></figure>
+
+That was Gerald's second try. This was his first.
+
+<figure class="idea-photo"><img src="/ratcam/gerald-first-try.webp" alt="Gerald's first flat-drawing attempt on grey where the model gave him human hands in the front view and a disembodied hand stuck on his chest in the side view." width="1440" height="792" loading="lazy"><figcaption>His first. Nobody had told the machine he has wings.</figcaption></figure>
+
+Nobody had told the machine he has wings, and our old prompt talked about palms. So a pelican got fingers. Two more tries at the side view didn't get that hand off his chest.
 
 When it goes wrong, it's usually one of these:
 
 - **He's been healed.** The notch or the scar is gone in one of the views.
-- **Something is peeking out.** A second foot behind the near one, or an ear that should be hidden.
-- **He's leaning.** You can see a little of the top of his head, or one side is bigger.
+- **Something is there that shouldn't be.** A second foot behind the near one, an ear that should be hidden, a hand on a pelican.
+- **He's leaning.** You can see the top of his head, or one side is bigger.
 - **He's been nibbled.** A background remover has eaten into him. Leave the grey where it is.
 
 ## Done when
 
 - The lines hit the same spots in both drawings.
-- The uneven thing from `LIKENESS.md` is there in every view that should show it.
+- The uneven thing from `LIKENESS.md` is in every drawing that should show it, in the same place on him.
 - There's nothing in either picture but him and grey.
 
 ## How ours went
 
-It started with his mouth. In a close-up you could see that our old model had a dark hole with pegs hanging in it and a tongue floating like a cough lozenge.
+It started with his mouth. Up close, our old model had a dark hole with pegs hanging in it and a tongue floating like a cough lozenge.
 
 <figure class="idea-photo"><img src="/ratcam/06-mouths-before-after.webp" alt="Comparison showing the old rat model's dark hollow mouth with peg teeth beside the drawn anatomical open-mouth concept." width="1440" height="751" loading="lazy"><figcaption>The old mouth beside the drawn one.</figcaption></figure>
 
@@ -82,7 +88,9 @@ Joel wanted a whole new rat, and drawings to build him from: "ya make your chang
 
 It took four passes. The first one healed his torn left ear. The view from above leaned forward. A far foot stuck out behind the near leg. Then a background remover bit pieces out of his grey skin.
 
-Asking for a flat drawing wasn't enough. What worked was naming everything that must not be there, the floor, the shadow, the second hand, the second ear, and giving the torn ear a sentence of its own. The fourth panel, the one at an angle, is only for looking at. Nobody measures that one.
+Asking for a flat drawing wasn't enough. What worked was naming everything that must not be there, the floor, the shadow, the second hand, the second ear, and giving the torn ear a sentence of its own.
+
+In our own side view the near arm points straight at you. That worked for the rat. It's what put a hand on Gerald's chest, so we took it out.
 
 Keep `front.png` and `left.png`. In **Build a bust, then try to break it** they go behind a blocky body, and you shape him to fit them.
 
@@ -93,9 +101,9 @@ Keep `front.png` and `left.png`. In **Build a bust, then try to break it** they 
 <!-- FOR THE AGENT -->
 Go one step at a time: the uneven thing, the front, the side, the guess, the ruler. Wait for the learner after every picture.
 In step 4, ask what the generator changed and wait for the answer before you point anything out.
-Fixed: flat grey background left in place, no floor or shadow, no perspective, arms straight out to the sides, the same scale in both drawings. The bust lesson depends on the arms and the scale.
-Adapt freely: the image model, the shell, the measuring tool, and everything about the character. If he has no feet, measure to whatever he stands on.
-Find the top and the bottom by comparing each row of pixels with the grey. Mark eyes, nose tip and chin by looking, and let the learner correct you.
+Fixed: flat grey background left in place, no floor or shadow, no perspective, arms straight out in the front drawing and left out of the side drawing, the same scale in both. The bust lesson takes the arms from the front.
+Adapt freely: the image model, the shell, the measuring tool, and everything about the character. Fill the blanks from LIKENESS.md. If something isn't in there, ask. Never let the image model decide what he has for hands or feet.
+Find the skull and the ground by comparing each row of pixels with the grey. Skip thin strands on top. Mark eyes, nose tip and chin by looking, and let the learner correct you.
 Save PNG files. Never crop, cut out or stretch them.
 The learner makes their own character. Never use pictures of the rat as input.
 It worked when the two heights match and the learner says the lines hit.

@@ -21,7 +21,7 @@ Look at the row of little faces. If you wanted an old scar you could still see o
 
 1. **Play the take you saved.** Stop just before the hand moves. Now picture your own character sitting there, waiting to get a word in. What gives him away before he moves?
 
-2. **Get a picture of him.** Use a drawing of your own if you have one, sketch his head and shoulders on paper and take a photo, or generate one quick portrait with an image tool. Give him a feature you'd miss if somebody quietly fixed it. Start with the outline of his head if you're stuck. Where would you put a dent?
+2. **Get a picture of all of him.** Head to feet, facing you. Use a drawing of your own, sketch him on paper and take a photo, or generate one with an image tool. What's at the end of his arms? Hands, wings, hooves, a hook? What does he stand on? Give him a feature you'd miss if somebody quietly fixed it. Where would you put a dent?
 
 3. **Write down what you'd miss.** Finish this sentence out loud. *I'd know him anywhere by his ...* Say enough that someone could point to it in the picture. If it's on one side, say whose left you mean.
 
@@ -32,6 +32,8 @@ Look at the row of little faces. If you wanted an old scar you could still see o
    > Make a table with the columns "My words" and "What to check". Put [your sentence] in the first column exactly as I said it.
    >
    > Ask me what would look wrong in the next drawing. Wait for my answer. Suggest a check I could do by looking at the pictures side by side. Show me the row and wait for my approval before saving it.
+   >
+   > Then add a second row the same way: [what he has at the end of his arms], and [what he stands on].
 
    Read the check with your thumb over the feature. Could you still give the drawing a pass? If you could, tell your agent what your thumb is hiding and have it revise the check. When you're happy with the row, tell it to save the file.
 
@@ -39,28 +41,36 @@ Look at the row of little faces. If you wanted an old scar you could still see o
 
 ## What you should see
 
-Open `LIKENESS.md`. The picture should sit in the same folder, under exactly the name the file gives. Read across the row: your own words on the left, and something you can point to on the right.
+Your own words on the left, and something you can point to on the right. This is Gerald, a sad pelican. An agent made him up when we tested these lessons.
 
-Here's how we wrote down what ShitRat's ears could do.
+<figure class="idea-photo portrait-sketch"><img src="/ratcam/gerald-sketch.webp" alt="Front drawing of Gerald, a sad white pelican from head to webbed feet, with wings hanging at his sides and a notch dented out of the left side of his long orange beak." width="771" height="1200" loading="lazy"><figcaption>Gerald. The dent is on his left.</figcaption></figure>
+
+| My words | What to check |
+| --- | --- |
+| "I'd know him anywhere by his dented beak, the dent on his left side, like somebody shut it in a car door." | One notch in the beak, on his left. The other edge has none. |
+| Wings. Two flat webbed feet. | Three blunt feather tips at the end of each wing. No fingers. |
+
+That second row looks too silly to write down. In the next lesson you'll see what happens without it.
+
+This one is ours, about ShitRat's ears.
 
 | Joel's words | What to check |
 | --- | --- |
 | "ears are massively expressive but definitely not floppy" | Cupped and round in every pose. They turn and tilt, they never flop. |
 
-Imagine the next drawing comes back with an ear folded over at the tip. It's expressive. Would you keep it?
-
-If the agent cut Joel's sentence down to *expressive ears*, that ear could pass. That's why we keep his exact words. If the picture and your words disagree, your words win. Ask for the ear to change. Leave the sentence alone.
+Say a drawing comes back with one ear folded over at the tip. If the agent had cut Joel's sentence down to *expressive ears*, that ear could pass. That's why we keep his exact words. If the picture and your words disagree, your words win. Ask for the ear to change. Leave the sentence alone.
 
 When it has gone wrong, it usually looks like one of these:
 
-- **The picture link is broken.** The image moved folders, or the filename in `LIKENESS.md` has a different case or ending. Put both names side by side and fix the spelling.
-- **The left column sounds tidier than you do.** Your agent summarized your sentence and dropped the part that mattered. Paste your exact words back.
+- **The picture link is broken.** Put the two names side by side and compare them letter by letter, capitals too.
+- **The left column sounds tidier than you do.** Paste your exact words back.
 - **The check still passes under your thumb.** Rewrite the right column so someone who never met you can point to the exact spot that fails.
 
 ## Done when
 
 - Your target picture sits beside `LIKENESS.md` and opens from the name in the file.
 - You can point to the feature and say what would make you send the next drawing back.
+- The file says what he has at the end of his arms and what he stands on.
 - Your file still says exactly what you said, including the part your agent might be tempted to leave out.
 
 ## How ours went
@@ -71,7 +81,7 @@ Without the target in sight, a pretty rough rat was getting close to 8/10. Then 
 
 <figure class="idea-photo"><img src="/ratcam/blind-target-ab.webp" alt="Three rat faces side by side at the same scale labeled Target on the left, A in the middle, and B on the right." width="1440" height="326" loading="lazy"><figcaption>Which one is closer? That's all the judges were asked.</figcaption></figure>
 
-From then on we showed the judges the whole lineup, plus a picture showing where A and B differed. Each judge picked a winner and we kept the new version only if it won. You can make that call yourself.
+From then on the target was always in the picture, and a new version only stayed if it won. You can make that call yourself.
 
 Remember the scar? The middle picture says *Subtle (recommended)*. Joel picked the one on the right.
 
@@ -92,7 +102,7 @@ Take one step at a time. Ask which scar the learner would keep at call size and 
 Start with the saved take from lesson 1. Keep the timing file and the take as they are. The learner designs their own character.
 Adapt the tools, shell, wording of questions and drawing method to the learner. A photo of a paper sketch or a quick generated portrait both work.
 Ask for the target filename and the learner's exact words. Keep those words word for word, even if the picture differs.
-Propose a visible check, wait for approval, then save it beside the original words in LIKENESS.md.
+Propose a visible check, wait for approval, then save it beside the original words in LIKENESS.md. Do the same for hands and feet. The next lesson's prompts are filled in from those two rows.
 Verify that the picture sits in the same folder under exactly the linked filename and that the sentence matches word for word.
 Ask how close the memory sketch came before reopening the target.
 Keep the approved target and LIKENESS.md together for the front and side drawings in lesson 3.

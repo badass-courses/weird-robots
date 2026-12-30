@@ -21,41 +21,54 @@ Both sides are the same blocky rat on the same line. It has no sound. On the lef
 
 1. **Get a picture.** Work in a terminal on your own Mac or Linux machine. The build needs Git, a system linker and a recent Rust toolchain. The timing page also needs Node 24 and pnpm. Use the exact version of Ratcam linked here, so the controls match this lesson: [Ratcam README](https://github.com/joelhooks/ratcam/tree/00c2407cc6866768aab66fe390611c7b9ba5f322#point-your-coding-agent-here).
 
-   Give your agent the short version of the README's prompt. It asks for the release build, `cargo build --release -p ratcam-agent`, which is the fast version of the program. You'll use the same one for playback.
+   Copy the prompt below, not the one in the README. The README's builds the slower debug version of the program. This one asks for the release build, and you'll need that speed for playback.
 
-   > Clone https://github.com/joelhooks/ratcam at the revision linked above. Read AGENTS.md. Build the release version of ratcam-agent, render the rat in the Dark wizard outfit looking at the camera, and show me rat.png. Wait until I've seen the picture.
+   > Clone https://github.com/joelhooks/ratcam and check out revision 00c2407cc6866768aab66fe390611c7b9ba5f322. Read AGENTS.md. Build it with `cargo build --release -p ratcam-agent`. Render the rat in the Dark wizard outfit looking at the camera, and show me rat.png. Wait until I've seen the picture.
 
-   Look at his eyes first. Would you answer him if that face showed up on a call? Leave the hat where it is. You're borrowing our puppet to study one move. Your own character starts in the next lesson.
+   Look at his eyes first. Would you answer him if that face showed up on a call? You're borrowing our puppet to study one move. Your own character starts in the next lesson.
 
-2. **Play the same line two ways.** Run these from the repo root, the top folder of the project your agent just cloned. All the options are in the [timing README](https://github.com/joelhooks/ratcam/blob/00c2407cc6866768aab66fe390611c7b9ba5f322/packages/ratcam/README.md#timing-a-line). The first command installs the browser tools. The second starts the live feed. Leave that terminal open.
+2. **Play the same line three ways.** He's going to say "Oh. Hi. I didn't see you there. I was looking at the wall." There's no sound, so say it for him. Save this as `hello.json` in the repo root, the top folder of the project your agent just cloned ([Download hello.json](https://weirdrobots.com/ratcam/hello.json)). `start` is the second a word begins. `weight` is how much it counts.
+
+   ```json
+   [
+     { "word": "Oh.", "start": 0.4, "weight": 0.6 },
+     { "word": "Hi.", "start": 1, "weight": 1 },
+     { "word": "I", "start": 1.6, "weight": 0.1 },
+     { "word": "didn't", "start": 1.75, "weight": 0.3 },
+     { "word": "see", "start": 2.05, "weight": 0.4 },
+     { "word": "you", "start": 2.25, "weight": 0.8 },
+     { "word": "there.", "start": 2.4, "weight": 0.2 },
+     { "word": "I", "start": 3.3, "weight": 0.1 },
+     { "word": "was", "start": 3.45, "weight": 0.2 },
+     { "word": "looking", "start": 3.6, "weight": 0.5 },
+     { "word": "at", "start": 4, "weight": 0.1 },
+     { "word": "the", "start": 4.1, "weight": 0.1 },
+     { "word": "wall.", "start": 4.25, "weight": 0.9 }
+   ]
+   ```
+
+   Run these from the same folder. The first installs the browser tools and wants pnpm 12. The second starts the live feed. Leave that terminal open. In the feed he wears his crown.
 
    ```sh
    pnpm install --frozen-lockfile
    target/release/ratcam live --data-dir examples/data
    ```
 
-   In another terminal, from the same folder, start the timing page. Open the address it prints, on the machine that's running the feed.
+   In another terminal, start the timing page with that line and open the address it prints. All the options are in the [timing README](https://github.com/joelhooks/ratcam/blob/00c2407cc6866768aab66fe390611c7b9ba5f322/packages/ratcam/README.md#timing-a-line).
 
    ```sh
-   pnpm ratcam timing
+   pnpm ratcam timing --words hello.json
    ```
 
-   Press **Robot**. Now guess: where would you let him hold still, and which word deserves the gesture? Say it before you press **Eye**. Watch his head and paw on that pass. Then move only **Still before a move**, which sets how much quiet a gesture needs before it can start. Watch which words lose their moves as you give him more time to sit still.
+   Press **Robot**. He moves on every word. Now guess: which words deserve a move? Say it, then press **Eye**. After that, touch only **Still before a move**, the quiet a gesture needs before it can start. Put it on 0, then on 300, then all the way up to 1000. Watch the row of words, then watch him. In which one did he notice you?
 
-3. **Give him a line of your own.** Keep the settings you like. Click **Copy settings** and paste what it copies into `timing.json` in the repo root. The words file gives each word a start time in seconds and a weight, which is how much you want that word to count. Higher weights get first pick. Use the README's example below to check playback, or give your agent a short line you'd actually say.
+3. **Give him a line of your own.** Go back to the pause you liked. Click **Copy settings** and paste it into `timing.json` in the same folder. Then give your agent a short line your character would say.
 
-   > Use [my short line] for [my character]. Ask which word ought to get the gesture, then wait for my guess. Save the words and their timings to words.json in the repo root. Keep my timing.json as it is for the first take. Help me capture it with [my screen recorder].
+   > Write [my line] to `words.json`, the same way as `hello.json`. You set the times: the speed I'd say it at, with a real gap after each sentence. Ask me which word should get the gesture, wait for my answer, and give that word weight 1. Then tell me which words keep their move with the pause at 0, at 300 and at 1000. If nothing changes, put two strong words closer together and try again.
 
-   The README's example for `words.json` is:
+   If a word comes too early, say so. Your agent moves it.
 
-   ```json
-   [
-     { "word": "Look", "start": 0.6, "weight": 1 },
-     { "word": "here", "start": 1.2, "weight": 0.4 }
-   ]
-   ```
-
-   Close the timing tab. Keep the live feed open at the address from the first terminal and start a screen recording of it. Then play the line from the repo root. Read it aloud in time with the move if that helps you judge it. Save the take you want to bring along.
+   Press Ctrl+C in the timing terminal and leave the feed running. Open the feed's address, start a screen recording, and play your line. Save the take you want to bring along.
 
    ```sh
    pnpm ratcam timing timing.json words.json
@@ -71,13 +84,11 @@ In the timing page, bright words get a move and crossed-out words lost theirs to
 
 <figure class="idea-photo"><img src="/ratcam/04-timing-sliders.webp" alt="The blocky rat raising a pink paw beside the five acting sliders and the word timeline." width="1240" height="900" loading="lazy"><figcaption>The blocky rat raising a pink paw beside the sliders and the word timeline.</figcaption></figure>
 
-On the built-in line, Robot reports 15 moves. His hands keep coming back up.
+With the pause at 0 he moves on five words: Oh, Hi, you, looking, wall. At 300 he keeps three: Hi, you, wall. At 1000 he's down to two, Hi and wall. Same line, same rat. The only thing you changed is how long he has to sit still. Eye uses 300, because our crew liked that best. You can prefer another.
 
-Eye reports four moves. Watch what he does with the time in between. Eye is the setting our crew liked best. You can prefer a different pause.
+When you play your own line, the terminal answers with a row of numbers. Your agent reads it to you. With Eye it comes down to this: his head gets there first, his hand a moment later.
 
-With Eye and the example words, the terminal prints a plan, the list of moves it's about to play: a hand move and a head turn for "Look." The head finishes first. On your own line, watch for the word you picked and see what actually lands.
-
-If playback can't reach the rat, check that the live feed is still running, then reopen the address the timing command printed. Quick moves can land late in a debug build, the slower version you get without `--release`. Check that the feed is running the release build before you move a slider to make up for it.
+If playback can't reach the rat, check that the live feed is still running, then start the timing command again. If quick moves land late, check that the feed is running the release build.
 
 ## Done when
 
@@ -102,7 +113,10 @@ Work one step at a time on the learner's own machine. Show rat.png and wait befo
 Use the linked version of Ratcam, its release build, and the same framing and line for Robot and Eye.
 Adapt the setup to the learner's operating system, shell and editor. Let them choose the words, the character and the recording tool.
 Ask which word should get the move before showing Eye. Wait for the answer.
-Verify that rat.png exists, that the timing page can reach the feed, and that the saved word and settings files produce a plan for the chosen word.
+For the picture use the README's `eval` line, with `target/release/ratcam` in place of `target/debug/ratcam`. The feed is at http://127.0.0.1:8787/ unless it prints another address.
+If you can't read the clipboard, Eye is {"format":"rat-timing-1","wordShare":0.4,"moveMs":360,"handFromWordMs":0,"headFromHandMs":-80,"stillBeforeMs":300}. Change only what the learner changed.
+Read the plan to the learner in words, never as numbers. In it `w` is the word, counted from 0, `t` is the second a move lands and `d` is how long it takes, so it starts at `t` minus `d`. With Eye the head's `t` is 0.08 lower than the hand's.
+Verify that rat.png exists, that the timing page can reach the feed, and that the chosen word is in the plan.
 Have the learner watch the picture and decide whether it feels like the character noticed them. A move count can't decide that.
-Help them save one take, and stop only the processes you started.
+Help them save one take. Then stop the timing command and the feed, and nothing you didn't start.
 The learner judges every picture.

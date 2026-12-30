@@ -21,19 +21,17 @@ That same day there was a bald, blocky rat on a video call, wearing a crown and 
 
 <figure class="idea-photo"><img src="/ratcam/03-obs-talking.webp" alt="The bald low-poly webcam rat wearing a small green crown and looking straight at the camera on a live call." width="1440" height="810" loading="lazy"><figcaption>The bald webcam rat in his crown on a live call.</figcaption></figure>
 
-Watch the loop again and find the crown.
-
-<figure class="idea-photo"><img src="/ratcam/sewer-lair-details/10-the-crown.webp" alt="Close-up of the miniature circuit-board crown sitting on the red lid of a black supplement tub in the Sewer Lair." width="1280" height="720" loading="lazy"><figcaption>The crown on the lid of a supplement tub.</figcaption></figure>
+Watch the loop again and find the crown. The answer is at the bottom of this page.
 
 ## What you'll make
 
 You'll direct a short looping shot of a character of your own. He notices you, looks at you, and moves like he means it.
 
-We say "he" because ours is one. Yours can be anybody. A sad pelican will do.
+We say "he" because ours is one. Yours can be anybody.
 
 You direct. A coding agent, a program that runs commands and edits files on your computer when you ask it to, does the work.
 
-Think of a line he'd say on a call. You'll try it out on our rat first. Play the same line with a different pause and watch what happens to his hands. Pick the take you like and keep it.
+Think of a line he'd say on a call. You'll try it out on our rat first. Change the pause, watch his hands, and keep the take you like.
 
 Then you get a picture of your character and write down what gives him away, in a file called `LIKENESS.md`. After that you draw him flat, from the front and from the side.
 
@@ -43,7 +41,7 @@ The arm in your last shot is a new arm. What travels from the webcam to the room
 
 ## What works today
 
-You can run the rat, record your take and make the drawings now. That gets you through [**Draw him flat**](/projects/ratcam/draw-him-flat).
+You can run the rat, record your take and make the drawings now. That gets you through [**Draw him flat**](/projects/ratcam/draw-him-flat). An agent playing a learner walked those lessons on a Mac, with a sad pelican called Gerald. You'll meet him.
 
 From **Build a bust, then try to break it** on, you need the starter: a blocky body with the bones that move him already in place, two practice drawings, and a Blender scene for the portrait and the room. Blender is the free 3D program we used.
 
@@ -55,8 +53,8 @@ We made ShitRat with a crew of agents. Nobody has taken the whole course from a 
 
 - **A coding agent.** The [Ratcam project](https://github.com/joelhooks/ratcam#point-your-coding-agent-here) names Claude Code, Codex and Cursor.
 - **A Mac or Linux computer** with Git, a recent Rust toolchain and a system linker. Rust builds the puppet. The linker joins the pieces into a program. Ask your agent to check what's installed.
-- **For the timing controls**, Node 24 and pnpm. You'll use a browser to watch the rat and a screen recorder to save your take.
-- **For the drawings**, a pencil sketch and a photo of it will get you started. For the front and side views we used an image model called Nano Banana 3 on fal. Our sheets cost about $0.40 each.
+- **For the timing controls**, Node 24 and pnpm 12. You'll use a browser to watch the rat and a screen recorder to save your take.
+- **For the drawings**, a pencil sketch of all of him and a photo of it will get you started. For the front and side views we used an image model called Nano Banana 3 on fal. A picture costs between $0.09 and $0.40, depending on its size.
 - **For the bust**, an Apple silicon Mac or a 64-bit Linux machine. Your agent installs the modelling tools in that lesson.
 - **For the portrait and the room**, Blender itself, installed. We ran the rough room on Blender 5.3.1.
 
@@ -72,7 +70,9 @@ When a lesson gives you a prompt, replace the words in [square brackets] and giv
 
 That's enough direction to go make another picture.
 
-Say your line out loud. Try putting the pause somewhere else.
+And the crown? It's on the lid of a supplement tub.
+
+<figure class="idea-photo"><img src="/ratcam/sewer-lair-details/10-the-crown.webp" alt="Close-up of the miniature circuit-board crown sitting on the red lid of a black supplement tub in the Sewer Lair." width="1280" height="720" loading="lazy"><figcaption>The crown on the lid of a supplement tub.</figcaption></figure>
 
 Bring your line to [**Make him look at you**](/projects/ratcam/make-him-look-at-you). You'll get the rat on your screen and decide which word gets the gesture.
 
@@ -81,11 +81,11 @@ Bring your line to [**Make him look at you**](/projects/ratcam/make-him-look-at-
 **Side doors (optional):** [How we built ShitRat (the making-of)](/projects/ratcam/making-of) · [Many hands in one file](/projects/ratcam/box-modeling) · [Count the loose hairs](https://github.com/joelhooks/ratcam/tree/00c2407cc6866768aab66fe390611c7b9ba5f322/examples/seedling) · [Draw his faces](/projects/ratcam/draw-his-faces) · [The Base Jump](https://x.com/joelhooks/status/2136937228421271563) · [Around the flat in 21 stills](/projects/ratcam/sewer-lair#around-the-room-21-stills) · [Glossary](/projects/ratcam/glossary) · [Sources and sound credits](/projects/ratcam/bibliography)
 
 <!-- FOR THE AGENT -->
-Show the couch loop first. Ask where the crown ended up and wait for the learner's guess before showing the detail.
+Show the couch loop first. It's at the top of https://weirdrobots.com/projects/ratcam/sewer-lair. Ask where the crown ended up and wait for the guess. The answer is at the bottom of the page.
 Ask who the learner imagines on the other end of a call and wait for their line.
 Go one step at a time. Keep the lesson order, the learner's words, the timing choices and each visible check fixed.
 Adapt the shell, editor, recording tools, character and wording of questions to the learner's setup.
-Before the first build, check macOS or Linux, Git, Rust and a system linker. Check Node 24 and pnpm before timing. Check for Blender itself before the portrait and the room.
+Before the first build, check macOS or Linux, Git, Rust and a system linker. If Rust seems to be missing, look in ~/.cargo/bin before you install it. Check Node 24 and pnpm 12 before timing. Check for Blender itself before the portrait and the room.
 The learner may run the public puppet. Never copy or trace ShitRat for their own character.
 The welcome is complete when the learner has a line to try and knows where the starter is needed.
 Stop before building the bust if the complete starter is unavailable. The rough test is not a course download.

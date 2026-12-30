@@ -4206,6 +4206,10 @@ main[data-path^="/projects/ratcam"] figure.idea-photo {
   margin-inline: 0;
 }
 
+main[data-path^="/projects/ratcam"] figure.idea-photo.portrait-sketch img {
+  width: min(22rem, 100%);
+}
+
 main[data-path^="/projects/ratcam"] figure.idea-photo figcaption {
   max-width: none;
   margin: 0.5rem 0 0;

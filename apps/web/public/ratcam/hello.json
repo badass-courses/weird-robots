@@ -1,0 +1,15 @@
+[
+  { "word": "Oh.", "start": 0.4, "weight": 0.6 },
+  { "word": "Hi.", "start": 1, "weight": 1 },
+  { "word": "I", "start": 1.6, "weight": 0.1 },
+  { "word": "didn't", "start": 1.75, "weight": 0.3 },
+  { "word": "see", "start": 2.05, "weight": 0.4 },
+  { "word": "you", "start": 2.25, "weight": 0.8 },
+  { "word": "there.", "start": 2.4, "weight": 0.2 },
+  { "word": "I", "start": 3.3, "weight": 0.1 },
+  { "word": "was", "start": 3.45, "weight": 0.2 },
+  { "word": "looking", "start": 3.6, "weight": 0.5 },
+  { "word": "at", "start": 4, "weight": 0.1 },
+  { "word": "the", "start": 4.1, "weight": 0.1 },
+  { "word": "wall.", "start": 4.25, "weight": 0.9 }
+]
