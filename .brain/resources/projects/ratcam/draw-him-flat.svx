@@ -61,7 +61,7 @@ A plain, slightly dull version of your character, twice, on flat grey. A line th
 
 That was Gerald's second try. This was his first.
 
-<figure class="idea-photo"><img src="/ratcam/gerald-first-try.webp" alt="Gerald's first flat-drawing attempt on grey where the model gave him human hands in the front view and a disembodied hand stuck on his chest in the side view." width="1440" height="792" loading="lazy"><figcaption>His first. Nobody had told the machine he has wings.</figcaption></figure>
+<figure class="idea-photo"><img src="/ratcam/gerald-first-try.webp" alt="Gerald's first flat-drawing attempt on grey where the model gave him human hands in the front view and a disembodied hand stuck on his chest in the side view." width="1440" height="792" loading="lazy"><figcaption>His first.</figcaption></figure>
 
 Nobody had told the machine he has wings, and our old prompt talked about palms. So a pelican got fingers. Two more tries at the side view didn't get that hand off his chest.
 
