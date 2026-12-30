@@ -11,6 +11,12 @@ A model sheet is what a crew keeps open so a character stays himself, whoever dr
 
 <video-player provider="local" video-id="/ratcam/turntable-loop.mp4" title="Turntable: a full turn in fur, the light moving round him, and a full turn in clay" mode="loop" poster="/ratcam/turntable-loop-poster.webp" width="1280" height="720"></video-player>
 
+**In a hurry? Give your agent this.** It has every prompt on this page, the exact rules for the views and the measuring, and our nine pages described in words.
+
+<blockquote class="agent-prompt">Read https://weirdrobots.com/projects/ratcam/model-sheet.md to the end, including the part for the agent. Then help me make a model sheet of [my character], one page at a time. Start by asking me what I've got. Wait for my yes after every picture.</blockquote>
+
+Or go [straight to the prompts](#your-turn).
+
 Look at what's on ours, then decide what yours has to say. The rat's art isn't free to copy.
 
 ## All the way round
@@ -127,17 +133,17 @@ Bring `LIKENESS.md` and what you've got. With the drawings from [**Draw him flat
 
    With two drawings:
 
-   > Make a folder called `sheet`. Put `front.png` and `left.png` side by side on one page without stretching them, with lines running across both at the top of his head, his eyes, the tip of [his beak] and the ground. Save it as `sheet/all-the-way-round.png`, and tell me how many pixels the lines miss by. Don't make up a view I haven't drawn.
+   > Make a folder called `sheet`. Put `front.png` and `left.png` side by side on one page without stretching them, with lines running across both at the top of his skull, not his hair, his eyes, the tip of [his beak] and the ground. Each line goes where `front.png` has it. Save it as `sheet/all-the-way-round.png`, and tell me how many pixels above or below its line each spot is in `left.png`. Don't make up a view I haven't drawn.
 
 2. **Measure him.** Guess first. With his arms out, is he wider than he's tall?
 
-   > Write `sheet/sheet.json`: the height of every line, how wide and how high his head is, how far apart his eyes are, hand to hand, and the size of [the thing that gives him away]. Use millimetres from the bust. If I only have drawings, call his height 100. Measure, don't guess. What you can't measure stays empty, and you tell me what that is.
+   > Write `sheet/sheet.json`: the height of every line, how wide and how high his head is, how far apart his eyes are, how far it is from the end of one arm or wing to the other, and the size of [the thing that gives him away]. Use millimetres if he's in Blender. If I only have drawings, call him 100 high, from the ground to the top of his skull. Measure, don't guess. What you can't measure stays empty, and you tell me what that is.
    >
-   > Add his colours, one for each part, as the codes I painted him with. If I never chose any, ask me. Don't take them from a lit picture.
+   > Add his colours, one for each part, as the codes I painted him with. Ask me for every part that has no code. If I don't know, leave it empty. Don't take them from a lit picture.
 
 3. **Get close, and catch him at it.** What gives him away needs its own picture. So do the two or three faces or moves he really makes.
 
-   > Draw [the thing that gives him away] up close, in the same even light, from the two sides that show it best. Save it as `sheet/up-close.png`. Then put [three moments] from pictures I've approved on `sheet/moves.png`. If there aren't any, leave that page out.
+   > Draw [the thing that gives him away] up close, in the same even light, from the two sides that show it best. Save it as `sheet/up-close.png`. If I only have drawings, cut it out of them and enlarge it. Don't redraw it. Then put [three moments] from pictures I've approved on `sheet/moves.png`. If there aren't any, leave that page out.
 
 4. **Him and not him.** Only you can make this one. Which picture of him went wrong? Say what gave it away, the way you'd say it to a friend.
 
@@ -149,7 +155,7 @@ Bring `LIKENESS.md` and what you've got. With the drawings from [**Draw him flat
 
    > Before you draw [my character], read `sheet/index.md`, `sheet/sheet.json` and `LIKENESS.md`, and open every picture in `sheet`. Tell me the three things you must not change. Wait for my yes.
    >
-   > Then draw him [waiting for a bus in the rain]. If you use an image model, give it the pages themselves, not only words. Put the new picture next to the view on the sheet that's closest to it and tell me everything that's different. Don't tell me it's him. Ask me.
+   > Then draw him [waiting for a bus in the rain]. If you use an image model, give it the view closest to what you're drawing and `sheet/up-close.png`, not only words. Never give it `sheet/him-and-not-him.png`. Put what's wrong there into words. Put the new picture next to the view on the sheet that's closest to it and tell me everything that's different. Don't tell me it's him. Ask me.
    >
    > If I say no, put that picture and my exact words on `sheet/him-and-not-him.png` before you try again.
 
@@ -233,6 +239,8 @@ A bust has no body, so how many heads tall he is stays empty. Use `null`, never 
 **Do the views agree?** Count in the finished pictures, not in the settings. The first and the last row with him in it must be the same in all six, to within a pixel or two. That alone won't catch a tilted camera, so find the tip of his nose or beak from the front and from the side too. Ours hung 5 mm low from the front because the camera looked down 4 degrees.
 
 **Ask the learner:** which picture went wrong and what gave it away, which three things never change, which moves he really makes, and any colour nobody chose. Write the answers down word for word.
+
+**Keep wrong pictures away from the image model.** In our test it got the page with Gerald's wrong picture along with the good ones, and he had hands again. We think that's why. Rejected pictures are for the learner and for you, never for the image model.
 
 **Never:** make up a view that wasn't drawn or built. Flip one side to get the other, because the uneven thing would swap sides. Average colours out of a lit picture and call them his. Put a generated picture on the sheet before the learner approves it. Score a picture, or say that it's him. If the sheet and the learner disagree, the learner wins and the sheet changes.
 
