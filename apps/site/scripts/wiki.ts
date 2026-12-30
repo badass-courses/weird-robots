@@ -574,6 +574,14 @@ export const wikiPages = (
     })
   );
 
+  const ratcamCourseRoutes = new Set([
+    "/projects/ratcam",
+    "/projects/ratcam/make-him-look-at-you",
+    "/projects/ratcam/write-down-who-yours-is",
+    "/projects/ratcam/draw-him-flat",
+    "/projects/ratcam/draw-his-faces",
+  ]);
+
   const compileWithBacklinks = ({
     page,
     markdown,
@@ -604,16 +612,27 @@ export const wikiPages = (
           decorateTiers(document, page.path, tiers, rows);
         }
 
+        const isRatcamCourse = ratcamCourseRoutes.has(page.path);
+
+        const related = incoming
+          .filter(
+            ({ page: link }) =>
+              !isRatcamCourse || !ratcamCourseRoutes.has(link.url)
+          )
+          .map(({ page: link }) => ({
+            title: link.title,
+            url: link.url,
+            context: isRatcamCourse
+              ? ""
+              : (contexts.get(`${link.url}\n${page.path}`) ?? ""),
+          }));
+
         return {
           path: page.path,
           title: page.title,
           found: page.found ?? "",
           nodes: compileReaderNodes(document.children, page.path),
-          related: incoming.map(({ page: link }) => ({
-            title: link.title,
-            url: link.url,
-            context: contexts.get(`${link.url}\n${page.path}`) ?? "",
-          })),
+          related,
           markdown,
           plainNodes,
           preview,

@@ -551,6 +551,15 @@ it("publishes plain-text .md twins with agent notes off the visible Ratcam lesso
 
   expect(read("projects/ratcam.md")).toContain("[Video:");
   expect(read("projects/ratcam.md")).toContain("[Picture:");
+  expect(read(fileFor("/projects/ratcam/make-him-look-at-you"))).not.toContain(
+    "Linked from"
+  );
+  expect(
+    read(fileFor("/projects/ratcam/write-down-who-yours-is"))
+  ).not.toContain("Linked from");
+  expect(read(fileFor("/projects/ratcam/draw-him-flat"))).not.toContain(
+    "Linked from"
+  );
 
   const guide = read("llms.txt");
 
