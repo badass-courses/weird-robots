@@ -54,13 +54,13 @@ Later, when we studied hand-and-head timing, we gave the public low-poly rat two
 
 <figure class="idea-photo"><img src="/ratcam/04-timing-sliders.webp" alt="Ratcam Timing web workbench showing the low-poly crowned rat raising a pink paw alongside five acting sliders and a word-by-word timeline track" width="1240" height="900" loading="lazy"><figcaption>The public timing workbench (<code>pnpm ratcam timing</code>): five acting sliders over a word timeline comparing mechanical motion (Robot) against stillness-paced gestures (Eye).</figcaption></figure>
 
-| Slider | Range | Step | Default | What it changes |
-| --- | --- | --- | --- | --- |
-| `wordShare` | `0..1` | `0.05` | `0.40` | Fraction of weighted words that get a gesture |
-| `moveMs` | `100..800` | `20` | `360` | Duration of each gesture sweep in milliseconds |
-| `handShiftMs` | `-250..250` | `10` | `0` | Early/late shift of the paw landing against the word |
-| `headBeforeHandMs` | `-250..250` | `10` | `-80` | Lead/lag of the head turn relative to the paw |
-| `stillBeforeMs` | `0..1000` | `50` | `300` | Required stillness hold before a burst; overlapping lower-weight words drop |
+| Slider | Range | Step | Eye default | Robot | What it changes |
+| --- | --- | --- | --- | --- | --- |
+| `wordShare` | `0.05..1` | `0.05` | `0.40` | `1` | Fraction of weighted words that get a gesture |
+| `moveMs` | `100..900` | `20` | `360` | `500` | Duration of each gesture sweep in milliseconds |
+| `handFromWordMs` | `-400..400` | `20` | `0` | `0` | Early/late shift of the paw landing against the word |
+| `headFromHandMs` | `-300..300` | `20` | `-80` | `0` | Lead/lag of the head turn relative to the paw |
+| `stillBeforeMs` | `0..1000` | `50` | `300` | `0` | Required stillness hold before a burst; overlapping lower-weight words drop |
 
 > [!WARNING] Friction · Three real timing traps we hit
 > 1. **Debug builds lag gestures.** The Rust debug build ran ~20 fps and landed quick 100 ms moves up to 5 frames late. Build the **release** binary (as `packages/ratcam/README.md` specifies) to hold 30 fps within 1 frame.
