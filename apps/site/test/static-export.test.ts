@@ -538,12 +538,13 @@ it("rejects an altered figure and a URL that differs only by case", () => {
   }).toThrow(/265K.*Sea2Shed.*266K.*sea2shed/u);
 });
 
-it("publishes plain-text .md twins only for the four Ratcam course pages", () => {
+it("publishes plain-text .md twins only for the Ratcam course pages", () => {
   const lessons = [
     "/projects/ratcam",
     "/projects/ratcam/make-him-look-at-you",
     "/projects/ratcam/write-down-who-yours-is",
     "/projects/ratcam/draw-him-flat",
+    "/projects/ratcam/model-sheet",
   ];
 
   for (const route of lessons) {
@@ -555,11 +556,11 @@ it("publishes plain-text .md twins only for the four Ratcam course pages", () =>
     expect(html, route).not.toContain("NEEDS:");
     expect(html, route).not.toContain("PICTURE NEEDED");
     expect(md, route).toContain("<!-- FOR THE AGENT -->");
-    expect(md, route).toContain("The learner judges every picture");
     expect(md, route).not.toContain("<nav");
     expect(md, route).not.toContain("<figure");
     expect(md, route).not.toContain("<video-player");
     expect(md, route).not.toContain("<blockquote");
+    expect(md, route).not.toContain("<span");
   }
 
   for (const missing of [
@@ -574,6 +575,7 @@ it("publishes plain-text .md twins only for the four Ratcam course pages", () =>
 
   expect(read("projects/ratcam.md")).toContain("[Video:");
   expect(read("projects/ratcam.md")).toContain("[Picture:");
+  expect(read("projects/ratcam/model-sheet.md")).toContain("#a19183");
   expect(read(fileFor("/projects/ratcam/make-him-look-at-you"))).not.toContain(
     "Linked from"
   );
@@ -583,15 +585,15 @@ it("publishes plain-text .md twins only for the four Ratcam course pages", () =>
   expect(read(fileFor("/projects/ratcam/draw-him-flat"))).not.toContain(
     "Linked from"
   );
+  expect(read(fileFor("/projects/ratcam/model-sheet"))).not.toContain(
+    "Linked from"
+  );
 
   const guide = read("llms.txt");
 
-  const order = [
-    "https://weirdrobots.com/projects/ratcam.md",
-    "https://weirdrobots.com/projects/ratcam/make-him-look-at-you.md",
-    "https://weirdrobots.com/projects/ratcam/write-down-who-yours-is.md",
-    "https://weirdrobots.com/projects/ratcam/draw-him-flat.md",
-  ].map((url) => guide.indexOf(url));
+  const order = lessons.map((route) =>
+    guide.indexOf(`https://weirdrobots.com${route}.md`)
+  );
 
   expect(order.every((position) => position > 0)).toBe(true);
   expect(order).toEqual([...order].toSorted((left, right) => left - right));

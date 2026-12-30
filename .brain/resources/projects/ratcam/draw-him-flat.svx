@@ -96,7 +96,7 @@ Keep `front.png` and `left.png`. In **Build a bust, then try to break it** they 
 
 ---
 
-[← 2 Write down who yours is](/projects/ratcam/write-down-who-yours-is) · [Course welcome](/projects/ratcam)
+[← 2 Write down who yours is](/projects/ratcam/write-down-who-yours-is) · [Course welcome](/projects/ratcam) · [The rat's model sheet](/projects/ratcam/model-sheet)
 
 <!-- FOR THE AGENT -->
 Go one step at a time: the uneven thing, the front, the side, the guess, the ruler. Wait for the learner after every picture.

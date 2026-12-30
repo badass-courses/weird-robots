@@ -95,7 +95,7 @@ Keep `LIKENESS.md` and your target picture. In [**Draw him flat**](/projects/rat
 
 ---
 
-[← 1 Make him look at you](/projects/ratcam/make-him-look-at-you) · [Next · 3 Draw him flat →](/projects/ratcam/draw-him-flat)
+[← 1 Make him look at you](/projects/ratcam/make-him-look-at-you) · [Next · 3 Draw him flat →](/projects/ratcam/draw-him-flat) · [The rat's model sheet](/projects/ratcam/model-sheet)
 
 <!-- FOR THE AGENT -->
 Take one step at a time. Ask which scar the learner would keep at call size and wait before revealing Joel's choice.

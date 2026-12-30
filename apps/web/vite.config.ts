@@ -77,6 +77,7 @@ export default defineConfig({
           "/projects/ratcam/make-him-look-at-you",
           "/projects/ratcam/write-down-who-yours-is",
           "/projects/ratcam/draw-him-flat",
+          "/projects/ratcam/model-sheet",
         ];
 
         const pageByPath = new Map(pages.map((page) => [page.path, page]));

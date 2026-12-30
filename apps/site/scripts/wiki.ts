@@ -90,6 +90,7 @@ const ratcamCourseRoutes = new Set([
   "/projects/ratcam/make-him-look-at-you",
   "/projects/ratcam/write-down-who-yours-is",
   "/projects/ratcam/draw-him-flat",
+  "/projects/ratcam/model-sheet",
 ]);
 
 const stripFrontmatter = (body: string) =>
@@ -174,6 +175,10 @@ const elementToMarkdown = (
 
 const htmlLineToMarkdown = (line: string): string | null => {
   const trimmed = line.trim();
+
+  if (line.includes("colour-swatch")) {
+    return DomUtils.textContent(parseDocument(line));
+  }
 
   if (!trimmed.startsWith("<") || trimmed.startsWith("<!--")) {
     return line;

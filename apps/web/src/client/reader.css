@@ -4223,7 +4223,7 @@ main[data-path^="/projects/ratcam"]
   .video-player-loop-silent
   .video-loop-stage {
   border: 1px solid var(--rule);
-  background: #fff;
+  background: var(--surface);
 }
 
 main[data-path^="/projects/ratcam"]
@@ -4309,4 +4309,27 @@ main[data-path^="/projects/ratcam"] ol blockquote p:last-child {
 main[data-path^="/projects/ratcam"] ol pre {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
+}
+
+main[data-path="/projects/ratcam/model-sheet"] .colour-swatch {
+  display: inline-block;
+  width: 0.95em;
+  height: 0.95em;
+  margin-inline-end: 0.45rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: 0.2rem;
+  vertical-align: -0.14em;
+}
+
+main[data-path="/projects/ratcam/write-down-who-yours-is"] > hr + p,
+main[data-path="/projects/ratcam/draw-him-flat"] > hr + p,
+main[data-path="/projects/ratcam/model-sheet"] > hr + p {
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+
+main[data-path="/projects/ratcam/write-down-who-yours-is"] > hr + p a,
+main[data-path="/projects/ratcam/draw-him-flat"] > hr + p a,
+main[data-path="/projects/ratcam/model-sheet"] > hr + p a {
+  white-space: nowrap;
 }

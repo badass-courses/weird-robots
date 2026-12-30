@@ -1,0 +1,129 @@
+---
+title: "The rat's model sheet"
+preview:
+  kind: "Weird Robots · Ratcam Side Door"
+  art: "/ratcam/model-sheet-1-turnaround-fur.webp"
+  theme: "split"
+  detail: "Nine pages and a turntable that say what ShitRat looks like, down to the length of his thumb."
+---
+
+A model sheet is what a crew keeps open so a character stays himself, whoever draws him next. This is the rat's.
+
+<video-player provider="local" video-id="/ratcam/turntable-loop.mp4" title="Turntable: a full turn in fur, the light moving round him, and a full turn in clay" mode="loop" poster="/ratcam/turntable-loop-poster.webp" width="1280" height="720"></video-player>
+
+You don't need it for the lessons. Look at what's on it, then decide what yours has to say. The rat's art isn't free to copy.
+
+## All the way round
+
+<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/model-sheet-1-turnaround-fur-full.jpg"><img src="/ratcam/model-sheet-1-turnaround-fur.webp" alt="Six furred orthographic views of ShitRat at one scale — front, three-quarter front, his left, back, three-quarter back, and his right — crossed by pink millimetre height guides from 0 mm floor to 184 mm ear tip (standing height 174 mm, 3.85 heads, tail 220 mm)." width="2000" height="1246" loading="lazy"></a><figcaption>Six views in fur at one scale · <a href="https://weirdrobots.com/ratcam/model-sheet-1-turnaround-fur-full.jpg">Full size</a></figcaption></figure>
+
+Six views at one scale. The pink lines are heights in millimetres, so a nose in one view can be checked against the nose in the next. It's the grown-up version of [**Draw him flat**](/projects/ratcam/draw-him-flat).
+
+<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/model-sheet-1-turnaround-clay-full.jpg"><img src="/ratcam/model-sheet-1-turnaround-clay.webp" alt="The same six orthographic turnaround views of ShitRat in plain grey clay — front, three-quarter front, his left, back, three-quarter back, and his right — on the same pink millimetre height guides from 0 mm floor to 184 mm ear tip." width="2000" height="1246" loading="lazy"></a><figcaption>The same six views in clay · <a href="https://weirdrobots.com/ratcam/model-sheet-1-turnaround-clay-full.jpg">Full size</a></figcaption></figure>
+
+The same six in clay. Fur hides a bad shape. Clay doesn't.
+
+## How he's built
+
+<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/model-sheet-2-build-up-full.jpg"><img src="/ratcam/model-sheet-2-build-up.webp" alt="Six build-up panels from one three-quarter camera: 1 boxes with four-sided faces only, 2 the same cage smoothed, 3 bare clay to judge the shape, 4 painted skin under the coat with a dark head that only shows where fur parts, 5 hairs coloured by length in green, yellow, and cyan, and 6 the finished fur coat." width="2000" height="1545" loading="lazy"></a><figcaption>Six stages from quad cage to finished coat · <a href="https://weirdrobots.com/ratcam/model-sheet-2-build-up-full.jpg">Full size</a></figcaption></figure>
+
+Boxes, the same boxes smoothed, clay, skin, hairs, coat. The dark head on the bare skin is paint. You only see it where the fur parts.
+
+## Faces
+
+<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/model-sheet-3-faces-full.jpg"><img src="/ratcam/model-sheet-3-faces.webp" alt="Four-by-four grid of sixteen head renders showing thirteen expressions and three ear positions: rest, grin, laugh, smirk, dead stare, snarl, terror, crying, tired, disgust, sneeze, balloon cheeks, guilty side-eye, ears up, ears turned, and ears flat." width="2000" height="1913" loading="lazy"></a><figcaption>Thirteen expressions and three ear positions · <a href="https://weirdrobots.com/ratcam/model-sheet-3-faces-full.jpg">Full size</a></figcaption></figure>
+
+Thirteen faces and three ear positions. His ears turn and tilt. They never flop.
+
+<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/model-sheet-4-bastards-full.jpg"><img src="/ratcam/model-sheet-4-bastards.webp" alt="Three close-up and full-body pairs titled The three bastards, each with his own coat: Halfway through an insult, Has seen your code, and Unbearably pleased." width="2000" height="1284" loading="lazy"></a><figcaption>Three more faces, close-up and full body · <a href="https://weirdrobots.com/ratcam/model-sheet-4-bastards-full.jpg">Full size</a></figcaption></figure>
+
+Three more, for when he's in a mood.
+
+## Coats
+
+<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/model-sheet-5-coats-full.jpg"><img src="/ratcam/model-sheet-5-coats.webp" alt="Five full-body and close-up head pairs of ShitRat under identical studio light comparing five fur grooms: Everyday, Salon, Bedhead, Alley, and Brawler." width="2000" height="1080" loading="lazy"></a><figcaption>Five coats under the same light: Everyday, Salon, Bedhead, Alley, and Brawler · <a href="https://weirdrobots.com/ratcam/model-sheet-5-coats-full.jpg">Full size</a></figcaption></figure>
+
+One rat, five coats, the same light. If he only looks like himself in one of them, it isn't him yet.
+
+## Up close
+
+<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/model-sheet-6-up-close-full.jpg"><img src="/ratcam/model-sheet-6-up-close.webp" alt="Nine macro detail crops of ShitRat: left ear with one horn, one ragged bite, and one nick; healed nose scar broken up by fur; wet dark eye with a real light reflection; pink nose and whisker roots; yellow-cream teeth; whole cupped right ear; clawed foot; padded sole; and base of the tail." width="2000" height="1646" loading="lazy"></a><figcaption>Nine macro details: ears, scar, eyes, nose, teeth, feet, and tail · <a href="https://weirdrobots.com/ratcam/model-sheet-6-up-close-full.jpg">Full size</a></figcaption></figure>
+
+The bite in his left ear and the scar on his nose are what people know him by. The rest is there so nobody has to guess.
+
+<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/model-sheet-7-hands-full.jpg"><img src="/ratcam/model-sheet-7-hands.webp" alt="Three-by-three grid of nine close-ups of ShitRat's four-fingered hand and longer palm-grown thumb: open, thumbs up, fist, point, relaxed, holding a phone, gripping a glass cylinder, back of the hand, and the wrist where fur turns to skin." width="2000" height="1889" loading="lazy"></a><figcaption>Nine hand poses and wrist transition · <a href="https://weirdrobots.com/ratcam/model-sheet-7-hands-full.jpg">Full size</a></figcaption></figure>
+
+Four fingers and a thumb. The thumb is new, 30 percent longer than the one he had, and it grows out of his palm now instead of sticking out of the side.
+
+## Colours and numbers
+
+<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/model-sheet-8-colours-and-numbers-full.jpg"><img src="/ratcam/model-sheet-8-colours-and-numbers.webp" alt="Reference card of seventeen measured colour swatches grouped into fur, skin, and other above the complete millimetre measurements and asset counts for ShitRat." width="2000" height="1260" loading="lazy"></a><figcaption>Measured colours and dimensions card · <a href="https://weirdrobots.com/ratcam/model-sheet-8-colours-and-numbers-full.jpg">Full size</a></figcaption></figure>
+
+| What | How much |
+| --- | --- |
+| Height, floor to crown | 173.6 mm |
+| Heads tall | 3.85 |
+| Head, wide and high | 53.5 x 45.1 mm |
+| Between the eyes | 23.4 mm |
+| Eyeball | 10.1 mm |
+| Whole ear | 25.5 x 21.1 mm |
+| The bite, wide and deep | 8.8 x 5.4 mm |
+| Nose scar | 18.8 mm long, 1.37 mm wide |
+| Shoulder to wrist | 47.2 mm |
+| Thumb, socket to claw tip | 7.9 mm |
+| Hip to ankle | 62.2 mm |
+| Foot | 48.9 mm |
+| Tail | 220 mm, 76 rings |
+| Mesh | 13,351 points |
+| Bones | 123 |
+| Hairs | 616,377 |
+| Whiskers | 62 |
+
+| Where | Colour |
+| --- | --- |
+| Brow | <span class="colour-swatch" style="background:#a19183" aria-hidden="true"></span>`#a19183` |
+| Belly | <span class="colour-swatch" style="background:#938678" aria-hidden="true"></span>`#938678` |
+| Muzzle | <span class="colour-swatch" style="background:#85776c" aria-hidden="true"></span>`#85776c` |
+| Crown | <span class="colour-swatch" style="background:#827467" aria-hidden="true"></span>`#827467` |
+| Back | <span class="colour-swatch" style="background:#766a5e" aria-hidden="true"></span>`#766a5e` |
+| Arm | <span class="colour-swatch" style="background:#65564a" aria-hidden="true"></span>`#65564a` |
+| Shoulders | <span class="colour-swatch" style="background:#645345" aria-hidden="true"></span>`#645345` |
+| Scar | <span class="colour-swatch" style="background:#dcb7ae" aria-hidden="true"></span>`#dcb7ae` |
+| Foot | <span class="colour-swatch" style="background:#b67e79" aria-hidden="true"></span>`#b67e79` |
+| Sole | <span class="colour-swatch" style="background:#d3a59e" aria-hidden="true"></span>`#d3a59e` |
+| Nose | <span class="colour-swatch" style="background:#b38c86" aria-hidden="true"></span>`#b38c86` |
+| Palm | <span class="colour-swatch" style="background:#a97772" aria-hidden="true"></span>`#a97772` |
+| Fingers | <span class="colour-swatch" style="background:#ab6b65" aria-hidden="true"></span>`#ab6b65` |
+| Ear | <span class="colour-swatch" style="background:#956659" aria-hidden="true"></span>`#956659` |
+| Tail | <span class="colour-swatch" style="background:#8a7a75" aria-hidden="true"></span>`#8a7a75` |
+| Teeth | <span class="colour-swatch" style="background:#b1a183" aria-hidden="true"></span>`#b1a183` |
+| Iris | <span class="colour-swatch" style="background:#2d1e14" aria-hidden="true"></span>`#2d1e14` |
+
+The colours were measured on pictures of the finished rat in even white light, with the shadows between his hairs. They're what you see, not what somebody mixed.
+
+## Him and not him
+
+<figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/model-sheet-9-him-and-not-him-full.jpg"><img src="/ratcam/model-sheet-9-him-and-not-him.webp" alt="Side-by-side comparison titled Him and not him: top row shows the drifted pit-bull rat on the left against the approved rat on the right at the same office desk in morning light; bottom row contrasts a drifted full-body render with floppy ears on the left against the approved broad-cheeked, high-eared scruffy rat on the right, with notes on ears, scar, eyes, and coat below." width="2000" height="1753" loading="lazy"></a><figcaption>Him and not him: the drifted morning renders beside the approved rat · <a href="https://weirdrobots.com/ratcam/model-sheet-9-him-and-not-him-full.jpg">Full size</a></figcaption></figure>
+
+The most useful page. Same desk, same morning light, two rats. The one on the left had passed every check we ran. Joel took one look.
+
+> "he looks like a pit bull and the left ear scar is insanely big"
+
+So the sheet ends with a question, not a measurement. Would someone who saw the last film say "that's him" without being told?
+
+## Make one for yours
+
+You already have the start: `LIKENESS.md`, `front.png` and `left.png` from the lessons. Add these when you need them.
+
+1. One picture of him looking right, and one of him looking wrong, side by side.
+2. The three faces he makes most.
+3. A close-up of the thing that gives him away.
+
+---
+
+[← Course welcome](/projects/ratcam) · [2 Write down who yours is](/projects/ratcam/write-down-who-yours-is) · [3 Draw him flat](/projects/ratcam/draw-him-flat)
+
+<!-- FOR THE AGENT -->
+This is an optional page. Never make the learner finish a sheet before a lesson.
+The pictures of ShitRat aren't licensed for reuse. Don't copy, trace or restyle them. Help the learner make a sheet of their own character.
+Start with the pair "him" and "not him". Ask the learner which of their old pictures went wrong and what gave it away, and write their words down exactly.
