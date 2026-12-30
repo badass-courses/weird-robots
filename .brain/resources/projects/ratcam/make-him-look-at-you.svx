@@ -13,9 +13,9 @@ preview:
 
 A face can look into the camera and still seem miles away. Watch the rat move on every word, then see what happens when you give him time to look at you before he moves.
 
-<video-player provider="local" video-id="/ratcam/robot-against-eye.mp4" title="Robot against Eye: the same line played two ways" poster="/ratcam/robot-against-eye-poster.webp"></video-player>
+<video-player provider="local" video-id="/ratcam/robot-against-eye-2.mp4" title="Robot against Eye: the same line played two ways" mode="loop" poster="/ratcam/robot-against-eye-2-poster.webp" width="864" height="442"></video-player>
 
-Both sides are the same blocky rat on the same line. It has no sound. On the left his paws never stop. On the right he sits still, holds your gaze, and waits for a word worth moving on.
+Both sides are the same blocky rat on the same line. It has no sound. The word he's on turns pink, and the ones he moves on are underlined. On the left his paws never stop. On the right he sits still, holds your gaze, and waits for a word worth moving on.
 
 ## Your turn
 
@@ -85,6 +85,8 @@ In the timing page, bright words get a move and crossed-out words lost theirs to
 <figure class="idea-photo"><img src="/ratcam/04-timing-sliders.webp" alt="The blocky rat raising a pink paw beside the five acting sliders and the word timeline." width="1240" height="900" loading="lazy"><figcaption>The blocky rat raising a pink paw beside the sliders and the word timeline.</figcaption></figure>
 
 With the pause at 0 he moves on five words: Oh, Hi, you, looking, wall. At 300 he keeps three: Hi, you, wall. At 1000 he's down to two, Hi and wall. Same line, same rat. The only thing you changed is how long he has to sit still. Eye uses 300, because our crew liked that best. You can prefer another.
+
+<video-player provider="local" video-id="/ratcam/pause-0-300-1000.mp4" title="The same line with the pause at 0, 300 and 1000 ms" mode="loop" poster="/ratcam/pause-0-300-1000-poster.webp" width="864" height="1086"></video-player>
 
 When you play your own line, the terminal answers with a row of numbers. Your agent reads it to you. With Eye it comes down to this: his head gets there first, his hand a moment later.
 

@@ -123,7 +123,7 @@ export default defineConfig({
         for (const [route, source] of Object.entries(markdown)) {
           this.emitFile({
             type: "asset",
-            fileName: route === "/" ? "index.md" : `${route.slice(1)}.md`,
+            fileName: `${route.slice(1)}.md`,
             source,
           });
         }

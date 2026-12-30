@@ -283,7 +283,11 @@ const generate = Effect.gen(function* generate() {
   yield* fs.writeFileString(
     `${dist}markdown.json`,
     JSON.stringify(
-      Object.fromEntries(pages.map(({ path, markdown }) => [path, markdown]))
+      Object.fromEntries(
+        pages.flatMap(({ path, markdown }) =>
+          markdown === undefined ? [] : [[path, markdown] as const]
+        )
+      )
     )
   );
 });

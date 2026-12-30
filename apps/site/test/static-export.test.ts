@@ -1,5 +1,5 @@
 // @effect-diagnostics-next-line nodeBuiltinImport:off -- Read immutable output files in a synchronous export test.
-import { readFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 
 import { expect, it } from "@effect/vitest";
 import { Schema } from "effect";
@@ -186,33 +186,47 @@ it("exports the entire wiki as indexable HTML with exact figures and source URLs
         DomUtils.getElementsByTagName("iframe", player.children).length === 0
     );
 
-    const posters = players.map((player) => {
-      if (player.attribs.class?.includes("video-player-loop") === true) {
-        const images = DomUtils.getElementsByTagName("img", player.children);
-        const [poster] = images;
+    const assertLoopPoster = (
+      player: ReturnType<typeof DomUtils.getElementsByTagName>[number]
+    ) => {
+      const silent =
+        player.attribs.class?.includes("video-player-loop-silent") ?? false;
 
-        const buttons = DomUtils.getElementsByTagName(
-          "button",
-          player.children
-        );
+      const images = DomUtils.getElementsByTagName("img", player.children);
+      const [poster] = images;
 
-        expect(buttons, `${route}: loop poster controls`).toHaveLength(2);
-        expect(
-          images,
-          `${route}: loop poster must have one prerendered poster`
-        ).toHaveLength(1);
-        expect(poster?.attribs.loading, route).toBe("eager");
-        expect(poster?.attribs.src, route).toMatch(
-          /^(?:\/[a-z\d/_-]+\.(?:webp|jpg|jpeg|png)|https:\/\/image\.mux\.com\/[^/]+\/thumbnail\.webp(?:\?time=[\d.]+)?)$/u
-        );
+      const buttons = DomUtils.getElementsByTagName("button", player.children);
+
+      expect(buttons, `${route}: loop poster controls`).toHaveLength(
+        silent ? 1 : 2
+      );
+      expect(
+        images,
+        `${route}: loop poster must have one prerendered poster`
+      ).toHaveLength(1);
+      expect(poster?.attribs.loading, route).toBe("eager");
+      expect(poster?.attribs.src, route).toMatch(
+        /^(?:\/[a-z\d/_-]+\.(?:webp|jpg|jpeg|png)|https:\/\/image\.mux\.com\/[^/]+\/thumbnail\.webp(?:\?time=[\d.]+)?)$/u
+      );
+
+      if (silent) {
+        expect(Number(poster?.attribs.width), route).toBeGreaterThan(0);
+        expect(Number(poster?.attribs.height), route).toBeGreaterThan(0);
+      } else {
         expect(
           Number(poster?.attribs.width) / Number(poster?.attribs.height),
           route
         ).toBe(16 / 9);
+      }
 
-        return player.attribs["data-mux-id"] === undefined
-          ? poster?.attribs.src
-          : `https://image.mux.com/${player.attribs["data-mux-id"]}/thumbnail.webp`;
+      return player.attribs["data-mux-id"] === undefined
+        ? poster?.attribs.src
+        : `https://image.mux.com/${player.attribs["data-mux-id"]}/thumbnail.webp`;
+    };
+
+    const posters = players.map((player) => {
+      if (player.attribs.class?.includes("video-player-loop") === true) {
+        return assertLoopPoster(player);
       }
 
       const buttons = DomUtils.getElementsByTagName("button", player.children);
@@ -220,9 +234,9 @@ it("exports the entire wiki as indexable HTML with exact figures and source URLs
       const [poster] = images;
 
       const loading =
-        poster?.attribs.src?.startsWith("https://i.ytimg.com/") === true
-          ? "lazy"
-          : "eager";
+        poster?.attribs.src?.startsWith("https://image.mux.com/") === true
+          ? "eager"
+          : "lazy";
 
       expect(buttons, `${route}: video play button`).toHaveLength(1);
       expect(
@@ -231,7 +245,7 @@ it("exports the entire wiki as indexable HTML with exact figures and source URLs
       ).toHaveLength(1);
       expect(poster?.attribs.loading, route).toBe(loading);
       expect(poster?.attribs.src, route).toMatch(
-        /^(?:\/[a-z\d/_-]+\.(?:webp|jpg|jpeg|png)|https:\/\/(?:image\.mux\.com\/[^/]+\/thumbnail\.webp(?:\?time=[\d.]+)?|i\.ytimg\.com\/vi\/[\w-]{11}\/mqdefault\.jpg))$/u
+        /^https:\/\/(?:image\.mux\.com\/[^/]+\/thumbnail\.webp(?:\?time=[\d.]+)?|i\.ytimg\.com\/vi\/[\w-]{11}\/mqdefault\.jpg)$/u
       );
       expect(
         Number(poster?.attribs.width) / Number(poster?.attribs.height),
@@ -524,13 +538,12 @@ it("rejects an altered figure and a URL that differs only by case", () => {
   }).toThrow(/265K.*Sea2Shed.*266K.*sea2shed/u);
 });
 
-it("publishes plain-text .md twins with agent notes off the visible Ratcam lesson pages", () => {
+it("publishes plain-text .md twins only for the four Ratcam course pages", () => {
   const lessons = [
     "/projects/ratcam",
     "/projects/ratcam/make-him-look-at-you",
     "/projects/ratcam/write-down-who-yours-is",
     "/projects/ratcam/draw-him-flat",
-    "/projects/ratcam/draw-his-faces",
   ];
 
   for (const route of lessons) {
@@ -547,6 +560,16 @@ it("publishes plain-text .md twins with agent notes off the visible Ratcam lesso
     expect(md, route).not.toContain("<figure");
     expect(md, route).not.toContain("<video-player");
     expect(md, route).not.toContain("<blockquote");
+  }
+
+  for (const missing of [
+    "index.md",
+    "projects/moth-concierge.md",
+    "projects/ratcam/making-of.md",
+    "projects/ratcam/draw-his-faces.md",
+    "projects/ratcam/draw-his-faces/index.html",
+  ]) {
+    expect(existsSync(new URL(missing, exportRoot)), missing).toBe(false);
   }
 
   expect(read("projects/ratcam.md")).toContain("[Video:");
@@ -572,6 +595,7 @@ it("publishes plain-text .md twins with agent notes off the visible Ratcam lesso
 
   expect(order.every((position) => position > 0)).toBe(true);
   expect(order).toEqual([...order].toSorted((left, right) => left - right));
+  expect(guide).not.toContain("/projects/ratcam/draw-his-faces");
   expect(guide).not.toContain("/projects/ratcam/build-a-bust");
   expect(guide).not.toContain("/projects/ratcam/keep-him-himself");
   expect(guide).not.toContain("/projects/ratcam/give-him-a-room");

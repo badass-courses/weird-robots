@@ -4184,7 +4184,7 @@ main > details.bench-notebook {
   }
 }
 
-.course-nav {
+main[data-path^="/projects/ratcam"] .course-nav {
   margin-block: 0.25rem 1.25rem;
   padding-block-end: 0.75rem;
   border-block-end: 1px solid var(--rule);
@@ -4193,12 +4193,12 @@ main > details.bench-notebook {
   line-height: 1.65;
 }
 
-.course-nav a,
-.course-nav strong {
+main[data-path^="/projects/ratcam"] .course-nav a,
+main[data-path^="/projects/ratcam"] .course-nav strong {
   white-space: nowrap;
 }
 
-.course-nav strong {
+main[data-path^="/projects/ratcam"] .course-nav strong {
   color: var(--ink);
 }
 
@@ -4215,7 +4215,52 @@ main[data-path^="/projects/ratcam"] figure.idea-photo figcaption {
   margin: 0.5rem 0 0;
 }
 
-.lesson-line {
+main[data-path^="/projects/ratcam"] .video-player.video-player-loop-silent {
+  background: transparent;
+}
+
+main[data-path^="/projects/ratcam"]
+  .video-player-loop-silent
+  .video-loop-stage {
+  border: 1px solid var(--rule);
+  background: #fff;
+}
+
+main[data-path^="/projects/ratcam"]
+  .video-player-loop-silent
+  .video-loop-stage
+  > img,
+main[data-path^="/projects/ratcam"]
+  .video-player-loop-silent
+  .video-loop-layer {
+  object-fit: contain;
+}
+
+main[data-path^="/projects/ratcam"]
+  .video-player-loop-silent
+  .video-loop-controls {
+  position: static;
+  margin-block-start: 0.5rem;
+  justify-content: flex-end;
+}
+
+main[data-path^="/projects/ratcam"] .video-player-loop-silent .video-loop-btn {
+  border-color: var(--rule);
+  color: var(--text);
+  background: var(--surface);
+  backdrop-filter: none;
+}
+
+main[data-path^="/projects/ratcam"]
+  .video-player-loop-silent
+  .video-loop-btn:hover,
+main[data-path^="/projects/ratcam"]
+  .video-player-loop-silent
+  .video-loop-btn:focus-visible {
+  background: var(--surface-hover, var(--surface));
+}
+
+main[data-path^="/projects/ratcam"] .lesson-line {
   margin: 0 0 1.25rem;
   padding: 0 0 0 0.85rem;
   border-inline-start: 3px solid var(--accent-text);

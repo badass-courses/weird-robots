@@ -45,7 +45,7 @@ You can run the rat, record your take and make the drawings now. That gets you t
 
 From **Build a bust, then try to break it** on, you need the starter: a blocky body with the bones that move him already in place, two practice drawings, and a Blender scene for the portrait and the room. Blender is the free 3D program we used.
 
-We've walked the bust lesson on Linux with a rough starter, and run the room's steps on a rough room. The complete starter isn't a download yet.
+We've built the starter and run it. It isn't a download yet.
 
 We made ShitRat with a crew of agents. Nobody has taken the whole course from a blank screen to a finished loop with a single agent yet.
 
@@ -56,7 +56,7 @@ We made ShitRat with a crew of agents. Nobody has taken the whole course from a 
 - **For the timing controls**, Node 24 and pnpm 12. You'll use a browser to watch the rat and a screen recorder to save your take.
 - **For the drawings**, a pencil sketch of all of him and a photo of it will get you started. For the front and side views we used an image model called Nano Banana 3 on fal. A picture costs between $0.09 and $0.40, depending on its size.
 - **For the bust**, an Apple silicon Mac or a 64-bit Linux machine. Your agent installs the modelling tools in that lesson.
-- **For the portrait and the room**, Blender itself, installed. We ran the rough room on Blender 5.3.1.
+- **For the portrait and the room**, Blender itself, version 5.3.1 or later. An older one can't open the starter's scene.
 
 You can come to all of it without ever having opened Blender.
 
@@ -78,7 +78,7 @@ Bring your line to [**Make him look at you**](/projects/ratcam/make-him-look-at-
 
 ---
 
-**Side doors (optional):** [How we built ShitRat (the making-of)](/projects/ratcam/making-of) · [Many hands in one file](/projects/ratcam/box-modeling) · [Count the loose hairs](https://github.com/joelhooks/ratcam/tree/00c2407cc6866768aab66fe390611c7b9ba5f322/examples/seedling) · [Draw his faces](/projects/ratcam/draw-his-faces) · [The Base Jump](https://x.com/joelhooks/status/2136937228421271563) · [Around the flat in 21 stills](/projects/ratcam/sewer-lair#around-the-room-21-stills) · [Glossary](/projects/ratcam/glossary) · [Sources and sound credits](/projects/ratcam/bibliography)
+**Side doors (optional):** [How we built ShitRat (the making-of)](/projects/ratcam/making-of) · [Many hands in one file](/projects/ratcam/box-modeling) · [Count the loose hairs](https://github.com/joelhooks/ratcam/tree/00c2407cc6866768aab66fe390611c7b9ba5f322/examples/seedling) · [The Base Jump](https://x.com/joelhooks/status/2136937228421271563) · [Around the flat in 21 stills](/projects/ratcam/sewer-lair#around-the-room-21-stills) · [Glossary](/projects/ratcam/glossary) · [Sources and sound credits](/projects/ratcam/bibliography)
 
 <!-- FOR THE AGENT -->
 Show the couch loop first. It's at the top of https://weirdrobots.com/projects/ratcam/sewer-lair. Ask where the crown ended up and wait for the guess. The answer is at the bottom of the page.

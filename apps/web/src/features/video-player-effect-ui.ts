@@ -47,7 +47,7 @@ const PlayVideo = Mount.make(
 const activeMedia = (
   h: Html.H<PlayerMessage>,
   id: string,
-  source: VideoSource
+  source: Extract<VideoSource, { readonly provider: "mux" | "youtube" }>
 ) => {
   const mediaId = `player-media-${id}`;
 
@@ -63,26 +63,6 @@ const activeMedia = (
     });
 
     return lazy ? frame.attr("loading", "lazy") : frame.onMount(FocusEmbed());
-  }
-
-  if (source.provider === "local") {
-    return h.video
-      .attrs({
-        id: mediaId,
-        "aria-label": source.title,
-        tabindex: "0",
-        controls: "",
-        playsinline: "",
-        preload: "metadata",
-        poster: source.poster,
-      })
-      .onMount(PlayVideo())
-      .children(
-        h.source.attrs({
-          src: source.id,
-          type: "video/mp4",
-        })
-      );
   }
 
   const { captions } = source;
@@ -123,37 +103,63 @@ const activeMedia = (
 const loopPoster = (
   h: Html.H<PlayerMessage>,
   id: string,
-  source: Extract<VideoSource, { readonly provider: "mux" }>
+  source: Extract<VideoSource, { readonly provider: "mux" | "local" }>
 ) => {
+  const silent = source.provider === "local";
   const poster = posterUrl(source);
-  const src = muxVideoUrl(source.id, source.rendition);
+
+  const src =
+    source.provider === "local"
+      ? source.id
+      : muxVideoUrl(source.id, source.rendition);
 
   const mobileSrc =
-    source.mobileRendition === undefined
+    source.provider === "local" || source.mobileRendition === undefined
       ? ""
       : muxVideoUrl(source.id, source.mobileRendition);
 
-  return h.div
-    .class("video-player video-player-loop")
-    .attrs({
-      "data-mux-id": source.id,
-      "data-loop-id": id,
-      "data-loop-src": src,
-      "data-loop-mobile-src": mobileSrc,
-      "data-loop-poster": poster,
-      "data-loop-title": source.title,
-    })
+  const width = source.provider === "local" ? String(source.width) : "1920";
+  const height = source.provider === "local" ? String(source.height) : "1080";
+
+  const baseAttrs = {
+    "data-loop-id": id,
+    "data-loop-src": src,
+    "data-loop-mobile-src": mobileSrc,
+    "data-loop-poster": poster,
+    "data-loop-title": source.title,
+  };
+
+  const containerAttrs =
+    source.provider === "mux"
+      ? { "data-mux-id": source.id, ...baseAttrs }
+      : baseAttrs;
+
+  const stage = h.div
+    .class("video-loop-stage")
+    .attrs(silent ? { style: `aspect-ratio: ${width} / ${height}` } : {})
     .children(
-      h.div.class("video-loop-stage").children(
-        h.img.attrs({
-          src: poster,
-          alt: source.title,
-          loading: "eager",
-          width: "1920",
-          height: "1080",
-        })
-      ),
-      h.div.class("video-loop-controls").children(
+      h.img.attrs({
+        src: poster,
+        alt: source.title,
+        loading: "eager",
+        width,
+        height,
+      })
+    );
+
+  const playButton = h.button
+    .class("video-loop-btn")
+    .attrs({
+      type: "button",
+      "data-loop-play": "",
+      "aria-pressed": "false",
+      "aria-label": `Play or pause ${source.title}`,
+    })
+    .children("Play");
+
+  const controls = silent
+    ? [playButton]
+    : [
         h.button
           .class("video-loop-btn")
           .attrs({
@@ -163,17 +169,17 @@ const loopPoster = (
             "aria-label": `Toggle sound for ${source.title}`,
           })
           .children("Sound off"),
-        h.button
-          .class("video-loop-btn")
-          .attrs({
-            type: "button",
-            "data-loop-play": "",
-            "aria-pressed": "false",
-            "aria-label": `Play or pause ${source.title}`,
-          })
-          .children("Play")
-      )
-    );
+        playButton,
+      ];
+
+  return h.div
+    .class(
+      silent
+        ? "video-player video-player-loop video-player-loop-silent"
+        : "video-player video-player-loop"
+    )
+    .attrs(containerAttrs)
+    .children(stage, h.div.class("video-loop-controls").children(...controls));
 };
 
 export const videoPlayerEffectUi = (
@@ -182,7 +188,8 @@ export const videoPlayerEffectUi = (
   playing: string | null,
   source: VideoSource
 ) =>
-  source.provider === "mux" && source.mode === "loop"
+  source.provider === "local" ||
+  (source.provider === "mux" && source.mode === "loop")
     ? loopPoster(h, id, source)
     : h.div.class("video-player").children(
         (source.provider === "youtube" && source.loading === "lazy") ||
@@ -195,7 +202,7 @@ export const videoPlayerEffectUi = (
                 h.img.attrs({
                   src: posterUrl(source),
                   alt: `Thumbnail for ${source.title}`,
-                  loading: source.provider === "youtube" ? "lazy" : "eager",
+                  loading: source.provider === "mux" ? "eager" : "lazy",
                   width: "320",
                   height: "180",
                   referrerpolicy: "no-referrer",

@@ -42,10 +42,7 @@ const readerAssets = Schema.decodeUnknownSync(
 const redirects = new Map(Object.entries(redirectsJson));
 
 const markdownByPath = new Map<string, string>(
-  Object.entries(markdownJson).map(([route, text]) => [
-    route === "/" ? "/index.md" : `${route}.md`,
-    text,
-  ])
+  Object.entries(markdownJson).map(([route, text]) => [`${route}.md`, text])
 );
 
 const serveMarkdownTwin = (request: Request, pathname: string) => {

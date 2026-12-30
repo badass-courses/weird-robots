@@ -42,6 +42,12 @@ const VideoAttributes = Schema.Struct({
   "poster-time": Schema.optionalKey(
     Schema.String.check(Schema.isPattern(/^\d+(?:\.\d+)?$/u))
   ),
+  width: Schema.optionalKey(
+    Schema.String.check(Schema.isPattern(/^[1-9]\d*$/u))
+  ),
+  height: Schema.optionalKey(
+    Schema.String.check(Schema.isPattern(/^[1-9]\d*$/u))
+  ),
 });
 
 const decodeAttributes = Schema.decodeUnknownSync(VideoAttributes, {
@@ -78,6 +84,8 @@ const readVideo = (attributes: Record<string, string>) => {
     poster,
     mode,
     rendition,
+    width,
+    height,
   } = decodeAttributes(attributes);
 
   const base =
@@ -87,8 +95,13 @@ const readVideo = (attributes: Record<string, string>) => {
 
   const withPosterImage = poster === undefined ? base : { ...base, poster };
 
+  const withDimensions =
+    width === undefined || height === undefined
+      ? withPosterImage
+      : { ...withPosterImage, width: Number(width), height: Number(height) };
+
   const withMode =
-    mode === undefined ? withPosterImage : { ...withPosterImage, mode };
+    mode === undefined ? withDimensions : { ...withDimensions, mode };
 
   const withRendition =
     rendition === undefined ? withMode : { ...withMode, rendition };

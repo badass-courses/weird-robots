@@ -85,6 +85,13 @@ const anchorId = (heading: string) =>
 
 const agentMarker = "<!-- FOR THE AGENT -->";
 
+const ratcamCourseRoutes = new Set([
+  "/projects/ratcam",
+  "/projects/ratcam/make-him-look-at-you",
+  "/projects/ratcam/write-down-who-yours-is",
+  "/projects/ratcam/draw-him-flat",
+]);
+
 const stripFrontmatter = (body: string) =>
   body.replace(/^---\n[\s\S]*?\n---\n/u, "");
 
@@ -464,7 +471,9 @@ export const wikiPages = (
 
     return {
       page,
-      markdown: plainTextTwin(page, body),
+      markdown: ratcamCourseRoutes.has(page.path)
+        ? plainTextTwin(page, body)
+        : undefined,
       html: fullHtml,
       document: parseDocument(fullHtml),
     };
@@ -573,14 +582,6 @@ export const wikiPages = (
       return yield* graph.backlinks(slug);
     })
   );
-
-  const ratcamCourseRoutes = new Set([
-    "/projects/ratcam",
-    "/projects/ratcam/make-him-look-at-you",
-    "/projects/ratcam/write-down-who-yours-is",
-    "/projects/ratcam/draw-him-flat",
-    "/projects/ratcam/draw-his-faces",
-  ]);
 
   const compileWithBacklinks = ({
     page,

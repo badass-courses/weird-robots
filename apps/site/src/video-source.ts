@@ -46,9 +46,12 @@ export const VideoSourceSchema = Schema.Union([
     provider: Schema.Literal("local"),
     id: Schema.String.check(Schema.isPattern(/^\/[a-z\d/_-]+\.mp4$/u)),
     title: Schema.NonEmptyString,
+    mode: Schema.Literal("loop"),
     poster: Schema.String.check(
       Schema.isPattern(/^\/[a-z\d/_-]+\.(?:webp|jpg|jpeg|png)$/u)
     ),
+    width: Schema.Finite.check(Schema.isGreaterThan(0)),
+    height: Schema.Finite.check(Schema.isGreaterThan(0)),
   }),
 ]);
 
