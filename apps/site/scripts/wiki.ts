@@ -83,25 +83,38 @@ const anchorId = (heading: string) =>
     .replaceAll(/[^a-z0-9]+/gu, "-")
     .replaceAll(/^-|-$/gu, "");
 
+const agentMarker = "<!-- FOR THE AGENT -->";
+
+const stripFrontmatter = (body: string) =>
+  body.replace(/^---\n[\s\S]*?\n---\n/u, "");
+
+const visibleMarkdown = (body: string) => {
+  const index = body.indexOf(agentMarker);
+
+  return index === -1 ? body : body.slice(0, index).trimEnd();
+};
+
+const plainTextTwin = (page: SourcePage, body: string) =>
+  `# ${page.title}\n\n${stripFrontmatter(body).trim()}\n`;
+
 const compileHtml = (page: SourcePage, highlight: CodeHighlighter) => {
   const byline =
     page.found === undefined
       ? ""
       : `Research date: ${page.found} · [Sources and method](/method)\n\n`;
 
-  const tree = markdownHast(
-    `# ${literal(page.title)}\n\n${byline}${page.body.replace(/^---\n[\s\S]*?\n---\n/u, "")}`,
-    {
-      highlight,
-      sourcePath: page.path,
-      smartPunctuation:
-        page.found !== undefined &&
-        page.path !== watchPath &&
-        page.verbatim !== true,
-    }
-  );
+  const visible = visibleMarkdown(stripFrontmatter(page.body));
 
-  const ids = contentHeadings(page.body, 2).map(anchorId).values();
+  const tree = markdownHast(`# ${literal(page.title)}\n\n${byline}${visible}`, {
+    highlight,
+    sourcePath: page.path,
+    smartPunctuation:
+      page.found !== undefined &&
+      page.path !== watchPath &&
+      page.verbatim !== true,
+  });
+
+  const ids = contentHeadings(visible, 2).map(anchorId).values();
 
   for (const block of tree.children) {
     if (block.type === "element" && block.tagName === "h2") {
@@ -319,7 +332,12 @@ export const wikiPages = (
     const body = `${page.body}${appendSections(page)}${picks === "" ? "" : `\n\n## Watch\n\n${picks}`}`;
     const fullHtml = compileHtml({ ...page, body }, highlight);
 
-    return { page, html: fullHtml, document: parseDocument(fullHtml) };
+    return {
+      page,
+      markdown: plainTextTwin(page, body),
+      html: fullHtml,
+      document: parseDocument(fullHtml),
+    };
   });
 
   const redirects = libraryRedirects(library);
@@ -426,8 +444,15 @@ export const wikiPages = (
     })
   );
 
+  const unlinkedDrafts = new Set([
+    "/projects/ratcam/build-a-bust",
+    "/projects/ratcam/keep-him-himself",
+    "/projects/ratcam/give-him-a-room",
+  ]);
+
   const compileWithBacklinks = ({
     page,
+    markdown,
     html,
     document,
   }: (typeof audited)[number]) =>
@@ -460,11 +485,14 @@ export const wikiPages = (
           title: page.title,
           found: page.found ?? "",
           nodes: compileReaderNodes(document.children, page.path),
-          related: incoming.map(({ page: link }) => ({
-            title: link.title,
-            url: link.url,
-            context: contexts.get(`${link.url}\n${page.path}`) ?? "",
-          })),
+          related: incoming
+            .filter(({ page: link }) => !unlinkedDrafts.has(link.url))
+            .map(({ page: link }) => ({
+              title: link.title,
+              url: link.url,
+              context: contexts.get(`${link.url}\n${page.path}`) ?? "",
+            })),
+          markdown,
           plainNodes,
           preview,
           renderedFacts: evidenceOf(html),

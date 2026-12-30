@@ -3,6 +3,7 @@ import path from "node:path";
 
 import { agentSkillsIndexJson, mcpSkills } from "@rat-stack/site/agent-skills";
 import pages from "@rat-stack/site/content" with { type: "json" };
+import markdown from "@rat-stack/site/markdown" with { type: "json" };
 import { verifyOgExport } from "@rat-stack/site/og-export";
 import redirects from "@rat-stack/site/redirects" with { type: "json" };
 import { defineConfig } from "vite";
@@ -71,6 +72,45 @@ export default defineConfig({
 
         const urls = pages.map((page) => new URL(page.path, socialOrigin).href);
 
+        const unlinkedDraftLessons = new Set([
+          "/projects/ratcam/build-a-bust",
+          "/projects/ratcam/keep-him-himself",
+          "/projects/ratcam/give-him-a-room",
+        ]);
+
+        const ratcamLessonOrder = [
+          "/projects/ratcam",
+          "/projects/ratcam/make-him-look-at-you",
+          "/projects/ratcam/write-down-who-yours-is",
+          "/projects/ratcam/draw-him-flat",
+        ];
+
+        const pageByPath = new Map(pages.map((page) => [page.path, page]));
+
+        const ratcamLines = ratcamLessonOrder.flatMap((route) => {
+          const entry = pageByPath.get(route);
+
+          if (entry === undefined) {
+            return [];
+          }
+
+          const label = entry.title.replaceAll("[", "(").replaceAll("]", ")");
+
+          const { href } = new URL(route, socialOrigin);
+          const mdHref = `${href}.md`;
+
+          return [`- [${label}](${href}) ([markdown](${mdHref}))`];
+        });
+
+        const ratcamSection =
+          ratcamLines.length === 0
+            ? ""
+            : `\n## Ratcam course\n\n${ratcamLines.join("\n")}\n`;
+
+        const listedPages = pages.filter(
+          (page) => !unlinkedDraftLessons.has(page.path)
+        );
+
         this.emitFile({
           type: "asset",
           fileName: "sitemap.xml",
@@ -79,8 +119,26 @@ export default defineConfig({
         this.emitFile({
           type: "asset",
           fileName: "llms.txt",
-          source: `# ${siteName}\n\n> Joel Hooks’ workshop notebook. Robots, animation and maker-video research.\n\n[Illustrations and diagrams](${socialOrigin}/visuals.md) · [Visual index (JSON)](${socialOrigin}/visuals.json)\n\n## Pages\n\n${pages.map((page, index) => `- [${page.title.replaceAll("[", "(").replaceAll("]", ")")}](${urls[index]})`).join("\n")}\n`,
+          source: `# ${siteName}\n\n> Joel Hooks’ workshop notebook. Robots, animation and maker-video research.\n\n[Illustrations and diagrams](${socialOrigin}/visuals.md) · [Visual index (JSON)](${socialOrigin}/visuals.json)\n${ratcamSection}\n## Pages\n\n${listedPages
+            .map((page) => {
+              const label = page.title
+                .replaceAll("[", "(")
+                .replaceAll("]", ")");
+
+              const { href } = new URL(page.path, socialOrigin);
+
+              return `- [${label}](${href})`;
+            })
+            .join("\n")}\n`,
         });
+
+        for (const [route, source] of Object.entries(markdown)) {
+          this.emitFile({
+            type: "asset",
+            fileName: route === "/" ? "index.md" : `${route.slice(1)}.md`,
+            source,
+          });
+        }
 
         this.emitFile({
           type: "asset",

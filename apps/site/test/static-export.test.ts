@@ -220,9 +220,9 @@ it("exports the entire wiki as indexable HTML with exact figures and source URLs
       const [poster] = images;
 
       const loading =
-        poster?.attribs.src?.startsWith("https://image.mux.com/") === true
-          ? "eager"
-          : "lazy";
+        poster?.attribs.src?.startsWith("https://i.ytimg.com/") === true
+          ? "lazy"
+          : "eager";
 
       expect(buttons, `${route}: video play button`).toHaveLength(1);
       expect(
@@ -231,7 +231,7 @@ it("exports the entire wiki as indexable HTML with exact figures and source URLs
       ).toHaveLength(1);
       expect(poster?.attribs.loading, route).toBe(loading);
       expect(poster?.attribs.src, route).toMatch(
-        /^https:\/\/(?:image\.mux\.com\/[^/]+\/thumbnail\.webp(?:\?time=[\d.]+)?|i\.ytimg\.com\/vi\/[\w-]{11}\/mqdefault\.jpg)$/u
+        /^(?:\/[a-z\d/_-]+\.(?:webp|jpg|jpeg|png)|https:\/\/(?:image\.mux\.com\/[^/]+\/thumbnail\.webp(?:\?time=[\d.]+)?|i\.ytimg\.com\/vi\/[\w-]{11}\/mqdefault\.jpg))$/u
       );
       expect(
         Number(poster?.attribs.width) / Number(poster?.attribs.height),
@@ -522,4 +522,55 @@ it("rejects an altered figure and a URL that differs only by case", () => {
       )
     );
   }).toThrow(/265K.*Sea2Shed.*266K.*sea2shed/u);
+});
+
+it("publishes plain-text .md twins with agent notes off the visible Ratcam lesson pages", () => {
+  const lessons = [
+    "/projects/ratcam",
+    "/projects/ratcam/make-him-look-at-you",
+    "/projects/ratcam/write-down-who-yours-is",
+    "/projects/ratcam/draw-him-flat",
+    "/projects/ratcam/build-a-bust",
+    "/projects/ratcam/keep-him-himself",
+    "/projects/ratcam/give-him-a-room",
+    "/projects/ratcam/draw-his-faces",
+  ];
+
+  for (const route of lessons) {
+    const html = read(fileFor(route));
+    const md = read(`${route.slice(1)}.md`);
+
+    expect(html, route).not.toContain("FOR THE AGENT");
+    expect(html, route).not.toContain("The learner judges every picture.");
+    expect(html, route).not.toContain("NEEDS:");
+    expect(html, route).not.toContain("PICTURE NEEDED");
+    expect(md, route).toContain("<!-- FOR THE AGENT -->");
+    expect(md, route).toContain("The learner judges every picture");
+
+    if (
+      route === "/projects/ratcam" ||
+      route === "/projects/ratcam/make-him-look-at-you" ||
+      route === "/projects/ratcam/write-down-who-yours-is" ||
+      route === "/projects/ratcam/draw-him-flat"
+    ) {
+      expect(html, route).not.toContain("/projects/ratcam/build-a-bust");
+      expect(html, route).not.toContain("/projects/ratcam/keep-him-himself");
+      expect(html, route).not.toContain("/projects/ratcam/give-him-a-room");
+    }
+  }
+
+  const guide = read("llms.txt");
+
+  const order = [
+    "https://weirdrobots.com/projects/ratcam.md",
+    "https://weirdrobots.com/projects/ratcam/make-him-look-at-you.md",
+    "https://weirdrobots.com/projects/ratcam/write-down-who-yours-is.md",
+    "https://weirdrobots.com/projects/ratcam/draw-him-flat.md",
+  ].map((url) => guide.indexOf(url));
+
+  expect(order.every((position) => position > 0)).toBe(true);
+  expect(order).toEqual([...order].toSorted((left, right) => left - right));
+  expect(guide).not.toContain("/projects/ratcam/build-a-bust");
+  expect(guide).not.toContain("/projects/ratcam/keep-him-himself");
+  expect(guide).not.toContain("/projects/ratcam/give-him-a-room");
 });

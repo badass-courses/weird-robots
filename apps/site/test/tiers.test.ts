@@ -76,6 +76,11 @@ const muxPicture = /^https:\/\/image\.mux\.com\/(?<id>[a-z\d]+)\//iu;
 const assertPlayer = (player: Element, route: string) => {
   const [img] = DomUtils.getElementsByTagName("img", player.children);
   const src = img?.attribs.src ?? "";
+
+  if (src.startsWith("/")) {
+    return;
+  }
+
   const youtube = youtubePicture.exec(src)?.groups?.id;
   const mux = muxPicture.exec(src)?.groups?.id;
   const key = youtube ?? (mux === undefined ? undefined : `mux:${mux}`);

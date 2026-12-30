@@ -65,6 +65,26 @@ const activeMedia = (
     return lazy ? frame.attr("loading", "lazy") : frame.onMount(FocusEmbed());
   }
 
+  if (source.provider === "local") {
+    return h.video
+      .attrs({
+        id: mediaId,
+        "aria-label": source.title,
+        tabindex: "0",
+        controls: "",
+        playsinline: "",
+        preload: "metadata",
+        poster: source.poster,
+      })
+      .onMount(PlayVideo())
+      .children(
+        h.source.attrs({
+          src: source.id,
+          type: "video/mp4",
+        })
+      );
+  }
+
   const { captions } = source;
 
   const attributes = {
@@ -175,7 +195,7 @@ export const videoPlayerEffectUi = (
                 h.img.attrs({
                   src: posterUrl(source),
                   alt: `Thumbnail for ${source.title}`,
-                  loading: source.provider === "mux" ? "eager" : "lazy",
+                  loading: source.provider === "youtube" ? "lazy" : "eager",
                   width: "320",
                   height: "180",
                   referrerpolicy: "no-referrer",

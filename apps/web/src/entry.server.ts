@@ -1,5 +1,6 @@
 import { suggestionRoute } from "@rat-stack/core/contracts";
 import pagesJson from "@rat-stack/site/content" with { type: "json" };
+import markdownJson from "@rat-stack/site/markdown" with { type: "json" };
 import redirectsJson from "@rat-stack/site/redirects" with { type: "json" };
 import { Effect, Option, Schema } from "effect";
 import effectUiAssets from "virtual:joel-build-effect-ui-assets";
@@ -39,6 +40,30 @@ const readerAssets = Schema.decodeUnknownSync(
 )(effectUiAssets);
 
 const redirects = new Map(Object.entries(redirectsJson));
+
+const markdownByPath = new Map<string, string>(
+  Object.entries(markdownJson).map(([route, text]) => [
+    route === "/" ? "/index.md" : `${route}.md`,
+    text,
+  ])
+);
+
+const serveMarkdownTwin = (request: Request, pathname: string) => {
+  if (request.method !== "GET" && request.method !== "HEAD") {
+    return null;
+  }
+
+  const twin = markdownByPath.get(pathname);
+
+  if (twin === undefined) {
+    return null;
+  }
+
+  return new Response(request.method === "HEAD" ? null : twin, {
+    status: 200,
+    headers: { "Content-Type": "text/markdown; charset=utf-8" },
+  });
+};
 
 const decodePublishedPage = Schema.decodeUnknownSync(PublishedPage);
 
@@ -166,6 +191,12 @@ export const fetchPage = async (
     }
 
     return agentSkill;
+  }
+
+  const markdownTwin = serveMarkdownTwin(request, pathname);
+
+  if (markdownTwin !== null) {
+    return markdownTwin;
   }
 
   const document = negotiateDocument(request, pathname);

@@ -9,7 +9,7 @@ preview:
 
 **Chapters:** [Overview](/projects/ratcam) · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · [5 Sewer Lair](/projects/ratcam/sewer-lair) · [Glossary](/projects/ratcam/glossary) · **Bibliography**
 
-**On this page:** [How citations work here](#how-citations-work-here) · [Books](#books) · [Papers and datasets](#papers-and-datasets) · [Public video references](#public-video-references) · [Open-source software and tools](#open-source-software-and-tools)
+**On this page:** [How citations work here](#how-citations-work-here) · [Books](#books) · [Papers and datasets](#papers-and-datasets) · [Public video references](#public-video-references) · [Open-source software and tools](#open-source-software-and-tools) · [Sound credits](#sound-credits)
 
 Every book, paper, dataset, reference clip, and open-source tool cited across the Ratcam chapters lives on this page under a short anchorable key (for example, `Brinkmann 2008, p. 378`).
 
@@ -28,6 +28,12 @@ Ron Brinkmann, *The Art and Science of Digital Compositing: Techniques for Visua
 - **Cite as:** `Brinkmann 2008, p. N` (printed page numbers only).
 - **Chapter 15 contributors cited:** Perry Kass (Rhythm & Hues, pp. 503–505), Sandy Karpman (Pixar, pp. 507–508), and Lou Pecora (Digital Domain, pp. 510–512).
 - **Role in Ratcam:** Core digital compositing, lighting integration, and visual-effects checks for making Rat 2 sit in his room ([Ch 5](/projects/ratcam/sewer-lair#making-him-sit-in-the-room)).
+
+Checks for anyone who goes on to fur and a darker room:
+
+- **Look for the box.** Turn the picture's brightness far up for a moment. If you can see a box around him, his darks don't match the room's (Brinkmann 2008, pp. 380-381).
+- **Divide the fur's edge out before you change its colour, then multiply it back.** A dark rim means it was multiplied twice. A bright rim means the opposite (Brinkmann 2008, pp. 176-180).
+- **Keep the grain moving.** Frozen grain is more noticeable than none (Brinkmann 2008, pp. 400-401).
 
 <h3 id="thomas-johnston-1981">Thomas &amp; Johnston 1981</h3>
 
@@ -89,6 +95,26 @@ Joel Hooks, *The Base Jump* (Rat 2's first finished film, posted December 26, 20
 - **[Baku (`anomalyco/baku`)](https://github.com/anomalyco/baku)** (GPL-3.0-or-later) — Out-of-process stateless Blender CLI invoked across a process boundary by `@rat-stack/box-modeling` ([Ch 3](/projects/ratcam/box-modeling)).
 - **[Blender & Cycles](https://www.blender.org)** (GPL-2.0-or-later) — 3D modeling, rigging, and path-traced rendering suite used from bare clay through 4K lookdev ([Ch 2](/projects/ratcam/sculpt-and-drawings)–[Ch 5](/projects/ratcam/sewer-lair)).
 - **[Bubblewrap (`bwrap`)](https://github.com/containers/bubblewrap)** (LGPL-2.0-or-later) — Linux user-namespace sandbox isolating headless `.blend` renders from the host home directory and network ([Ch 4](/projects/ratcam/lookbook-and-film)).
+
+## Sound credits
+
+All recordings below are [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) public domain, used in the 30-second Sewer Lair living poster. Only the nail taps and low interior room tone are synthesized; there is no music or dialogue.
+
+| Recording | Creator | Licence |
+| --- | --- | --- |
+| [Man sighing through his nose](https://bigsoundbank.com/sigh-by-the-nose-s1404.html) | Joseph Sardin | CC0 1.0 |
+| [Leather sofa, slow and fast sits and rises](https://freesound.org/people/Kinoton/sounds/397847/) | Kinoton | CC0 1.0 |
+| [One sit on a leather couch](https://freesound.org/people/21100375/sounds/593145/) | 21100375 | CC0 1.0 |
+| [Sleeve brushing against cloth](https://freesound.org/people/martian/sounds/19291/) | martian | CC0 1.0 |
+| [Cloth rustling](https://freesound.org/people/o_ciz/sounds/475440/) | o_ciz | CC0 1.0 |
+| [Smoked cigarette, short crackle](https://bigsoundbank.com/cigarette-1-s2132.html) | Joseph Sardin | CC0 1.0 |
+| [Smoked cigarette, second take](https://bigsoundbank.com/cigarette-2-s2133.html) | Joseph Sardin | CC0 1.0 |
+| [Gentle slurps and swallows from a glass of water](https://freesound.org/people/seenms/sounds/422263/) | seenms | CC0 1.0 |
+| [One gulp of beer followed by a satisfied breath](https://freesound.org/people/craigglenday/sounds/517173/) | craigglenday | CC0 1.0 |
+| [Man sighing through his mouth](https://bigsoundbank.com/sigh-by-the-mouth-s1405.html) | Joseph Sardin | CC0 1.0 |
+| [Late-night traffic at an apartment window in Malmö](https://freesound.org/people/giddster/sounds/383403/) | giddster | CC0 1.0 |
+| [Water trickling and dripping in a resonant sewer](https://freesound.org/people/kyles/sounds/454177/) | kyles | CC0 1.0 |
+| [Neon sign with a steady, fizzy buzz](https://freesound.org/people/kyles/sounds/637729/) | kyles | CC0 1.0 |
 
 ---
 

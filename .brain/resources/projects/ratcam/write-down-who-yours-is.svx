@@ -1,0 +1,97 @@
+---
+title: "Write down who yours is"
+preview:
+  kind: "Weird Robots · Ratcam 2"
+  art: "/ratcam/scar-choices-two-rows.webp"
+  theme: "split"
+  detail: "Pick a picture of your character and write down how you'll tell if the next drawing still looks like him."
+---
+
+<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0 Meet the rat</a> · <a href="/projects/ratcam/make-him-look-at-you">1 Make him look at you</a> · <strong>2 Write down who yours is</strong> · <a href="/projects/ratcam/draw-him-flat">3 Draw him flat</a></nav>
+
+<blockquote class="lesson-line">"are the judges high? lol"</blockquote>
+
+Joel was looking at the scores our AI judges gave ShitRat. They liked the rat just fine until we showed them the rat we were trying to make.
+
+<figure class="idea-photo"><img src="/ratcam/scar-choices-two-rows.webp" alt="Three nose-scar options for ShitRat labeled 1. Barely there, 2. Subtle (recommended), and 3. Clear but healed, shown in a call-size row above a 3x close-up row." width="1440" height="728" loading="lazy"><figcaption>ShitRat's three nose-scar choices, a row at call size and a row of close-ups.</figcaption></figure>
+
+Look at the row of little faces. If you wanted an old scar you could still see on a video call, which face would you keep? Pick one before you zoom in. Then look at the close-ups and see if you change your mind.
+
+## Your turn
+
+1. **Play the take you saved.** Stop just before the hand moves. Now picture your own character sitting there, waiting to get a word in. What gives him away before he moves?
+
+2. **Get a picture of him.** Use a drawing of your own if you have one, sketch his head and shoulders on paper and take a photo, or generate one quick portrait with an image tool. Give him a feature you'd miss if somebody quietly fixed it. Start with the outline of his head if you're stuck. Where would you put a dent?
+
+3. **Write down what you'd miss.** Finish this sentence out loud. *I'd know him anywhere by his ...* Say enough that someone could point to it in the picture. If it's on one side, say whose left you mean.
+
+   Save the picture with your project. This is your **target**, the picture you'll put beside every new drawing to see how close you got. Give your coding agent the filename and the sentence you just said. Replace the parts in brackets.
+
+   > I'm making [your character]. My target picture is [picture filename]. Use [your editor or file tools] to make a plain text file called `LIKENESS.md` beside it. Link to the picture by filename at the top.
+   >
+   > Make a table with the columns "My words" and "What to check". Put [your sentence] in the first column exactly as I said it.
+   >
+   > Ask me what would look wrong in the next drawing. Wait for my answer. Suggest a check I could do by looking at the pictures side by side. Show me the row and wait for my approval before saving it.
+
+   Read the check with your thumb over the feature. Could you still give the drawing a pass? If you could, tell your agent what your thumb is hiding and have it revise the check. When you're happy with the row, tell it to save the file.
+
+4. **Test the file from memory.** Close your target picture. Draw your character's face from memory, about the size of the rat's head in your saved take, including the feature you picked. Guess how close you got before opening the target. Now put the target beside your sketch and run the check you wrote down. If you missed the feature, redraw just that bit with the target in sight. Keep your original target for the next lesson.
+
+## What you should see
+
+Open `LIKENESS.md`. The picture should sit in the same folder, under exactly the name the file gives. Read across the row: your own words on the left, and something you can point to on the right.
+
+Here's how we wrote down what ShitRat's ears could do.
+
+| Joel's words | What to check |
+| --- | --- |
+| "ears are massively expressive but definitely not floppy" | Cupped and round in every pose. They turn and tilt, they never flop. |
+
+Imagine the next drawing comes back with an ear folded over at the tip. It's expressive. Would you keep it?
+
+If the agent cut Joel's sentence down to *expressive ears*, that ear could pass. That's why we keep his exact words. If the picture and your words disagree, your words win. Ask for the ear to change. Leave the sentence alone.
+
+When it has gone wrong, it usually looks like one of these:
+
+- **The picture link is broken.** The image moved folders, or the filename in `LIKENESS.md` has a different case or ending. Put both names side by side and fix the spelling.
+- **The left column sounds tidier than you do.** Your agent summarized your sentence and dropped the part that mattered. Paste your exact words back.
+- **The check still passes under your thumb.** Rewrite the right column so someone who never met you can point to the exact spot that fails.
+
+## Done when
+
+- Your target picture sits beside `LIKENESS.md` and opens from the name in the file.
+- You can point to the feature and say what would make you send the next drawing back.
+- Your file still says exactly what you said, including the part your agent might be tempted to leave out.
+
+## How ours went
+
+Each judge saw a pair of pictures marked A and B. We kept quiet about which was new. That's what made the vote blind.
+
+Without the target in sight, a pretty rough rat was getting close to 8/10. Then we put the target right beside the candidates, with the faces the same size and in the same position. The score dropped to 4.33.
+
+From then on we showed the judges the whole lineup, plus a picture showing where A and B differed. Each judge picked a winner and we kept the new version only if it won. You can make that call yourself.
+
+Remember the scar? The middle picture says *Subtle (recommended)*. Joel picked the one on the right.
+
+| Joel's words | What to check |
+| --- | --- |
+| "i think yes but it needs to be more subtle", then "scar 3" | Clear but healed, broken by fur in four places. |
+
+Cover up the last thing Joel said. Now the middle picture looks like a pretty good bet.
+
+Keep `LIKENESS.md` and your target picture. In [**Draw him flat**](/projects/ratcam/draw-him-flat) you use them to check your character's front and side drawings.
+
+---
+
+[← 1 Make him look at you](/projects/ratcam/make-him-look-at-you) · [Next · 3 Draw him flat →](/projects/ratcam/draw-him-flat)
+
+<!-- FOR THE AGENT -->
+Take one step at a time. Ask which scar the learner would keep at call size and wait before revealing Joel's choice.
+Start with the saved take from lesson 1. Keep the timing file and the take as they are. The learner designs their own character.
+Adapt the tools, shell, wording of questions and drawing method to the learner. A photo of a paper sketch or a quick generated portrait both work.
+Ask for the target filename and the learner's exact words. Keep those words word for word, even if the picture differs.
+Propose a visible check, wait for approval, then save it beside the original words in LIKENESS.md.
+Verify that the picture sits in the same folder under exactly the linked filename and that the sentence matches word for word.
+Ask how close the memory sketch came before reopening the target.
+Keep the approved target and LIKENESS.md together for the front and side drawings in lesson 3.
+The learner judges every picture.

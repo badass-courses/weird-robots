@@ -220,7 +220,13 @@ const generate = Effect.gen(function* generate() {
     pages.toSorted(
       (left, right) => Number(right.path === "/") - Number(left.path === "/")
     ),
-    ({ renderedFacts: _rendered, plainNodes: _plainNodes, preview, ...page }) =>
+    ({
+      renderedFacts: _rendered,
+      plainNodes: _plainNodes,
+      markdown: _markdown,
+      preview,
+      ...page
+    }) =>
       Effect.map(
         writeOgImage({ path: page.path, title: page.title, preview }, dist),
         ({ social, print }) => ({ page: { ...page, social }, print })
@@ -272,6 +278,12 @@ const generate = Effect.gen(function* generate() {
       Object.fromEntries(
         pages.map(({ path, renderedFacts }) => [path, renderedFacts])
       )
+    )
+  );
+  yield* fs.writeFileString(
+    `${dist}markdown.json`,
+    JSON.stringify(
+      Object.fromEntries(pages.map(({ path, markdown }) => [path, markdown]))
     )
   );
 });

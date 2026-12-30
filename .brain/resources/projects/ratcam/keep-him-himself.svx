@@ -1,0 +1,102 @@
+---
+title: "Keep him himself"
+preview:
+  kind: "Weird Robots · Ratcam 5"
+  art: "/ratcam/18-lookbook-portrait.webp"
+  theme: "split"
+  detail: "Compare your clay portrait with your target picture, change one thing and decide whether you still recognize him."
+---
+
+<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0 Meet the rat</a> · <a href="/projects/ratcam/make-him-look-at-you">1 Make him look at you</a> · <a href="/projects/ratcam/write-down-who-yours-is">2 Write down who yours is</a> · <a href="/projects/ratcam/draw-him-flat">3 Draw him flat</a></nav>
+
+The arm goes up, the head leans over, nothing tears. None of that tells you whether it's still your character.
+
+<figure class="idea-photo"><img src="/ratcam/16-pitbull-drift.webp" alt="Four-panel comparison showing the target rat at top left, the bare clay model at top right, and two morning renders along the bottom row." width="1440" height="1440" loading="lazy"><figcaption>Four heads in a grid: target (top left), bare model (top right), and two morning renders (bottom row).</figcaption></figure>
+
+Top left is the rat we wanted. Top right is the bare model. The bottom row is what we got back in the morning.
+
+What changed? Say it out loud before you read Joel's answer at the bottom of the page.
+
+## Your turn
+
+Bring `my-bust.json` and `joints.json` from the bust lesson. You'll also need `LIKENESS.md` and the target picture it links to. From here on you need Blender itself installed.
+
+1. **Make the first portrait.** A render is the picture Blender makes of your scene. Start with your character at rest. Use the files you saved together. The box modelling tool's Blender export leaves the bones behind, so the starter comes with a short program that puts the bust back on its bones. Give this to your agent.
+
+   > Open the portrait setup in `scene.blend` from [my starter]. Use `put-bust.py` to load `my-bust.json` and the matching `joints.json` for [my character]. Work on a copy. Stop if a bone is missing.
+   >
+   > Render the bust in plain clay. Keep the portrait camera, lights, resting pose and picture size fixed. Save the picture with a copy of the files that made it. Put the target from `LIKENESS.md` beside it. Let me look before you read me any notes.
+
+   If a bone is missing, check that the joints came from the same version of the bust. A longer neck needs the joints you moved with it.
+
+2. **Point to what's off.** Where did your eye go first? Now read your words in `LIKENESS.md`. Pick a feature you can see in clay. If you wrote about the colour of his coat, look at the outline of his head instead.
+
+   Say what you'd change in a sentence. If you like him already, pick something you're curious about. How wide could you make his cheeks before he looked like somebody else?
+
+   > Put [my exact sentence] under "My words" in a proposed row for `LIKENESS.md`. Suggest a visible check under "What to check". Wait for my approval.
+   >
+   > Use the box modelling tool from the last lesson on a copy of the bust. Change only [the feature I picked]. Repeat the shoulder test on both sides. If it fails, undo the change and show me what went wrong. Otherwise, save the changed bust with its joints and make another portrait at rest in the same setup.
+   >
+   > Put my target, the first portrait and the new one side by side. Label them. Wait for my choice before telling me everything you changed.
+
+3. **Pick the one to keep.** Look at the target first. Cover the labels. Which face do you recognize? Ask for the list of changes before you settle on the winner.
+
+   Keep the first portrait if the change made him worse. Tell your agent why. Have it save your words and the check you approved, including which version you kept. Keep the winning picture and its matching bust and joints together. You'll use those files in the room.
+
+   Show the portrait on its own to someone who's seen your target picture. Let them tell you who it is. If they hesitate, ask what threw them off.
+
+## What you should see
+
+Your target might be a pencil sketch. The pictures that need to match in size, light and pose are the clay portraits. If the new portrait looks better and you can't say why, read the list of changes. If the light moved, have your agent put it back and make the picture again.
+
+Here's a row from our file. The ceiling rat is the picture his ear comes from. It's at the top of the reference sheet on [page 4, Lookbook & Film](/projects/ratcam/lookbook-and-film).
+
+| Joel's words | What to check |
+| --- | --- |
+| "canonically shitrat has a chunk out of his left ear (see ceiling rat)" · "looks too clean not scarred" · "the left ear scar is insanely big" | A pointed horn, one ragged V bite, a round lobe, one nick at 3 o'clock. Scar tissue only along the bite. Still a round ear. |
+
+Read the left side again. There's a chunk missing, it wasn't scarred enough, then the scar was far too big. The check on the right is what's left when all three are true at once.
+
+If your row reads better than what you said, it's been tidied. Put your words back.
+
+## Done when
+
+- The portraits differ only in the change you asked for. You can point to it.
+- You can show the winning portrait to someone who's seen your target and they recognize him without a hint.
+- Your agent can open the matching bust and joints and show you the same face again.
+
+## How ours went
+
+The rat's new body passed every check we ran overnight. At 6:41 the next morning Joel opened the pictures with the coat on.
+
+> "he looks like a pit bull"
+
+His skull had widened, his left ear had lost half its outline and the scar on his nose had moved. Nothing we measured was wrong.
+
+Joel had already chosen the ear and the scar. Our agents' summaries and the pictures we'd generated along the way had quietly changed both. We went back through his messages. His words beat every generated picture and everything an agent wrote.
+
+<figure class="idea-photo"><img src="/ratcam/18-lookbook-portrait.webp" alt="Approved three-quarter studio portrait of the furred rat with his notched left ear, healed nose scar, and scruffy coat." width="666" height="1008" loading="lazy"><figcaption>The approved portrait of the rat, three-quarter view.</figcaption></figure>
+
+Later Joel asked for honeycomb lights on a gym ceiling. The agent said you could see them reflected in the rat's eye. Joel took a closer look.
+
+> "the eyeball reflection is weird"
+
+The agent had painted a hexagon onto the eye, facing the camera. With the sticker gone, the real reflection looked like flat grey chicken wire. We put a grid and a warm lamp just off camera and said so.
+
+<figure class="idea-photo"><img src="/ratcam/20-eye-try1.webp" alt="Macro crop of the rat's eye showing the first real ray-traced reflection looking like flat grey chicken wire." width="1360" height="1140" loading="lazy"><figcaption>The first real reflection, flat and grey.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ratcam/21-eye-try2.webp" alt="Macro crop of the rat's eye reflecting a crisp honeycomb light grid and a warm off-camera lamp." width="1360" height="1140" loading="lazy"><figcaption>The reflection with the grid and warm lamp.</figcaption></figure>
+
+Keep the approved portrait, `my-bust.json`, `joints.json` and `LIKENESS.md`. In **Give him a room** you change the light on purpose.
+
+<!-- FOR THE AGENT -->
+Ask what changed in the bottom row of the opening picture. Wait for the guess before revealing Joel's words.
+Work one step at a time. Adapt the shell, editor, character and questions.
+Require the complete starter with its portrait setup and a script that reads joints.json. Stop if it is missing. Never substitute the box modelling tool's bare Blender export.
+Keep the original pair of files. In the box modelling tool start empty, load the matching skeleton, then import the bust.
+Hold the portrait camera, lights, clay, resting pose and output settings fixed. The target is a separate reference.
+After a shape change, repeat the bust lesson's checks on both sides. Return to rest before rendering.
+Show both versions with the target and wait for a choice. Tell the learner every change before final approval. Never score or rank the pictures.
+Save the learner's exact decision and approved check. Keep a rejected experiment separate from the chosen files.
+Verify that the chosen my-bust.json and joints.json reproduce the approved portrait. Carry that pair and the portrait into the room.
+The learner judges every picture.

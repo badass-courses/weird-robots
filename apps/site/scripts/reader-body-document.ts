@@ -28,7 +28,7 @@ const allowedUrl = (url: string) => {
 };
 
 const VideoAttributes = Schema.Struct({
-  provider: Schema.Literals(["mux", "youtube"]),
+  provider: Schema.Literals(["mux", "youtube", "local"]),
   "video-id": Schema.String,
   title: Schema.String,
   loading: Schema.optionalKey(Schema.Literal("lazy")),

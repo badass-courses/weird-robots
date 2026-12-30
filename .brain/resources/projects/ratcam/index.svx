@@ -1,89 +1,92 @@
 ---
-title: "Ratcam · From a low-poly webcam puppet to a 9-agent Blender swarm"
+title: "Meet the rat"
 preview:
-  kind: "Weird Robots"
-  art: "/ratcam/18-lookbook-portrait.webp"
+  kind: "Weird Robots · Ratcam"
+  art: "/ratcam/the-sewer-lair-tall-v2.webp"
   theme: "split"
-  detail: "End-to-end build log, verbatim prompts, NB3 friction, real mesh progression, glossary, and reprompt blueprints from Day 1 to Rat 2."
+  detail: "Meet ShitRat on his couch and see how far you can get today with a character of your own."
 ---
 
-**Chapters:** **Overview** · [1 Live Puppet](/projects/ratcam/live-puppet) · [2 Clay & Drawings](/projects/ratcam/sculpt-and-drawings) · [3 Box Modeling](/projects/ratcam/box-modeling) · [4 Lookbook & Film](/projects/ratcam/lookbook-and-film) · [5 Sewer Lair](/projects/ratcam/sewer-lair) · [Glossary](/projects/ratcam/glossary) · [Bibliography](/projects/ratcam/bibliography)
+<nav class="course-nav" aria-label="Ratcam lessons"><strong>0 Meet the rat</strong> · <a href="/projects/ratcam/make-him-look-at-you">1 Make him look at you</a> · <a href="/projects/ratcam/write-down-who-yours-is">2 Write down who yours is</a> · <a href="/projects/ratcam/draw-him-flat">3 Draw him flat</a></nav>
 
-**On this page:** [The five chapters](#the-five-chapters) · [Verbatim prompt timeline](#verbatim-prompt-timeline) · [Where NB3 helped and fought back](#where-nb3-helped-and-fought-back) · [Visual progression](#visual-progression) · [Master reprompt guide](#master-reprompt-guide) · [Public code](#public-code)
+<video-player provider="mux" video-id="X00Z02k1mys2udn73e6DhMgp2fPOv01agJ02969QvbqQJeY" title="The Sewer Lair: 30-second living poster loop" mode="loop" rendition="1080p" poster="/ratcam/the-sewer-lair-web-v2.webp"></video-player>
 
-Can an AI rat look you in the eye—and can nine coding agents [box-model](/glossary/box-modeling) him nose-to-tail in the same Blender file without tearing the joints apart?
+This is ShitRat at home. One couch, one whiskey, far too many supplements. Everything in the room is 3D, down to the dust.
 
-Over eight days in December 2026, Ratcam went from a 2,266-triangle bald webcam puppet to a 13,335-quad full-body character built in parallel over flat [orthographic plates](/glossary/orthographic-plate), backed by an open-source multiplayer Blender MCP cartridge ([`@rat-stack/box-modeling`](https://github.com/joelhooks/rat-stack/tree/main/packages/box-modeling)). This is the complete story—including Joel's verbatim prompts, real WIP renders, every major friction trap we hit, and reprompt blueprints so you can reproduce any stage on your own character.
+Here's what Joel asked for on December 19.
 
-<figure class="idea-photo"><img src="/ratcam/10-r82-wire.webp" alt="Rat 2 modular quad-cage wireframe turnaround showing front, three-quarter, back, face, five-fingered hand, and left profile views" width="1440" height="1058" loading="lazy"><figcaption>Where the week landed: Rat 2's 13,335-quad cage (0 triangles, 0 n-gons) built by seven parallel agents over calibrated orthographic drawings.</figcaption></figure>
+> "it'd be really fuckin cool if we could simulate a webcam for shitrat"
 
-## The five chapters
+That same day there was a bald, blocky rat on a video call, wearing a crown and looking back.
 
-Just like [Animatronic eyeball](/projects/eyeball), each chapter proves behavior at the lowest fidelity possible before raising visual complexity—and documents every piece of friction as a warning callout:
+<figure class="idea-photo"><img src="/ratcam/03-obs-talking.webp" alt="The bald low-poly webcam rat wearing a small green crown and looking straight at the camera on a live call." width="1440" height="810" loading="lazy"><figcaption>The bald webcam rat in his crown on a live call.</figcaption></figure>
 
-- **Chapter 1 · [Day 1, blind judges & timing sliders](/projects/ratcam/live-puppet)** — Three rats in one afternoon, NB3 concept plates, CPU (`9.4 ms`) to Metal GPU (`3.0 ms`), live OBS eye contact, keeping blind judges honest, and the public TypeScript timing workbench (`pnpm ratcam timing`).
-- **Chapter 2 · [Clay acting, armpit surgery & orthographic drawings](/projects/ratcam/sculpt-and-drawings)** — Stripping fur back to bare grey clay, the night we fixed a tearing armpit mesh over three drawings, catching the "hole with pegs" mouth, and fighting NB3 for dead-flat 4-panel orthos + 8-expression turnarounds.
-- **Chapter 3 · [Rat 2 quad cage, 9-agent swarm & `@rat-stack/box-modeling`](/projects/ratcam/box-modeling)** — Watching the mesh evolve from `R1` sausages to `R82`/`R92` millimeter overlays, the 9-agent SQLite workbench setup, monochrome engineering blueprints (**FIG 01** & **FIG 02**), Spock formal invariants, and the live interactive **`SIM 06 · box-swarm`** simulator.
-- **Chapter 4 · [Canon lookbook, glamour shots & *The Base Jump*](/projects/ratcam/lookbook-and-film)** — Why a mathematically clean mesh still looked like a pit bull at 6:41 AM, auditing the director's transcript into a quote-anchored `LIKENESS.md`, catching a fake painted eye reflection, and [The Base Jump](https://x.com/joelhooks/status/2136937228421271563) (his first film, base jumping off a building).
-- **Chapter 5 · [The Sewer Lair](/projects/ratcam/sewer-lair)** — ShitRat at home: a 30-second 4K living poster, 21 detail stills from around the flat, a 12-second layer build-up, a 12-step compositing breakdown, Brinkmann compositing checks, and CC0 sound credits.
-- **Reference · [Ratcam Glossary](/projects/ratcam/glossary)** — Plain-English definitions for every 3D modeling, acting, and multi-agent term (`box modeling`, `quad topology`, `three-loop seam lock`, `viseme`, `bruxing`, `morph target`, `optimistic concurrency`, `lookdev`).
-- **Sources · [Ratcam Bibliography](/projects/ratcam/bibliography)** — Course-wide books, papers, datasets, reference clips, and open-source tools under short anchorable keys (such as `Brinkmann 2008, p. N`).
+Watch the loop again and find the crown.
 
-## Verbatim prompt timeline
+<figure class="idea-photo"><img src="/ratcam/sewer-lair-details/10-the-crown.webp" alt="Close-up of the miniature circuit-board crown sitting on the red lid of a black supplement tub in the Sewer Lair." width="1280" height="720" loading="lazy"><figcaption>The crown on the lid of a supplement tub (still 10).</figcaption></figure>
 
-Every major turn happened because a human who knew what good looks like interrupted the loop with one plain sentence:
+## What you'll make
 
-| Stage | Joel's verbatim prompt | What broke or changed | Deep dive |
-| --- | --- | --- | --- |
-| **1 · Day 1 spark** | *"it'd be really fuckin cool if we could simulate a webcam for shitrat"* · *"like it should make fucking EYE CONTACT"* | Ditched a static moving photo; built a bald 2,266-tri real-time rat in Rust/wgpu (`3.0 ms` on Metal) | [Chapter 1](/projects/ratcam/live-puppet) |
-| **2 · Acting > props** | *"the illusion of life, acting for animators ... would be better than gimmicks or accessories"* | Same rat with acting switched on won **3–0**; "alive" jumped from `2.33` to `6.67` in 30 minutes | [Chapter 1](/projects/ratcam/live-puppet) |
-| **3 · Honest judges** | *"are the judges high? lol"* | Putting the North Star target beside every candidate dropped inflated `8/10` scores to `4.33/10` | [Chapter 1](/projects/ratcam/live-puppet) |
-| **4 · Back to clay** | *"temu shitrat"* · *"this one is like too round ... slightly more almondy shape"* | Stripped fur to bare grey clay; almond lids won **3–0**; rough clay beat over-polished notes `3–0` | [Chapter 2](/projects/ratcam/sculpt-and-drawings) |
-| **5 · Armpit box-model** | *"the mesh around the armpit is insanely bad ... usually when i'd box model i'd have the top, front and side views as drawings that would overlay on top of each other"* | Rebuilt the shoulder over three drawings; caught interior collapse in 49/833 frames when leaning the neck toward a raised arm | [Chapter 2](/projects/ratcam/sculpt-and-drawings) |
-| **6 · Full remodel** | *"maybe a full meticulous box modeled rat"* · *"the open mouth in particular shows deficiencies in our model"* | Replaced the waist-up peg-tooth sculpt with dead-flat 4-panel orthos and 8-expression turnaround sheets | [Chapter 2](/projects/ratcam/sculpt-and-drawings) |
-| **7 · Swarm + MCP** | *"blender box modeling mcp as a ratstack cartridge"* · *"agents should be able to collaborate and work the same file"* · *"prioritize single model multi agent"* | Launched 7 part builders under an Art Director and shipped `@rat-stack/box-modeling` (36 tools, SQLite ledger, Spock 6-invariant proof) | [Chapter 3](/projects/ratcam/box-modeling) |
-| **8 · Canon rescue** | *"he looks like a pit bull and the left ear scar is insanely big"* · *"that chat's transcript has ALL of my steering"* · *"build a canonical shitrat lookbook"* | Audited every message since Dec 19 into `LIKENESS.md`; fixed ear silhouette & scar strength 3 in 45 minutes (*"yes he's back"*) | [Chapter 4](/projects/ratcam/lookbook-and-film) |
-| **9 · Optical audit** | *"the eyeball reflection is weird"* | Caught a painted cornea hexagon sticker; redid it as a true ray-traced studio reflection | [Chapter 4](/projects/ratcam/lookbook-and-film) |
-| **10 · The Sewer Lair** | *"like i think that 116 [an early draft], but with just a little bit of trimming down the gut"* · *"dig in and find the bastard"* | Restored his full-length scruffy coat after tracing an accidental 34,500-hair trim and rendered the 4K Sewer Lair master | [Chapter 5](/projects/ratcam/sewer-lair) |
+You'll direct a short looping shot of a character of your own. He notices you, looks at you, and moves like he means it.
 
-## Where NB3 helped and fought back
+We say "he" because ours is one. Yours can be anybody. A sad pelican will do.
 
-We used **Nano Banana 3** (`google/nano-banana-3/edit` on fal at 4K, ~$0.40/sheet) at three pivotal moments: mocking the Day 1 Technical Director UI and On-Air North Star ([Ch 1](/projects/ratcam/live-puppet)), generating the Base Jump concept board that exposed the mouth flaw, and generating the dead-flat 4-panel furless orthos + 8-expression turnaround drawings ([Ch 2](/projects/ratcam/sculpt-and-drawings)).
+You direct. A coding agent, a program that runs commands and edits files on your computer when you ask it to, does the work.
 
-> [!WARNING] Friction · Three recurring NB3 traps
-> 1. **Hallucinated specs on UI mocks.** NB3 renders convincing fps counters, millisecond timings, GPU names, and "Unreal MetaHuman Engine" headers—all invented. Treat UI sheets strictly as layout and control concept art, never measurements.
-> 2. **Perspective creep on orthographic sheets.** Getting a truly flat 4-panel ortho took four passes: early tries healed the torn left ear in profile, tilted the top view off vertical, and leaked a stray far foot. Programmatic background cut-outs also chewed into grey skin.
-> 3. **Silent canon drift between prompts.** Generated plates routinely widen the skull, smooth scars, or alter the ear notch. That is why verbatim director quotes in `LIKENESS.md` outrank every generated plate ([Ch 4](/projects/ratcam/lookbook-and-film)).
+Think of a line he'd say on a call. You'll try it out on our rat first. Play the same line with a different pause and watch what happens to his hands. Pick the take you like and keep it.
 
-## Visual progression
+Then you get a picture of your character and write down what gives him away, in a file called `LIKENESS.md`. After that you draw him flat, from the front and from the side.
 
-<figure class="idea-photo"><img src="/ratcam/03-obs-talking.webp" alt="Day 1 low-poly live webcam rat talking in OBS" width="1440" height="810" loading="lazy"><figcaption><strong>Day 1:</strong> a bald 2,266-triangle webcam puppet proving live eye contact and jaw sync first.</figcaption></figure>
+You use those two drawings to shape a bust. That's a head and shoulders with arms you can move. He stays in plain clay. You check that he's still himself, put him in a corner of a room and give him that pause again.
 
-<figure class="idea-photo"><img src="/ratcam/07-ortho-quad.webp" alt="Flat 4-panel furless orthographic model sheet" width="1440" height="1440" loading="lazy"><figcaption><strong>The turning point:</strong> dead-flat 4-panel furless NB3 orthos aligned by pixel measurement so seven agents could box-model to millimeter contours.</figcaption></figure>
+The arm in your last shot is a new arm. What travels from the webcam to the room is your timing. Which word got the gesture? Did his head or his hand move first? How long did he sit still before he moved? You set those numbers again by hand.
 
-<figure class="idea-photo"><img src="/ratcam/26-multi-agent-setup.webp" alt="Nine-agent Rat 2 swarm workstation setup showing live Head and Mouth stdio MCP sessions and calibrated millimeter workbench output" width="1440" height="860" loading="lazy"><figcaption><strong>The swarm setup:</strong> nine parallel agents sharing one SQLite ledger via <code>@rat-stack/box-modeling</code>, with calibrated millimeter ortho PNGs returned on every edit.</figcaption></figure>
+## What works today
 
-<figure class="idea-photo"><img src="/ratcam/18-lookbook-portrait.webp" alt="Approved canonical furred Rat 2 studio portrait" width="666" height="1008" loading="lazy"><figcaption><strong>Canon lookbook:</strong> Rat 2 after the transcript-audited lookbook brought his ears, nose scar, and scruffy coat back on model.</figcaption></figure>
+You can run the rat, record your take and make the drawings now. That gets you through [**Draw him flat**](/projects/ratcam/draw-him-flat).
 
-<figure class="idea-photo"><img src="/ratcam/the-sewer-lair-tall-v2.webp" alt="A big scruffy grey-brown rat slouches on a worn rust-coloured couch in a smoky, neon-lit room, one foot on a cluttered coffee table, a glass of whiskey in his hand." width="1728" height="2160" loading="lazy"><figcaption><strong>The Sewer Lair:</strong> ShitRat at home, with a 30-second living poster and <a href="/projects/ratcam/sewer-lair#around-the-room-21-stills">21 detail stills from around the room</a>.</figcaption></figure>
+From **Build a bust, then try to break it** on, you need the starter: a blocky body with the bones that move him already in place, two practice drawings, and a Blender scene for the portrait and the room. Blender is the free 3D program we used.
 
-## Master reprompt guide
+We've walked the bust lesson on Linux with a rough starter, and run the room's steps on a rough room. The complete starter isn't a download yet.
 
-Each chapter ends with a copy-pasteable **Reprompt Blueprint**. To run the whole pipeline end-to-end on your own character, hand your coding agent these five rules in order:
+We made ShitRat with a crew of agents. Nobody has taken the whole course from a blank screen to a finished loop with a single agent yet.
 
-1. **Prove behavior at low fidelity first.** Build a `<2,500`-triangle live puppet (`gaze_yaw`, `gaze_pitch`, lids, jaw, paws) and a timing workbench before touching fur or high-poly modeling ([Chapter 1](/projects/ratcam/live-puppet)).
-2. **Lock flat orthos and judge in bare grey clay.** Never judge candidates in isolation—always place the North Star target plate beside Candidate A and B, and run motion sweeps (lift arm + lean neck) before approving any joint ([Chapter 2](/projects/ratcam/sculpt-and-drawings)).
-3. **Split the body behind a millimeter seam contract + SQLite MCP.** Divide head, mouth, ears, torso, hands, feet, and tail across parallel agents sharing one [`@rat-stack/box-modeling`](https://github.com/joelhooks/rat-stack/tree/main/packages/box-modeling) SQLite file with a [three-loop seam lock](/glossary/three-loop-seam-lock) (`minus1`, welded seam, `plus1`) and automated cyan-over-gold silhouette checks ([Chapter 3](/projects/ratcam/box-modeling)).
-4. **Treat verbatim director quotes as higher-priority canon than geometry.** Build a quote-anchored `LIKENESS.md` and compare every [lookdev](/glossary/lookdev) pass side-by-side against the last approved frame under identical light ([Chapter 4](/projects/ratcam/lookbook-and-film)).
-5. **Audit cheats and sandbox renders.** Verify eye reflections at macro crop (no painted cornea decals) and execute `.blend` renders inside a network-free, read-only sandbox ([Chapter 4](/projects/ratcam/lookbook-and-film)).
+## What you need
 
-## Public code
+- **A coding agent.** The [Ratcam project](https://github.com/joelhooks/ratcam#point-your-coding-agent-here) names Claude Code, Codex and Cursor.
+- **A Mac or Linux computer** with Git, a recent Rust toolchain and a system linker. Rust builds the puppet. The linker joins the pieces into a program. Ask your agent to check what's installed.
+- **For the timing controls**, Node 24 and pnpm. You'll use a browser to watch the rat and a screen recorder to save your take.
+- **For the drawings**, a pencil sketch and a photo of it will get you started. For the front and side views we used an image model called Nano Banana 3 on fal. Our sheets cost about $0.40 each.
+- **For the bust**, an Apple silicon Mac or a 64-bit Linux machine. Your agent installs the modelling tools in that lesson.
+- **For the portrait and the room**, Blender itself, installed. We ran the rough room on Blender 5.3.1.
 
-- **First film (posted Dec 26):** [Watch *The Base Jump* on X](https://x.com/joelhooks/status/2136937228421271563) — ShitRat got a new body. He's a whole new rat, box-modeled from scratch, with his own fur, and in his first film he base jumps off a building.
-- **Live low-poly puppet & timing sliders:** [`joelhooks/ratcam/tree/main/packages/ratcam`](https://github.com/joelhooks/ratcam/tree/main/packages/ratcam)
-- **Multiplayer Blender box-modeling MCP cartridge:** [`joelhooks/rat-stack/tree/main/packages/box-modeling`](https://github.com/joelhooks/rat-stack/tree/main/packages/box-modeling) · [ratstack.sh/cartridges#box-modeling](https://ratstack.sh/cartridges#box-modeling)
-- **Physical companion build:** [Animatronic eyeball](/projects/eyeball) — bringing the same gaze and blink controls off the screen and onto a cardboard-and-servo workbench.
+You can come to all of it without ever having opened Blender.
+
+The MIT licence covers the code. The character art belongs to its owner. So run the rat, look at how we built him, and make a character of your own for the drawings.
+
+## Start here
+
+When a lesson gives you a prompt, replace the words in [square brackets] and give the block to your agent. When a picture comes back, you get to say what's wrong with it. Here's how Joel asked us to change the rat's eyes.
+
+> "this one is like too round ... slightly more almondy shape"
+
+That's enough direction to go make another picture.
+
+Say your line out loud. Try putting the pause somewhere else.
+
+Bring your line to [**Make him look at you**](/projects/ratcam/make-him-look-at-you). You'll get the rat on your screen and decide which word gets the gesture.
 
 ---
 
-[Next · Chapter 1: Day 1, blind judges & timing sliders →](/projects/ratcam/live-puppet) · [Glossary](/projects/ratcam/glossary) · [Bibliography](/projects/ratcam/bibliography)
+**Side doors (optional):** [How we built ShitRat (the making-of)](/projects/ratcam/making-of) · [Many hands in one file](/projects/ratcam/box-modeling) · [Count the loose hairs](https://github.com/joelhooks/ratcam/tree/00c2407cc6866768aab66fe390611c7b9ba5f322/examples/seedling) · [Draw his faces](/projects/ratcam/draw-his-faces) · [The Base Jump](https://x.com/joelhooks/status/2136937228421271563) · [Around the flat in 21 stills](/projects/ratcam/sewer-lair#around-the-room-21-stills) · [Glossary](/projects/ratcam/glossary) · [Sources and sound credits](/projects/ratcam/bibliography)
+
+<!-- FOR THE AGENT -->
+Show the couch loop first. Ask where the crown ended up and wait for the learner's guess before showing the detail.
+Ask who the learner imagines on the other end of a call and wait for their line.
+Go one step at a time. Keep the lesson order, the learner's words, the timing choices and each visible check fixed.
+Adapt the shell, editor, recording tools, character and wording of questions to the learner's setup.
+Before the first build, check macOS or Linux, Git, Rust and a system linker. Check Node 24 and pnpm before timing. Check for Blender itself before the portrait and the room.
+The learner may run the public puppet. Never copy or trace ShitRat for their own character.
+The welcome is complete when the learner has a line to try and knows where the starter is needed.
+Stop before building the bust if the complete starter is unavailable. The rough test is not a course download.
+The learner judges every picture.

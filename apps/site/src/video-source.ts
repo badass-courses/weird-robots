@@ -42,6 +42,14 @@ export const VideoSourceSchema = Schema.Union([
     title: Schema.NonEmptyString,
     loading: Schema.optionalKey(Schema.Literal("lazy")),
   }),
+  Schema.Struct({
+    provider: Schema.Literal("local"),
+    id: Schema.String.check(Schema.isPattern(/^\/[a-z\d/_-]+\.mp4$/u)),
+    title: Schema.NonEmptyString,
+    poster: Schema.String.check(
+      Schema.isPattern(/^\/[a-z\d/_-]+\.(?:webp|jpg|jpeg|png)$/u)
+    ),
+  }),
 ]);
 
 export type VideoSource = typeof VideoSourceSchema.Type;
@@ -55,6 +63,10 @@ export const muxCaptionsUrl = (playbackId: string, trackId: string) =>
 export const posterUrl = (source: VideoSource) => {
   if (source.provider === "youtube") {
     return `https://i.ytimg.com/vi/${source.id}/mqdefault.jpg`;
+  }
+
+  if (source.provider === "local") {
+    return source.poster;
   }
 
   if (source.poster !== undefined) {

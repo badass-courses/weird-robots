@@ -8,6 +8,7 @@
     "./blueprint-sim-tools": "./src/blueprint-sim-tools.ts",
     "./rat.css": "./src/rat.css",
     "./content": "./dist/pages.json",
+    "./markdown": "./dist/markdown.json",
     "./mcp-skills": "./dist/mcp-skills.json",
     "./redirects": "./dist/redirects.json",
     "./og-export": "./scripts/og-export.ts",
