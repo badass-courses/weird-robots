@@ -1,0 +1,25 @@
+---
+title: "Adam Savage’s Cave"
+found: "Dec 31, 2026"
+preview:
+  kind: "Shops"
+  detail: "Moving a deburring wheel saved Adam a trip across the shop after each cut."
+---
+
+Every time Adam Savage needed to [take a burr off a part · 3:14](https://www.youtube.com/watch?v=IoTN5s-YFI4&t=194s), he crossed the shop. He moved the [grinder and deburring wheel next to the mill · 13:28](https://www.youtube.com/watch?v=IoTN5s-YFI4&t=808s). The disc sander and polisher stayed by the bandsaw.
+
+## Turning the display area into a workshop
+
+In 2024 Adam put his original working area at [about 15 × 30 ft · 1:11](https://www.youtube.com/watch?v=j8LqMv416mw&t=71s), or 450 ft². He [packed up displays · 6:55](https://www.youtube.com/watch?v=j8LqMv416mw&t=415s) and gained [almost 600 ft² of working room · 40:42](https://www.youtube.com/watch?v=6GWQBpvdC0c&t=2442s). That adds up to roughly 1,050 ft² of work space. The total building area is unknown.
+
+## Machines in the Cave
+
+| Job | Machines and use |
+| --- | --- |
+| Turn | Adam [kept the Chieftain · 0:16](https://www.youtube.com/watch?v=FEDaFVvygbw&t=16s) when a [Monarch 10EE arrived on long-term loan · 1:26](https://www.youtube.com/watch?v=FEDaFVvygbw&t=86s). He was still [waiting on electrical work · 17:24](https://www.youtube.com/watch?v=FEDaFVvygbw&t=1044s) in the installation video. |
+| Mill | He compares the handwheels of his [full-size Sharp mill · 0:30](https://www.youtube.com/watch?v=1F08rc5S1JY&t=30s) and a [smaller Precision Matthews mill · 0:41](https://www.youtube.com/watch?v=1F08rc5S1JY&t=41s). A separate [pantograph traces a master · 3:33](https://www.youtube.com/watch?v=pku2VRADLGk&t=213s) to cut a copy at one-tenth the size. |
+| Saw | The [Laguna 14CX bandsaw](https://www.youtube.com/watch?v=IoTN5s-YFI4) lets him [change blade speed for nylon · 1:25](https://www.youtube.com/watch?v=IoTN5s-YFI4&t=85s) that melted on the old saw. |
+| Print nylon | The [Formlabs Fuse 1+](https://www.youtube.com/watch?v=QxSLQ5wVDrQ) uses Nylon 12 powder. Adam [sifts and recovers unused powder · 8:53](https://www.youtube.com/watch?v=x78bJi-snrc&t=533s) at a separate station. |
+| Print resin and filament | He shows a [Form 4L resin sample · 0:51](https://www.youtube.com/watch?v=x78bJi-snrc&t=51s). The [2023 printer setup](https://www.youtube.com/watch?v=-vB5lH9tHNU) included a Bambu Lab X1C and Anycubic Kobra Max. The current filament models are unknown. |
+
+The [Trotec Speedy 300 · 1:02](https://www.youtube.com/watch?v=0eGiQzf6nac&t=62s) in the earlier laser demonstration was a trial loan. Whether it stayed in the Cave is unknown.

@@ -1,0 +1,26 @@
+---
+title: "Clough42’s shop"
+found: "Dec 31, 2026"
+preview:
+  kind: "Shops"
+  detail: "A manual lathe with selectable gearing and a CNC mill share two garage bays."
+---
+
+James built an [electronic leadscrew](/glossary/electronic-leadscrew) for his [Grizzly G0602 lathe · 8:20](https://www.youtube.com/watch?v=CymKcfT7QHA&t=500s). He can [dial in a feed or thread pitch · 11:50](https://www.youtube.com/watch?v=CymKcfT7QHA&t=710s) and still engage the feed by hand. His [design files](https://github.com/clough42/electronic-leadscrew) show how an encoder tracks spindle rotation.
+
+On the PM-728VT mill, the controller runs the whole cut. James [probes the stock · 15:13](https://www.youtube.com/watch?v=J3zNlNq8HAU&t=913s), [runs the program · 19:51](https://www.youtube.com/watch?v=J3zNlNq8HAU&t=1191s) and [adjusts the wear offset · 25:12](https://www.youtube.com/watch?v=J3zNlNq8HAU&t=1512s).
+
+## Two bays, one shared electrical service
+
+In the [2023 tour · 1:29](https://www.youtube.com/watch?v=CymKcfT7QHA&t=89s), the shop occupies about two bays of a three-bay garage. James describes [100 A split-phase service for the house and garage together · 12:17](https://www.youtube.com/watch?v=Bdn56nlZhtM&t=737s). A [rotary phase converter · 20:41](https://www.youtube.com/watch?v=CymKcfT7QHA&t=1241s) drives the surface grinder. The garage feeder rating and floor area are unknown.
+
+## What changed after the tour
+
+| Station | Machines and controls |
+| --- | --- |
+| Milling | The tour shows a [PM-935TV manual knee mill · 14:44](https://www.youtube.com/watch?v=CymKcfT7QHA&t=884s). The later [PM-728VT conversion · 2:56](https://www.youtube.com/watch?v=WM778xHqwww&t=176s) uses [MASSO G3 Touch and ClearPath servos · 8:19](https://www.youtube.com/watch?v=WM778xHqwww&t=499s). |
+| Grinding | An [ACRA ASG-618S surface grinder · 19:06](https://www.youtube.com/watch?v=CymKcfT7QHA&t=1146s) appears in 2023. In 2024 James [tested automatic passes · 25:12](https://www.youtube.com/watch?v=FGFzxrrF7Sk&t=1512s). |
+| Plasma cutting | A [Langmuir CrossFire · 9:00](https://www.youtube.com/watch?v=Bdn56nlZhtM&t=540s) with a [Hypertherm Powermax30 XP · 11:51](https://www.youtube.com/watch?v=Bdn56nlZhtM&t=711s) cuts sheet for enclosures and stands. |
+| Welding | James [laser welded the mill stand · 20:15](https://www.youtube.com/watch?v=YUWSAMP22ig&t=1215s) with an [XLaserLab X1 Pro · 29:31](https://www.youtube.com/watch?v=YUWSAMP22ig&t=1771s) in 2026. |
+
+Compare [Quinn’s manual PM-728VT](/shops/blondihacks) or read the [Clough42 channel profile](/channels/clough42).

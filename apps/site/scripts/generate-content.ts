@@ -15,10 +15,11 @@ import {
 import { BenchGearCatalog, gearPages } from "./gear.ts";
 import { loadMcpSkills } from "./mcp-skills.ts";
 import { loadOgWriter } from "./og-image.ts";
-import { Channels } from "./page-schema.ts";
+import { Channels, Shops } from "./page-schema.ts";
 import { channelBreakdowns, WatchMetadata } from "./pattern-language.ts";
 import { libraryRedirects, PatternLibrary } from "./pattern-library.ts";
 import { PatternTags } from "./pattern-tags.ts";
+import { renderShopIndex } from "./shops.ts";
 import { skillTreePage } from "./skill-tree.ts";
 import { deriveTiers, TierInput } from "./tiers.ts";
 import {
@@ -176,7 +177,13 @@ const generate = Effect.gen(function* generate() {
       )
     );
 
-  const authored = sources.map(readWikiPage);
+  const shops = yield* fs
+    .readFileString(`${brain}data/shops.json`)
+    .pipe(
+      Effect.flatMap(Schema.decodeUnknownEffect(Schema.fromJsonString(Shops)))
+    );
+
+  const authored = renderShopIndex(sources.map(readWikiPage), shops);
   const catalog = browserCatalog(authored);
 
   const pages = yield* wikiPages(

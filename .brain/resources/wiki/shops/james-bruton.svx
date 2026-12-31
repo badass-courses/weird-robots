@@ -1,0 +1,24 @@
+---
+title: "James Bruton’s shop"
+found: "Dec 31, 2026"
+preview:
+  kind: "Shops"
+  detail: "Four leg brackets on four printers, a bike on a sports court and a rover mapping the workshop."
+---
+
+James Bruton used four printers to make four matching leg brackets at once. In [The Amp Hour 416, at 47:27](https://theamphour.com/416-an-interview-with-james-bruton/), he counted 11 printers in 2018, including two set up for flexible material and one for ABS. The current count is unknown.
+
+## Getting a robot out the door
+
+The [old loft · 1:15](https://www.youtube.com/watch?v=d7iwpND7MVA&t=75s) measured 30 × 10 ft. At 52:36 in the interview, James describes the turn on the stairs that made it hard to get openDog out. The printers had their own room. The router sat behind a set in the lounge and the [welder lived in a shed · 2:35](https://www.youtube.com/watch?v=YU6rmpSbqM0&t=155s).
+
+The ball-wheeled bike goes from [indoor trials · 15:40](https://www.youtube.com/watch?v=ZVFB2g25OkM&t=940s) to a [sports court · 23:20](https://www.youtube.com/watch?v=ZVFB2g25OkM&t=1400s). The size of his current workshop remains unknown.
+
+## From bracket to test run
+
+| Station | Equipment and use |
+| --- | --- |
+| Printing | [LulzBot filament printers · 5:40](https://www.youtube.com/watch?v=tXzH9BSd5IU&t=340s) make parts for the rideable builds and [small hexapod links · 2:40](https://www.youtube.com/watch?v=aGaYgAD-EhY&t=160s). |
+| Metalwork | James describes a [2.2 kW spindle on his earlier router](https://www.xrobots.tech/cnc-router-has-arrived/). He [cut aluminum plates for openDog · 8:20](https://www.youtube.com/watch?v=gqyInTwyd84&t=500s). His [2026 tool list](https://www.youtube.com/watch?v=tXzH9BSd5IU) names a CNC router and Lincoln Electric welder. The exact models are unknown. |
+| Assembly | A [vise holds wheel parts · 3:10](https://www.youtube.com/watch?v=tXzH9BSd5IU&t=190s). James [checks a bearing with calipers · 2:50](https://www.youtube.com/watch?v=aGaYgAD-EhY&t=170s) and [tests the hexapod controls on a breadboard · 9:50](https://www.youtube.com/watch?v=aGaYgAD-EhY&t=590s). |
+| Navigation | A [depth camera · 1:40](https://www.youtube.com/watch?v=8MEqwcVecgA&t=100s) feeds a [mapping rover · 10:40](https://www.youtube.com/watch?v=8MEqwcVecgA&t=640s). The rover combines camera data with wheel motion and laser scans. |

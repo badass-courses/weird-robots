@@ -6,9 +6,28 @@ export const ResearchDate = Schema.String.check(
 
 const Field = Schema.NonEmptyString.check(Schema.isPattern(/^[^\r\n]+$/u));
 
+const Slug = Schema.String.check(
+  Schema.isPattern(/^[a-z0-9]+(?:-[a-z0-9]+)*$/u)
+);
+
+export const Shops = Schema.Array(
+  Schema.Struct({
+    slug: Slug,
+    name: Field,
+    space: Field,
+    machines: Field,
+    example: Field,
+    source: Schema.String.check(
+      Schema.isPattern(
+        /^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}&t=\d+s$/u
+      )
+    ),
+  })
+);
+
 export const Channels = Schema.Array(
   Schema.Struct({
-    slug: Schema.String.check(Schema.isPattern(/^[a-z0-9]+(?:-[a-z0-9]+)*$/u)),
+    slug: Slug,
     found: ResearchDate,
     creator: Field,
     link: Schema.String.check(

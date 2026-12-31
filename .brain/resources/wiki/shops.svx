@@ -1,0 +1,23 @@
+---
+title: "Shops"
+found: "Dec 31, 2026"
+preview:
+  kind: "Maker research"
+  detail: "Thirteen workshops, from a bedroom motor test to a five-axis waterjet."
+---
+
+[Quinn at Blondihacks](/shops/blondihacks) turns the handwheels on a PM-728VT. [James at Clough42](/shops/clough42) fitted the same model with servos and a CNC controller. What else changes when you put the same mill in two different garages?
+
+## Compare 13 shops
+
+Open a shop for its layout and machine inventory. The last column jumps to the moment in the video.
+
+<!-- shops-table -->
+
+## What the numbers cover
+
+We checked the sources on December 31, 2026. A measurement can cover one room, an old shop or a building still under construction. Where a maker gave no dimensions, the table describes the space they showed.
+
+A machine in a video tells us what the maker used that day. The inventories flag loans, sponsored demos and parts made elsewhere. Total spending and complete lists of equipment remain unknown.
+
+See [how we checked the shops](/method#workshop-research) or browse the separate [channel growth study](/channels).

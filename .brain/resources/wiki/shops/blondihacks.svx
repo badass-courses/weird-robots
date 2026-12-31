@@ -1,0 +1,26 @@
+---
+title: "The Blondihacks shop"
+found: "Dec 31, 2026"
+preview:
+  kind: "Shops"
+  detail: "Quinn keeps the mill, lathe and measuring tools together in half a two-car garage."
+---
+
+Quinn’s [work triangle · 2:39](https://www.youtube.com/watch?v=p6aZoGXPibU&t=159s) has a mill at one corner, a lathe at another and an inspection bench at the third. She keeps [micrometers, gauge blocks and a surface plate · 3:26](https://www.youtube.com/watch?v=p6aZoGXPibU&t=206s) within reach. [Grinding and welding · 1:04](https://www.youtube.com/watch?v=p6aZoGXPibU&t=64s) happen at the other end of the garage.
+
+## Half a two-car garage
+
+That’s the space Quinn shows in her [2022 tour · 0:46](https://www.youtube.com/watch?v=p6aZoGXPibU&t=46s). The [welding area · 11:16](https://www.youtube.com/watch?v=p6aZoGXPibU&t=676s) takes up about 2 × 3 ft until she moves the grinders and frees up an 8 ft bench.
+
+Quinn describes a [60 A shop subpanel · 15:40](https://www.youtube.com/watch?v=p6aZoGXPibU&t=940s), [20 A machine circuits · 1:16](https://www.youtube.com/watch?v=9QtO4UjnPzI&t=76s) and a [220 V welder outlet · 11:07](https://www.youtube.com/watch?v=p6aZoGXPibU&t=667s). The garage’s square footage and the house’s main service rating are unknown.
+
+## Machines at the bench
+
+| Job | Equipment |
+| --- | --- |
+| Mill | A [Precision Matthews PM-728VT · 0:25](https://www.youtube.com/watch?v=DEvJX6DJN-k&t=25s) replaced the PM-25MV. Quinn runs the mill manually with [power feed and a digital readout · 14:18](https://www.youtube.com/watch?v=DEvJX6DJN-k&t=858s). |
+| Turn | Quinn lists the PM-1022 in her [FAQ](https://blondihacks.com/frequently-annoying-questions/). Her [2017 review](https://blondihacks.com/lathe-pm1022v-review/) calls it the PM1022V, a 10 × 22 in lathe. |
+| Shape | Quinn fitted her [Atlas 7B shaper · 0:32](https://www.youtube.com/watch?v=70Hy-HuURLY&t=32s) with a [printed switch mount · 1:36](https://www.youtube.com/watch?v=70Hy-HuURLY&t=96s) that clears the gear inside. |
+| Cut stock | A [mobile horizontal bandsaw · 12:18](https://www.youtube.com/watch?v=p6aZoGXPibU&t=738s) handles long pieces. A [three-in-one machine · 7:57](https://www.youtube.com/watch?v=p6aZoGXPibU&t=477s) shears, bends and rolls sheet metal. |
+
+Compare [Clough42’s CNC conversion of the same mill](/shops/clough42) or read the [Blondihacks channel profile](/channels/blondihacks).

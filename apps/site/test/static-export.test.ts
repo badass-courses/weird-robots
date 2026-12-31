@@ -5,6 +5,7 @@ import { expect, it } from "@effect/vitest";
 import { Schema } from "effect";
 import { DomUtils, ElementType, parseDocument } from "htmlparser2";
 
+import shops from "../../../.brain/data/shops.json" with { type: "json" };
 import builtFacts from "../dist/figures.json" with { type: "json" };
 import webMcpData from "../dist/web-mcp-data.json" with { type: "json" };
 import {
@@ -38,6 +39,51 @@ it("exports a versioned social preview and matching PNG for every route", () => 
 });
 
 const read = (path: string) => readFileSync(new URL(path, exportRoot), "utf-8");
+
+it("pairs each shop in the comparison with its dated inventory and the same video cue", () => {
+  const index = parseDocument(read(fileFor("/shops")));
+  const rows = DomUtils.getElementsByTagName("tbody", index.children);
+
+  const links = DomUtils.getElementsByTagName("a", rows).flatMap(
+    ({ attribs }) =>
+      attribs["data-tier-for"] === undefined ? [attribs.href] : []
+  );
+
+  expect(shops).toHaveLength(13);
+  expect(links).toEqual(
+    shops.flatMap(({ slug, source }) => [`/shops/${slug}`, source])
+  );
+
+  for (const { slug, source } of shops) {
+    const route = `/shops/${slug}`;
+    const page = parseDocument(read(fileFor(route)));
+    const main = DomUtils.getElementsByTagName("main", page.children);
+
+    expect(DomUtils.textContent(main), route).toContain("Dec 31, 2026");
+    expect(
+      DomUtils.getElementsByTagName("a", main).map(
+        ({ attribs }) => attribs.href
+      ),
+      route
+    ).toContain(source);
+  }
+});
+
+it("links the four existing channel profiles and their shops both ways", () => {
+  for (const [shop, channel] of [
+    ["aaed-musa", "aaedmusa"],
+    ["will-cogley", "willcogley"],
+    ["blondihacks", "blondihacks"],
+    ["clough42", "clough42"],
+  ]) {
+    expect(read(fileFor(`/shops/${shop}`))).toContain(
+      `href="/channels/${channel}"`
+    );
+    expect(read(fileFor(`/channels/${channel}`))).toContain(
+      `href="/shops/${shop}"`
+    );
+  }
+});
 
 it("links the workshop accounts together and keeps Joel’s profiles in his bio", () => {
   const home = parseDocument(read("index.html"));

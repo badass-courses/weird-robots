@@ -5,6 +5,10 @@ preview:
   detail: "How I picked the channels and checked their public figures."
 ---
 
+## Workshop research
+
+The [shop comparison](/shops) draws on makers’ tours, build videos, interviews and project notes. Each inventory links to the moment a machine appears or the maker describes it. A tour dates a layout. A later build can confirm the same operation even when the machine’s model is hard to read. The channel growth figures below come from a separate study.
+
 ## Data sources
 
 - Subscriber counts and video views are from each channel's YouTube page, pulled Nov 23, 2026.

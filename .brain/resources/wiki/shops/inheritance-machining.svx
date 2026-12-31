@@ -1,0 +1,26 @@
+---
+title: "Inheritance Machining"
+found: "Dec 31, 2026"
+preview:
+  kind: "Shops"
+  detail: "Brandon mapped the travel of each machine table before fitting an inherited shop into 392 square feet."
+---
+
+Brandon could take out a section of wall to get the machines in. The harder question was where the tables would land at the end of each cut. He [laid out the shop in Excel · 11:15](https://www.youtube.com/watch?v=M5F4g541cEw&t=675s), allowing for travel and room to reach both sides of the bench.
+
+## What fit in the garage
+
+The [2022 tour · 11:01](https://www.youtube.com/watch?v=M5F4g541cEw&t=661s) puts the garage at 14 × 28 ft, or 392 ft². The roughly 40 × 80 ft building was [where the machines came from · 7:18](https://www.youtube.com/watch?v=hearLttbrLo&t=438s). The present floor area is unknown.
+
+| When | Machines and layout |
+| --- | --- |
+| 2022 | An [Enco 100-1599 knee mill · 3:10](https://www.youtube.com/watch?v=M5F4g541cEw&t=190s), [JMT 360 × 1000 engine lathe · 4:50](https://www.youtube.com/watch?v=M5F4g541cEw&t=290s) and [Turn-Pro 120-6818 surface grinder · 6:37](https://www.youtube.com/watch?v=M5F4g541cEw&t=397s). A [granite plate and gauges · 12:17](https://www.youtube.com/watch?v=M5F4g541cEw&t=737s) sit beside the lathe. |
+| 2023 | Brandon added a [toolroom lathe · 4:19](https://www.youtube.com/watch?v=aVAQBr8fB3s&t=259s) and [moved the grinder · 8:14](https://www.youtube.com/watch?v=aVAQBr8fB3s&t=494s). The lathe’s make is unknown. |
+| 2024 | A [Deckel GK12 pantograph · 6:21](https://www.youtube.com/watch?v=7am-ysvGD3s&t=381s) came in through the [removable wall · 9:29](https://www.youtube.com/watch?v=7am-ysvGD3s&t=569s). The [drafting table went out · 12:14](https://www.youtube.com/watch?v=7am-ysvGD3s&t=734s). |
+| 2025 | An [Atlas MFC horizontal mill · 1:12](https://www.youtube.com/watch?v=U4irOOYNFbs&t=72s), an Atlas 7B shaper and their table [cost $2,000 together · 2:26](https://www.youtube.com/watch?v=U4irOOYNFbs&t=146s). |
+
+He described [240 V single-phase input · 9:34](https://www.youtube.com/watch?v=M5F4g541cEw&t=574s) in 2022. The next year he showed how the [grinder and toolroom lathe share a rotary phase converter · 17:31](https://www.youtube.com/watch?v=aVAQBr8fB3s&t=1051s).
+
+## Three ways to make a domino
+
+Brandon made the same part on a mill, a lathe and a [shaper with a reciprocating cutter · 19:41](https://www.youtube.com/watch?v=AUhvdmYmo1k&t=1181s). A sponsored [Bambu Lab X1 Carbon · 6:07](https://www.youtube.com/watch?v=AUhvdmYmo1k&t=367s) printed [flexible wipers for the shaper · 6:48](https://www.youtube.com/watch?v=AUhvdmYmo1k&t=408s). A separate [H2D demonstration · 7:12](https://www.youtube.com/watch?v=m7G1MRHatuw&t=432s) covered fitted storage.

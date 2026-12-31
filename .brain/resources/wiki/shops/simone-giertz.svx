@@ -1,0 +1,23 @@
+---
+title: "Simone Giertz’s workshop"
+found: "Dec 31, 2026"
+preview:
+  kind: "Shops"
+  detail: "The garage door gives long boards somewhere to go. The shelves behind the bench double as a film set."
+---
+
+Simone Giertz lined up the [table saw with the garage door · 6:13](https://www.youtube.com/watch?v=O8PKhwdFXHk&t=373s). Open the door and a [sheet of plywood can keep going · 9:23](https://www.youtube.com/watch?v=O8PKhwdFXHk&t=563s) past the outfeed table. That leaves the middle of the room free for assembly.
+
+## The rebuilt backyard shop
+
+In the [2025 rebuild · 0:57](https://www.youtube.com/watch?v=O8PKhwdFXHk&t=57s), Simone grouped the [router, bandsaw and table saw along one wall · 5:30](https://www.youtube.com/watch?v=O8PKhwdFXHk&t=330s). The [shelves behind the bench · 8:54](https://www.youtube.com/watch?v=O8PKhwdFXHk&t=534s) hold bins and finished projects and double as a [filming backdrop · 14:00](https://www.youtube.com/watch?v=O8PKhwdFXHk&t=840s). The floor area, ceiling height and electrical service rating are unknown.
+
+## What she makes at each station
+
+| Job | Tools and parts |
+| --- | --- |
+| Cut a phone dock | A [gantry CNC router · 5:50](https://www.youtube.com/watch?v=0rXpncpkLcw&t=350s) cuts a layered base with room for an [Arduino Uno, sensor, clock and relay · 2:01](https://www.youtube.com/watch?v=0rXpncpkLcw&t=121s). The router model and bed size are unknown. |
+| Saw and drill | The shop has a [vertical bandsaw · 5:50](https://www.youtube.com/watch?v=O8PKhwdFXHk&t=350s) and a [drill press with a depth readout · 12:18](https://www.youtube.com/watch?v=O8PKhwdFXHk&t=738s). |
+| Make a batch of brackets | Simone [cuts and bends rod on a jig · 6:11](https://www.youtube.com/watch?v=yD5jWchlMJU&t=371s), [welds pairs together · 6:28](https://www.youtube.com/watch?v=yD5jWchlMJU&t=388s) and adds [printed supports · 5:04](https://www.youtube.com/watch?v=yD5jWchlMJU&t=304s). The 3D printer model is unknown. |
+| Test gears | She [laser cuts small gears · 2:45](https://www.youtube.com/watch?v=8xNNxHpP9Hw&t=165s). The cutter’s model and location are unknown. |
+| Label the tool shelves | In a sponsored demonstration, an [eufyMake E1 UV printer · 5:33](https://www.youtube.com/watch?v=1MNtfa4Vz3A&t=333s) prints images of the tools. |

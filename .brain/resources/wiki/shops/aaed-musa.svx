@@ -1,0 +1,28 @@
+---
+title: "Aaed Musa’s shop"
+found: "Dec 31, 2026"
+preview:
+  kind: "Shops"
+  detail: "One bench measures a motor. On another table, a timer tracks a robot joint’s endurance test."
+---
+
+Aaed Musa puts a [lever against a digital scale · 4:40](https://www.youtube.com/watch?v=GFLa1b1juUo&t=280s) to measure motor torque. On another table a [single joint keeps cycling · 9:40](https://www.youtube.com/watch?v=GFLa1b1juUo&t=580s). By the end of the CARA 2.0 build the [timer reads 1,000 hours · 19:20](https://www.youtube.com/watch?v=GFLa1b1juUo&t=1160s). We can’t tell whether the joint ran continuously.
+
+## Two places to work
+
+In [Embedded episode 534, at 22:16](https://embedded.fm/transcripts/534), Aaed describes assembling, testing and filming most of his work in his bedroom. He kept two printers at a separate office in September 2026. The floor area of each room and the total printer count are unknown.
+
+## What happens at the bench
+
+| Job | Tools and parts |
+| --- | --- |
+| Wind the motor | Aaed [rewound a TYI 5008 by hand · 5:02](https://www.youtube.com/watch?v=GFLa1b1juUo&t=302s). He reports 40 turns per slot and a rise in stall torque from 0.421 to 1.274 N·m in his [CARA 2.0 build notes](https://www.aaedmusa.com/projects/cara2). |
+| Print a joint fixture | Formlabs supplied the [Form 4 · 6:56](https://www.youtube.com/watch?v=GFLa1b1juUo&t=416s). He describes the [alcohol wash and cure · 7:11](https://www.youtube.com/watch?v=GFLa1b1juUo&t=431s). The [filament printer · 12:10](https://www.youtube.com/watch?v=GFLa1b1juUo&t=730s) model is unknown. |
+| Wire and measure | A [bench supply and calipers · 5:20](https://www.youtube.com/watch?v=GFLa1b1juUo&t=320s) share the motor bench. A [soldering station · 11:30](https://www.youtube.com/watch?v=gB9RWnWNd1Y&t=690s) appears in the web shooter build. |
+| Test a leg | A [timber support · 12:30](https://www.youtube.com/watch?v=8s9TjRz01fo&t=750s) holds the first CARA above the desk. The later build shows a [leg on its own fixture · 13:30](https://www.youtube.com/watch?v=GFLa1b1juUo&t=810s). |
+
+## Metal parts from suppliers
+
+[PCBWay machined the steel rotor](https://www.aaedmusa.com/projects/internalcycloidalactuator) for an earlier actuator. Justway supplied the [metal drums for a capstan test stand · 5:55](https://www.youtube.com/watch?v=GFLa1b1juUo&t=355s) in a sponsored segment. An in-house mill or lathe remains unverified.
+
+[Aaed Musa’s channel profile](/channels/aaedmusa)

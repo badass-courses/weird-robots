@@ -1,0 +1,35 @@
+---
+title: "Stuff Made Here"
+found: "Dec 31, 2026"
+preview:
+  kind: "Shops"
+  detail: "Shane Wighton prints most parts. A run of identical pivots sent him to the CNC lathe."
+---
+
+Shane Wighton says he [prints most parts for most projects · 3:29](https://www.youtube.com/watch?v=BuRyQYf03xA&t=209s). His dog washer needed a whole batch of identical pivots. On the [Tormach 15LX · 7:20](https://www.youtube.com/watch?v=BuRyQYf03xA&t=440s), a bar puller [draws out the next length of stock · 9:06](https://www.youtube.com/watch?v=BuRyQYf03xA&t=546s) so the lathe can repeat the cut.
+
+## From the basement to a new shop
+
+The [2021 tour](https://www.youtube.com/watch?v=SjJulcvTA7Y) covered his basement shop. The 17,342 lb in the title belongs to that tour. After a lease ran out, Shane spent [about six weeks moving and cleaning up · 2:29](https://www.youtube.com/watch?v=WsPHBD5NsS0&t=149s).
+
+In a December 2022 interview, he put the shop under construction at [about 8,000 ft² · 1:06](https://www.youtube.com/watch?v=ztW5ywbh7FU&t=66s). He wanted [plenty of outlets · 1:28](https://www.youtube.com/watch?v=ztW5ywbh7FU&t=88s). The finished floor area, electrical service and compressed air capacity remain unknown.
+
+## Machines in the builds
+
+| Job | Machine | What Shane does with it |
+| --- | --- | --- |
+| Milling | [Tormach 1100MX · 2:10](https://www.youtube.com/watch?v=BuRyQYf03xA&t=130s) | His [go-to CNC · 8:00](https://www.youtube.com/watch?v=BuRyQYf03xA&t=480s). He tests [rigid tapping · 17:43](https://www.youtube.com/watch?v=lPMg0dk1hFI&t=1063s) and [tool checks · 20:02](https://www.youtube.com/watch?v=lPMg0dk1hFI&t=1202s). |
+| Five-axis milling | Make and model unknown | He rotates the [tiny bicycle frame · 8:20](https://www.youtube.com/watch?v=YqywL9PkM2s&t=500s) to reach different faces. |
+| Turning | [Tormach 15LX · 6:43](https://www.youtube.com/watch?v=BuRyQYf03xA&t=403s) | His first CNC lathe has an eight-tool turret and a quick-change post. |
+| Cutting plate | [Flow Mach 200 · 1:40](https://www.youtube.com/watch?v=wh8ij9NnLIQ&t=100s) | The five-axis abrasive waterjet [tilts the cutting head · 2:29](https://www.youtube.com/watch?v=wh8ij9NnLIQ&t=149s). Table size and pump model are unknown. |
+| Resin printing | [Formlabs Form 4 · 4:18](https://www.youtube.com/watch?v=BuRyQYf03xA&t=258s), [Form Studio 1 · 4:06](https://www.youtube.com/watch?v=BuRyQYf03xA&t=246s) and [Form 4L · 7:06](https://www.youtube.com/watch?v=dXIkUkwzTQU&t=426s) | Shane puts the Form 4 at about 90% of his printer use. The Studio 1 prints small fluid passages. The 4L made a heat-resistant camera housing. |
+| Robotics | [Tormach ZA6](https://www.youtube.com/watch?v=cQO2XTP7QDw) | The six-axis arm tends a handwriting machine. |
+| Motion capture | [OptiTrack · 12:23](https://www.youtube.com/watch?v=JQB8aNKyeao&t=743s) and a [custom probe · 3:56](https://www.youtube.com/watch?v=2OfjZ3ORJfc&t=236s) | For the golf project he reports [240 updates per second and tracking within half a millimeter · 12:59](https://www.youtube.com/watch?v=JQB8aNKyeao&t=779s). |
+
+## What the earlier tour establishes
+
+- **Manual machines.** A [Precision Matthews PM-935TV knee mill · 9:47](https://www.youtube.com/watch?v=SjJulcvTA7Y&t=587s), a PM-1440GT engine lathe and a [Grizzly G0768 bench lathe · 24:54](https://www.youtube.com/watch?v=SjJulcvTA7Y&t=1494s).
+- **Sheet and stock.** A [Tormach 1300PL plasma table · 14:05](https://www.youtube.com/watch?v=SjJulcvTA7Y&t=845s), [Glowforge Pro laser · 22:06](https://www.youtube.com/watch?v=SjJulcvTA7Y&t=1326s), [Vulcan ProTIG 200 · 14:45](https://www.youtube.com/watch?v=SjJulcvTA7Y&t=885s) and [Grizzly finger brake · 20:00](https://www.youtube.com/watch?v=SjJulcvTA7Y&t=1200s). Shane says the [homebuilt plasma table had gone · 14:33](https://www.youtube.com/watch?v=SjJulcvTA7Y&t=873s).
+- **Wood and plastic.** A [Tormach 24R router · 2:33](https://www.youtube.com/watch?v=B3CsOx5U9Gs&t=153s), [DeWalt DW735 planer · 27:25](https://www.youtube.com/watch?v=SjJulcvTA7Y&t=1645s), [Form 3 resin printer · 4:04](https://www.youtube.com/watch?v=SjJulcvTA7Y&t=244s) and a [Fuse 1 with nylon powder recovery · 4:56](https://www.youtube.com/watch?v=SjJulcvTA7Y&t=296s).
+
+The later dog washer build mentions a [fiber laser · 2:10](https://www.youtube.com/watch?v=BuRyQYf03xA&t=130s) and a [filament printer · 3:53](https://www.youtube.com/watch?v=BuRyQYf03xA&t=233s). Their models and the fate of the earlier machines remain open.

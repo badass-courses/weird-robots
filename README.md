@@ -57,6 +57,7 @@ The Worker accepts HTTPS YouTube video and channel links and saves only pending 
 ## Edit
 
 - Edit the maker wiki in `.brain/resources/wiki/` and the project pages in `.brain/resources/projects/`. The latter also holds the site hub.
+- For a shop, add a dated inventory in `.brain/resources/wiki/shops/<slug>.svx` and a matching row in `.brain/data/shops.json`. Cite the same timed example in both. The build fills the comparison table in `shops.svx`. Link an existing channel profile from the inventory to give it a backlink.
 - Add a row to `.brain/data/channels.json`. Use a unique slug, an exact source date and figures, the channel URL and “Not recorded.” for unknown fields. The index, detail page and prerender manifest update from that row. The trigger field records a standout title when the research names one; it does not claim causality.
 - To override a channel or video tier, add one entry to `.brain/data/tiers.json`: `{"slug":"sea2shed","tier":"S","why":"Your reason"}`. For a video, use its YouTube ID as `slug`. The site marks this as Joel’s placement. Generation writes the combined placements, inputs, unranked records and overrides to `apps/site/dist/tiers.json`.
 - Edit watch picks in `.brain/data/watch.json`. Keep the snapshot in `.brain/data/watch-evidence.json` fixed for this research pass. The build checks each pick against it and produces `/watch` and its playlist links.

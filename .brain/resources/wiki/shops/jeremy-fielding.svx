@@ -1,0 +1,26 @@
+---
+title: "Jeremy Fielding’s shop"
+found: "Dec 31, 2026"
+preview:
+  kind: "Shops"
+  detail: "Full-size printed arm parts go through a fit check before Jeremy cuts metal."
+---
+
+Jeremy Fielding [printed parts of his robot arm at full size](https://embedded.fm/transcripts/385) to see how they fit before machining them. In the interview at 34:46, he distinguishes those prints from the small KUKA model he used to explain the arm.
+
+## The first shop measured 8 × 12 ft outside
+
+That’s the approximate footprint Jeremy gave in his [2019 interview at 2:29](https://blogs.solidworks.com/products/solidworks/born-to-design-podcast-engineering-tips-and-tricks-from-the-youtube-engineer-jeremy-fielding/). Several tools shared one flip-top bench. In his [next shop · 7:30](https://www.youtube.com/watch?v=4HHfWLQ-20w&t=450s), he had room for wall storage and later ran [dust ducts overhead with automated gates · 9:05](https://www.youtube.com/watch?v=-puYg4p-AkM&t=545s). Current floor area and electrical service are unknown.
+
+## What he builds with
+
+| Station | Machines and controls |
+| --- | --- |
+| Stock prep | A [horizontal bandsaw · 1:20](https://www.youtube.com/watch?v=LyDf5t3f9Eo&t=80s) and a [circular cutoff saw · 2:20](https://www.youtube.com/watch?v=LyDf5t3f9Eo&t=140s) cut stock before milling. |
+| Milling | An [enclosed Mini Mill · 2:40](https://www.youtube.com/watch?v=LyDf5t3f9Eo&t=160s) holds parts in a vise and uses [flood coolant · 5:10](https://www.youtube.com/watch?v=LyDf5t3f9Eo&t=310s). The generation and options are unknown. |
+| Printing | A [Formlabs Form 4L · 6:50](https://www.youtube.com/watch?v=KgehBgU0SO0&t=410s) handles large resin prints. The same project shows [filament printing · 18:00](https://www.youtube.com/watch?v=KgehBgU0SO0&t=1080s). |
+| Motion control | Jeremy mounted an [automated high-speed camera · 19:00](https://www.youtube.com/watch?v=enNRvZ5BhjM&t=1140s) on a [PBC Linear rail](https://www.youtube.com/watch?v=enNRvZ5BhjM). He also published the [Python controls for his table saw](https://github.com/jengineer1/CNCTablesaw). |
+
+## The earlier four-axis table
+
+Jeremy built a [CNC table with a spindle and plasma torch](https://www.youtube.com/watch?v=rR9ZU63vnVw). A [rotary fixture turns tube under the torch · 9:35](https://www.youtube.com/watch?v=rR9ZU63vnVw&t=575s). He reports [about $11,700 including wiring and hardware](https://www.youtube.com/watch?v=MRRTHFgoC7I) for that machine. Total shop spending is unknown.

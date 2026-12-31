@@ -1,0 +1,24 @@
+---
+title: "Will Cogley’s shop"
+found: "Dec 31, 2026"
+preview:
+  kind: "Shops"
+  detail: "A sound meter, a servo fixture and a face mold share a home animatronics workshop."
+---
+
+Which servo would you want inside a face? Will Cogley [sets a sound meter 10 cm away · 6:15](https://www.youtube.com/watch?v=G8TKJH7o5Fs&t=375s), takes three readings at each setting and [listens to the motion · 7:15](https://www.youtube.com/watch?v=G8TKJH7o5Fs&t=435s). His [results sheet](https://docs.google.com/spreadsheets/d/1ywg90rtMbh5Y5wNKnRR1L0QeVY-tp9ysm0P0sBzwv-Q/edit?usp=sharing) keeps the readings and his own ranking separate.
+
+## A rack beside the bench
+
+In his December 2024 home lab tour, Will puts tools on [wall panels · 1:50](https://www.youtube.com/watch?v=z_9knFW2QJY&t=110s), stacks [Bambu Lab P1 series printers · 3:19](https://www.youtube.com/watch?v=z_9knFW2QJY&t=199s) and hangs [small filament reels under a shelf · 5:48](https://www.youtube.com/watch?v=z_9knFW2QJY&t=348s). He [monitors printer power · 11:50](https://www.youtube.com/watch?v=z_9knFW2QJY&t=710s). Floor area, circuit ratings and the current printer count are unknown.
+
+## Making the face move
+
+| Job | What Will uses |
+| --- | --- |
+| Print the mechanism | The [filament print · 0:50](https://www.youtube.com/watch?v=d1T_bfpBC5o&t=50s) shows the mechanism taking shape. The [Coglet guide](https://nmrobots.com/pages/coglet) calls for a 0.4 mm nozzle. |
+| Print small parts | The [printer link in the description](https://www.youtube.com/watch?v=G8TKJH7o5Fs) and [footage of the resin setup · 3:35](https://www.youtube.com/watch?v=G8TKJH7o5Fs&t=215s) point to a Formlabs Form 4. The model plate is hard to read. |
+| Cast the face | Will [brushes material into a mold · 5:30](https://www.youtube.com/watch?v=04pm_TBCAJw&t=330s). An [earlier build · 6:50](https://www.youtube.com/watch?v=yWrldOS6xBw&t=410s) shows silicone. The later mix is unknown. |
+| Center the servos | The [CogNog controller](https://github.com/will-cogley/Coglet/blob/main/CogNogDatasheet.md) has a calibration mode and a test button that moves the servos 10° either side of center. The [open assembly · 7:30](https://www.youtube.com/watch?v=04pm_TBCAJw&t=450s) leaves the connections exposed. |
+
+[Will Cogley’s channel profile](/channels/willcogley) · [Animatronic eyeball](/projects/eyeball)

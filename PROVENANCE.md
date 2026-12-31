@@ -1,5 +1,7 @@
 # Provenance
 
+The December 31, 2026 [shop comparison](/shops) covers 13 workshops. Each page cites public tours, builds, interviews or project documentation. Measurements keep the date and scope the maker gave them. Inventories distinguish demonstrations, loans and parts made elsewhere. The comparison uses a separate roster from the channel growth study.
+
 On Dec 15, 2026, we redrew 27 napkin illustrations with [Nano Banana 3 on fal](https://fal.ai/models/google/nano-banana-3/edit/api). The layouts came from the previous public illustrations with corrections to the servo power example and pulse timing. The [original guides](.agents/skills/napkin-sketches/references/guides/) let contributors reproduce the inputs without access to the earlier repository. Each light and dark pair shares one drawing. An offline compositor extracted the strokes from the first edition, removed the paper and kept a single opacity mask for both themes. For cutting, dimensions and wiring, use the separate technical drawings and build instructions.
 
 Creator avatars link to the `og:image` URLs from the public YouTube channel pages in `.brain/data/channels.json`, read Nov 24, 2026. No image files are copied. This does not refresh the roster figures.

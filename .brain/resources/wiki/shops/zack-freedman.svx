@@ -1,0 +1,29 @@
+---
+title: "Zack Freedman’s Voidstar Lab"
+found: "Dec 31, 2026"
+preview:
+  kind: "Shops"
+  detail: "An island bench for filming, a rolling bench for printers and a parts bin that lights up when you search."
+---
+
+Zack Freedman put his [antistatic workbench in the middle of the room · 14:58](https://www.youtube.com/watch?v=2R-KDji7tGE&t=898s) so a camera could move around it. In the print room he put the [E3D ToolChanger and Bambu X1C bench on casters · 19:02](https://www.youtube.com/watch?v=2R-KDji7tGE&t=1142s) so he could reach the backs of the machines.
+
+## What fit downstairs
+
+The [2023 move tour · 15:36](https://www.youtube.com/watch?v=2R-KDji7tGE&t=936s) covers three basement rooms plus extra space. Square footage and electrical capacity are unknown. Zack counted [six printers in his earlier apartment · 2:12](https://www.youtube.com/watch?v=BBK1qFYNsWE&t=132s). The current count is unknown.
+
+In 2025 the [loaned Vision Miner 22 IDEX v3 was still in the garage · 28:26](https://www.youtube.com/watch?v=7zIKTzEVW_k&t=1706s) because Zack had no way to move it into the workshop.
+
+## Printers and outside work
+
+| Project | Equipment and terms |
+| --- | --- |
+| Multicolor printing | In a sponsored demo, a [Snapmaker U1 · 1:08](https://www.youtube.com/watch?v=vBdqbnfvj_A&t=68s) swaps [four independent extruders · 1:26](https://www.youtube.com/watch?v=vBdqbnfvj_A&t=86s). |
+| Filament tests | The tests used a supplied [Pantheon HS3 · 16:30](https://www.youtube.com/watch?v=7zIKTzEVW_k&t=990s) and a borrowed [LulzBot Mini 3 · 30:02](https://www.youtube.com/watch?v=7zIKTzEVW_k&t=1802s). |
+| Radio-controlled car | Vision Miner [loaned a 22 IDEX v4 · 25:05](https://www.youtube.com/watch?v=i10rxmsKHts&t=1505s) and [printed some parts at its factory · 25:14](https://www.youtube.com/watch?v=i10rxmsKHts&t=1514s). |
+
+## The electronics bench
+
+Zack used a [Snapmaker 2.0 AT series machine](https://www.youtube.com/watch?v=Hm_JrACrmVs) to [mill a circuit board · 14:20](https://www.youtube.com/watch?v=Hm_JrACrmVs&t=860s) in 2022. He joined the two sides with [0.8 mm rivets · 14:49](https://www.youtube.com/watch?v=Hm_JrACrmVs&t=889s). His [instrument list](https://www.youtube.com/watch?v=SSp1wn0Abck) includes a Fluke 87 multimeter, a logic analyzer and a Bus Pirate 3.6.
+
+[Gridfinity bins · 7:30](https://www.youtube.com/watch?v=ra_9zU-mnl8&t=450s) use a 42 mm square grid. In the [Litfinity prototype · 22:12](https://www.youtube.com/watch?v=7WAhquGQq3o&t=1332s), searching for a part lights up the bin that holds it.

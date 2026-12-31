@@ -1,0 +1,27 @@
+---
+title: "Colin Furze’s shed and barn"
+found: "Dec 31, 2026"
+preview:
+  kind: "Shops"
+  detail: "A 5 × 3.5 m shed at home and a separate barn with a full-sheet plasma table."
+---
+
+In Colin Furze’s barn, the [fabrication table and bandsaw sit at the same height · 5:57](https://www.youtube.com/watch?v=MSY_d9907QY&t=357s). A roller guides long stock from one to the other. Colin gives the [Siegmund table · 5:10](https://www.youtube.com/watch?v=MSY_d9907QY&t=310s) dimensions as 2.5 × 1.2 m.
+
+## The shed, garage and barn
+
+Colin measured his [main shed · 23:17](https://www.youtube.com/watch?v=fqTDfpIpub4&t=1397s) at 5 × 3.5 m in 2020. That works out to 17.5 m², about 188 ft². It held a [Baileigh PL-1022VS lathe · 1:48](https://www.youtube.com/watch?v=fqTDfpIpub4&t=108s) and a [hydraulic press · 4:14](https://www.youtube.com/watch?v=fqTDfpIpub4&t=254s). The [steel rack and Swifty plasma table · 23:41](https://www.youtube.com/watch?v=fqTDfpIpub4&t=1421s) were in a separate garage.
+
+In 2022 he got the use of [a barn for bigger projects · 0:18](https://www.youtube.com/watch?v=MSY_d9907QY&t=18s). The area of the barn and the combined floor area are unknown.
+
+## Machines in the 2022 barn tour
+
+| Job | Equipment |
+| --- | --- |
+| Cut steel | A [Swift-Cut Pro plasma table · 13:36](https://www.youtube.com/watch?v=MSY_d9907QY&t=816s) takes roughly 2.5 × 1.25 m sheets. Colin identifies a [105 A Hypertherm source · 13:42](https://www.youtube.com/watch?v=MSY_d9907QY&t=822s). |
+| Weld | The [Lincoln Electric MIG welder · 4:08](https://www.youtube.com/watch?v=MSY_d9907QY&t=248s) has a movable wire feeder. Colin credits Lincoln’s support. |
+| Turn and drill | A [Meyer SG1046 centre lathe · 17:08](https://www.youtube.com/watch?v=MSY_d9907QY&t=1028s) and a [DIMAKIN drill with a reversing tap cycle · 19:16](https://www.youtube.com/watch?v=MSY_d9907QY&t=1156s). |
+| Work wood | The [Robland NLX410 Pro · 7:50](https://www.youtube.com/watch?v=MSY_d9907QY&t=470s) combines a sliding saw, planer, thicknesser and spindle moulder. |
+| Cut and engrave | An [HPC LS1290 laser · 21:12](https://www.youtube.com/watch?v=MSY_d9907QY&t=1272s) handles wood, plastic, leather and card. |
+
+In 2026 Colin [used a lathe to spin a magnetic heater · 10:48](https://www.youtube.com/watch?v=kkTz5ZPNZdA&t=648s) and [made a printed forming jig · 13:08](https://www.youtube.com/watch?v=kkTz5ZPNZdA&t=788s). Those shots leave the lathe and printer models open.

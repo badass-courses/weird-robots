@@ -44,6 +44,7 @@ Browse all 45 builds on the [Idea board](/projects/ideas), or jump straight into
 
 ## Research
 
+- [Shops](/shops) · Compare the space, machines and test rigs in 13 makers’ workshops.
 - [Small, growing YouTube makers](/maker): The research overview.
 - [Creation patterns](/patterns): An Alexandrian pattern language built from maker videos.
 - Read [timestamped pattern examples](/examples), or browse the evidence [by creator](/patterns/by-creator) or [by pattern](/patterns/by-pattern).

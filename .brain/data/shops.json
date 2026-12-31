@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "stuff-made-here",
+    "name": "Stuff Made Here",
+    "space": "About 8,000 ft² under construction in 2022",
+    "machines": "Tormach 1100MX and 15LX, Flow Mach 200, Form 4",
+    "example": "Turn a batch of identical pivots",
+    "source": "https://www.youtube.com/watch?v=BuRyQYf03xA&t=546s"
+  },
+  {
+    "slug": "aaed-musa",
+    "name": "Aaed Musa",
+    "space": "Bedroom bench and two printers at an office",
+    "machines": "Form 4, lever and scale, joint test rig",
+    "example": "Check the timer at 1,000 hours",
+    "source": "https://www.youtube.com/watch?v=GFLa1b1juUo&t=1160s"
+  },
+  {
+    "slug": "james-bruton",
+    "name": "James Bruton",
+    "space": "30 × 10 ft filming loft in 2018, separate print room",
+    "machines": "LulzBot printers, CNC router, Lincoln welder",
+    "example": "Ride the bike on a sports court",
+    "source": "https://www.youtube.com/watch?v=ZVFB2g25OkM&t=1400s"
+  },
+  {
+    "slug": "will-cogley",
+    "name": "Will Cogley",
+    "space": "Home workshop with a printer rack in 2024",
+    "machines": "Bambu P1 series, servo fixture, sound meter",
+    "example": "Measure servo noise at 10 cm",
+    "source": "https://www.youtube.com/watch?v=G8TKJH7o5Fs&t=375s"
+  },
+  {
+    "slug": "jeremy-fielding",
+    "name": "Jeremy Fielding",
+    "space": "First shop about 8 × 12 ft outside, later shop size unknown",
+    "machines": "Mini Mill, Form 4L, camera rail",
+    "example": "Move a high-speed camera along a rail",
+    "source": "https://www.youtube.com/watch?v=enNRvZ5BhjM&t=1140s"
+  },
+  {
+    "slug": "inheritance-machining",
+    "name": "Inheritance Machining",
+    "space": "14 × 28 ft garage in 2022",
+    "machines": "Enco knee mill, JMT lathe, Atlas 7B",
+    "example": "Cut a domino on a shaper",
+    "source": "https://www.youtube.com/watch?v=AUhvdmYmo1k&t=1181s"
+  },
+  {
+    "slug": "this-old-tony",
+    "name": "This Old Tony",
+    "space": "Garage, dimensions unknown",
+    "machines": "MAHO CNC conversion, Colchester Student, Startrite bandsaw",
+    "example": "Adjust a thread fit at the controller",
+    "source": "https://www.youtube.com/watch?v=lVYu8KUYAgY&t=1047s"
+  },
+  {
+    "slug": "blondihacks",
+    "name": "Blondihacks",
+    "space": "Half a two-car garage in 2022",
+    "machines": "Manual PM-728VT, PM-1022 lathe, Atlas 7B",
+    "example": "Walk from the machines to inspection",
+    "source": "https://www.youtube.com/watch?v=p6aZoGXPibU&t=159s"
+  },
+  {
+    "slug": "clough42",
+    "name": "Clough42",
+    "space": "About two of three garage bays in 2023",
+    "machines": "PM-728VT CNC conversion, Grizzly G0602, ACRA grinder",
+    "example": "Select a feed on a manual lathe",
+    "source": "https://www.youtube.com/watch?v=CymKcfT7QHA&t=710s"
+  },
+  {
+    "slug": "simone-giertz",
+    "name": "Simone Giertz",
+    "space": "Rebuilt backyard workshop",
+    "machines": "CNC router, table saw, bandsaw, drill press",
+    "example": "Feed plywood through the open door",
+    "source": "https://www.youtube.com/watch?v=O8PKhwdFXHk&t=563s"
+  },
+  {
+    "slug": "colin-furze",
+    "name": "Colin Furze",
+    "space": "5 × 3.5 m main shed in 2020, separate barn",
+    "machines": "Swift-Cut Pro, Meyer SG1046, Lincoln MIG in the barn",
+    "example": "Roll stock from table to saw",
+    "source": "https://www.youtube.com/watch?v=MSY_d9907QY&t=357s"
+  },
+  {
+    "slug": "adam-savage-tested",
+    "name": "Adam Savage’s Cave",
+    "space": "About 450 ft² of work space, almost 600 ft² added in 2024",
+    "machines": "Chieftain lathe, Sharp mill, Laguna 14CX, Fuse 1+",
+    "example": "Put the deburring wheel beside the mill",
+    "source": "https://www.youtube.com/watch?v=IoTN5s-YFI4&t=808s"
+  },
+  {
+    "slug": "zack-freedman",
+    "name": "Zack Freedman",
+    "space": "Three basement rooms plus extra space in 2023",
+    "machines": "E3D ToolChanger, Bambu X1C, Gridfinity bins",
+    "example": "Roll the bench out to reach printer backs",
+    "source": "https://www.youtube.com/watch?v=2R-KDji7tGE&t=1142s"
+  }
+]

@@ -1,0 +1,23 @@
+---
+title: "This Old Tony’s garage"
+found: "Dec 31, 2026"
+preview:
+  kind: "Shops"
+  detail: "Tony cuts a thread, tests the fit and runs the same program again with one number changed."
+---
+
+Tony [cuts an internal thread · 14:52](https://www.youtube.com/watch?v=lVYu8KUYAgY&t=892s), tries the fit and [changes the tool wear offset · 17:27](https://www.youtube.com/watch?v=lVYu8KUYAgY&t=1047s). That adjustment tells the controller how far to move the cutter on the next pass. He runs the same program again and shows [what happens when the fit gets too loose · 18:39](https://www.youtube.com/watch?v=lVYu8KUYAgY&t=1119s).
+
+## Which machine gets the floor space?
+
+The [Startrite 18-T-10 bandsaw · 2:10](https://www.youtube.com/watch?v=5kRCT18R3LY&t=130s) took the shaper’s place in 2018. Tony [sold the shaper to help pay for it · 3:33](https://www.youtube.com/watch?v=5kRCT18R3LY&t=213s). Later he moved the [MAHO mill away from the garage door · 0:58](https://www.youtube.com/watch?v=tiVWBOBUlaA&t=58s) and into the [CNC router’s old spot · 1:27](https://www.youtube.com/watch?v=tiVWBOBUlaA&t=87s). The garage area and electrical service rating are unknown.
+
+## The machines behind the cuts
+
+| Job | What the videos establish |
+| --- | --- |
+| CNC milling | Tony converted the MAHO to three-axis control with [a tool setter · 19:18](https://www.youtube.com/watch?v=tiVWBOBUlaA&t=1158s) and [servo drives · 24:42](https://www.youtube.com/watch?v=tiVWBOBUlaA&t=1482s). He [names the mill again in 2025 · 4:01](https://www.youtube.com/watch?v=lVYu8KUYAgY&t=241s). The exact model is unknown. |
+| Manual milling | An earlier [Schaublin 13 · 0:49](https://www.youtube.com/watch?v=R38LmgrXzFI&t=49s) replaced the [Bridgeport he sold · 2:37](https://www.youtube.com/watch?v=R38LmgrXzFI&t=157s). |
+| Turning | Tony shows the [Colchester Student and its digital readout · 5:03](https://www.youtube.com/watch?v=nTG1TTR1CJk&t=303s), a separate [mini lathe · 1:00](https://www.youtube.com/watch?v=05vUCdzhoe4&t=60s) and a [turning attachment for his router · 17:20](https://www.youtube.com/watch?v=mAZei3wpBe0&t=1040s). |
+| Grinding | He [checks the ways on a surface grinder · 14:40](https://www.youtube.com/watch?v=RjwKQCiDgBQ&t=880s), the sliding surfaces that guide the table. The model is unknown. |
+| Welding | He [identifies his HTP Revolution · 5:16](https://www.youtube.com/watch?v=ThSLfcZfS8A&t=316s). The [2500](https://www.youtube.com/watch?v=mq1pJ76moxw) handles TIG, MIG and stick welding. |
