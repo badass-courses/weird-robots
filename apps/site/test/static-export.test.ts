@@ -590,6 +590,9 @@ it("publishes plain-text .md twins only for the Ratcam course pages", () => {
     "/projects/ratcam/make-him-look-at-you",
     "/projects/ratcam/write-down-who-yours-is",
     "/projects/ratcam/draw-him-flat",
+    "/projects/ratcam/build-a-bust",
+    "/projects/ratcam/keep-him-himself",
+    "/projects/ratcam/give-him-a-room",
     "/projects/ratcam/model-sheet",
   ];
 
@@ -627,18 +630,10 @@ it("publishes plain-text .md twins only for the Ratcam course pages", () => {
   expect(read(fileFor("/projects/ratcam/model-sheet"))).not.toContain(
     "What's on our nine pages"
   );
-  expect(read(fileFor("/projects/ratcam/make-him-look-at-you"))).not.toContain(
-    "Linked from"
-  );
-  expect(
-    read(fileFor("/projects/ratcam/write-down-who-yours-is"))
-  ).not.toContain("Linked from");
-  expect(read(fileFor("/projects/ratcam/draw-him-flat"))).not.toContain(
-    "Linked from"
-  );
-  expect(read(fileFor("/projects/ratcam/model-sheet"))).not.toContain(
-    "Linked from"
-  );
+
+  for (const route of lessons.slice(1)) {
+    expect(read(fileFor(route)), route).not.toContain("Linked from");
+  }
 
   const guide = read("llms.txt");
 
@@ -649,7 +644,4 @@ it("publishes plain-text .md twins only for the Ratcam course pages", () => {
   expect(order.every((position) => position > 0)).toBe(true);
   expect(order).toEqual([...order].toSorted((left, right) => left - right));
   expect(guide).not.toContain("/projects/ratcam/draw-his-faces");
-  expect(guide).not.toContain("/projects/ratcam/build-a-bust");
-  expect(guide).not.toContain("/projects/ratcam/keep-him-himself");
-  expect(guide).not.toContain("/projects/ratcam/give-him-a-room");
 });

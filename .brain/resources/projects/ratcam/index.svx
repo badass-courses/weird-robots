@@ -7,7 +7,7 @@ preview:
   detail: "Meet ShitRat on his couch and see how far you can get today with a character of your own."
 ---
 
-<nav class="course-nav" aria-label="Ratcam lessons"><strong>0&nbsp;Meet the rat</strong> · <a href="/projects/ratcam/make-him-look-at-you">1&nbsp;Make him look at you</a> · <a href="/projects/ratcam/write-down-who-yours-is">2&nbsp;Write down who yours is</a> · <a href="/projects/ratcam/draw-him-flat">3&nbsp;Draw him flat</a></nav>
+<nav class="course-nav" aria-label="Ratcam lessons"><strong>0&nbsp;Meet the rat</strong> · <a href="/projects/ratcam/make-him-look-at-you">1&nbsp;Make him look at you</a> · <a href="/projects/ratcam/write-down-who-yours-is">2&nbsp;Write down who yours is</a> · <a href="/projects/ratcam/draw-him-flat">3&nbsp;Draw him flat</a> · <a href="/projects/ratcam/build-a-bust">4&nbsp;Build a bust, then try to break it</a> · <a href="/projects/ratcam/keep-him-himself">5&nbsp;Keep him himself</a> · <a href="/projects/ratcam/give-him-a-room">6&nbsp;Give him a room</a></nav>
 
 <video-player provider="mux" video-id="X00Z02k1mys2udn73e6DhMgp2fPOv01agJ02969QvbqQJeY" title="The Sewer Lair: 30-second living poster loop" mode="loop" rendition="1080p" poster="/ratcam/the-sewer-lair-web-v2.webp"></video-player>
 
@@ -39,7 +39,7 @@ Think of a line he'd say on a call. You'll try it out on our rat first. Change t
 
 Then you get a picture of your character and write down what gives him away, in a file called `LIKENESS.md`. After that you draw him flat, from the front and from the side.
 
-You use those two drawings to shape a bust. That's a head and shoulders with arms you can move. He stays in plain clay. You check that he's still himself, put him in a corner of a room and give him that pause again.
+You use those two drawings to shape a bust. That's a head and shoulders with arms you can move. He's made of clay, and he can have his own colours. You check that he's still himself, put him in a corner of a room and give him that pause again.
 
 The arm in your last shot is a new arm. What travels from the webcam to the room is your timing. Which word got the gesture? Did his head or his hand move first? How long did he sit still before he moved? You set those numbers again by hand.
 
@@ -47,9 +47,9 @@ The arm in your last shot is a new arm. What travels from the webcam to the room
 
 You can run the rat, record your take and make the drawings now. That gets you through [**Draw him flat**](/projects/ratcam/draw-him-flat). An agent playing a learner walked those lessons on a Mac, with a sad pelican called Gerald. You'll meet him.
 
-From **Build a bust, then try to break it** on, you need the starter: a blocky body with the bones that move him already in place, two practice drawings, and a Blender scene for the portrait and the room. Blender is the free 3D program we used.
+From [**Build a bust, then try to break it**](/projects/ratcam/build-a-bust) on, you need the starter: a blocky body with the bones that move him already in place, two practice drawings, and a Blender scene for the portrait and the room. Blender is the free 3D program we used.
 
-We've built the starter and run it. It isn't a download yet.
+[Download the starter](https://weirdrobots.com/ratcam/ratcam-starter.zip) (1.7 MB). MIT licence: take him apart and turn him into somebody else.
 
 We made ShitRat with a crew of agents. Nobody has taken the whole course from a blank screen to a finished loop with a single agent yet.
 

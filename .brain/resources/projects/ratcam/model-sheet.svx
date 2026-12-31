@@ -123,11 +123,11 @@ So the sheet ends with a question, not a measurement. Would someone who saw the 
 
 You can finish the lessons without this. Make a sheet when another agent, or another person, has to draw him.
 
-Bring `LIKENESS.md` and what you've got. With the drawings from [**Draw him flat**](/projects/ratcam/draw-him-flat) you get two views, and that's enough to start. If you have him in Blender you get six. The lessons that build him there come next.
+Bring `LIKENESS.md` and what you've got. With `my-scene.blend` from [**Keep him himself**](/projects/ratcam/keep-him-himself) you get six views. With the drawings from [**Draw him flat**](/projects/ratcam/draw-him-flat) you get two.
 
-1. **Go all the way round.** If he's in Blender:
+1. **Go all the way round.** With a scene:
 
-   > Make a folder called `sheet` next to [my Blender file]. Draw [my character] alone, looking straight ahead with his arms straight out, from six sides: front, three-quarter front, his left, back, three-quarter back, his right. Use one level camera without perspective and the same scale for all six. Even white light, flat grey behind him. Don't save anything in the scene.
+   > Make a folder called `sheet` next to `my-scene.blend`. Draw [my character] alone, looking straight ahead with his arms straight out, from six sides: front, three-quarter front, his left, back, three-quarter back, his right. Use one level camera without perspective and the same scale for all six. Even white light, flat grey behind him. Don't save anything in the scene.
    >
    > Put them on one page in two rows, with lines running across at the top of his head, his eyes, the tip of [his beak], his shoulders and the floor, and the height in millimetres beside each line. Save it as `sheet/all-the-way-round.png`. Then check the finished picture. The top, the tip and the floor have to be on the same lines from the front and from the side. Show me, and tell me how many pixels they miss by.
 
@@ -161,7 +161,7 @@ Bring `LIKENESS.md` and what you've got. With the drawings from [**Draw him flat
 
 ## What you should see
 
-This is Gerald's. He's the sad pelican from the lessons, built in Blender by now.
+This is Gerald's, from the bust in the lessons.
 
 <figure class="idea-photo"><a href="https://weirdrobots.com/ratcam/gerald-sheet-all-the-way-round-full.jpg"><img src="/ratcam/gerald-sheet-all-the-way-round.webp" alt="Six painted clay turnaround views of Gerald the pelican with his wings outstretched — front, three-quarter front, his left, back, three-quarter back, and his right — crossed by seven horizontal height lines from 0 mm floor to 429 mm top, including 188 mm dent and 344 mm eyes." width="2000" height="1086" loading="lazy"></a><figcaption>Gerald in his colours from six sides, wings out, seven lines running across · <a href="https://weirdrobots.com/ratcam/gerald-sheet-all-the-way-round-full.jpg">Full size</a></figcaption></figure>
 
@@ -191,7 +191,7 @@ With only two drawings, the first page looks like this.
 
 ---
 
-[← Course welcome](/projects/ratcam) · [2 Write down who yours is](/projects/ratcam/write-down-who-yours-is) · [3 Draw him flat](/projects/ratcam/draw-him-flat)
+[← Course welcome](/projects/ratcam) · [2 Write down who yours is](/projects/ratcam/write-down-who-yours-is) · [3 Draw him flat](/projects/ratcam/draw-him-flat) · [5 Keep him himself](/projects/ratcam/keep-him-himself)
 
 <!-- FOR THE AGENT -->
 This page is optional. Never make the learner finish a sheet before a lesson. One page at a time, and wait after each picture. Open every picture for the learner or give its full path.
@@ -211,13 +211,13 @@ sheet/
   him-and-not-him.png
 ```
 
-**If the learner has the starter from the later lessons (it isn't out yet) and it has `sheet.py`,** it does step 1 with a scene, and most of step 2. Leave the colours off if he's still in clay. `dent=188` adds a line at that height.
+**If the starter has `sheet.py`,** it does step 1 with a scene, and most of step 2. Leave the colours off if he's still in clay. `dent=188` adds a line at that height.
 
 ```sh
 blender --background my-scene.blend --python sheet.py -- beak=#e8962e rest=#f2efe6 dent=188
 ```
 
-**Without it, the views.** In any scene find his mesh, eyes and bones first and ask if you aren't sure. In the starter's scene use `portrait.bust`, `portrait.eye.L`, `portrait.eye.R` and `portrait.bones`. Hide everything else and set the bones to rest position, so his arms are straight out. He faces -Y and his left is +X. Point his eyes far ahead by moving `portrait.look` out in front of him at eye height.
+**Without it, the views.** In the starter's scene use `portrait.bust`, `portrait.eye.L`, `portrait.eye.R` and `portrait.bones`. Hide everything else and set the bones to rest position, so his arms are straight out. He faces -Y and his left is +X. Point his eyes far ahead by moving `portrait.look` out in front of him at eye height.
 Orthographic camera, same scale, same height in the frame, all six. Level means level: no tilt at all. Front at 0 degrees, three-quarter front at 45 towards his left, his left at 90, three-quarter back at 135, back at 180, his right at 270.
 Light him with an even white world, view transform Standard, no look. Mid-grey behind him.
 

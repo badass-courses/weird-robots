@@ -1,0 +1,120 @@
+---
+title: "Build a bust, then try to break it"
+preview:
+  kind: "Weird Robots · Ratcam 4"
+  art: "/ratcam/4-arm-up-head-over.webp"
+  theme: "split"
+  detail: "Shape a blocky body to your two drawings, then lift the arm and lean the head to find what a still pose was hiding."
+---
+
+<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0&nbsp;Meet the rat</a> · <a href="/projects/ratcam/make-him-look-at-you">1&nbsp;Make him look at you</a> · <a href="/projects/ratcam/write-down-who-yours-is">2&nbsp;Write down who yours is</a> · <a href="/projects/ratcam/draw-him-flat">3&nbsp;Draw him flat</a> · <strong>4&nbsp;Build a bust, then try to break it</strong> · <a href="/projects/ratcam/keep-him-himself">5&nbsp;Keep him himself</a> · <a href="/projects/ratcam/give-him-a-room">6&nbsp;Give him a room</a></nav>
+
+<blockquote class="lesson-line">"the mesh around the armpit is insanely bad"</blockquote>
+
+A mesh is the net of points and faces a 3D model is made of. One that stands still can hide a broken shoulder. Ours did, right up until he lifted his arm. So in this lesson you build a little, then go looking for the fault on purpose.
+
+<figure class="idea-photo"><img src="/ratcam/4-arm-up-head-over.webp" alt="The clay practice bust with its left arm raised and head leaning over, shown from the front, three-quarter, and below." width="1600" height="482" loading="lazy"><figcaption>The practice bust with its left arm up and its head leaning over, seen from the front, three-quarter and below.</figcaption></figure>
+
+## Your turn
+
+1. **Set up the bench.** A bust is a head, neck, shoulders and arms. This one starts blocky and already has bones, the named hinges that move the surface. The box modelling tool lets your agent move the points of the rough box and makes a picture after each edit. A terminal can't show them, so ask your agent to open each one or say where it is.
+
+   [Download the starter](https://weirdrobots.com/ratcam/ratcam-starter.zip) (1.7 MB). MIT licence: take him apart and turn him into somebody else.
+
+   Bring `front.png`, `left.png` and `LIKENESS.md` from the last lesson. No drawings of your own? The starter has a practice pair. Leave `finished-bust.json` closed. It's our answer.
+
+   You need a 64-bit Linux machine or an Apple silicon Mac, with Node 24.22.1 or later and the pnpm version the project asks for. [Baku releases](https://github.com/anomalyco/baku/releases/tag/v0.7.5) · [Box modelling README](https://github.com/joelhooks/rat-stack/blob/7e4846f6cc1085ff8c41bb16752c8b9b2dc46be2/packages/box-modeling/README.md#run-it)
+
+   > Download my platform's Baku release and unpack it into [my work folder]. Use its `bin/ba` and set `BAKU_RUNTIME_DIR` to a folder inside my work folder. Clone https://github.com/joelhooks/rat-stack and check out revision 7e4846f6cc1085ff8c41bb16752c8b9b2dc46be2. From its root run `pnpm install` and `pnpm --filter @rat-stack/box-modeling... build`.
+   >
+   > Make three folders in my work folder: `drawings`, `models` and `looks`. Fill in the starter's `config.json` with full paths on my machine. It's the only starter file you change. Its `pictures` is my `drawings` folder. Copy my two drawings into `drawings` and `bust.json` into `models`.
+   >
+   > Register the box modelling tool with [my agent] as an MCP server, a program the agent can call. Do it from my work folder and for that folder only. In Claude Code that's `--scope project`. The command is `node`, then the full path to `packages/box-modeling/dist/main.js`, then the full path to that `config.json`. Give the server `BAKU_RUNTIME_DIR` as an environment variable. Then tell me to restart you.
+
+   Start your agent again in your work folder. If it asks whether to use the new server, say yes. The default is no. It won't remember this lesson, so tell it where you are.
+
+   > Read https://weirdrobots.com/projects/ratcam/build-a-bust.md, with the part for the agent at the end. We've finished step 1. Go on with step 2.
+
+2. **Break him before you fix him.** Leave the explanation below until you've looked at him.
+
+   > Open an empty model with `box_open`. Put the joint list from `joints.json` in with `box_put_skeleton`, then use `box_import` to add `bust` as part `bust`. Show me the front at rest. Ask what might move that should stay still, and wait for my guess. Then raise his left arm 75 degrees and show me the front and three-quarter views.
+
+3. **Raise the armpit.** The wires you see are the cage, the rough surface the tool smooths. Follow the underside of the arm to where it joins the chest. Its points sit too low. Move them up and try the same lift.
+
+   > Raise the low rows where the arm joins the chest. Pick each row by its place in the table, only the points from `y = -22` to `y = 22`, and change only the height. Go through the table row by row, from left to right. Then show me the same lift again, next to the broken one.
+
+   | Across, x (mm) | Old heights, top first (mm) | New heights (mm) |
+   | --- | --- | --- |
+   | 80 | 118, 87, 55 | 136, 121, 106 |
+   | 100 | 129.33, 108.67, 88 | 138.33, 126.67, 115 |
+   | 125 | 112 | 116 |
+
+4. **Make him yours.** Now your drawings go behind him. His armpits set the scale, the two spots where the underside of an arm meets his body. On the bust they're 160 millimetres apart, so that's what they are in your front drawing. His shoulders stay put and everything else moves to fit. His head may end up twice as big. That's fine.
+
+   > Load `front.png` and `left.png` with `box_reference`, both at one scale: measure from armpit to armpit in the front drawing and call that 160 mm. Put the top edge of his arms at 150 mm. The side drawing has no arms, so use the same row of pixels there. The middle of his neck is 0 in both. Cover everything below 0, and any loose hair, with `ignore`. Show me both before you change anything.
+   >
+   > Then fit him to the drawings one part at a time: chest, neck, head, and then [the thing that gives him away]. Both sides the same for now. If something has to grow, like a beak or a horn, pull it out a few short steps at a time and check after each. Show me both views after each part and wait for my call. Undo it if I say no.
+   >
+   > When a part moves, its bones move too. Put `neck` where his neck starts and `head` where it ends. Put `eye.L` and `eye.R` where his eyes are in the drawings. Load the changed list, and save it as `my-joints.json`.
+
+5. **Longer arms, if he has them.** Skip this if the arms in your drawing end about where the bust's do, 215 millimetres from his middle.
+
+   > In my front drawing his hand ends [379] mm from his middle. Stretch both arms to that. Leave everything up to x = 100 where it is. Every ring further out goes to 100 + (its old x - 100) x ([379] - 100) / 115. Start with the hand and work inwards. Then move the bones with them: `forearm` starts where the ring from 140 is now, `hand` where the one from 182 is, and each bone ends where the next one starts. Fit the height of each ring to the drawing. Save the list as `my-joints.json` and show me the arm lift again.
+
+   Long arms can't hang. They'll lie on the floor beside him.
+
+6. **The uneven part, then the lean.** So far both sides moved together. If your character has a dent on one of them, have your agent save a copy, turn the mirror off and put it in. Then try to break him again.
+
+   > Hold one arm up at the same angle and lean the head 25 degrees towards it. Show me the front, the view from below, and the side of that arm. Repeat with the other arm, from its own side. Wait for me to judge each pose, then save `my-bust`. Start a fresh server and open an empty model, put in `my-joints.json`, then import `my-bust`. Show me that the arm still lifts.
+
+## What you should see
+
+The first lift drags his ribs along with the arm. After the repair, the pull stays close to the shoulder.
+
+<figure class="idea-photo"><img src="/ratcam/3-broken-and-fixed.webp" alt="Side-by-side comparison of the blocky clay bust raising its left arm: on the left the low armpit drags the ribs upward, and on the right the repaired shoulder lifts cleanly." width="1600" height="724" loading="lazy"><figcaption>The same arm lift before and after the repair.</figcaption></figure>
+
+During the lean, look at the top of the raised shoulder. A soft dent is fine. A hole isn't. A wide head may touch the arm before 25 degrees. That's his head, not your repair. Lean him until just before.
+
+When you fit him to the drawings, look at the lines before the numbers. Here the thin grey line is the practice fellow after the repair, and the orange one is him with his head shaped.
+
+<figure class="idea-photo"><img src="/ratcam/5-over-the-drawings.webp" alt="Front and left orthographic outlines of the practice bust overlaid on the practice drawings, with thin grey showing the repaired bust and orange showing the shaped head and beak." width="1600" height="508" loading="lazy"><figcaption>The outline over the front and left practice drawings.</figcaption></figure>
+
+**Gap** says how far his outline is from the drawing. The practice fellow's front went from 3.8 millimetres to 1.7. Yours stays high while his arms are still too short. **Missing** says what the drawing has and he hasn't got yet.
+
+And this is what happens in the next lesson if you forget the eye bones.
+
+<figure class="idea-photo"><img src="/ratcam/gerald-eye-bones.webp" alt="Gerald twice in clay: on the left one eye sits on his neck and the other floats beside his beak because the eye bones were not moved, and on the right both eyes sit cleanly on his head." width="1440" height="830" loading="lazy"><figcaption>Gerald twice in clay: with one eye on his neck and one beside his beak, then with both where they belong.</figcaption></figure>
+
+Ask for a check. Ours began with "Clean". If yours says the surface passes through itself, ask where. Gerald's beak rests on his chest. You'd have to know where to look, so it stayed. If you can see it, pull that part out until it's clear.
+
+## Done when
+
+- You watched the failed lift and the repaired lift, then checked both sides with the head leaning over.
+- You can point to the feature from `LIKENESS.md` in the outline and in the model.
+- You started a fresh session, imported the saved bust after your own joints, and saw the arm lift again.
+
+## How ours went
+
+Joel looked at the rat in full fur and fancy light and wrote "temu shitrat". So everything came off, down to bare grey clay, where a bad shape has nowhere to hide. Then the rat lifted his arms. His upper arm was joined to his side like a sleeve sewn onto the side of a shirt, and it pulled strips of his chest up with it.
+
+<figure class="idea-photo"><img src="/ratcam/armpit-stretch-marked.webp" alt="Close-up quad wireframe of the rat's raised shoulder and armpit with the over-stretched faces highlighted in orange." width="1200" height="1164" loading="lazy"><figcaption>The rat's shoulder with the stretched faces marked in orange.</figcaption></figure>
+
+An overnight version passed every arm lift we tried. Then he leaned his neck towards the raised arm, and in 49 of 833 pictures we could see inside his shoulder. That's why you hold the arm up and move the head.
+
+Keep `my-bust.json` and `my-joints.json`. They belong together. In [**Keep him himself**](/projects/ratcam/keep-him-himself) you find out whether he's still the one in your picture.
+
+---
+
+[← 3 Draw him flat](/projects/ratcam/draw-him-flat) · [Course welcome](/projects/ratcam) · [Next · 5 Keep him himself →](/projects/ratcam/keep-him-himself)
+
+<!-- FOR THE AGENT -->
+Go one move at a time. Ask for the learner's guess at rest and wait before showing the lift. The low armpit is there on purpose; don't mention it early. Step 3 is the repair. Don't offer one of your own, and never change weights.
+Open every picture for the learner (`open` on a Mac, `xdg-open` on Linux) or give its full path. They're in `looks`. Never say "look above".
+Config paths have no spaces. Open him the same way every time: `box_open` empty, `box_put_skeleton`, `box_import`. Opening the JSON by name drops its weights.
+For poses use `box_look` with `pose` entries shaped like `{"joint":{"turn":{"y":angle}}}`. Left arm is `upper_arm.L` at -75 and neck at 25. Right arm is `upper_arm.R` at 75 and neck at -25. Use `front` and `below`, with `left` for the left arm and `right` for the right one. `three_quarter` and `back_quarter` both stand on his left.
+In `box_reference` each plate takes an `origin`, the pixel where 0, 0, 0 lands, and one `mmPerPixel`. Across, that's the middle of his neck. Down, it's 150 mm below the top edge of his arms. `ignore` takes `from` and `to` pixel pairs from the PNG's top-left corner. The practice drawings use origin [500, 600] and 0.5.
+Fit big before small: whole rings of the chest, neck and head first, single points last. New points get their weights from their neighbours.
+Fixed: the shoulders, the `chest` bone, the place where `upper_arm` starts (its end moves with longer arms), everything up to x = 100 on the arms, the lift and lean angles. If he gets a `size=` later, his hand times that number should stay under about 340 mm, or it goes into the wall in the room lesson.
+A joint's place is numbers 13 to 15 of its `rest`, in mm. `box_save` doesn't write joints, so write `my-joints.json` yourself, next to `my-bust.json` in `models`, even if nothing moved. Leave `bust.json` and `joints.json` as they are.
+Adapt the shell, paths, wording and shape. Use only the learner's drawings or the practice pair. Put pictures side by side with whatever is installed, and ask before you install anything for it.
+The learner judges every picture.

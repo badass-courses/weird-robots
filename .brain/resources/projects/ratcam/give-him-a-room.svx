@@ -1,0 +1,133 @@
+---
+title: "Give him a room"
+preview:
+  kind: "Weird Robots · Ratcam 6"
+  art: "/ratcam/11-gerald-hello.webp"
+  theme: "split"
+  detail: "Put your character in a lit corner, let him notice you, and find the mistake in a clip you've already watched."
+---
+
+<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0&nbsp;Meet the rat</a> · <a href="/projects/ratcam/make-him-look-at-you">1&nbsp;Make him look at you</a> · <a href="/projects/ratcam/write-down-who-yours-is">2&nbsp;Write down who yours is</a> · <a href="/projects/ratcam/draw-him-flat">3&nbsp;Draw him flat</a> · <a href="/projects/ratcam/build-a-bust">4&nbsp;Build a bust, then try to break it</a> · <a href="/projects/ratcam/keep-him-himself">5&nbsp;Keep him himself</a> · <strong>6&nbsp;Give him a room</strong></nav>
+
+<blockquote class="lesson-line">"needs to be atmospheric as fuck"</blockquote>
+
+<video-player provider="mux" video-id="X00Z02k1mys2udn73e6DhMgp2fPOv01agJ02969QvbqQJeY" title="The Sewer Lair: 30-second living poster loop" mode="loop" rendition="1080p" poster="/ratcam/the-sewer-lair-web-v2.webp"></video-player>
+
+That's the rat at home again. It runs for thirty seconds and starts over, and you can't see where.
+
+Yours is smaller: one corner, three lamps, a bit of dust, and one thing that happens. He's looking somewhere else. Then he notices you.
+
+## Your turn
+
+Bring `my-scene.blend`, your approved portrait, and `timing.json` from lesson 1.
+
+1. **Sit him in the corner.** The scene you saved has a room in it too, and he's already there. He stops at the chest, so he stands on the floor like a bust on a shelf. The last two words make it a quick, rough picture.
+
+   ```sh
+   blender --background my-scene.blend --python draw.py -- still size=25 samples=8
+   ```
+
+   > Show me the room. If his whole shadow doesn't fall on the wall beside him, move the main lamp until it does. Leave the other two alone.
+
+2. **Let him notice you.** Three numbers in `timing.json` do most of the work. `stillBeforeMs` is how long he holds still first. `moveMs` is how long the move takes. `headFromHandMs` is how far ahead of his hand his head arrives. The numbers travel from lesson 1. The move doesn't. This is a new arm on a new body, so your agent sets it again by hand.
+
+   > Make him move in `my-scene.blend`, four seconds, 30 pictures a second. He starts out looking [past me, at something on his left]. His eyes find the camera. He holds still. Then his head turns to me and his left arm goes up. He keeps it there for a moment and goes back to exactly how he started. Take the pause, the length of the move and the head start from my `timing.json`. Then run these and play me the clip.
+
+   ```sh
+   blender --background my-scene.blend --python draw.py -- him size=25 samples=8
+   blender --background my-scene.blend --python draw.py -- dust size=25 samples=8
+   blender --background my-scene.blend --python draw.py -- room frames=1 size=25 samples=8
+   blender --background my-scene.blend --python draw.py -- clip name=shortcut room=1
+   ```
+
+   The clip is `drawn/shortcut.mp4`. Watch his eyes, then his hand. Does he notice you, or does he only turn his head? If it's the second one, give him a longer pause. Stay here until you believe him.
+
+3. **Look again, at everything except him.** That clip was quick because it takes a shortcut. The camera never moves, so the room never changes. Why draw it for every picture? Film people have an old trick for this. Draw the room once, draw only him for every picture, and lay him on top. A picture that holds one part of the shot, and nothing where the rest would be, is called a layer.
+
+   The shortcut has a fault, and you've been looking at it. Play the clip twice more. What's wrong? Say it before you read on.
+
+4. **Now fix it.** His shadow has to move when he does. So the room gets drawn for every picture after all, with him hidden and his shadow still falling in it. You already have him and the dust.
+
+   ```sh
+   blender --background my-scene.blend --python draw.py -- room size=25 samples=8
+   blender --background my-scene.blend --python draw.py -- clip name=fixed
+   blender --background my-scene.blend --python draw.py -- beside clips=shortcut,fixed
+   ```
+
+5. **Now change your mind.** This is what layers are for. Say you want half the dust.
+
+   ```sh
+   blender --background my-scene.blend --python draw.py -- clip name=half-the-dust dust=0.5
+   ```
+
+   Ask your agent what it had to draw again. The right answer is "nothing".
+
+6. **Draw it properly.** The same three layers, without the two words that made them rough. That took us 13 minutes on eight cores of a fast laptop chip. An older laptop needs longer.
+
+   ```sh
+   blender --background my-scene.blend --python draw.py -- him
+   blender --background my-scene.blend --python draw.py -- dust
+   blender --background my-scene.blend --python draw.py -- room
+   blender --background my-scene.blend --python draw.py -- clip name=final
+   ```
+
+## What you should see
+
+In step 2, his eyes get there first, then his head, then his hand.
+
+<figure class="idea-photo"><img src="/ratcam/7-four-moments.webp" alt="Four stills of the clay practice fellow in his lit corner: looking away, eyes finding the camera, head turning, and left arm raised in a wave." width="1440" height="814" loading="lazy"><figcaption>Four moments of the practice fellow: looking away, eyes on you, head turning, arm up.</figcaption></figure>
+
+In step 3, he's waving at you and his shadow is still looking the other way.
+
+<video-player provider="local" video-id="/ratcam/shortcut-and-fixed.mp4" title="The shortcut on the left, the fixed shot on the right" mode="loop" poster="/ratcam/shortcut-and-fixed-poster.webp" width="1928" height="540"></video-player>
+
+In step 4, the shadow waves too. Look inside it. It isn't black. It has the colour of the two lamps that still reach that bit of wall. A shadow is missing light, not black paint.
+
+<video-player provider="local" video-id="/ratcam/practice-fellow-loop.mp4" title="The practice fellow's finished four-second loop" mode="loop" poster="/ratcam/practice-fellow-loop-poster.webp" width="960" height="540"></video-player>
+
+When it goes wrong, it's usually one of these:
+
+- **It jumps when it starts over.** The last picture has to run into the first. He ends exactly as he began, and so does every speck of dust. Don't fade one into the other. You'll see two of everything.
+- **You can't see him wave on the wall.** His arm's shadow is hiding in his head's. Move the main lamp a little, then draw him and the room again.
+- **He floats.** Look where he touches the floor. There should be a thin dark edge. If there isn't, his shadow isn't in the stack.
+- **The shadow is flat black.** Somebody painted it. Ask for the one the lamp makes.
+
+## Done when
+
+- His shadow does everything he does, from the first picture to the last.
+- You let it run five times and can't say where it starts. Your agent can measure that join for you.
+- Someone who has never seen it can point to the moment he noticed them. Someone who knows your target picture can tell you who he is.
+
+## How ours went
+
+We tried the shortcut on the rat. With a camera that never moves you're supposed to get away with drawing the set once. Then his shadow moved across it, and we drew the room again for every picture after all.
+
+He's built from more layers than yours, because he has more things: a glass that bends what's behind it, smoke from the joint, light coming through the blinds.
+
+<video-player provider="mux" video-id="a1p02Py3m5pGlC5Gv1pugk7vvrfje1GVYKvruDEY005TI" title="The Sewer Lair: 12-second layer build-up" poster-time="11"></video-player>
+
+Joel passed over a dozen later versions of the big picture and went back to an early one: "like i think that 116 [an early draft], but with just a little bit of trimming down the gut, and it would be perfect". He missed the old coat, too: "dig in and find the bastard".
+
+So we dug. The coat he missed was still there. An edit meant to show off his chest and arms had cut about 34,500 hairs to less than half their length. Giving them their length back was enough.
+
+Fur, glass and smoke need checks of their own. Those are in [Sources](/projects/ratcam/bibliography), with the book we learned them from. His flat has its own door, [**Around the flat in 21 stills**](/projects/ratcam/sewer-lair#around-the-room-21-stills).
+
+Keep the loop. You started by getting our rat to look at you. This one is yours.
+
+<figure class="idea-photo"><img src="/ratcam/11-gerald-hello.webp" alt="Gerald in the lit corner of his room, white body and orange beak with one wing raised to wave and his shadow waving on the wall behind him." width="1440" height="810" loading="lazy"><figcaption>Gerald in the corner of his room, looking at you, one wing up.</figcaption></figure>
+
+---
+
+[← 5 Keep him himself](/projects/ratcam/keep-him-himself) · [Course welcome](/projects/ratcam)
+
+<!-- FOR THE AGENT -->
+Go one step at a time and wait after every picture and clip.
+In step 3, don't say what is wrong and don't fix it. If the learner sees it earlier, say so and go on to step 4.
+`our-move.py` is our finished move. Don't open or run it before the learner has a move of their own.
+In the scene the bones are `room.bones`, the lamps `key`, `rim` and `fill`, and the loop is pictures 1 to 120. Bones turn around the same axes as in the box modelling tool. His arms hang at 62 degrees when the scene opens. Long arms lie on the floor instead, and `put-bust.py` printed their angles. Start and end the move there. The lifted left arm is `upper_arm.L` at -75, with `forearm.L` and `hand.L` near 0. His eyes follow the target `room.look`: move that, not the eyes.
+A negative `headFromHandMs` means the head arrives before the hand. Move the eyes first, wait `stillBeforeMs`, then move head and arm so that they land that far apart. Picture 121 would be picture 1 again.
+Keep the move, and anything you do to the lamps, in one small script. `put-bust.py` starts from a clean scene, so both have to be put back if the bust changes. The lamp is warm already.
+All three layers need the same size. If you change a lamp, draw `room` and `him` again. The top of `draw.py` lists every option.
+`draw.py -- check` compares the last picture with the first. They should differ no more than any two neighbours do.
+Fixed: the camera, the order of the stack, the first and last pose being the same, and the learner's own character. Adapt freely: lamp colours, where he looks, how much dust, the shell. Never copy or trace the rat.
+The learner judges every picture and clip.

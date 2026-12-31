@@ -1,0 +1,116 @@
+---
+title: "Keep him himself"
+preview:
+  kind: "Weird Robots · Ratcam 5"
+  art: "/ratcam/10-gerald-clay-and-colour.webp"
+  theme: "split"
+  detail: "Show your character's portrait to somebody who knows him, change one thing at a time, and decide whether he's still himself."
+---
+
+<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0&nbsp;Meet the rat</a> · <a href="/projects/ratcam/make-him-look-at-you">1&nbsp;Make him look at you</a> · <a href="/projects/ratcam/write-down-who-yours-is">2&nbsp;Write down who yours is</a> · <a href="/projects/ratcam/draw-him-flat">3&nbsp;Draw him flat</a> · <a href="/projects/ratcam/build-a-bust">4&nbsp;Build a bust, then try to break it</a> · <strong>5&nbsp;Keep him himself</strong> · <a href="/projects/ratcam/give-him-a-room">6&nbsp;Give him a room</a></nav>
+
+The arm goes up, the head leans over, nothing tears. None of that tells you whether it's still your character.
+
+<figure class="idea-photo"><img src="/ratcam/16-pitbull-drift.webp" alt="Four-panel grid of rat heads: top left is the rat we wanted, top right is the bare clay model, and the bottom row shows the morning renders that drifted away from his likeness." width="1440" height="1440" loading="lazy"><figcaption>Four heads in a grid: the rat we wanted, the bare model, and the two morning renders below.</figcaption></figure>
+
+Top left is the rat we wanted. Top right is the bare model. The bottom row is what we got back in the morning.
+
+What changed? Say it out loud before you read Joel's answer at the bottom of the page.
+
+## Your turn
+
+Bring `my-bust.json` and `my-joints.json`, `LIKENESS.md` and the target picture it links to. From here on you need Blender itself, version 5.3.1 or later.
+
+1. **Make the first portrait.** The starter's scene has a portrait corner: one camera, three lamps, plain clay. None of it moves, so only he can change.
+
+   > Copy `my-bust.json` and `my-joints.json` from my `models` folder into [my starter folder] and run these two commands there. The first puts him in the scene, the second draws him. Open the portrait for me before you say anything about it.
+
+   ```sh
+   blender --background scene.blend --python put-bust.py -- my-bust.json my-joints.json my-scene.blend
+   blender --background my-scene.blend --python draw.py -- portrait name=first
+   ```
+
+   If the first one asks for `size=`, add what it says at the end, every time.
+
+2. **Ask somebody who he is.** Show the portrait, on its own, to someone who's seen your target picture. Explain nothing. Ask two questions: who is it, and what made you say that? If nobody's around, look at the portrait for a second and say the first name that comes up.
+
+   Write the answer down word for word, above all when it's wrong. Two of our test agents each built a Gerald. In clay, one looked like an elephant seal and the other like Squidward. Two wrong names, and both tell you which part of him is lying.
+
+3. **Give back what the clay took.** Don't measure him again. His numbers are fine. Clay takes things away that aren't numbers, so change one of them, draw him again and ask again.
+
+   - **Colour.** If a part of him has its own colour, do that first, and the rest of him with it. Nothing about his shape changes.
+   - **Edges.** The tool rounds everything off. If a part is hard-edged in your drawing, have its long edges sharpened.
+   - **Shape.** Only now. Say what you'd change in one sentence, the way you'd say it to a friend.
+
+   > Someone looked at the portrait and said [their exact words]. Put that in a new row of `LIKENESS.md` under "My words" and suggest a visible check. Wait for my approval.
+   >
+   > Then change only [his colours: the beak orange, the rest white]. For a colour, name the part in the box modelling tool: a group called [beak], with all its points. Save him as `new-bust.json`, put him into `new-scene.blend`, and draw the portrait with `name=new`.
+   >
+   > Make sure the two portraits really differ. Then put my target, the first one and the new one side by side with labels, and wait for my choice before you tell me everything you changed.
+
+   The colours go at the end of the first command. The part has the name you gave it, and `rest` is everything else.
+
+   ```sh
+   blender --background scene.blend --python put-bust.py -- new-bust.json my-joints.json new-scene.blend beak=#e8962e rest=#f2efe6
+   ```
+
+4. **Pick the one to keep.** Look at the target first. Keep the old portrait if the change made him worse, and tell your agent why. The winner's files become `my-bust.json`, `my-joints.json` and `my-scene.blend`. That scene is where the next lesson starts.
+
+   Still nobody who knows him? Then the thing that gives him away isn't in the bust yet. Read the first row of `LIKENESS.md` and go looking for it.
+
+## What you should see
+
+<figure class="idea-photo"><img src="/ratcam/10-gerald-clay-and-colour.webp" alt="The same portrait of Gerald twice side by side: plain clay on the left and painted white with an orange beak on the right, with no change to his shape." width="1440" height="894" loading="lazy"><figcaption>The same portrait of Gerald twice, in clay and in colour.</figcaption></figure>
+
+Gerald's outline fits his drawing, and on the left he's an elephant seal. On the right not one point has moved, and he's a pelican. Not the sad one yet. His heavy lids, brows and tuft aren't in the bust.
+
+A target in pencil won't match the portraits in light or size. The two portraits have to match each other.
+
+If his eyes are in the wrong place, those are the wrong bones. Use the `my-joints.json` you saved with this bust.
+
+## Done when
+
+- The portraits differ only in the change you asked for. You can point to it.
+- Someone who's seen your target looks at the winning portrait and says who he is, without a hint.
+- `my-scene.blend` has the winner in it, and draws you the same face again.
+
+## How ours went
+
+The rat's new body passed every check we ran overnight. At 6:41 the next morning Joel opened the pictures with the coat on.
+
+> "he looks like a pit bull"
+
+His skull had widened, his left ear had lost half its outline and the scar on his nose had moved. Nothing we measured was wrong.
+
+Joel had already chosen the ear and the scar. Our agents' summaries and the pictures we'd generated along the way had quietly changed both. We went back through his messages. His words beat every generated picture and everything an agent wrote.
+
+<figure class="idea-photo portrait-sketch"><img src="/ratcam/18-lookbook-portrait.webp" alt="Approved three-quarter portrait of the furred rat with his round right ear, notched left ear, wet dark eyes, and healed nose scar." width="666" height="1008" loading="lazy"><figcaption>The approved portrait of the rat, three-quarter view.</figcaption></figure>
+
+Later Joel asked for honeycomb lights on a gym ceiling. The agent said you could see them reflected in the rat's eye. Joel took a closer look.
+
+> "the eyeball reflection is weird"
+
+The agent had painted a hexagon onto the eye, facing the camera. With the sticker gone, the real reflection looked like flat grey chicken wire. We put a grid and a warm lamp just off camera and said so.
+
+<figure class="idea-photo"><img src="/ratcam/20-eye-try1.webp" alt="Macro close-up of the rat's eye showing the first real ray-traced reflection, which looked like flat grey chicken wire." width="1360" height="1140" loading="lazy"><figcaption>The first real reflection, flat and grey.</figcaption></figure>
+
+<figure class="idea-photo"><img src="/ratcam/21-eye-try2.webp" alt="Macro close-up of the rat's eye reflecting the off-camera hex grid and warm glint lamp on the wet cornea." width="1360" height="1140" loading="lazy"><figcaption>The reflection with the grid and warm lamp.</figcaption></figure>
+
+Keep the approved portrait, `my-scene.blend` and the two files behind it, and `LIKENESS.md`. In [**Give him a room**](/projects/ratcam/give-him-a-room) you change the light on purpose.
+
+---
+
+[← 4 Build a bust, then try to break it](/projects/ratcam/build-a-bust) · [Course welcome](/projects/ratcam) · [The model sheet](/projects/ratcam/model-sheet) · [Next · 6 Give him a room →](/projects/ratcam/give-him-a-room)
+
+<!-- FOR THE AGENT -->
+Ask what changed in the bottom row of the opening picture. Wait for the guess before revealing Joel's words.
+Work one step at a time. Adapt the shell, editor, character and questions.
+Require the starter folder. Never substitute the box modelling tool's own Blender export: it has no bones. Use Blender wherever the learner has it. On a Mac it's inside the app, at `Contents/MacOS/Blender`. Pictures land in the folder `drawn`. Open each one for the learner.
+In step 2 don't suggest an answer. Write down what the person said, not what they meant.
+In the box modelling tool start empty, load the matching skeleton, then import the bust. Importing gives every point a new name, so find points by their place.
+For a colour use `box_name` with `as` set to `group`, with every point of the part, including the ring where it meets his face. A face is painted when all its corners are in the group. Name parts last: if the mirror is turned off afterwards, the group only has his left half. Colours are written like `#e8962e`. For edges use `box_bevel` on the part's long edges, 3 to 4 mm. It leaves a few faces that aren't quads at the ends. That's fine here.
+Leave the portrait setup alone. Give `put-bust.py` the same `size=` and colours every time. For a quick look add `size=50 samples=16` to the portrait command; that's the size of the picture, not of him.
+After a change in shape or edges, repeat the bust lesson's checks on both sides.
+Never score or rank the pictures. Save the learner's exact words and approved check.
+Put the winner into my-scene.blend and check that it draws the approved portrait again. Copy the winning files back to `models` too.
+The learner judges every picture.

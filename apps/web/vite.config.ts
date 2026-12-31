@@ -77,6 +77,9 @@ export default defineConfig({
           "/projects/ratcam/make-him-look-at-you",
           "/projects/ratcam/write-down-who-yours-is",
           "/projects/ratcam/draw-him-flat",
+          "/projects/ratcam/build-a-bust",
+          "/projects/ratcam/keep-him-himself",
+          "/projects/ratcam/give-him-a-room",
           "/projects/ratcam/model-sheet",
         ];
 

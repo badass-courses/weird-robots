@@ -7,7 +7,7 @@ preview:
   detail: "Pick a picture of your character and write down how you'll tell if the next drawing still looks like him."
 ---
 
-<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0&nbsp;Meet the rat</a> · <a href="/projects/ratcam/make-him-look-at-you">1&nbsp;Make him look at you</a> · <strong>2&nbsp;Write down who yours is</strong> · <a href="/projects/ratcam/draw-him-flat">3&nbsp;Draw him flat</a></nav>
+<nav class="course-nav" aria-label="Ratcam lessons"><a href="/projects/ratcam">0&nbsp;Meet the rat</a> · <a href="/projects/ratcam/make-him-look-at-you">1&nbsp;Make him look at you</a> · <strong>2&nbsp;Write down who yours is</strong> · <a href="/projects/ratcam/draw-him-flat">3&nbsp;Draw him flat</a> · <a href="/projects/ratcam/build-a-bust">4&nbsp;Build a bust, then try to break it</a> · <a href="/projects/ratcam/keep-him-himself">5&nbsp;Keep him himself</a> · <a href="/projects/ratcam/give-him-a-room">6&nbsp;Give him a room</a></nav>
 
 <blockquote class="lesson-line">"are the judges high? lol"</blockquote>
 
