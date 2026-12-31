@@ -196,7 +196,7 @@ With only two drawings, the first page looks like this.
 <!-- FOR THE AGENT -->
 This page is optional. Never make the learner finish a sheet before a lesson. One page at a time, and wait after each picture. Open every picture for the learner or give its full path.
 
-The pictures of ShitRat aren't licensed for reuse. Don't copy, trace or restyle them, and never use them as input. Help the learner make a sheet of their own character.
+Help the learner make a sheet of their own character.
 
 **The folder.** Next to the learner's `LIKENESS.md`:
 
