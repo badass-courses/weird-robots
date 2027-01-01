@@ -25,6 +25,7 @@ Four strips of cardboard and four brass fasteners. I want to see what happens if
 - [Idea board](/projects/ideas): 45 individual robot and shop-machine wikis ranked by achievability — each with blueprints, degrees of freedom, cardboard-to-full-build ladders, and primary sources.
 - [Skill tree](/skills): Prerequisite graph mapping 28 skills, done-when checks, and the builds that teach them.
 - [Bench gear](/gear): Checked workshop tools, consumables, and stock with specs and backlinks to the builds that use them.
+- [Machines](/machines): Shop machines and companion tooling ranked S through F with shortlist pricing, facility catches, upgrade paths, and links to maker shops.
 - [Steam Deck as a robot controller](/steam-deck): Using a SteamOS handheld (dual sticks, haptic trackpads, 6-axis gyro, rear dead-man paddles, 7-inch live HUD) as a field controller and bench jog pendant.
 - [PAROL6](/projects/parol6) <span class="project-badge">Building</span>
 - [Animatronic eyeball](/projects/eyeball) <span class="project-badge">Active</span>: Six builds from cardboard to a four-servo eye. Three more classes are sketches.

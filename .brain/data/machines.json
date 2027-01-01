@@ -1,0 +1,601 @@
+{
+  "updated": "Jan 1, 2027",
+  "machines": [
+    {
+      "slug": "haas-super-mini-mill",
+      "name": "Haas Super Mini Mill",
+      "maker": "Haas Automation",
+      "category": "mills",
+      "tier": "S",
+      "status": "shortlist",
+      "price": "~$50k-$75k outfitted",
+      "power": "208-240V 3-phase (single-phase option available)",
+      "footprint": "~78\" x 64\", ~3,500 lbs",
+      "ventingOrAir": "Clean dry compressed air (100 psi, 4 scfm min)",
+      "summary": "Compact 3-axis VMC that cuts real aluminum, steel, and titanium robot parts day one and upgrades to 3+2 / 5-axis without replacing the machine.",
+      "whyThisTier": "A real enclosed VMC with a 10,000 rpm spindle, tool changer, flood coolant, and Haas service network solves 80% of structural robot machining in one footprint. Ordering it pre-wired for 4th/5th-axis drives and probing turns a 3-axis day-one workhorse into a multi-sided cell later.",
+      "upgradePath": "Order factory pre-wired with 4th/5th-axis drives, WIPS wireless probing, and DWO/TCPC; bolt a Haas TRT100 dual-axis trunnion onto the 16\" x 12\" table when multi-setup fixtures become the real bottleneck.",
+      "facilityCatches": [
+        "Needs rigging (forklift or machinery skates) and a level concrete slab rated for ~3,500 lbs.",
+        "Flood coolant requires a refractometer, tramp-oil skimming, and a clean drain/disposal routine.",
+        "Needs a dry air supply (refrigerated dryer or coalescing filters) so spindle air blast and ATC valves stay clean.",
+        "NEVER cut PVC or vinyl on a laser in the same building: HCl gas flash-rusts ground ways, ballscrews, and spindle tapers."
+      ],
+      "pairsWith": [
+        "haas-trt100-trunnion",
+        "workholding-and-metrology",
+        "bandsaw-and-finishing-stack",
+        "mopa-fiber-marker"
+      ],
+      "shops": ["jeremy-fielding"],
+      "sources": [
+        {
+          "label": "Haas Super Mini Mill specifications",
+          "url": "https://www.haascnc.com/machines/vertical-mills/mini-mills/models/super-mini-mill.html"
+        },
+        {
+          "label": "Haas WIPS wireless intuitive probing system",
+          "url": "https://www.haascnc.com/productivity/probing/wips.html"
+        }
+      ],
+      "sketch": {
+        "light": "/art/machines/haas-super-mini-upgrade-light.webp",
+        "dark": "/art/machines/haas-super-mini-upgrade-dark.webp",
+        "alt": "Two-panel Bic-ink sketch of a Haas Super Mini Mill: day-one 3-axis setup with a WIPS probe, 16 by 12 inch table, and pre-wired 4th and 5th axis drive ports on the left; bolt-on TRT100 dual-axis tilt-and-rotate trunnion plugged into the same table and drive port on the right.",
+        "caption": "Day-one 3-axis Super Mini Mill pre-wired for 4th/5th drives, ready to accept a bolt-on TRT100 trunnion on the same 16\" x 12\" table."
+      }
+    },
+    {
+      "slug": "mopa-fiber-marker",
+      "name": "MOPA Fiber Laser Marker",
+      "maker": "JPT / ComMarker / Cloudray (60W-100W Class 1)",
+      "category": "lasers",
+      "tier": "S",
+      "status": "shortlist",
+      "price": "~$5k-$8k enclosed (60W-100W)",
+      "power": "110-120V 1-phase 15A standard outlet",
+      "footprint": "~24\" x 30\" benchtop enclosure",
+      "ventingOrAir": "Compact HEPA/activated-carbon fume extractor or dedicated exterior duct",
+      "summary": "Enclosed 60W-100W Class 1 MOPA galvo fiber laser for permanent logos, serials, QR codes, black-on-anodized marks, and shallow 2.5D relief on metal.",
+      "whyThisTier": "Highest polish-per-dollar machine in a clean robotics bay. Runs on 110V, takes bench space, drops straight onto a 3D-printed alignment nest, and turns raw machined brackets and anodized housings into finished hardware with permanent part numbers and pinout labels.",
+      "upgradePath": "Pair with a rotary chuck for cylindrical actuator housings and a 3D-printed Gridfinity/fixture plate on the T-slot bed for repeatable batch marking.",
+      "facilityCatches": [
+        "Buy a full Class 1 interlocked enclosure rather than an open-frame galvo; scattered 1064 nm reflections cause permanent retinal damage.",
+        "Deep engraving aluminum or stainless generates fine metal fume that needs a real HEPA + carbon extractor, not an open window.",
+        "Not a sheet-metal cutting laser: use it for marking, annealing, paint stripping, and shallow 2.5D engraving."
+      ],
+      "pairsWith": [
+        "haas-super-mini-mill",
+        "bambu-fdm-fleet",
+        "bandsaw-and-finishing-stack"
+      ],
+      "shops": [],
+      "sources": [
+        {
+          "label": "JPT MOPA pulsed fiber laser technical overview",
+          "url": "https://en.jptoe.com/"
+        },
+        {
+          "label": "LightBurn galvo fiber laser documentation",
+          "url": "https://docs.lightburnsoftware.com/latest/Reference/Galvo/"
+        }
+      ],
+      "sketch": {
+        "light": "/art/machines/haas-companion-lasers-light.webp",
+        "dark": "/art/machines/haas-companion-lasers-dark.webp",
+        "alt": "Two-panel Bic-ink sketch comparing shop lasers next to a Haas mill: enclosed 60 to 100 watt MOPA fiber marker on a 110V clean bay marking logos and serials onto a part in a 3D-printed nest on the left; exterior-vented 80 to 130 watt CO2 laser cutting EVA foam trays and acrylic or Delrin jigs on the right with a warning against PVC that rusts the Haas.",
+        "caption": "Companion shop lasers next to a Haas: 110V clean-bay MOPA fiber marker for permanent metal branding on the left; vented CO2 laser for foam trays and jigs on the right."
+      }
+    },
+    {
+      "slug": "langmuir-titan-25t",
+      "name": "Langmuir Titan 25T Press Brake",
+      "maker": "Langmuir Systems",
+      "category": "sheet-metal",
+      "tier": "S",
+      "status": "shortlist",
+      "price": "$4,995 base (~$7k-$8k w/ 2-axis X/R backgauge)",
+      "power": "208-240V 1-phase 15A (or 120V step-up option)",
+      "footprint": "~44\" x 36\", ~700 lbs",
+      "ventingOrAir": "None (clean all-electric servo drive)",
+      "summary": "25-ton, 33\" bed all-electric CNC press brake with dual servo rams, glass linear scales, American tooling, and an essential 2-axis X/R CNC backgauge.",
+      "whyThisTier": "Bending flat laser-cut or waterjet blanks in-house unlocks rigid sheet-metal robot chassis, brackets, and electronics enclosures in minutes instead of waiting on bent-part lead times. Dual servo rams with 0.0006\" glass-scale feedback and zero hydraulic leaks fit a small garage shop cleanly.",
+      "upgradePath": "Order the 2-axis X/R CNC backgauge and segmented gooseneck punch + multi-V die set from day one so multi-flange enclosures repeat cleanly.",
+      "facilityCatches": [
+        "Budget $1,500-$2,500+ beyond base price for segmented American gooseneck punches, dies, and the 2-axis X/R backgauge.",
+        "At 700 lbs and 25 tons of force, keep fingers out of pinch zones and respect bend-deduction / K-factor testing on each alloy.",
+        "5052-H32 bends cleanly; 6061-T6 cracks on tight radii unless you spec a generous inside bend radius."
+      ],
+      "pairsWith": [
+        "tig-and-pem-press",
+        "langmuir-apollo-4",
+        "abrasive-waterjet"
+      ],
+      "shops": [],
+      "sources": [
+        {
+          "label": "Langmuir Systems Titan 25T CNC press brake",
+          "url": "https://www.langmuirsystems.com/titan"
+        }
+      ],
+      "sketch": {
+        "light": "/art/machines/titan-25t-press-brake-light.webp",
+        "dark": "/art/machines/titan-25t-press-brake-dark.webp",
+        "alt": "Two-panel Bic-ink sketch of a Langmuir Titan 25T CNC press brake: front elevation on the left showing dual servo rams, glass scales, American tooling, and a 33 inch bed at 25 ton, 240V single-phase, 700 lbs; close-up bend geometry on the right showing a gooseneck punch, V-die, 90 degree bend, and 2-axis X/R CNC backgauge.",
+        "caption": "Langmuir Titan 25T elevation (dual servo rams, glass scales, 33\" bed) paired with gooseneck punch, V-die, and 2-axis X/R CNC backgauge geometry."
+      }
+    },
+    {
+      "slug": "formlabs-form-4",
+      "name": "Formlabs Form 4",
+      "maker": "Formlabs",
+      "category": "3d-printing",
+      "tier": "S",
+      "status": "shortlist",
+      "price": "~$4.5k-$5k outfitted (printer + Form Wash + Form Cure)",
+      "power": "110-120V 1-phase standard outlet",
+      "footprint": "~48\" dedicated wet bench for printer, Wash, and Cure",
+      "ventingOrAir": "Dedicated wet-bench exhaust or active VOC filtration separate from electronics",
+      "summary": "Fast masked-SLA shop appliance for isotropic, injection-molded-grade gears, sensor housings, ESD brackets, and castable/silicone parts.",
+      "whyThisTier": "Bridges the gap between FDM prototypes and CNC aluminum. Tough 2000, Rigid 10K, ESD, and Silicone 40A resins turn out precision optical mounts, small gears, and clean housings overnight with zero layer-line weakness — and it shows up across top robotics shops for a reason.",
+      "upgradePath": "Keep dedicated resin tanks for Tough 2000, Rigid 10K, and Silicone 40A so material swaps take seconds without draining tanks.",
+      "facilityCatches": [
+        "Needs a dedicated wet bench with IPA wash, UV cure, nitrile gloves, and venting strictly separated from electronics and metrology.",
+        "Resin cartridges, tanks, and IPA are ongoing consumables; store uncured resin out of direct sunlight.",
+        "Resin parts creep under sustained clamping loads compared to aluminum — use metal inserts or switch to CNC for high-preload joints."
+      ],
+      "pairsWith": ["bambu-fdm-fleet", "haas-super-mini-mill"],
+      "shops": ["stuff-made-here", "aaed-musa", "jeremy-fielding"],
+      "sources": [
+        {
+          "label": "Formlabs Form 4 technical specifications",
+          "url": "https://formlabs.com/3d-printers/form-4/"
+        },
+        {
+          "label": "Formlabs engineering resin library",
+          "url": "https://formlabs.com/materials/engineering/"
+        }
+      ]
+    },
+    {
+      "slug": "haas-trt100-trunnion",
+      "name": "Haas TRT100 Trunnion",
+      "maker": "Haas Automation",
+      "category": "mills",
+      "tier": "A",
+      "status": "upgrade-path",
+      "price": "~$25k-$30k installed (plus 4th/5th drives + DWO/TCPC)",
+      "power": "Plug-in to pre-wired Haas Super Mini Mill 4th/5th drive ports",
+      "footprint": "Bolts directly onto the Super Mini Mill 16\" x 12\" table",
+      "ventingOrAir": "Shared shop air from mill (brake air line)",
+      "summary": "Bolt-on dual-axis tilting rotary table that upgrades a pre-wired Haas Super Mini Mill to 3+2 positional and full simultaneous 5-axis machining.",
+      "whyThisTier": "Robot wrists, gimbal yokes, and multi-face actuator housings eat hours in soft-jaw re-clamping on a 3-axis mill. Waiting until 3-axis setups actually bottleneck you keeps day-one cash and learning load sane, while the pre-wired Super Mini Mill makes the upgrade a clean bolt-on.",
+      "upgradePath": "Run 3+2 indexed ops first with a dovetail riser and 5th-Axis self-centering vise; move to simultaneous 5-axis toolpaths once CAM simulation is dialed.",
+      "facilityCatches": [
+        "Only makes sense if the base mill was ordered pre-wired with 4th/5th drives and DWO/TCPC — retrofitting drives later costs far more.",
+        "Reduces available Z-axis daylight inside the enclosure; compact workholding and stubby tooling matter.",
+        "Crash risk multiplies in 5-axis: verify every toolpath in machine simulation before hitting Cycle Start."
+      ],
+      "pairsWith": ["haas-super-mini-mill", "workholding-and-metrology"],
+      "shops": [],
+      "sources": [
+        {
+          "label": "Haas TRT100 dual-axis rotary table",
+          "url": "https://www.haascnc.com/machines/rotaries-indexers/trunnions/models/trt100.html"
+        }
+      ],
+      "sketch": {
+        "light": "/art/machines/haas-super-mini-upgrade-light.webp",
+        "dark": "/art/machines/haas-super-mini-upgrade-dark.webp",
+        "alt": "Two-panel Bic-ink sketch of a Haas Super Mini Mill: day-one 3-axis setup with a WIPS probe, 16 by 12 inch table, and pre-wired 4th and 5th axis drive ports on the left; bolt-on TRT100 dual-axis tilt-and-rotate trunnion plugged into the same table and drive port on the right.",
+        "caption": "The TRT100 bolts onto the existing Super Mini Mill table and plugs into pre-wired 4th/5th-axis drive ports."
+      }
+    },
+    {
+      "slug": "large-bed-co2-laser",
+      "name": "Large-Bed CO2 Laser",
+      "maker": "Thunder Nova / Aeon / Epilog (80W-130W)",
+      "category": "lasers",
+      "tier": "A",
+      "status": "shortlist",
+      "price": "~$10k-$20k outfitted",
+      "power": "110-120V 1-phase 15-20A (laser + chiller + exhaust blower)",
+      "footprint": "~60\" x 42\" rolling cabinet + chiller footprint",
+      "ventingOrAir": "Dedicated exterior vent (preferred) or heavy HEPA/carbon + CW-5200 active water chiller",
+      "summary": "80W-130W vented CO2 flatbed laser for fast EVA packaging foam, acrylic guards, Delrin/POM gears and linkages, Kapton solder stencils, and cardboard/plywood prototypes.",
+      "whyThisTier": "Cuts flat non-metals in seconds with zero clamping or CAM pain. Invaluable for rapid linkage mockups, clear safety enclosures, custom Pelicans/EVA trays, and assembly fixtures that would waste hours on a mill.",
+      "facilityCatches": [
+        "NEVER cut PVC, vinyl, or chlorinated plastics in the same building: hydrochloric acid gas flash-rusts ground ways, ballscrews, and optics.",
+        "Glass-tube CO2 lasers need an active refrigerated chiller (CW-5200 class), not a passive bucket radiator.",
+        "Acrylic, foam, and wood cutting require real exterior exhaust and fire supervision — never run unattended."
+      ],
+      "pairsWith": ["mopa-fiber-marker", "haas-super-mini-mill"],
+      "shops": [],
+      "sources": [
+        {
+          "label": "Thunder Laser Nova series specifications",
+          "url": "https://www.thunderlaserusa.com/nova-series/"
+        },
+        {
+          "label": "Epilog Laser Fusion Pro series",
+          "url": "https://www.epiloglaser.com/laser-machines/fusion-pro-laser-series/"
+        }
+      ],
+      "sketch": {
+        "light": "/art/machines/haas-companion-lasers-light.webp",
+        "dark": "/art/machines/haas-companion-lasers-dark.webp",
+        "alt": "Two-panel Bic-ink sketch comparing shop lasers next to a Haas mill: enclosed 60 to 100 watt MOPA fiber marker on a 110V clean bay marking logos and serials onto a part in a 3D-printed nest on the left; exterior-vented 80 to 130 watt CO2 laser cutting EVA foam trays and acrylic or Delrin jigs on the right with a warning against PVC that rusts the Haas.",
+        "caption": "Vented 80W-130W CO2 laser (right) handles EVA foam, acrylic, and Delrin jigs — with the hard no-PVC rule to protect nearby steel ways."
+      }
+    },
+    {
+      "slug": "toolroom-lathe-dro",
+      "name": "Toolroom Lathe with DRO",
+      "maker": "Precision Matthews (PM-1236T / PM-1440GT)",
+      "category": "turning",
+      "tier": "A",
+      "status": "shortlist",
+      "price": "~$6k-$12k outfitted (with DRO, QCTP, and chucks)",
+      "power": "208-240V 1-phase (or 3-phase with VFD)",
+      "footprint": "~68\" x 30\", ~1,100-1,500 lbs",
+      "ventingOrAir": "None",
+      "summary": "Taiwanese geared-head manual toolroom lathe with 2-axis DRO for shafts, bearing bosses, custom spacers, bushings, and concentric robot joint parts.",
+      "whyThisTier": "Robots are full of round parts: drive shafts, pulley hubs, stepped bearing seats, and threaded standoffs. Turning a concentric shaft takes five minutes on a rigid manual lathe with a DRO instead of burning an hour fighting concentricity and tool deflection on a mill.",
+      "upgradePath": "Start with a BXA quick-change tool post, ER40 collet chuck, and 5C/independent 4-jaw chuck; add a VFD spindle drive for smooth variable speed and braking.",
+      "facilityCatches": [
+        "Tooling (chucks, collets, boring bars, live center, carbide insert holders) easily adds $1.5k-$3k on top of the bare machine.",
+        "Requires leveling the bed with a machinist precision level so long shafts do not cut a taper.",
+        "Strict entanglement discipline: no gloves, no loose sleeves, and always remove the chuck key."
+      ],
+      "pairsWith": [
+        "haas-super-mini-mill",
+        "workholding-and-metrology",
+        "bandsaw-and-finishing-stack"
+      ],
+      "shops": ["blondihacks", "clough42"],
+      "sources": [
+        {
+          "label": "Precision Matthews PM-1236T lathe",
+          "url": "https://www.precisionmatthews.com/shop/pm-1236t/"
+        },
+        {
+          "label": "Precision Matthews PM-1440GT lathe",
+          "url": "https://www.precisionmatthews.com/shop/pm-1440gt/"
+        }
+      ]
+    },
+    {
+      "slug": "bambu-fdm-fleet",
+      "name": "Bambu FDM Printer Fleet",
+      "maker": "Bambu Lab (X1C / P1S / H2D class)",
+      "category": "3d-printing",
+      "tier": "A",
+      "status": "on-bench",
+      "price": "~$700-$2,500 per printer",
+      "power": "110-120V 1-phase standard outlet",
+      "footprint": "~18\" x 18\" per printer (stackable on sturdy rack)",
+      "ventingOrAir": "Enclosed chamber filtration; exterior vent recommended for ABS/ASA/PA-CF",
+      "summary": "Fast enclosed FDM printers already on the bench for fit checks, soft-jaw mockups, MOPA laser alignment nests, assembly fixtures, and PA-CF/ABS/TPU parts.",
+      "whyThisTier": "Already on the bench and pulling daily weight. Every machined part should pass a 20-minute FDM fit check before burning billet aluminum, and 3D-printed alignment nests turn the MOPA laser and assembly bench into repeatable jigs.",
+      "facilityCatches": [
+        "ABS, ASA, and carbon-fiber nylon emit VOCs and styrene fumes — vent enclosed printers or run HEPA/carbon filtration.",
+        "Nylon and TPU absorb moisture fast; pair the rack with a real filament dryer and dry-box storage.",
+        "Carbon-fiber filaments chew through brass nozzles and stock extruder gears; keep hardened steel nozzles installed."
+      ],
+      "pairsWith": ["formlabs-form-4", "mopa-fiber-marker"],
+      "shops": ["will-cogley", "zack-freedman"],
+      "sources": [
+        {
+          "label": "Bambu Lab 3D printers",
+          "url": "https://bambulab.com/en-us"
+        }
+      ]
+    },
+    {
+      "slug": "bandsaw-and-finishing-stack",
+      "name": "Bandsaw and Finishing Stack",
+      "maker": "Horizontal bandsaw + media blast cabinet + vibratory tumbler + ultrasonic cleaner",
+      "category": "prep-finishing",
+      "tier": "A",
+      "status": "shortlist",
+      "price": "~$3k-$6k combined",
+      "power": "110-120V 1-phase (plus shop compressor for blast cabinet)",
+      "footprint": "~8-10 linear feet along a dirty-bay wall",
+      "ventingOrAir": "High-CFM dry compressed air + dust collector for bead blast cabinet",
+      "summary": "Stock cutoff and surface-finishing line: horizontal bandsaw for billet prep, glass-bead blast cabinet, vibratory tumbler, and heated ultrasonic tank.",
+      "whyThisTier": "The unsexy half of hardware that looks like Teenage Engineering instead of raw garage billet. A bandsaw feeds the Haas without burning endmills; tumbling and fine glass-bead blasting knock down burrs and give every aluminum part a uniform satin matte before anodizing or laser marking.",
+      "facilityCatches": [
+        "Media blasting needs real air volume (15-20+ CFM continuous) and a dedicated dust collector — keep abrasive grit far away from precision machine ways.",
+        "Vibratory tumblers are loud and messy; give them a drain bucket and sound enclosure or run them in a separate bay.",
+        "Clean coolant residue off in a heated ultrasonic bath before blasting so oil does not contaminate your glass bead media."
+      ],
+      "pairsWith": [
+        "haas-super-mini-mill",
+        "mopa-fiber-marker",
+        "toolroom-lathe-dro"
+      ],
+      "shops": ["adam-savage-tested"],
+      "sources": [
+        {
+          "label": "Precision Matthews horizontal metal-cutting bandsaws",
+          "url": "https://www.precisionmatthews.com/product-category/bandsaws/"
+        }
+      ]
+    },
+    {
+      "slug": "workholding-and-metrology",
+      "name": "Workholding and Metrology",
+      "maker": "Kurt / 5th-Axis / Mitutoyo / Starrett",
+      "category": "workholding-metrology",
+      "tier": "A",
+      "status": "shortlist",
+      "price": "~$10k-$15k real budget line",
+      "power": "None (manual / battery gauges)",
+      "footprint": "Dedicated granite surface plate bench + tool chest",
+      "ventingOrAir": "Keep clean, dry, and separated from grinding/blasting grit",
+      "summary": "Real vises, dovetail/zero-point fixtures, tool holders, granite surface plate, and Mitutoyo micrometers, calipers, bore gauges, and height gauge.",
+      "whyThisTier": "A $60k mill with sloppy workholding and unverified dimensions makes $60k scrap. Budgeting $10k-$15k upfront for Kurt/5th-Axis vises, balanced CAT40/BT30 holders, soft jaws, a Grade A granite plate, and real Mitutoyo gauges is what makes bearing fits and repeatable setups work.",
+      "facilityCatches": [
+        "First-time mill buyers routinely under-budget tooling, vises, collets, and endmills by 3x.",
+        "Granite surface plates and micrometers belong in a clean inspection zone away from flood coolant mist and abrasive dust.",
+        "Verify bearing bores with telescopic/dial bore gauges or pin gauges — calipers lie by a thousandth inside small bores."
+      ],
+      "pairsWith": [
+        "haas-super-mini-mill",
+        "haas-trt100-trunnion",
+        "toolroom-lathe-dro"
+      ],
+      "shops": ["blondihacks", "inheritance-machining"],
+      "sources": [
+        {
+          "label": "Kurt Workholding DX6 precision vises",
+          "url": "https://www.kurtworkholding.com/"
+        },
+        {
+          "label": "5th Axis self-centering vises and dovetail workholding",
+          "url": "https://www.5thaxis.com/"
+        },
+        {
+          "label": "Mitutoyo metrology instruments",
+          "url": "https://www.mitutoyo.com/"
+        }
+      ]
+    },
+    {
+      "slug": "langmuir-apollo-4",
+      "name": "Langmuir Apollo 4 Fiber Laser",
+      "maker": "Langmuir Systems",
+      "category": "lasers",
+      "tier": "B",
+      "status": "watchlist",
+      "price": "$12k-$17.5k (1.5kW Max Photonics + RayTools head)",
+      "power": "208-240V 1-phase",
+      "footprint": "4' x 4' enclosed sheet-metal table (~75\" x 75\" footprint)",
+      "ventingOrAir": "Dedicated metal-fume dust collector (NFPA 484 for aluminum!) + high-pressure dry air or N2 assist gas",
+      "summary": "Enclosed 1.5kW 4'x4' sheet-metal fiber laser that runs on 240V single-phase and cuts up to 3/16\" aluminum, 7/32\" stainless, and 1/2\" mild steel.",
+      "whyThisTier": "Wildly compelling price-to-capability ratio compared to $100k industrial sheet lasers, and it pairs straight into the Titan 25T press brake. Stays in B-tier watchlist until flat-blank volume justifies the floor space, high-pressure assist gas, and combustible-dust handling instead of SendCutSend.",
+      "facilityCatches": [
+        "Cutting aluminum produces combustible metal dust — requires NFPA 484 compliant collection (wet collector or dedicated aluminum-safe separation, never mixed with steel sparks).",
+        "Clean dross-free cuts in aluminum and stainless need high-pressure dry air (150-200+ psi) or bottled nitrogen assist gas.",
+        "4x4 sheet storage, scrap disposal, and forklift/crane unloading add real floor space beyond the enclosure."
+      ],
+      "pairsWith": ["langmuir-titan-25t", "tig-and-pem-press"],
+      "shops": [],
+      "sources": [
+        {
+          "label": "Langmuir Systems Apollo sheet-metal fiber laser",
+          "url": "https://www.langmuirsystems.com/"
+        },
+        {
+          "label": "NFPA 484 Standard for Combustible Metals",
+          "url": "https://www.nfpa.org/codes-and-standards/nfpa-484-standard-development/484"
+        }
+      ]
+    },
+    {
+      "slug": "abrasive-waterjet",
+      "name": "Abrasive Waterjet",
+      "maker": "Wazer (benchtop) to Flow Mach 200 (shop floor)",
+      "category": "sheet-metal",
+      "tier": "B",
+      "status": "watchlist",
+      "price": "~$10k (benchtop) to $100k+ (industrial 2D/5-axis)",
+      "power": "110V (benchtop) or 208-480V 3-phase (shop floor)",
+      "footprint": "Benchtop 34\" x 26\" up to full 4'x8'+ floor bay",
+      "ventingOrAir": "Water supply, drain/filtration, garnet disposal (no airborne aluminum dust)",
+      "summary": "Cold-cutting abrasive waterjet that slices flat aluminum, steel, titanium, and carbon-fiber composites with zero heat-affected zone and no dry metal dust.",
+      "whyThisTier": "The only flat-sheet cutter that handles both structural carbon-fiber plates and thick aluminum/titanium without toxic fiber dust or NFPA 484 dry aluminum dust. Worth watching if composite robot plates become frequent; otherwise outsourcing flat blanks wins on mess and maintenance.",
+      "facilityCatches": [
+        "Garnet abrasive is an ongoing per-minute consumable, and spent wet slurry has to be shoveled out and disposed of regularly.",
+        "High-pressure pumps, mixing tubes, and orifices are wear items with real scheduled maintenance costs.",
+        "Benchtop waterjets cut slowly with noticeable kerf taper on thick plate; industrial units demand serious slab space and power."
+      ],
+      "pairsWith": ["langmuir-titan-25t", "haas-super-mini-mill"],
+      "shops": ["stuff-made-here"],
+      "sources": [
+        {
+          "label": "Flow Waterjet Mach 200 series",
+          "url": "https://www.flowwaterjet.com/waterjet-machines/mach-series/mach-200"
+        },
+        {
+          "label": "WAZER desktop waterjet specifications",
+          "url": "https://www.wazer.com/"
+        }
+      ]
+    },
+    {
+      "slug": "tormach-1100mx",
+      "name": "Tormach 1100MX",
+      "maker": "Tormach",
+      "category": "mills",
+      "tier": "B",
+      "status": "watchlist",
+      "price": "~$25k-$40k outfitted (enclosure, ATC, PathPilot, probing)",
+      "power": "208-240V 1-phase 20A",
+      "footprint": "~60\" x 54\", ~1,500-1,800 lbs",
+      "ventingOrAir": "Clean dry compressed air (90-120 psi for PDB and ATC)",
+      "summary": "Mid-size servo-driven BT30 VMC running PathPilot — lighter and lower-power than a Haas when floor slab, doorway, or single-phase power is tight.",
+      "whyThisTier": "A genuinely capable fallback VMC with great PathPilot ergonomics and single-phase power when a 3,500 lb Haas cannot physically clear the door or slab. Sits in B-tier because once you outfit an 1100MX with enclosure, ATC, coolant, and probing, you are halfway to a used or new Haas Super Mini Mill with far higher rigidity and spindle power.",
+      "facilityCatches": [
+        "Lower spindle torque and frame mass than a full VMC means lighter depths of cut in steel and stainless.",
+        "Options stack quickly: enclosure, 12-tool ATC, flood coolant, power drawbar, and probing nearly double base pricing.",
+        "Still needs rigging/pallet-jack planning and full chip/coolant management."
+      ],
+      "pairsWith": ["workholding-and-metrology", "bandsaw-and-finishing-stack"],
+      "shops": ["stuff-made-here"],
+      "sources": [
+        {
+          "label": "Tormach 1100MX CNC mill specifications",
+          "url": "https://tormach.com/machines/mills/1100mx.html"
+        }
+      ]
+    },
+    {
+      "slug": "pm-728vt-mill",
+      "name": "Precision Matthews PM-728VT",
+      "maker": "Precision Matthews",
+      "category": "mills",
+      "tier": "B",
+      "status": "watchlist",
+      "price": "~$3.5k-$5k manual (~$8k-$12k with servo CNC conversion)",
+      "power": "110-120V 1-phase 15A",
+      "footprint": "~34\" x 30\" stand footprint, ~450 lbs",
+      "ventingOrAir": "None (manual) or mist coolant",
+      "summary": "Rigid Taiwanese benchtop square-column mill that works either as a manual secondary-ops mill (Blondihacks style) or a DIY servo CNC conversion (Clough42 style).",
+      "whyThisTier": "One of the best small-footprint mills on the market, proven both manually and converted to closed-loop CNC. Watchlist-worthy as a quick manual secondary-op mill next to a VMC (or as a starter mill in a half-garage), though it does not replace a full enclosed ATC mill for production robot parts.",
+      "facilityCatches": [
+        "No factory enclosure or automatic tool changer — chip containment and tool changes stay manual.",
+        "A clean CNC conversion (ballscrews, servos, controller, enclosure) is a real multi-week machine-building project of its own.",
+        "Limited Y-axis travel (~7\") constrains larger robot frame plates."
+      ],
+      "pairsWith": ["toolroom-lathe-dro", "workholding-and-metrology"],
+      "shops": ["blondihacks", "clough42"],
+      "sources": [
+        {
+          "label": "Precision Matthews PM-728VT ultra-precision mill",
+          "url": "https://www.precisionmatthews.com/shop/pm-728v-t-ultra-precision-mill/"
+        }
+      ]
+    },
+    {
+      "slug": "tig-and-pem-press",
+      "name": "AC/DC TIG and PEM Press",
+      "maker": "Miller / PrimeWeld TIG + Haeger / manual PEM & rivnut tooling",
+      "category": "sheet-metal",
+      "tier": "B",
+      "status": "watchlist",
+      "price": "~$2k-$5k (inverter AC/DC TIG + manual press/rivnut kit)",
+      "power": "208-240V 1-phase (TIG); manual/hydraulic (PEM press)",
+      "footprint": "Rolling welding cart + dedicated fixture table",
+      "ventingOrAir": "Argon shielding gas cylinder + weld fume extraction + fire-safe bay",
+      "summary": "AC/DC aluminum/steel TIG welder plus PEM self-clinching fastener and rivnut tooling for closed-corner bent enclosures and tubular robot frames.",
+      "whyThisTier": "Turns bent sheet metal from open-corner brackets into sealed, rigid robot enclosures with flush threaded PEM nuts and studs. Stays in B-tier watchlist until bent sheet-metal enclosures and welded frames become regular builds.",
+      "facilityCatches": [
+        "Welding brings UV arc flash, ozone/fumes, and hot-work fire clearance — keep welding curtains and clean separation from resins, foams, and wood.",
+        "Aluminum TIG has a real hand-skill curve and demands spotless oxide removal plus pure argon shielding.",
+        "PEM clinch nuts require accurate hole diameters and proper sheet-hardness ratios (stainless hardware into softer aluminum/mild steel)."
+      ],
+      "pairsWith": ["langmuir-titan-25t", "langmuir-apollo-4"],
+      "shops": ["james-bruton", "colin-furze"],
+      "sources": [
+        {
+          "label": "PennEngineering PEM self-clinching fastener design guide",
+          "url": "https://www.pemnet.com/"
+        },
+        {
+          "label": "Miller TIG welding machines",
+          "url": "https://www.millerwelds.com/equipment/welders/tig-gtaw"
+        }
+      ]
+    },
+    {
+      "slug": "langmuir-mr-1",
+      "name": "Langmuir MR-1",
+      "maker": "Langmuir Systems",
+      "category": "mills",
+      "tier": "C",
+      "status": "skip-outsource",
+      "price": "$5,195 base (~$7k-$9k with stand, concrete, enclosure, tooling)",
+      "power": "110-120V or 208-240V 1-phase",
+      "footprint": "~52\" x 42\", ~1,000+ lbs after concrete pour",
+      "ventingOrAir": "Optional mist/flood coolant",
+      "summary": "Concrete-filled garage gantry CNC mill with a 20\" x 20\" work envelope — clever on a $6k ceiling, skipped when a real enclosed VMC is on the table.",
+      "whyThisTier": "Documented here so we remember why we passed: for a hard $6k budget it punches above its weight in aluminum plate, but next to a Haas Super Mini Mill it carries concrete-pour assembly, manual tramming/squaring, no automatic tool changer, and CutControl quirks.",
+      "facilityCatches": [
+        "Requires mixing and pouring concrete into the base and carefully leveling/squaring the gantry during build-out.",
+        "No automatic tool changer (manual ER20 collet swaps) slows down multi-tool robot parts with drilled, tapped, and contoured features.",
+        "Once cured with concrete, moving the 1,000+ lb base out of a shop is awkward."
+      ],
+      "pairsWith": [],
+      "shops": [],
+      "sources": [
+        {
+          "label": "Langmuir Systems MR-1 CNC gantry mill",
+          "url": "https://www.langmuirsystems.com/mr1"
+        }
+      ]
+    },
+    {
+      "slug": "langmuir-crossfire-plasma",
+      "name": "Langmuir CrossFire Plasma",
+      "maker": "Langmuir Systems",
+      "category": "sheet-metal",
+      "tier": "D",
+      "status": "skip-outsource",
+      "price": "~$2k-$5k table + Hypertherm plasma cutter",
+      "power": "208-240V 1-phase (plasma power supply)",
+      "footprint": "~4' x 3' to 5' x 5' water table",
+      "ventingOrAir": "Dry compressed air + water table + heavy smoke/spark extraction",
+      "summary": "CNC plasma cutting table built for mild-steel fabrication and welding brackets — wrong process for precision robotics parts.",
+      "whyThisTier": "Great tool if you are fabricating off-road bumpers or steel welding fixtures, wrong tool for compact robot parts. Wide kerf, beveled cut edges, heat-affected zones, dross cleanup, and a messy water table make SendCutSend or a fiber/waterjet strictly better for precision aluminum and thin sheet.",
+      "facilityCatches": [
+        "Wide kerf, edge bevel/taper, and slag/dross require secondary grinding and rule out tight bearing or fastener holes off the table.",
+        "Water-table splash, smoke, and metallic dust contaminate nearby precision CNCs and electronics.",
+        "Aluminum plasma cutting produces hydrogen pockets under submerged plate unless strictly managed."
+      ],
+      "pairsWith": [],
+      "shops": ["colin-furze"],
+      "sources": [
+        {
+          "label": "Langmuir Systems CrossFire PRO CNC plasma",
+          "url": "https://www.langmuirsystems.com/pro"
+        }
+      ]
+    },
+    {
+      "slug": "industrial-sheet-fiber-laser",
+      "name": "Industrial Sheet Fiber Laser",
+      "maker": "1.5kW-3kW industrial flatbed (Bodor / Mazak / Bystronic class)",
+      "category": "lasers",
+      "tier": "D",
+      "status": "skip-outsource",
+      "price": "$50k-$150k+ installed",
+      "power": "208-480V 3-phase high-amperage drop",
+      "footprint": "Full 4'x8' or 5'x10' enclosed bay + dust collector + gas bank",
+      "ventingOrAir": "High-pressure N2 or 200+ psi oil-free air + NFPA 484 dust collector + chiller",
+      "summary": "Full-size industrial sheet-metal fiber laser — overkill facility Pandora's Box for a small robotics studio when SendCutSend and OshCut ship flat blanks in days.",
+      "whyThisTier": "Buying an industrial sheet-metal fiber laser never stops at the laser: it drags in 3-phase power, bottled nitrogen or a 200+ psi screw compressor, NFPA 484 combustible-aluminum dust collection, sheet racks, and a press brake. Outsource flat laser blanks to SendCutSend or OshCut and bend them on the Titan 25T instead.",
+      "facilityCatches": [
+        "Facility infrastructure (3-phase drop, NFPA 484 wet/isolated dust collection, high-pressure N2/air, rigging) often rivals the machine cost.",
+        "Needs full-sheet forklift handling and dedicated raw-sheet storage racks.",
+        "Idle depreciation is brutal when on-demand laser services deliver cut aluminum/steel blanks in 2-5 business days."
+      ],
+      "pairsWith": ["langmuir-titan-25t"],
+      "shops": [],
+      "sources": [
+        {
+          "label": "SendCutSend laser cutting tolerances and materials",
+          "url": "https://sendcutsend.com/services/laser-cutting/"
+        },
+        {
+          "label": "OSH Cut instant sheet-metal laser cutting",
+          "url": "https://www.oshcut.com/"
+        },
+        {
+          "label": "NFPA 484 Standard for Combustible Metals",
+          "url": "https://www.nfpa.org/codes-and-standards/nfpa-484-standard-development/484"
+        }
+      ]
+    }
+  ]
+}

@@ -60,6 +60,7 @@ const sections = new Map<string, Section>(
       spot: "gamepad",
     },
     shops: { number: "11", name: "Shops", theme: "paper", spot: "bench" },
+    machines: { number: "12", name: "Machines", theme: "paper", spot: "gears" },
   } satisfies Record<string, Section>)
 );
 

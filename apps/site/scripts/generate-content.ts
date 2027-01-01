@@ -13,6 +13,7 @@ import {
   creatorPatternPages,
 } from "./creator-patterns.ts";
 import { BenchGearCatalog, gearPages } from "./gear.ts";
+import { MachineCatalog, machinePages } from "./machines.ts";
 import { loadMcpSkills } from "./mcp-skills.ts";
 import { loadOgWriter } from "./og-image.ts";
 import { Channels, Shops } from "./page-schema.ts";
@@ -183,6 +184,23 @@ const generate = Effect.gen(function* generate() {
       Effect.flatMap(Schema.decodeUnknownEffect(Schema.fromJsonString(Shops)))
     );
 
+  const machines = yield* fs.readFileString(`${brain}data/machines.json`).pipe(
+    Effect.flatMap(
+      Schema.decodeUnknownEffect(Schema.fromJsonString(MachineCatalog), {
+        errors: "all",
+        onExcessProperty: "error",
+      })
+    ),
+    Effect.mapError((error) =>
+      violation(
+        "Invalid .brain/data/machines.json.",
+        "The machine catalog requires valid slugs, tiers, statuses, facility specs, cross-links, and local sketches.",
+        `Correct the reported fields. ${error.message}`,
+        error
+      )
+    )
+  );
+
   const authored = renderShopIndex(sources.map(readWikiPage), shops);
   const catalog = browserCatalog(authored);
 
@@ -196,6 +214,7 @@ const generate = Effect.gen(function* generate() {
       rankedPage,
       skillTreePage(skillTree),
       ...gearPages(benchGear),
+      ...machinePages(machines, shops),
       ...creatorPatternPages(rows, tags, catalog, watch, metadata.videos),
       ...channelBreakdowns(rows, watch, metadata.videos, authored),
     ],

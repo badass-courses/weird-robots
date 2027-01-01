@@ -100,7 +100,7 @@ export const loadOgWriter = (descriptions: ReadonlyMap<string, string>) =>
         }
 
         if (
-          !/^\/(?:art|eyeball|parol6|ratcam|ideas\/blueprints|blueprints)\/[\w-]+\.(?:webp|svg)$/u.test(
+          !/^\/(?:art(?:\/machines)?|eyeball|parol6|ratcam|ideas\/blueprints|blueprints)\/[\w-]+\.(?:webp|svg)$/u.test(
             src
           )
         ) {

@@ -109,12 +109,17 @@
 }
 
 .site-nav {
-  gap: 0.5rem 1.25rem;
+  gap: 0.5rem 0.85rem;
 }
 
 .site-nav .site-links {
   align-items: center;
   margin-inline-start: auto;
+  font-size: 0.8125rem;
+}
+
+.site-nav .site-links li:not(:last-child)::after {
+  padding: 0 0.3ch;
 }
 
 .theme-toggle {
@@ -1188,6 +1193,139 @@ main[data-path="/projects/ideas"] > .idea-grid {
   border-radius: 0.25rem;
   object-fit: cover;
   background: var(--surface);
+}
+
+.machine-tier-board .tier-tiles {
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0.45rem;
+  list-style: none;
+}
+
+.machine-tier-board .tier-tiles > li {
+  display: flex;
+  margin: 0;
+  max-inline-size: 100%;
+}
+
+.machine-tier-board .tier-tile.machine-tile {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  inline-size: auto;
+  block-size: auto;
+  min-block-size: 2.35rem;
+  max-inline-size: 100%;
+  padding: 0.25rem 0.6rem 0.25rem 0.35rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.3rem;
+  background: var(--page);
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.machine-tier-board .tier-tile.machine-tile:hover,
+.machine-tier-board .tier-tile.machine-tile:focus-visible {
+  border-color: var(--accent-text);
+  outline: 2px solid var(--accent-text);
+  outline-offset: 1px;
+}
+
+.machine-tile-thumb {
+  flex: none;
+  display: block;
+  inline-size: 2.5rem;
+  block-size: 1.65rem;
+  overflow: hidden;
+  border-radius: 0.2rem;
+  background: var(--surface);
+}
+
+.machine-tile-thumb picture,
+.machine-tile-thumb img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+  border: 0;
+  border-radius: 0;
+}
+
+.machine-tile-code {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  inline-size: 1.75rem;
+  block-size: 1.65rem;
+  border-radius: 0.2rem;
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.machine-tile-name {
+  min-inline-size: 0;
+}
+
+.machine-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.5rem;
+  margin: 0 0 1rem;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.machine-meta .tier-badge {
+  margin-inline: 0;
+  padding: 0.12em 0.55em;
+  font-size: 0.78rem;
+}
+
+a.machine-category-link {
+  text-decoration: none;
+}
+
+a.machine-category-link:hover,
+a.machine-category-link:focus-visible {
+  border-color: var(--accent-text);
+  color: var(--accent-text);
+}
+
+main[data-path="/machines"] td[data-label="Tier"],
+main[data-path^="/machines/"] td[data-label="Detail"] .tier-badge {
+  white-space: nowrap;
+}
+
+main[data-path="/machines"] td[data-label="Tier"] .tier-badge,
+main[data-path^="/machines/"] td .tier-badge {
+  margin-inline: 0;
+}
+
+main[data-path^="/machines/"] > .table-wrapper.table-wide {
+  grid-column: content;
+  width: 100%;
+  max-width: 100%;
+}
+
+@media (min-width: 42.01rem) {
+  main[data-path="/machines"] > .table-wrapper.table-wide {
+    grid-column: popout;
+    width: min(74rem, calc(100% - 2rem));
+    max-width: calc(100% - 2rem);
+    margin-inline: auto;
+  }
+
+  main[data-path="/machines"] td[data-label="Status"],
+  main[data-path="/machines"] td[data-label="Tier"] {
+    white-space: nowrap;
+  }
 }
 
 .hugeicon {
