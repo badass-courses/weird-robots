@@ -209,6 +209,64 @@ li:focus-within > .paragraph-link,
   opacity: 1;
 }
 
+:is(a[href^="http://" i], a[href^="https://" i]):not(
+    [href="https://weirdrobots.com" i],
+    [href^="https://weirdrobots.com/" i],
+    [href^="https://weirdrobots.com?" i],
+    [href^="https://weirdrobots.com#" i],
+    [href="http://weirdrobots.com" i],
+    [href^="http://weirdrobots.com/" i],
+    [href^="http://weirdrobots.com?" i],
+    [href^="http://weirdrobots.com#" i],
+    [href="https://www.weirdrobots.com" i],
+    [href^="https://www.weirdrobots.com/" i],
+    [href^="https://www.weirdrobots.com?" i],
+    [href^="https://www.weirdrobots.com#" i],
+    [href="http://www.weirdrobots.com" i],
+    [href^="http://www.weirdrobots.com/" i],
+    [href^="http://www.weirdrobots.com?" i],
+    [href^="http://www.weirdrobots.com#" i],
+    .brand,
+    .paragraph-link,
+    :has(img, picture)
+  )::after {
+  background-color: currentColor;
+  content: "\2060\00a0";
+  content: "\2060\00a0" / "";
+  display: inline;
+  margin-inline-start: 0.18em;
+  opacity: 0.65;
+  padding-inline-end: 0.18em;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='black' stroke-width='1.35' stroke-linecap='round' stroke-linejoin='round' d='M4.25 2.5h5.25v5.25M9.5 2.5L3 9'/%3E%3C/svg%3E")
+    center / 0.72em 0.72em no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='black' stroke-width='1.35' stroke-linecap='round' stroke-linejoin='round' d='M4.25 2.5h5.25v5.25M9.5 2.5L3 9'/%3E%3C/svg%3E")
+    center / 0.72em 0.72em no-repeat;
+}
+
+:is(a[href^="http://" i], a[href^="https://" i]):not(
+    [href="https://weirdrobots.com" i],
+    [href^="https://weirdrobots.com/" i],
+    [href^="https://weirdrobots.com?" i],
+    [href^="https://weirdrobots.com#" i],
+    [href="http://weirdrobots.com" i],
+    [href^="http://weirdrobots.com/" i],
+    [href^="http://weirdrobots.com?" i],
+    [href^="http://weirdrobots.com#" i],
+    [href="https://www.weirdrobots.com" i],
+    [href^="https://www.weirdrobots.com/" i],
+    [href^="https://www.weirdrobots.com?" i],
+    [href^="https://www.weirdrobots.com#" i],
+    [href="http://www.weirdrobots.com" i],
+    [href^="http://www.weirdrobots.com/" i],
+    [href^="http://www.weirdrobots.com?" i],
+    [href^="http://www.weirdrobots.com#" i],
+    .brand,
+    .paragraph-link,
+    :has(img, picture)
+  ):is(:hover, :focus-visible)::after {
+  opacity: 1;
+}
+
 code {
   background: var(--surface);
   border: 1px solid var(--rule);

@@ -6,6 +6,7 @@ const domTests = [
   "test/bench-notebook.test.ts",
   "test/blueprint-sim-effect-ui.test.ts",
   "test/blueprints-sim.test.ts",
+  "test/external-links.test.ts",
   "test/not-found-ui.test.ts",
   "test/reader-effect-ui.test.ts",
   "test/skill-tree-effect-ui.test.ts",

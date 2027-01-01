@@ -9,6 +9,7 @@
           {
             "include": [
               "test/blueprint-sim-effect-ui.test.ts",
+              "test/external-links.test.ts",
               "test/reader-effect-ui.test.ts",
               "test/skill-tree-effect-ui.test.ts",
               "test/theme-toggle-effect-ui.test.ts"
