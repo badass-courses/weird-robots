@@ -47,8 +47,13 @@ it.effect(
 
       expect(baseSelector).not.toBe("");
       expect(baseBody).toContain("background-color: currentColor;");
-      expect(baseBody).toContain('content: "\\2060\\00a0" / "";');
+      expect(baseBody).toContain('content: "" / "";');
+      expect(baseBody).toContain("display: inline-block;");
+      expect(baseBody).not.toContain("display: inline;");
+      expect(baseBody).toContain("-webkit-mask-size: 100% 100%;");
+      expect(baseBody).toContain("mask-size: 100% 100%;");
       expect(baseBody).toContain("data:image/svg+xml,");
+      expect(baseBody).toContain("M7 7h10v10");
       expect(interactiveSelector).toContain(":is(:hover, :focus-visible)");
       expect(interactiveBody).toContain("opacity: 1;");
 
