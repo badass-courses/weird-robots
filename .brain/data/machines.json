@@ -155,7 +155,13 @@
           "label": "Formlabs engineering resin library",
           "url": "https://formlabs.com/materials/engineering/"
         }
-      ]
+      ],
+      "sketch": {
+        "light": "/art/machines/formlabs-form-4-light.webp",
+        "dark": "/art/machines/formlabs-form-4-dark.webp",
+        "alt": "Bic-ink diagram of a quarantined Formlabs Form 4 wet bench under a dedicated exhaust hood: Form 4 masked-SLA printer flowing to Form Wash (IPA) and Form Cure (UV) to produce tiny gears and soft grippers in 1-2 hour prints using Tough 2000, Rigid 10K, and Silicone 40A resins, with a warning to keep separate from electronics and the Haas mill.",
+        "caption": "Quarantined Form 4 wet bench: Form 4 printer, IPA Form Wash, and UV Form Cure under dedicated exhaust, strictly separated from electronics and CNC ways."
+      }
     },
     {
       "slug": "haas-trt100-trunnion",
@@ -262,7 +268,13 @@
           "label": "Precision Matthews PM-1440GT lathe",
           "url": "https://www.precisionmatthews.com/shop/pm-1440gt/"
         }
-      ]
+      ],
+      "sketch": {
+        "light": "/art/machines/toolroom-lathe-dro-light.webp",
+        "dark": "/art/machines/toolroom-lathe-dro-dark.webp",
+        "alt": "Bic-ink diagram of a Precision Matthews PM-1236T or PM-1440GT geared-head toolroom lathe with a 3-axis X/Z/Z0 DRO turning round robot parts between chuck, quick-change tool post, and tailstock for shafts, hubs, spacers, concentric bores, threading, and parting off.",
+        "caption": "PM-1236T / PM-1440GT geared-head toolroom lathe with 3-axis DRO for concentric shafts, bearing hubs, spacers, threads, and parting off."
+      }
     },
     {
       "slug": "bambu-fdm-fleet",
@@ -289,7 +301,13 @@
           "label": "Bambu Lab 3D printers",
           "url": "https://bambulab.com/en-us"
         }
-      ]
+      ],
+      "sketch": {
+        "light": "/art/machines/bambu-fdm-fleet-light.webp",
+        "dark": "/art/machines/bambu-fdm-fleet-dark.webp",
+        "alt": "Bic-ink sketch of an enclosed Bambu Lab FDM printer on the bench topped with a 4-spool AMS multi-material unit printing PA-CF, ABS, and TPU 1-hour test fits alongside 3D-printed MOPA laser alignment nests and soft-jaw mockups, annotated to test before milling aluminum.",
+        "caption": "Bambu FDM fleet already on the bench: 1-hour PA-CF, ABS, and TPU fit checks, MOPA laser nests, and soft-jaw mockups before milling aluminum."
+      }
     },
     {
       "slug": "bandsaw-and-finishing-stack",
@@ -320,7 +338,13 @@
           "label": "Precision Matthews horizontal metal-cutting bandsaws",
           "url": "https://www.precisionmatthews.com/product-category/bandsaws/"
         }
-      ]
+      ],
+      "sketch": {
+        "light": "/art/machines/bandsaw-and-finishing-stack-light.webp",
+        "dark": "/art/machines/bandsaw-and-finishing-stack-dark.webp",
+        "alt": "Two-panel Bic-ink diagram of a shop stock prep and surface finishing line: horizontal bandsaw cutting 6061 aluminum bar stock into vise billets on the left; vibratory tumbler for deburring, glass-bead blast cabinet for satin matte finish, and ultrasonic cleaner on the right, turning burry CNC parts into pro hardware.",
+        "caption": "Dirty-bay stock prep and finishing line: horizontal bandsaw for 6061 billet prep feeding vibratory deburring, glass-bead satin blasting, and ultrasonic cleaning."
+      }
     },
     {
       "slug": "workholding-and-metrology",
@@ -359,7 +383,13 @@
           "label": "Mitutoyo metrology instruments",
           "url": "https://www.mitutoyo.com/"
         }
-      ]
+      ],
+      "sketch": {
+        "light": "/art/machines/workholding-and-metrology-light.webp",
+        "dark": "/art/machines/workholding-and-metrology-dark.webp",
+        "alt": "Two-panel Bic-ink sketch of the $10k to $15k CNC support stack: Kurt or 5th-Axis vise with custom soft jaws and a WIPS spindle probe on the left; granite surface plate with a height gauge, Mitutoyo micrometers, and calipers checking plus or minus 0.0005 inch tolerances on the right.",
+        "caption": "The $10k-$15k support stack: Kurt and 5th-Axis vises with soft jaws and probing paired with a granite plate, height gauge, and Mitutoyo micrometers."
+      }
     },
     {
       "slug": "langmuir-apollo-4",
@@ -390,7 +420,13 @@
           "label": "NFPA 484 Standard for Combustible Metals",
           "url": "https://www.nfpa.org/codes-and-standards/nfpa-484-standard-development/484"
         }
-      ]
+      ],
+      "sketch": {
+        "light": "/art/machines/langmuir-apollo-4-light.webp",
+        "dark": "/art/machines/langmuir-apollo-4-dark.webp",
+        "alt": "Bic-ink diagram of an enclosed Langmuir Apollo 4 1.5kW Max Photonics and RayTools fiber laser with a 4 by 4 foot pass-through bed on 240V single-phase power cutting 3/16 inch aluminum, 7/32 inch stainless, and 1/2 inch steel, flanked by dry air or nitrogen assist gas, an active chiller, and a 10 inch NFPA 484 dust collector.",
+        "caption": "Langmuir Apollo 4 (1.5kW, 4'x4' bed, 240V single-phase) with dry air or N2 assist gas, chiller, and 10\" NFPA 484 dust collection to feed the Titan 25T."
+      }
     },
     {
       "slug": "abrasive-waterjet",
@@ -421,7 +457,13 @@
           "label": "WAZER desktop waterjet specifications",
           "url": "https://www.wazer.com/"
         }
-      ]
+      ],
+      "sketch": {
+        "light": "/art/machines/abrasive-waterjet-light.webp",
+        "dark": "/art/machines/abrasive-waterjet-dark.webp",
+        "alt": "Bic-ink diagram of an abrasive waterjet gantry with a side garnet hopper cutting flat aluminum, steel, titanium, and carbon-fiber plates submerged on a water slat tank, highlighting no heat-affected zone and zero dry aluminum dust across Wazer to Flow Mach 200 scale.",
+        "caption": "Submerged garnet abrasive waterjet cutting aluminum, steel, titanium, and carbon fiber with zero heat-affected zone and zero dry aluminum dust."
+      }
     },
     {
       "slug": "tormach-1100mx",
@@ -448,7 +490,13 @@
           "label": "Tormach 1100MX CNC mill specifications",
           "url": "https://tormach.com/machines/mills/1100mx.html"
         }
-      ]
+      ],
+      "sketch": {
+        "light": "/art/machines/tormach-1100mx-light.webp",
+        "dark": "/art/machines/tormach-1100mx-dark.webp",
+        "alt": "Bic-ink elevation of an enclosed Tormach 1100MX CNC mill with a 10,000 rpm BT30 spindle, automatic tool changer, 18 by 11 inch table travel, side-mounted PathPilot control console, and 230V single-phase power in a smaller footprint as a mid-size step before a Haas.",
+        "caption": "Tormach 1100MX (BT30, 10,000 rpm, ATC, PathPilot, 230V single-phase): a tighter-footprint fallback VMC when a full Haas will not clear the door or slab."
+      }
     },
     {
       "slug": "pm-728vt-mill",
@@ -475,7 +523,13 @@
           "label": "Precision Matthews PM-728VT ultra-precision mill",
           "url": "https://www.precisionmatthews.com/shop/pm-728v-t-ultra-precision-mill/"
         }
-      ]
+      ],
+      "sketch": {
+        "light": "/art/machines/pm-728vt-mill-light.webp",
+        "dark": "/art/machines/pm-728vt-mill-dark.webp",
+        "alt": "Two-panel Bic-ink comparison of the Precision Matthews PM-728VT benchtop mill showing the same cast-iron frame in two shop configurations: manual handwheels and DRO on the left in the Blondihacks style, upgraded to closed-loop servo motors, ballscrews, and CNC controller on the right in the Clough42 style.",
+        "caption": "Same PM-728VT iron, two shops: manual handwheels and DRO (Blondihacks style) on the left, or servo motors and ballscrews CNC conversion (Clough42 style) on the right."
+      }
     },
     {
       "slug": "tig-and-pem-press",
@@ -506,7 +560,13 @@
           "label": "Miller TIG welding machines",
           "url": "https://www.millerwelds.com/equipment/welders/tig-gtaw"
         }
-      ]
+      ],
+      "sketch": {
+        "light": "/art/machines/tig-and-pem-press-light.webp",
+        "dark": "/art/machines/tig-and-pem-press-dark.webp",
+        "alt": "Two-panel Bic-ink sketch of sheet-metal joining companions: AC/DC TIG torch welding closed corners on a bent aluminum or steel robot enclosure on the left; manual arbor or PEM fastener press seating a self-clinching nut into thin sheet metal for strong flush threads on the right.",
+        "caption": "Closing the sheet-metal loop: AC/DC TIG welding for sealed enclosure corners and frames, paired with a PEM / rivnut press for strong threads in thin sheet."
+      }
     },
     {
       "slug": "langmuir-mr-1",
